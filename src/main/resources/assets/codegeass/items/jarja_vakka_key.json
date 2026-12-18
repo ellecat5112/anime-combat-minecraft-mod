@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"jarja_vakka","model":{"type":"minecraft:model","model":"codegeass:item/mech/jarja_vakka"}}],"fallback":{"type":"minecraft:model","model":"codegeass:item/mech/jarja_vakka"}}}

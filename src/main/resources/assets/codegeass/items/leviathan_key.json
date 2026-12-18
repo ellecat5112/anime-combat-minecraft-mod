@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"leviathan","model":{"type":"minecraft:model","model":"codegeass:item/mech/leviathan"}}],"fallback":{"type":"minecraft:model","model":"codegeass:item/mech/leviathan"}}}

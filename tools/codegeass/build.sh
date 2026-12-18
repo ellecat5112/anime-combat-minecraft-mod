@@ -8,7 +8,10 @@ OUT=$(mktemp -d)
 cd "$ROOT/tools/codegeass/gen"
 python3 content.py "$OUT"
 R="$ROOT/src/main/resources"
-rm -rf "$R/assets/codegeass" "$R/data/codegeass" "$R/animecombat/codegeass.json" "$R/animecombat/codegeass_mechs.json"
+# only the generated folders: other tools (structures) add their own files under data/codegeass
+D="$R/data/codegeass"
+rm -rf "$R/assets/codegeass" "$D/animecombat/powers" "$D/animecombat/quests" "$D/animecombat/questlines" "$D/animecombat/catalysts" \
+  "$D/animecombat/bosses" "$D/function/summon" "$D/tags/entity_type" "$D/recipe" "$R/animecombat/codegeass.json" "$R/animecombat/codegeass_mechs.json"
 cp -r "$OUT"/* "$R/"
 python3 - "$R" <<'P'
 import json, os, sys

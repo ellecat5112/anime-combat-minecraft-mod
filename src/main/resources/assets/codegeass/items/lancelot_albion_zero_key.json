@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"lancelot_albion_zero","model":{"type":"minecraft:model","model":"codegeass:item/mech/lancelot_albion_zero"}}],"fallback":{"type":"minecraft:model","model":"codegeass:item/mech/lancelot_albion_zero"}}}

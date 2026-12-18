@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"chinese_federation_iceberg_ship","model":{"type":"minecraft:model","model":"codegeass:item/mech/chinese_federation_iceberg_ship"}}],"fallback":{"type":"minecraft:model","model":"codegeass:item/mech/chinese_federation_iceberg_ship"}}}

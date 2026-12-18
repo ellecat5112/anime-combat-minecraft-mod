@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"divock_s_knightmare_carrier","model":{"type":"minecraft:model","model":"codegeass:item/mech/divock_s_knightmare_carrier"}}],"fallback":{"type":"minecraft:model","model":"codegeass:item/mech/divock_s_knightmare_carrier"}}}

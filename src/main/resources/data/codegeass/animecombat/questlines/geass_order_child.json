@@ -1,0 +1,1 @@
+{"name":"Path of Geass Order Child","description":"Every stage of Geass Order Child: Test Subject > Geass Bearer.","steps":["codegeass:geass_order_child/trial","codegeass:geass_order_child/awaken"],"rewards":[{"type":"stat_points","amount":12}]}

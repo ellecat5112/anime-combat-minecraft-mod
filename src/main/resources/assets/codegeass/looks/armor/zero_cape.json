@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "codegeass:rigs/armor/zero_cape_3d",
+      "texture": "codegeass:textures/look/armor/zero_cape_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"gx_01_lucretia","model":{"type":"minecraft:model","model":"codegeass:item/mech/gx_01_lucretia"}}],"fallback":{"type":"minecraft:model","model":"codegeass:item/mech/gx_01_lucretia"}}}

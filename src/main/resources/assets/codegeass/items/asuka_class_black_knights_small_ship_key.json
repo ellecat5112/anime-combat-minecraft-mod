@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"asuka_class_black_knights_small_ship","model":{"type":"minecraft:model","model":"codegeass:item/mech/asuka_class_black_knights_small_ship"}}],"fallback":{"type":"minecraft:model","model":"codegeass:item/mech/asuka_class_black_knights_small_ship"}}}

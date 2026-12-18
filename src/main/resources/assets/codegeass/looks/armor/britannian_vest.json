@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "codegeass:rigs/armor/britannian_vest_3d",
+      "texture": "codegeass:textures/look/armor/britannian_vest_3d.png",
+      "render": "cutout"
+    }
+  ]
+}
