@@ -30,9 +30,21 @@ public final class ModNetworking {
 
    public static void registerServerReceivers() {
       ServerPlayNetworking.registerGlobalReceiver(Payloads.ToggleCombatMode.TYPE, (p, ctx) -> CombatServer.get().actions().toggleCombatMode(ctx.player()));
-      ServerPlayNetworking.registerGlobalReceiver(Payloads.UseAbility.TYPE, (p, ctx) -> CombatServer.get().actions().useAbility(ctx.player(), p.index()));
-      ServerPlayNetworking.registerGlobalReceiver(Payloads.ComboInput.TYPE, (p, ctx) -> CombatServer.get().actions().comboKey(ctx.player(), p.key()));
-      ServerPlayNetworking.registerGlobalReceiver(Payloads.Movement.TYPE, (p, ctx) -> CombatServer.get().actions().movement(ctx.player(), p));
+      ServerPlayNetworking.registerGlobalReceiver(Payloads.UseAbility.TYPE, (p, ctx) -> {
+         if (!dev.animecombat.mecha.MechControl.useAbility(ctx.player(), p.index())) {
+            CombatServer.get().actions().useAbility(ctx.player(), p.index());
+         }
+      });
+      ServerPlayNetworking.registerGlobalReceiver(Payloads.ComboInput.TYPE, (p, ctx) -> {
+         if (!dev.animecombat.mecha.MechControl.comboKey(ctx.player(), p.key())) {
+            CombatServer.get().actions().comboKey(ctx.player(), p.key());
+         }
+      });
+      ServerPlayNetworking.registerGlobalReceiver(Payloads.Movement.TYPE, (p, ctx) -> {
+         if (!dev.animecombat.mecha.MechControl.movement(ctx.player(), p)) {
+            CombatServer.get().actions().movement(ctx.player(), p);
+         }
+      });
       ServerPlayNetworking.registerGlobalReceiver(Payloads.ModeAction.TYPE, (p, ctx) -> CombatServer.get().actions().modeAction(ctx.player(), p.op()));
       ServerPlayNetworking.registerGlobalReceiver(Payloads.SlotAction.TYPE, (p, ctx) -> CombatServer.get().actions().slotAction(ctx.player(), p));
       ServerPlayNetworking.registerGlobalReceiver(Payloads.LoadoutAction.TYPE, (p, ctx) -> CombatServer.get().actions().loadoutAction(ctx.player(), p));

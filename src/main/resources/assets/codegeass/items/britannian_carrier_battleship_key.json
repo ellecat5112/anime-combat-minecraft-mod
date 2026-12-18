@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"britannian_carrier_battleship","model":{"type":"minecraft:model","model":"codegeass:item/mech/britannian_carrier_battleship"}}],"fallback":{"type":"minecraft:model","model":"codegeass:item/mech/britannian_carrier_battleship"}}}

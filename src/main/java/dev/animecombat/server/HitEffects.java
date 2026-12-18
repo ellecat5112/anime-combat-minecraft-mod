@@ -28,6 +28,8 @@ import net.minecraft.world.phys.Vec3;
 
 public final class HitEffects {
    private static final Map<String, List<HitEffects.EffectSpec>> PARSED = new ConcurrentHashMap<>();
+   /** Lets a caster credit its hits to someone else (a mech credits its pilot). Returns null for the default source. */
+   public static java.util.function.Function<LivingEntity, DamageSource> SOURCE_OVERRIDE = c -> null;
 
    private HitEffects() {
    }
@@ -46,7 +48,11 @@ public final class HitEffects {
 
    public static void hit(LivingEntity caster, LivingEntity target, AbilityDef ability, float damage, Vec3 from) {
       ServerLevel level = (ServerLevel)caster.level();
-      DamageSource source = caster instanceof ServerPlayer sp ? caster.damageSources().playerAttack(sp) : caster.damageSources().mobAttack(caster);
+      DamageSource source = SOURCE_OVERRIDE.apply(caster);
+      if (source == null) {
+         source = caster instanceof ServerPlayer sp ? caster.damageSources().playerAttack(sp) : caster.damageSources().mobAttack(caster);
+      }
+
       boolean hurt = damage <= 0.0F || target.hurtServer(level, source, damage);
       if (hurt || !(damage > 0.0F)) {
          double fire = ability.param("fire_seconds", 0.0);

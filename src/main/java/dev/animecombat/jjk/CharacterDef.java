@@ -35,7 +35,8 @@ public record CharacterDef(
    String evolveInto,
    int evolveAfter,
    boolean slim,
-   String structure
+   String structure,
+   String rig
 ) {
    public boolean hostile() {
       return this.faction.equals("hostile");
@@ -112,7 +113,8 @@ public record CharacterDef(
          o.has("evolve_into") ? o.get("evolve_into").getAsString() : null,
          o.has("evolve_after") ? o.get("evolve_after").getAsInt() : 0,
          o.has("slim") && o.get("slim").getAsBoolean(),
-         o.has("structure") ? o.get("structure").getAsString() : null
+         o.has("structure") ? o.get("structure").getAsString() : null,
+         o.has("rig") ? o.get("rig").getAsString() : id
       );
    }
 

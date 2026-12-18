@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "codegeass:rigs/armor/devicer_plugsuit_3d",
+      "texture": "codegeass:textures/look/armor/devicer_plugsuit_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

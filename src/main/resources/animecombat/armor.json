@@ -5084,6 +5084,679 @@
           "label": "fma.armor_set.ishvalan_warrior"
         }
       ]
+    },
+    {
+      "id": "zero",
+      "ns": "codegeass",
+      "name": "Zero's Costume",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:night_vision",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "zero_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "zero",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              2
+            ]
+          },
+          "label": "codegeass.armor_set.zero"
+        },
+        {
+          "id": "zero_cape",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "zero",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              2
+            ]
+          },
+          "label": "codegeass.armor_set.zero"
+        },
+        {
+          "id": "zero_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "zero",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              2
+            ]
+          },
+          "label": "codegeass.armor_set.zero"
+        },
+        {
+          "id": "zero_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "zero",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              2
+            ]
+          },
+          "label": "codegeass.armor_set.zero"
+        }
+      ]
+    },
+    {
+      "id": "knight_of_the_round",
+      "ns": "codegeass",
+      "name": "Knight of the Round Uniform",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:health_boost",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "round_circlet",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "knight_of_the_round",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "codegeass.armor_set.knight_of_the_round"
+        },
+        {
+          "id": "round_coat",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "knight_of_the_round",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "codegeass.armor_set.knight_of_the_round"
+        },
+        {
+          "id": "round_breeches",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "knight_of_the_round",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "codegeass.armor_set.knight_of_the_round"
+        },
+        {
+          "id": "round_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "knight_of_the_round",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "codegeass.armor_set.knight_of_the_round"
+        }
+      ]
+    },
+    {
+      "id": "black_knights",
+      "ns": "codegeass",
+      "name": "Black Knights Uniform",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "black_knights_visor",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "black_knights",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "codegeass.armor_set.black_knights"
+        },
+        {
+          "id": "black_knights_jacket",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "black_knights",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "codegeass.armor_set.black_knights"
+        },
+        {
+          "id": "black_knights_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "black_knights",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "codegeass.armor_set.black_knights"
+        },
+        {
+          "id": "black_knights_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "black_knights",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "codegeass.armor_set.black_knights"
+        }
+      ]
+    },
+    {
+      "id": "devicer_suit",
+      "ns": "codegeass",
+      "name": "Devicer Pilot Suit",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:jump_boost",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "devicer_helmet",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "devicer_suit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "codegeass.armor_set.devicer_suit"
+        },
+        {
+          "id": "devicer_plugsuit",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "devicer_suit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "codegeass.armor_set.devicer_suit"
+        },
+        {
+          "id": "devicer_leggings",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "devicer_suit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "codegeass.armor_set.devicer_suit"
+        },
+        {
+          "id": "devicer_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "devicer_suit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "codegeass.armor_set.devicer_suit"
+        }
+      ]
+    },
+    {
+      "id": "britannian_army",
+      "ns": "codegeass",
+      "name": "Britannian Army Gear",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "britannian_helmet",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "britannian_army",
+          "rarity": "uncommon",
+          "tier": {
+            "durability": 18,
+            "toughness": 0.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "codegeass.armor_set.britannian_army"
+        },
+        {
+          "id": "britannian_vest",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "britannian_army",
+          "rarity": "uncommon",
+          "tier": {
+            "durability": 18,
+            "toughness": 0.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "codegeass.armor_set.britannian_army"
+        },
+        {
+          "id": "britannian_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "britannian_army",
+          "rarity": "uncommon",
+          "tier": {
+            "durability": 18,
+            "toughness": 0.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "codegeass.armor_set.britannian_army"
+        },
+        {
+          "id": "britannian_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "britannian_army",
+          "rarity": "uncommon",
+          "tier": {
+            "durability": 18,
+            "toughness": 0.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "codegeass.armor_set.britannian_army"
+        }
+      ]
+    },
+    {
+      "id": "emperor",
+      "ns": "codegeass",
+      "name": "Robes of the 98th Emperor",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:regeneration",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:health_boost",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "emperor_crown",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "emperor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "codegeass.armor_set.emperor"
+        },
+        {
+          "id": "emperor_robe",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "emperor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "codegeass.armor_set.emperor"
+        },
+        {
+          "id": "emperor_leggings",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "emperor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "codegeass.armor_set.emperor"
+        },
+        {
+          "id": "emperor_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "emperor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "codegeass.armor_set.emperor"
+        }
+      ]
+    },
+    {
+      "id": "witch",
+      "ns": "codegeass",
+      "name": "C.C.'s Straitjacket",
+      "bonus": [
+        {
+          "effect": "minecraft:regeneration",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "witch_straitjacket",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "witch",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              5,
+              3,
+              1
+            ]
+          },
+          "label": "codegeass.armor_set.witch"
+        },
+        {
+          "id": "witch_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "witch",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              5,
+              3,
+              1
+            ]
+          },
+          "label": "codegeass.armor_set.witch"
+        }
+      ]
     }
   ]
 }

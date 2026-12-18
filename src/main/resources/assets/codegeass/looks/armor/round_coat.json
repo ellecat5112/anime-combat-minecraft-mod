@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "codegeass:rigs/armor/round_coat_3d",
+      "texture": "codegeass:textures/look/armor/round_coat_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

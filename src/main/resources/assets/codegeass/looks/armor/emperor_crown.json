@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "codegeass:rigs/armor/emperor_crown_3d",
+      "texture": "codegeass:textures/look/armor/emperor_crown_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

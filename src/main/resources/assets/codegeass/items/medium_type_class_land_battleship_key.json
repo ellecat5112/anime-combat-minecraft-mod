@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"medium_type_class_land_battleship","model":{"type":"minecraft:model","model":"codegeass:item/mech/medium_type_class_land_battleship"}}],"fallback":{"type":"minecraft:model","model":"codegeass:item/mech/medium_type_class_land_battleship"}}}

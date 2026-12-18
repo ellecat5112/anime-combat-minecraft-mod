@@ -1,0 +1,1 @@
+{"name":"Path of Schnee Hexen","description":"Every stage of Schnee Hexen: Recruit > Veteran.","steps":["codegeass:schnee_hexen/trial","codegeass:schnee_hexen/awaken"],"rewards":[{"type":"stat_points","amount":12}]}
