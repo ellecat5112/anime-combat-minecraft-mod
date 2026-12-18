@@ -93,6 +93,26 @@
     {
       "structure": "sds:vaizel_arena",
       "weight": 2
+    },
+    {
+      "structure": "codegeass:ashford_academy",
+      "weight": 1
+    },
+    {
+      "structure": "codegeass:shinjuku_ghetto",
+      "weight": 2
+    },
+    {
+      "structure": "codegeass:viceroys_palace",
+      "weight": 1
+    },
+    {
+      "structure": "codegeass:thought_elevator",
+      "weight": 2
+    },
+    {
+      "structure": "codegeass:geass_order",
+      "weight": 2
     }
   ]
 }

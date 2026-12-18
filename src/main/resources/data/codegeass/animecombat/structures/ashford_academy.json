@@ -1,0 +1,10 @@
+{
+  "name": "Ashford Academy",
+  "structure": "codegeass:ashford_academy",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}
