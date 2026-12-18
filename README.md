@@ -4,13 +4,28 @@ A data-driven anime combat framework for Minecraft Java 26.4 (Fabric), with Naru
 
 ## What is in this repository
 
-This repository was rebuilt from the released `animecombat-0.1.0.jar`, because the original project folder was not available.
+The original project folder was not available, so this source was rebuilt from the released `animecombat-0.1.0.jar` by decompiling it with [Vineflower](https://github.com/Vineflower/vineflower). Resources are byte-for-byte what shipped. The Java code is functionally the same, but comments are gone and local variable names are generated (`var1`, `var2`, ...), so expect to tidy it up as you touch it.
 
-- `src/main/resources/` holds every asset, data file and config from the 0.1.0 jar, exactly as shipped (textures, models, rigs, VFX, powers, quests, functions, `fabric.mod.json` and the mixin configs).
-- `INSTALL.txt` is the player install guide from the playable build.
-- `docs/` holds the preview images.
+| Path | Contents |
+| --- | --- |
+| `src/main/java` | The mod (`dev.animecombat`): items, entities, JJK/Naruto/FMA content, networking, server logic, mixins |
+| `src/client/java` | Client-only code: HUD, screens, renderers, rigs, looks, VFX dispatcher, keybinds |
+| `src/main/resources` | Shared assets and data packs, `fabric.mod.json`, `animecombat.mixins.json` |
+| `src/client/resources` | Client-only assets (VFX definitions, rigs, textures, models, `animecombat.client.mixins.json`) |
+| `core/` | Pure-Java framework: registries, slots, stats, gates, unlocks, quests, progression, save data |
+| `combat/` | Pure-Java combat engine |
+| `vfx/` | Pure-Java VFX definitions |
+| `INSTALL.txt`, `docs/` | Player install guide and preview images from the playable build |
 
-The Java code (the `dev.animecombat` mod and its `core`, `combat` and `vfx` modules) is not here yet. It will be added by decompiling the 0.1.0 jar.
+`core`, `combat` and `vfx` are nested inside the mod jar (jar-in-jar), as in the original build. They compile cleanly on their own; the Gradle build for the full mod is set up from the Fabric 26.x template and has not been run yet.
+
+## Building
+
+```
+./gradlew build
+```
+
+The jar lands in `build/libs/`. You need a Java 25 JDK.
 
 ## Requirements
 

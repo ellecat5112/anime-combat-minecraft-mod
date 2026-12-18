@@ -1,0 +1,63 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+
+allprojects {
+	version = rootProject.version
+	group = rootProject.group
+}
+
+subprojects {
+	apply plugin: 'java-library'
+
+	repositories {
+		mavenCentral()
+	}
+
+	dependencies {
+		// Minecraft ships Gson at runtime
+		compileOnly "com.google.code.gson:gson:${rootProject.gson_version}"
+	}
+
+	java {
+		toolchain.languageVersion = JavaLanguageVersion.of(25)
+	}
+
+	tasks.withType(JavaCompile).configureEach {
+		it.options.release = 25
+	}
+}
+
+loom {
+	splitEnvironmentSourceSets()
+
+	mods {
+		"animecombat" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	// core, combat and vfx are compiled in and nested inside the mod jar
+	implementation project(':core')
+	implementation project(':combat')
+	implementation project(':vfx')
+	include project(':core')
+	include project(':combat')
+	include project(':vfx')
+}
+
+java {
+	toolchain.languageVersion = JavaLanguageVersion.of(25)
+	withSourcesJar()
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 25
+}
