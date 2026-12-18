@@ -1,0 +1,30 @@
+{
+  "name": "Magic Scroll: Tristan Liones",
+  "hint": "Holds all of Tristan Liones. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:tristan_liones_7ds"
+    ],
+    "abilities": [
+      "sds:tristan_liones_7ds/ark",
+      "sds:tristan_liones_7ds/healing",
+      "sds:tristan_liones_7ds/wings_of_light",
+      "sds:tristan_liones_7ds/twinkle_star",
+      "sds:tristan_liones_7ds/heal_star",
+      "sds:tristan_liones_7ds/heal_nova",
+      "sds:tristan_liones_7ds/purify_star",
+      "sds:tristan_liones_7ds/enchantment_heaven_s_lightning",
+      "sds:tristan_liones_7ds/star_breaker",
+      "sds:tristan_liones_7ds/falling_star",
+      "sds:tristan_liones_7ds/annihilation",
+      "sds:tristan_liones_7ds/nova",
+      "sds:tristan_liones_7ds/full_counter",
+      "sds:tristan_liones_7ds/hellblaze"
+    ],
+    "modes": []
+  }
+}

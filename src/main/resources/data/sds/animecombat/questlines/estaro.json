@@ -1,0 +1,13 @@
+{
+  "name": "Path of Estaro",
+  "description": "Every stage of Estaro: Trainee.",
+  "steps": [
+    "sds:estaro/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

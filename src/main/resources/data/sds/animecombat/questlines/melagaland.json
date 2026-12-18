@@ -1,0 +1,14 @@
+{
+  "name": "Path of Melagaland",
+  "description": "Every stage of Melagaland: Chaos Being > Chaos.",
+  "steps": [
+    "sds:melagaland/trial",
+    "sds:melagaland/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

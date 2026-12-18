@@ -1,0 +1,27 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "cane",
+        "model": {
+          "type": "minecraft:model",
+          "model": "sds:item/weapon/chandler_cane_cane"
+        }
+      },
+      {
+        "when": "drawn",
+        "model": {
+          "type": "minecraft:model",
+          "model": "sds:item/weapon/chandler_cane_drawn"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "sds:item/weapon/chandler_cane_cane"
+    }
+  }
+}

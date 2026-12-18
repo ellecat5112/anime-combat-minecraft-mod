@@ -1,0 +1,33 @@
+{
+  "name": "Hendrickson — Great Holy Knight",
+  "description": "Prove you can wield the power of Hendrickson.",
+  "requirements": {
+    "stamina": 15
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 20,
+      "description": "Reach 20 Stamina"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#sds:heroes",
+      "count": 10,
+      "description": "Defeat 10 heroes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:stamina"
+    }
+  ]
+}

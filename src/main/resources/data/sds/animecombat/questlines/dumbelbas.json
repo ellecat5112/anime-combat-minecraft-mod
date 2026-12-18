@@ -1,0 +1,14 @@
+{
+  "name": "Path of Dumbelbas",
+  "description": "Every stage of Dumbelbas: Giant > Creation.",
+  "steps": [
+    "sds:dumbelbas/trial",
+    "sds:dumbelbas/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

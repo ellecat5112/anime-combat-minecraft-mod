@@ -1,0 +1,15 @@
+{
+  "name": "Path of Ardbeg",
+  "description": "Every stage of Ardbeg: Trainee > Magic > Mastery.",
+  "steps": [
+    "sds:ardbeg/trial",
+    "sds:ardbeg/awaken",
+    "sds:ardbeg/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

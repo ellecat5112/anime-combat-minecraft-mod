@@ -1,0 +1,14 @@
+{
+  "name": "Path of Grimnir",
+  "description": "Every stage of Grimnir: Trainee > Magic.",
+  "steps": [
+    "sds:grimnir/trial",
+    "sds:grimnir/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

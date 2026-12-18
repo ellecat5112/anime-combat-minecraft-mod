@@ -1,0 +1,22 @@
+{
+  "name": "Magic Scroll: Malek",
+  "hint": "Holds all of Malek. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:malek"
+    ],
+    "abilities": [
+      "sds:malek/darkness",
+      "sds:malek/dark_claws",
+      "sds:malek/demon_mark",
+      "sds:malek/summoning_undead",
+      "sds:malek/sacrificing_minions",
+      "sds:malek/demon_mark_strike"
+    ],
+    "modes": []
+  }
+}

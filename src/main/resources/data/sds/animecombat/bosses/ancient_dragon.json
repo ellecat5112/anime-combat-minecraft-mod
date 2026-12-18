@@ -1,0 +1,12 @@
+{
+  "name": "Ancient Dragon",
+  "description": "The powers of Ancient Dragon.",
+  "entity": "sds:ancient_dragon",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

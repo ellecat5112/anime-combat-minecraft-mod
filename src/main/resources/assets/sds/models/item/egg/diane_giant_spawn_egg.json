@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "sds:item/egg/diane_giant_spawn_egg"
+  }
+}

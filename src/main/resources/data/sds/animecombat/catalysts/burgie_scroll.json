@@ -1,0 +1,23 @@
+{
+  "name": "Magic Scroll: Burgie",
+  "hint": "Holds all of Burgie. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:burgie"
+    ],
+    "abilities": [
+      "sds:burgie/sword_strike",
+      "sds:burgie/holy_knight_charge",
+      "sds:burgie/wind_sickle",
+      "sds:burgie/sand_wall",
+      "sds:burgie/aqua_pillar",
+      "sds:burgie/flame_sword",
+      "sds:burgie/mirage"
+    ],
+    "modes": []
+  }
+}

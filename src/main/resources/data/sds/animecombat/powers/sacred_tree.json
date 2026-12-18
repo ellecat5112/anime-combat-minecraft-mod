@@ -1,0 +1,115 @@
+{
+  "name": "Sacred Tree",
+  "description": "The Sacred Tree is the divine tree who gave life to the Fairy Clan.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/fairy",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:sacred_tree/trial",
+      "hint": "Complete the quest 'Sacred Tree — Fairy'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "levitation",
+      "name": "Levitation",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:sacred_tree/levitation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sacred_tree/trial",
+          "hint": "Complete the quest 'Sacred Tree — Fairy'."
+        }
+      ]
+    },
+    {
+      "id": "nature_manipulation",
+      "name": "Nature Manipulation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "pillar",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:oak_leaves",
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:sacred_tree/nature_manipulation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sacred_tree/trial",
+          "hint": "Complete the quest 'Sacred Tree — Fairy'."
+        }
+      ]
+    },
+    {
+      "id": "awakening_strike",
+      "name": "Awakening Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 39.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:sacred_tree/awakening_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sacred_tree/awaken",
+          "hint": "Complete the quest 'Sacred Tree — Awakening'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

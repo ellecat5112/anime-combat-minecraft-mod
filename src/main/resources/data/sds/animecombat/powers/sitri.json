@@ -1,0 +1,115 @@
+{
+  "name": "Sitri",
+  "description": "Sitri is one of the Three Nightmares and one of the main antagonists of The Seven Deadly Sins: Grand Cross original story arc, Catastrophe: Sacrifice.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/nightmare",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:sitri/trial",
+      "hint": "Complete the quest 'Sitri — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "nightmare",
+      "name": "Nightmare",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 24,
+        "others": 1,
+        "effects": "nausea:5:0",
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:sitri/nightmare",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sitri/trial",
+          "hint": "Complete the quest 'Sitri — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "nightmare_claws",
+      "name": "Nightmare Claws",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:sitri/nightmare_claws",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sitri/trial",
+          "hint": "Complete the quest 'Sitri — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "awakening_strike",
+      "name": "Awakening Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 39.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:sitri/awakening_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sitri/awaken",
+          "hint": "Complete the quest 'Sitri — Awakening'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,84 @@
+{
+  "name": "Anaon",
+  "description": "The powers of Anaon.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:anaon/trial",
+      "hint": "Complete the quest 'Anaon — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "claw",
+      "name": "Claw Rend",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.9
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 14,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:anaon/claw",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:anaon/trial",
+          "hint": "Complete the quest 'Anaon — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "soul_wail",
+      "name": "Soul Wail",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "effects": "weakness:5:1",
+        "damage": 18,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:anaon/soul_wail",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:anaon/awaken",
+          "hint": "Complete the quest 'Anaon — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

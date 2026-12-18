@@ -1,0 +1,24 @@
+{
+  "name": "Magic Scroll: Kilbeggan",
+  "hint": "Holds all of Kilbeggan. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:kilbeggan"
+    ],
+    "abilities": [
+      "sds:kilbeggan/feral_claws",
+      "sds:kilbeggan/pounce",
+      "sds:kilbeggan/ardbeg_s_staff",
+      "sds:kilbeggan/deathpierce_s_staff",
+      "sds:kilbeggan/melascula_s_staff",
+      "sds:kilbeggan/rosebank_s_staff",
+      "sds:kilbeggan/talisker_s_staff",
+      "sds:kilbeggan/double_casting"
+    ],
+    "modes": []
+  }
+}

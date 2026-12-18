@@ -1,0 +1,14 @@
+{
+  "name": "Path of Zaratras",
+  "description": "Every stage of Zaratras: Great Holy Knight > Purge.",
+  "steps": [
+    "sds:zaratras/trial",
+    "sds:zaratras/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

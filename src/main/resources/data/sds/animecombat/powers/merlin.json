@@ -1,0 +1,315 @@
+{
+  "name": "Merlin",
+  "description": "The greatest mage in Britannia, the Boar's Sin of Gluttony.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/sin",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:merlin/trial",
+      "hint": "Complete the quest 'Merlin — Mage'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shunkan_ido",
+      "name": "Shunkan Ido",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 18,
+        "radius": 0,
+        "damage": 0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:merlin/shunkan_ido",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:merlin/trial",
+          "hint": "Complete the quest 'Merlin — Mage'."
+        }
+      ]
+    },
+    {
+      "id": "fire_storm",
+      "name": "Fire Storm",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.0
+      },
+      "cooldown": 220,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 24,
+        "radius": 5,
+        "duration": 50,
+        "pull": 0.4,
+        "fire_seconds": 4,
+        "damage": 20,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:merlin/fire_storm",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:merlin/trial",
+          "hint": "Complete the quest 'Merlin — Mage'."
+        }
+      ]
+    },
+    {
+      "id": "magic_cancel",
+      "name": "Magic Cancel",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 10.1
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:freeze_frame",
+      "params": {
+        "range": 14,
+        "duration": 60,
+        "freeze_seconds": 4,
+        "damage": 6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:merlin/magic_cancel",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:merlin/trial",
+          "hint": "Complete the quest 'Merlin — Mage'."
+        }
+      ]
+    },
+    {
+      "id": "perfect_cube",
+      "name": "Perfect Cube",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 160,
+        "radius": 4,
+        "absorption": 40
+      },
+      "vfx": "sds:merlin/perfect_cube",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:merlin/awaken",
+          "hint": "Complete the quest 'Merlin — Infinity'."
+        }
+      ]
+    },
+    {
+      "id": "wave_dragon",
+      "name": "Wave Dragon",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 22.0
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 36,
+        "width": 1.4,
+        "pierce": 1,
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:merlin/wave_dragon",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:merlin/awaken",
+          "hint": "Complete the quest 'Merlin — Infinity'."
+        }
+      ]
+    },
+    {
+      "id": "exterminate_ray",
+      "name": "Exterminate Ray",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 13.6
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 20,
+        "range": 34,
+        "knockback": 0.6,
+        "damage": 16,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:merlin/exterminate_ray",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:merlin/awaken",
+          "hint": "Complete the quest 'Merlin — Infinity'."
+        }
+      ]
+    },
+    {
+      "id": "power_amplify",
+      "name": "Power Amplify",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:20:2,haste:20:1"
+      },
+      "vfx": "sds:merlin/power_amplify",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:merlin/awaken",
+          "hint": "Complete the quest 'Merlin — Infinity'."
+        }
+      ]
+    },
+    {
+      "id": "endless_whirl",
+      "name": "Endless Whirl",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 24.1
+      },
+      "cooldown": 220,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 30,
+        "radius": 6,
+        "duration": 50,
+        "pull": 0.4,
+        "damage": 46,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:merlin/endless_whirl",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:merlin/final",
+          "hint": "Complete the quest 'Merlin — Belialuin's Daughter'."
+        }
+      ]
+    },
+    {
+      "id": "infinity",
+      "name": "Infinity",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40,
+        "absorption": 40,
+        "self_effects": "regeneration:20:2,resistance:20:2"
+      },
+      "vfx": "sds:merlin/infinity",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:merlin/final",
+          "hint": "Complete the quest 'Merlin — Belialuin's Daughter'."
+        }
+      ]
+    },
+    {
+      "id": "chrono_coffin",
+      "name": "Chrono Coffin",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:freeze_frame",
+      "params": {
+        "range": 20,
+        "duration": 120,
+        "freeze_seconds": 8,
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:merlin/chrono_coffin",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:merlin/final",
+          "hint": "Complete the quest 'Merlin — Belialuin's Daughter'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

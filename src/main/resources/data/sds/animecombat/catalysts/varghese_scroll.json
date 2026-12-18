@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Varghese",
+  "hint": "Holds all of Varghese. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:varghese"
+    ],
+    "abilities": [
+      "sds:varghese/sword_strike",
+      "sds:varghese/holy_knight_charge",
+      "sds:varghese/magic_strike"
+    ],
+    "modes": []
+  }
+}

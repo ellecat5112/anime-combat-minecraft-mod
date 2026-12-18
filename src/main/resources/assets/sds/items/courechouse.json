@@ -1,0 +1,34 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "three",
+        "model": {
+          "type": "minecraft:model",
+          "model": "sds:item/weapon/courechouse_three"
+        }
+      },
+      {
+        "when": "courechouse",
+        "model": {
+          "type": "minecraft:model",
+          "model": "sds:item/weapon/courechouse_courechouse"
+        }
+      },
+      {
+        "when": "purgatory",
+        "model": {
+          "type": "minecraft:model",
+          "model": "sds:item/weapon/courechouse_purgatory"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "sds:item/weapon/courechouse_three"
+    }
+  }
+}

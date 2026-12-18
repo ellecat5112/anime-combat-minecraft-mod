@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Dolzzo",
+  "hint": "Holds all of Dolzzo. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:dolzzo"
+    ],
+    "abilities": [
+      "sds:dolzzo/darkness",
+      "sds:dolzzo/dark_claws",
+      "sds:dolzzo/demon_mark",
+      "sds:dolzzo/demon_mark_strike"
+    ],
+    "modes": []
+  }
+}

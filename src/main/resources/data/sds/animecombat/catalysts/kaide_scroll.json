@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Kaide",
+  "hint": "Holds all of Kaide. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:kaide"
+    ],
+    "abilities": [
+      "sds:kaide/sword_strike",
+      "sds:kaide/holy_knight_charge",
+      "sds:kaide/magic_strike"
+    ],
+    "modes": []
+  }
+}

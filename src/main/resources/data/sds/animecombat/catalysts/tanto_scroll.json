@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Tanto",
+  "hint": "Holds all of Tanto. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:tanto"
+    ],
+    "abilities": [
+      "sds:tanto/sword_strike",
+      "sds:tanto/holy_knight_charge"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Mead",
+  "description": "Every stage of Mead: Trainee.",
+  "steps": [
+    "sds:mead/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

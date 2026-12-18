@@ -1,0 +1,13 @@
+{
+  "name": "Path of Taizoo",
+  "description": "Every stage of Taizoo: Trainee.",
+  "steps": [
+    "sds:taizoo/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

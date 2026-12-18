@@ -1,0 +1,12 @@
+{
+  "name": "Aranak",
+  "description": "Repose Aranak Anime.png|Anime Aranak.png|Manga |kanji = アラナク |rōmaji = Aranaku |alias = Aranak the Repose |race = Demon |gender = Male |age = Unknown |status = Deceased |birth = November 7 |affiliation = Demon Clan, Ten Commandments |occupa",
+  "entity": "sds:aranak",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Estarossa the Dog",
+  "description": "The powers of Estarossa the Dog.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:estarossa_dog/trial",
+      "hint": "Complete the quest 'Estarossa the Dog — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "bite",
+      "name": "Bite",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.2
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 12,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:estarossa_dog/bite",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:estarossa_dog/trial",
+          "hint": "Complete the quest 'Estarossa the Dog — Wild'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

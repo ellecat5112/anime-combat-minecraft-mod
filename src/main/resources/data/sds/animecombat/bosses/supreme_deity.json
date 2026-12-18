@@ -1,0 +1,12 @@
+{
+  "name": "Supreme Deity",
+  "description": "Supreme Deity Anime.png|Anime Supreme Deity full appearance.png|Manga |kanji = 最高神 |rōmaji = Saikō-shin |race = Goddess |gender = Female |age = Unknown |status = Unknown |hair = Silver |eye = Orange |bloodtype = O |family = Chaos , Goddess ",
+  "entity": "sds:supreme_deity",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

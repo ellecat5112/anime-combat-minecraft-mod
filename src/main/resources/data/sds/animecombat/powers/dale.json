@@ -1,0 +1,114 @@
+{
+  "name": "Dale",
+  "description": "Dale Anime Infobox.png|Anime Dale.png|Manga |kanji = デール |rōmaji = Dēru |alias = Doting Dale, Armor Giant, Mountain God, Gowther (When everyone mistook him for Gowther at first) |status = Deceased |birth = July 22 |race = Human |gender = Ma",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:dale/trial",
+      "hint": "Complete the quest 'Dale — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:dale/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dale/trial",
+          "hint": "Complete the quest 'Dale — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:dale/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dale/trial",
+          "hint": "Complete the quest 'Dale — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "mute",
+      "name": "Mute",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 42.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:dale/mute",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dale/awaken",
+          "hint": "Complete the quest 'Dale — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

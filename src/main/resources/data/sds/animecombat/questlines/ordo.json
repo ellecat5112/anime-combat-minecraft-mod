@@ -1,0 +1,13 @@
+{
+  "name": "Path of Ordo",
+  "description": "Every stage of Ordo: Trainee.",
+  "steps": [
+    "sds:ordo/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

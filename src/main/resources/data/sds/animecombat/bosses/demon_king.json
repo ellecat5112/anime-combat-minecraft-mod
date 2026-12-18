@@ -1,0 +1,12 @@
+{
+  "name": "Demon King",
+  "description": "Ruler of the Demon Realm and father of Meliodas and Zeldris.",
+  "entity": "sds:demon_king",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

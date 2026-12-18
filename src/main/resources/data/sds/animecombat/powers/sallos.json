@@ -1,0 +1,174 @@
+{
+  "name": "Sallos",
+  "description": "Sallos is one of the Three Nightmares and one of the main antagonists of The Seven Deadly Sins: Grand Cross original story arc, Catastrophe: Sacrifice.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/nightmare",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:sallos/trial",
+      "hint": "Complete the quest 'Sallos — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "nightmare",
+      "name": "Nightmare",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 24,
+        "others": 1,
+        "effects": "nausea:5:0",
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:sallos/nightmare",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sallos/trial",
+          "hint": "Complete the quest 'Sallos — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "nightmare_claws",
+      "name": "Nightmare Claws",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:sallos/nightmare_claws",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sallos/trial",
+          "hint": "Complete the quest 'Sallos — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "wave_of_torment",
+      "name": "Wave of Torment",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.7
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 22.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:sallos/wave_of_torment",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sallos/trial",
+          "hint": "Complete the quest 'Sallos — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "guillotine",
+      "name": "Guillotine",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.7
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 22.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:sallos/guillotine",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sallos/trial",
+          "hint": "Complete the quest 'Sallos — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "embrace_of_death",
+      "name": "Embrace of Death",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 37.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:sallos/embrace_of_death",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sallos/awaken",
+          "hint": "Complete the quest 'Sallos — Awakening'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Magic Scroll: Nanashi",
+  "hint": "Holds all of Nanashi. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:nanashi"
+    ],
+    "abilities": [
+      "sds:nanashi/ark",
+      "sds:nanashi/healing",
+      "sds:nanashi/wings_of_light",
+      "sds:nanashi/iai",
+      "sds:nanashi/mujo_no_taki",
+      "sds:nanashi/hijo_no_oroshi",
+      "sds:nanashi/invigorate",
+      "sds:nanashi/saint_coat"
+    ],
+    "modes": []
+  }
+}

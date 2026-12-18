@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Bartra Liones",
+  "hint": "Holds all of Bartra Liones. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:bartra_liones"
+    ],
+    "abilities": [
+      "sds:bartra_liones/sword_strike",
+      "sds:bartra_liones/holy_knight_charge",
+      "sds:bartra_liones/vision"
+    ],
+    "modes": []
+  }
+}

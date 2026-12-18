@@ -1,0 +1,14 @@
+{
+  "name": "Path of Drole",
+  "description": "Every stage of Drole: Patience > Giant King.",
+  "steps": [
+    "sds:drole/trial",
+    "sds:drole/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Magic Scroll: Baldr",
+  "hint": "Holds all of Baldr. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:baldr"
+    ],
+    "abilities": [
+      "sds:baldr/divine_power",
+      "sds:baldr/divine_guard",
+      "sds:baldr/gradient_slash",
+      "sds:baldr/reflection_halo",
+      "sds:baldr/divinity_strike"
+    ],
+    "modes": []
+  }
+}

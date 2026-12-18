@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "sds:item/egg/edlin_spawn_egg"
+  }
+}

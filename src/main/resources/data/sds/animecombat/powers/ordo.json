@@ -1,0 +1,82 @@
+{
+  "name": "Ordo",
+  "description": "Ordo Anime.png|Anime Ordo.png|Manga |kanji = オルド |rōmaji = Orudo |age = 57 |status = Alive |birth = November 25 |race = Human |height = 179cm (5'10\") |weight = 80kg (176 lbs) |gender = Male |eye = Dark Brown |hair = Dark Blond |bloodtype = ",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:ordo/trial",
+      "hint": "Complete the quest 'Ordo — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ordo/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ordo/trial",
+          "hint": "Complete the quest 'Ordo — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 180,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ordo/holy_knight_charge",
+      "tags": [
+        "category/base",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ordo/trial",
+          "hint": "Complete the quest 'Ordo — Trainee'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

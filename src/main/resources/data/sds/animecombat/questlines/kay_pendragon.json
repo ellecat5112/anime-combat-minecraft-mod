@@ -1,0 +1,13 @@
+{
+  "name": "Path of Kay Pendragon",
+  "description": "Every stage of Kay Pendragon: Trainee.",
+  "steps": [
+    "sds:kay_pendragon/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

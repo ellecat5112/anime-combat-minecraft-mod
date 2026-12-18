@@ -1,0 +1,14 @@
+{
+  "name": "Path of Tyrant Dragon",
+  "description": "Every stage of Tyrant Dragon: Wild > Enraged.",
+  "steps": [
+    "sds:tyrant_dragon/trial",
+    "sds:tyrant_dragon/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

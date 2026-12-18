@@ -1,0 +1,139 @@
+{
+  "name": "Waillo",
+  "description": "Waillo anime.png|Anime Wayeo 2.png|Manga |kanji = ワイーヨ |rōmaji = Waīyo |alias = |age = 39 |status = Alive |birth = August 14 |gender = Male |eye = |hair = Blonde |race = Human |height = |weight = |abilities = Hussle |family = Ruiz , Twigo ,",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:waillo/trial",
+      "hint": "Complete the quest 'Waillo — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:waillo/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:waillo/trial",
+          "hint": "Complete the quest 'Waillo — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:waillo/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:waillo/trial",
+          "hint": "Complete the quest 'Waillo — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "hussle",
+      "name": "Hussle",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "sds:waillo/hussle",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:waillo/trial",
+          "hint": "Complete the quest 'Waillo — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "magic_strike",
+      "name": "Magic Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 45.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:waillo/magic_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:waillo/awaken",
+          "hint": "Complete the quest 'Waillo — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

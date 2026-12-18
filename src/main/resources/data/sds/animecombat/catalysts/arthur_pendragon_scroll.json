@@ -1,0 +1,21 @@
+{
+  "name": "Magic Scroll: Arthur Pendragon",
+  "hint": "Holds all of Arthur Pendragon. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:arthur_pendragon"
+    ],
+    "abilities": [
+      "sds:arthur_pendragon/chaos_sword",
+      "sds:arthur_pendragon/sequence",
+      "sds:arthur_pendragon/chaos_create",
+      "sds:arthur_pendragon/chaos",
+      "sds:arthur_pendragon/king_of_chaos"
+    ],
+    "modes": []
+  }
+}

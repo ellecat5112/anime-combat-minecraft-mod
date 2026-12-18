@@ -1,0 +1,113 @@
+{
+  "name": "Pelliot",
+  "description": "Pelliot (4KOA Anime).png|Anime Pelliot adult.png|Manga |7DSimage = Pelliot anime.png|Anime Pelliot.png|Manga |kanji = ペリオ |rōmaji = Perio |alias = Pelliotdas, Dragon's Sin of Wrath |age = 10 , 26 , 28 |status = Alive |birth = June 1 |race =",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:pelliot/trial",
+      "hint": "Complete the quest 'Pelliot — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:pelliot/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:pelliot/trial",
+          "hint": "Complete the quest 'Pelliot — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:pelliot/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:pelliot/trial",
+          "hint": "Complete the quest 'Pelliot — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "perverseness",
+      "name": "Perverseness",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:pelliot/perverseness",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:pelliot/awaken",
+          "hint": "Complete the quest 'Pelliot — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

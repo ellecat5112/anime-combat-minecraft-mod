@@ -1,0 +1,118 @@
+{
+  "name": "Testament Beast",
+  "description": "The powers of Testament Beast.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:testament_beast/trial",
+      "hint": "Complete the quest 'Testament Beast — Wild'."
+    },
+    {
+      "boss": "sds:testament_beast",
+      "hint": "Defeat Testament Beast (/function sds:summon/testament_beast)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "testament_crush",
+      "name": "Testament Crush",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 36.0
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 8,
+        "radius": 5,
+        "damage": 80,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:testament_beast/testament_crush",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:testament_beast/trial",
+          "hint": "Complete the quest 'Testament Beast — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "hellblaze",
+      "name": "Hellblaze",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:testament_beast/hellblaze",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:testament_beast/awaken",
+          "hint": "Complete the quest 'Testament Beast — Enraged'."
+        }
+      ]
+    },
+    {
+      "id": "testament_ray",
+      "name": "Testament Ray",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 64.0,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 3,
+        "pierce": 1,
+        "damage": 160,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:testament_beast/testament_ray",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:testament_beast/awaken",
+          "hint": "Complete the quest 'Testament Beast — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

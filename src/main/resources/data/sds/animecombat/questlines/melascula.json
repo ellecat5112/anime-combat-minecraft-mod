@@ -1,0 +1,15 @@
+{
+  "name": "Path of Melascula",
+  "description": "Every stage of Melascula: Faith > Snake Form > Mastery.",
+  "steps": [
+    "sds:melascula/trial",
+    "sds:melascula/awaken",
+    "sds:melascula/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

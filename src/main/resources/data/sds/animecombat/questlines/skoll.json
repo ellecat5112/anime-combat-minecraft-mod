@@ -1,0 +1,14 @@
+{
+  "name": "Path of Skoll",
+  "description": "Every stage of Skoll: Wild > Enraged.",
+  "steps": [
+    "sds:skoll/trial",
+    "sds:skoll/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

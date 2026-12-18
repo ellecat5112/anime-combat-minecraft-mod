@@ -1,0 +1,17 @@
+{
+  "name": "Magic Scroll: Sylvan",
+  "hint": "Holds all of Sylvan. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:sylvan"
+    ],
+    "abilities": [
+      "sds:sylvan/pegasus_dive"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Tanto",
+  "description": "Tanto (Anime).png|Anime Tanto.png|Manga |kanji = タントー |rōmaji = Tantō |alias = Lion's Sin of Pride |race = Human |gender = Male |age = n/a |status = Alive |birth = February 3 |hair = Brown |eye = Brown |family = n/a |affiliation = Fake Seve",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:tanto/trial",
+      "hint": "Complete the quest 'Tanto — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:tanto/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tanto/trial",
+          "hint": "Complete the quest 'Tanto — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 180,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:tanto/holy_knight_charge",
+      "tags": [
+        "category/base",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tanto/trial",
+          "hint": "Complete the quest 'Tanto — Trainee'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

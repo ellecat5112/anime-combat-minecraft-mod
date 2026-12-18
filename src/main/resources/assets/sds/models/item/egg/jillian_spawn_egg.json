@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "sds:item/egg/jillian_spawn_egg"
+  }
+}

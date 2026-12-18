@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "sds:rigs/armor/gluttony_heels_3d",
+      "texture": "sds:textures/look/armor/gluttony_heels_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

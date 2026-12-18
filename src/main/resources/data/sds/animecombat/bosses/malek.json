@@ -1,0 +1,12 @@
+{
+  "name": "Malek",
+  "description": "Malek is an original character in The Seven Deadly Sins: Grand Cross mobile game.",
+  "entity": "sds:malek",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

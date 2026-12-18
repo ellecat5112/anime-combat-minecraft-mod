@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Dusk Bison",
+  "hint": "Holds all of Dusk Bison. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:dusk_bison"
+    ],
+    "abilities": [
+      "sds:dusk_bison/stampede",
+      "sds:dusk_bison/horn_toss"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Simon",
+  "description": "Every stage of Simon: Trainee > Magic.",
+  "steps": [
+    "sds:simon/trial",
+    "sds:simon/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

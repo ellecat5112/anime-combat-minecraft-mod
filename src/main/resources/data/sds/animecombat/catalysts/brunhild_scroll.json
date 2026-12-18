@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Brunhild",
+  "hint": "Holds all of Brunhild. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:brunhild"
+    ],
+    "abilities": [
+      "sds:brunhild/ark",
+      "sds:brunhild/healing",
+      "sds:brunhild/wings_of_light",
+      "sds:brunhild/ark_strike"
+    ],
+    "modes": []
+  }
+}

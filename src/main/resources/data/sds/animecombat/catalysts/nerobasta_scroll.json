@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Nerobasta",
+  "hint": "Holds all of Nerobasta. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:nerobasta"
+    ],
+    "abilities": [
+      "sds:nerobasta/ark",
+      "sds:nerobasta/agitation",
+      "sds:nerobasta/agitation_storm"
+    ],
+    "modes": []
+  }
+}

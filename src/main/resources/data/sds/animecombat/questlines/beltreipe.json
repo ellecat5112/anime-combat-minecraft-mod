@@ -1,0 +1,14 @@
+{
+  "name": "Path of Beltreipe",
+  "description": "Every stage of Beltreipe: Trainee > Magic.",
+  "steps": [
+    "sds:beltreipe/trial",
+    "sds:beltreipe/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

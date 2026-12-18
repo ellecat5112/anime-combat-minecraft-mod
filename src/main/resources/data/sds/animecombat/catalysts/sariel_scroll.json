@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Sariel",
+  "hint": "Holds all of Sariel. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:sariel"
+    ],
+    "abilities": [
+      "sds:sariel/ark",
+      "sds:sariel/tornado",
+      "sds:sariel/tornado_burst"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Beltreipe",
+  "hint": "Holds all of Beltreipe. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:beltreipe"
+    ],
+    "abilities": [
+      "sds:beltreipe/sword_strike",
+      "sds:beltreipe/holy_knight_charge",
+      "sds:beltreipe/gokumon_no_justice",
+      "sds:beltreipe/division"
+    ],
+    "modes": []
+  }
+}

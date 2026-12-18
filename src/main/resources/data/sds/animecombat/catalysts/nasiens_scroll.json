@@ -1,0 +1,27 @@
+{
+  "name": "Magic Scroll: Nasiens",
+  "hint": "Holds all of Nasiens. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:nasiens"
+    ],
+    "abilities": [
+      "sds:nasiens/levitation",
+      "sds:nasiens/creation",
+      "sds:nasiens/misty_rain",
+      "sds:nasiens/misty_rain_belladonna",
+      "sds:nasiens/misty_rain_wither",
+      "sds:nasiens/misty_rain_detoxification",
+      "sds:nasiens/misty_rain_chicken_matango",
+      "sds:nasiens/misty_rain_snow_coral",
+      "sds:nasiens/marigold_green_berry_giant_s_toenail",
+      "sds:nasiens/henbane_stellaria",
+      "sds:nasiens/mix_venom"
+    ],
+    "modes": []
+  }
+}

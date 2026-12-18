@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Albion",
+  "hint": "Holds all of Albion. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:albion"
+    ],
+    "abilities": [
+      "sds:albion/albion_beam",
+      "sds:albion/albion_stomp",
+      "sds:albion/albion_volley"
+    ],
+    "modes": []
+  }
+}

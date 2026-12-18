@@ -1,0 +1,15 @@
+{
+  "name": "Path of Gawain",
+  "description": "Every stage of Gawain: Princess > Dawn > Knight of Famine.",
+  "steps": [
+    "sds:gawain/trial",
+    "sds:gawain/awaken",
+    "sds:gawain/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

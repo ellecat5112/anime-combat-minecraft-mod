@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Cliff Howler",
+  "hint": "Holds all of Cliff Howler. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:cliff_howler"
+    ],
+    "abilities": [
+      "sds:cliff_howler/bite",
+      "sds:cliff_howler/claw",
+      "sds:cliff_howler/cliff_dive"
+    ],
+    "modes": []
+  }
+}

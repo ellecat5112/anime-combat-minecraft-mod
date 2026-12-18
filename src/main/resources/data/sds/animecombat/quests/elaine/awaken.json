@@ -1,0 +1,50 @@
+{
+  "name": "Elaine — Awakening",
+  "description": "Awaken Awakening. Unlocks: Soyokaze no Gekirin, Konjiki no Gekirin, Tsuigeki no Tsumujikaze.",
+  "requirements": {
+    "stamina": 40
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "sds:elaine/levitation",
+      "count": 12,
+      "description": "Use Levitation 12 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "sds:elaine/nature_manipulation",
+      "count": 12,
+      "description": "Use Nature Manipulation 12 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#sds:demons",
+      "count": 15,
+      "description": "Defeat 15 demons"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "sds:elaine/trial"
+  ]
+}

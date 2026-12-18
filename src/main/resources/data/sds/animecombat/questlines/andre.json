@@ -1,0 +1,14 @@
+{
+  "name": "Path of Andre",
+  "description": "Every stage of Andre: Trainee > Magic.",
+  "steps": [
+    "sds:andre/trial",
+    "sds:andre/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

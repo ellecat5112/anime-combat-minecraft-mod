@@ -1,0 +1,142 @@
+{
+  "name": "Aranak",
+  "description": "Repose Aranak Anime.png|Anime Aranak.png|Manga |kanji = アラナク |rōmaji = Aranaku |alias = Aranak the Repose |race = Demon |gender = Male |age = Unknown |status = Deceased |birth = November 7 |affiliation = Demon Clan, Ten Commandments |occupa",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/demon",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:aranak/trial",
+      "hint": "Complete the quest 'Aranak — Demon'."
+    },
+    {
+      "boss": "sds:aranak",
+      "hint": "Defeat Aranak (/function sds:summon/aranak)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "darkness",
+      "name": "Darkness",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:aranak/darkness",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:aranak/trial",
+          "hint": "Complete the quest 'Aranak — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "dark_claws",
+      "name": "Dark Claws",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:aranak/dark_claws",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:aranak/trial",
+          "hint": "Complete the quest 'Aranak — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "demon_mark",
+      "name": "Demon Mark",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:2"
+      },
+      "vfx": "sds:aranak/demon_mark",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:aranak/trial",
+          "hint": "Complete the quest 'Aranak — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "demon_mark_strike",
+      "name": "Demon Mark Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 61.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:aranak/demon_mark_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:aranak/awaken",
+          "hint": "Complete the quest 'Aranak — Demon Mark'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

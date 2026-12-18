@@ -1,0 +1,12 @@
+{
+  "name": "Eastin Amabyllis",
+  "description": "Amabyllis family |occupation = Member of the Seven Catastrophes |seiyu = Shizuka Ito |family=Unnamed mother †, Unnamed younger brother †, Unnamed uncle †}} Eastin Amabyllis is a member of the Seven Catastrophes appearing in The Seven Deadly",
+  "entity": "sds:eastin_amabyllis",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

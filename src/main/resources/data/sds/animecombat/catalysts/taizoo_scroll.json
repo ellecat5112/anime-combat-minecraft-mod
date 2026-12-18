@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Taizoo",
+  "hint": "Holds all of Taizoo. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:taizoo"
+    ],
+    "abilities": [
+      "sds:taizoo/sword_strike",
+      "sds:taizoo/holy_knight_charge"
+    ],
+    "modes": []
+  }
+}

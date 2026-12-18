@@ -1,0 +1,15 @@
+{
+  "name": "Path of Talisker",
+  "description": "Every stage of Talisker: Trainee > Magic > Mastery.",
+  "steps": [
+    "sds:talisker/trial",
+    "sds:talisker/awaken",
+    "sds:talisker/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

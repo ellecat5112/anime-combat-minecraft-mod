@@ -1,0 +1,86 @@
+{
+  "name": "Denzel Liones",
+  "description": "Bartra's brother, a Holy Knight and Druid.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/holy_knight",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:denzel_liones/trial",
+      "hint": "Complete the quest 'Denzel Liones — Holy Knight'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "judgement",
+      "name": "Judgement",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.0
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:mark",
+      "params": {
+        "range": 24,
+        "duration": 300,
+        "count": 1,
+        "spread": 10,
+        "effects": "slowness:8:2",
+        "damage": 20,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:denzel_liones/judgement",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:denzel_liones/trial",
+          "hint": "Complete the quest 'Denzel Liones — Holy Knight'."
+        }
+      ]
+    },
+    {
+      "id": "druid_blades",
+      "name": "Druid-blessed Blades",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 8,
+        "count": 2,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:denzel_liones/druid_blades",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:denzel_liones/awaken",
+          "hint": "Complete the quest 'Denzel Liones — Judgement'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

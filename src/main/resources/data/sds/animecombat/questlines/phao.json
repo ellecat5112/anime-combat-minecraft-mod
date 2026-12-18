@@ -1,0 +1,14 @@
+{
+  "name": "Path of Phao",
+  "description": "Every stage of Phao: Hybrid > Awakening.",
+  "steps": [
+    "sds:phao/trial",
+    "sds:phao/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

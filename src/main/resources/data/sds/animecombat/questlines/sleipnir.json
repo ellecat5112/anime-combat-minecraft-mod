@@ -1,0 +1,14 @@
+{
+  "name": "Path of Sleipnir",
+  "description": "Every stage of Sleipnir: Wild > Enraged.",
+  "steps": [
+    "sds:sleipnir/trial",
+    "sds:sleipnir/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

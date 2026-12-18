@@ -1,0 +1,181 @@
+{
+  "name": "Arthur Pendragon",
+  "description": "The young king of Camelot, who became the vessel of Chaos.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:arthur_pendragon/trial",
+      "hint": "Complete the quest 'Arthur Pendragon — King of Camelot'."
+    },
+    {
+      "boss": "sds:arthur_pendragon",
+      "hint": "Defeat Arthur Pendragon (/function sds:summon/arthur_pendragon)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "chaos_sword",
+      "name": "Chaos Slash",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.1
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 8,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 26,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:arthur_pendragon/chaos_sword",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:arthur_pendragon/trial",
+          "hint": "Complete the quest 'Arthur Pendragon — King of Camelot'."
+        }
+      ]
+    },
+    {
+      "id": "sequence",
+      "name": "Sequence",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 30,
+        "range": 30,
+        "knockback": 0.6,
+        "damage": 18,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:arthur_pendragon/sequence",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:arthur_pendragon/awaken",
+          "hint": "Complete the quest 'Arthur Pendragon — Excalibur'."
+        }
+      ]
+    },
+    {
+      "id": "chaos_create",
+      "name": "Chaos Creation",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "sds:sabunak",
+        "count": 1,
+        "duration": 400,
+        "health": 30
+      },
+      "vfx": "sds:arthur_pendragon/chaos_create",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:arthur_pendragon/awaken",
+          "hint": "Complete the quest 'Arthur Pendragon — Excalibur'."
+        }
+      ]
+    },
+    {
+      "id": "chaos",
+      "name": "Chaos",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 18.5
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 12,
+        "duration": 160,
+        "interval": 20,
+        "burnout": 400,
+        "barrier": 1,
+        "effects": "weakness:8:2",
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:arthur_pendragon/chaos",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:arthur_pendragon/final",
+          "hint": "Complete the quest 'Arthur Pendragon — King of Chaos'."
+        }
+      ]
+    },
+    {
+      "id": "king_of_chaos",
+      "name": "King of Chaos",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 57.0,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 50,
+        "width": 2.4,
+        "pierce": 1,
+        "explode": 3,
+        "damage": 140,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:arthur_pendragon/king_of_chaos",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:arthur_pendragon/final",
+          "hint": "Complete the quest 'Arthur Pendragon — King of Chaos'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

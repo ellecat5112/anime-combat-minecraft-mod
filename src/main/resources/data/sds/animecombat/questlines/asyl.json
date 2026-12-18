@@ -1,0 +1,14 @@
+{
+  "name": "Path of Asyl",
+  "description": "Every stage of Asyl: Demon > Demon Mark.",
+  "steps": [
+    "sds:asyl/trial",
+    "sds:asyl/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

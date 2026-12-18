@@ -1,0 +1,258 @@
+{
+  "name": "Kilbeggan",
+  "description": "Kilbeggan Full Appearance.png |kanji = キルベガン |rōmaji = Kirubegan |alias = Kilbeggan the Sorcerer |race = Lizardman |gender = Male |status = Alive |affiliation = Kingdom of Camelot, Worreldane |abilities = Double Casting |equipment = Chaos S",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/beastman",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:kilbeggan/trial",
+      "hint": "Complete the quest 'Kilbeggan — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "feral_claws",
+      "name": "Feral Claws",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:kilbeggan/feral_claws",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:kilbeggan/trial",
+          "hint": "Complete the quest 'Kilbeggan — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "pounce",
+      "name": "Pounce",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:kilbeggan/pounce",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:kilbeggan/trial",
+          "hint": "Complete the quest 'Kilbeggan — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "ardbeg_s_staff",
+      "name": "Ardbeg's Staff",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 13.6
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 16.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:kilbeggan/ardbeg_s_staff",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:kilbeggan/trial",
+          "hint": "Complete the quest 'Kilbeggan — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "deathpierce_s_staff",
+      "name": "Deathpierce's Staff",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "sds:kilbeggan/deathpierce_s_staff",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:kilbeggan/trial",
+          "hint": "Complete the quest 'Kilbeggan — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "melascula_s_staff",
+      "name": "Melascula's Staff",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 17.5
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 27.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:kilbeggan/melascula_s_staff",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:kilbeggan/awaken",
+          "hint": "Complete the quest 'Kilbeggan — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "rosebank_s_staff",
+      "name": "Rosebank's Staff",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 17.5
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 27.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:kilbeggan/rosebank_s_staff",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:kilbeggan/awaken",
+          "hint": "Complete the quest 'Kilbeggan — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "talisker_s_staff",
+      "name": "Talisker's Staff",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "sds:kilbeggan/talisker_s_staff",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:kilbeggan/awaken",
+          "hint": "Complete the quest 'Kilbeggan — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "double_casting",
+      "name": "Double Casting",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 13.6
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 16.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:kilbeggan/double_casting",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:kilbeggan/trial",
+          "hint": "Complete the quest 'Kilbeggan — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,319 @@
+{
+  "name": "Meliodas",
+  "description": "Captain of the Seven Deadly Sins and eldest son of the Demon King.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/sin",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:meliodas/trial",
+      "hint": "Complete the quest 'Meliodas — Sin of Wrath'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "full_counter",
+      "name": "Full Counter",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.7
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:repulse",
+      "params": {
+        "range": 8,
+        "radius": 3,
+        "knockback": 2.8,
+        "launch": 0.6,
+        "damage": 22,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:meliodas/full_counter",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:meliodas/trial",
+          "hint": "Complete the quest 'Meliodas — Sin of Wrath'."
+        }
+      ]
+    },
+    {
+      "id": "shiden_issen",
+      "name": "Shiden Issen",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.0
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 2,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:meliodas/shiden_issen",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:meliodas/trial",
+          "hint": "Complete the quest 'Meliodas — Sin of Wrath'."
+        }
+      ]
+    },
+    {
+      "id": "counter_vanish",
+      "name": "Counter Vanish",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 10.8
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:freeze_frame",
+      "params": {
+        "range": 10,
+        "duration": 40,
+        "freeze_seconds": 4,
+        "damage": 8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:meliodas/counter_vanish",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:meliodas/trial",
+          "hint": "Complete the quest 'Meliodas — Sin of Wrath'."
+        }
+      ]
+    },
+    {
+      "id": "jitsuzo_bunshin",
+      "name": "Lostvayne: Jitsuzo Bunshin",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "sds:meliodas_phantom",
+        "count": 2,
+        "duration": 300,
+        "health": 30
+      },
+      "vfx": "sds:meliodas/jitsuzo_bunshin",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:meliodas/awaken",
+          "hint": "Complete the quest 'Meliodas — Demon Mark'."
+        }
+      ]
+    },
+    {
+      "id": "hellblaze",
+      "name": "Hellblaze",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 19.9
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 26,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 6,
+        "damage": 34,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:meliodas/hellblaze",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:meliodas/awaken",
+          "hint": "Complete the quest 'Meliodas — Demon Mark'."
+        }
+      ]
+    },
+    {
+      "id": "enchantment_hellblaze",
+      "name": "Enchantment: Hellblaze",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:15:2,fire_resistance:15:0"
+      },
+      "vfx": "sds:meliodas/enchantment_hellblaze",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:meliodas/awaken",
+          "hint": "Complete the quest 'Meliodas — Demon Mark'."
+        }
+      ]
+    },
+    {
+      "id": "kami_chigiri",
+      "name": "Kami Chigiri",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 30,
+        "range": 12,
+        "knockback": 0.6,
+        "damage": 18,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:meliodas/kami_chigiri",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:meliodas/final",
+          "hint": "Complete the quest 'Meliodas — Assault Mode'."
+        }
+      ]
+    },
+    {
+      "id": "trillion_dark",
+      "name": "Trillion Dark",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 32.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 1.4,
+        "pierce": 1,
+        "damage": 70,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:meliodas/trillion_dark",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:meliodas/final",
+          "hint": "Complete the quest 'Meliodas — Assault Mode'."
+        }
+      ]
+    },
+    {
+      "id": "assault_mode",
+      "name": "Assault Mode",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40,
+        "absorption": 30,
+        "self_effects": "strength:20:3,speed:20:2,resistance:20:1"
+      },
+      "vfx": "sds:meliodas/assault_mode",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:meliodas/final",
+          "hint": "Complete the quest 'Meliodas — Assault Mode'."
+        }
+      ]
+    },
+    {
+      "id": "revenge_counter",
+      "name": "Revenge Counter",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50.0,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:repulse",
+      "params": {
+        "range": 20,
+        "radius": 6,
+        "knockback": 4,
+        "launch": 1.0,
+        "damage": 120,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:meliodas/revenge_counter",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:meliodas/final",
+          "hint": "Complete the quest 'Meliodas — Assault Mode'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

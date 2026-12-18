@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Edlin",
+  "hint": "Holds all of Edlin. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:edlin"
+    ],
+    "abilities": [
+      "sds:edlin/sword_strike",
+      "sds:edlin/holy_knight_charge",
+      "sds:edlin/imitation"
+    ],
+    "modes": []
+  }
+}

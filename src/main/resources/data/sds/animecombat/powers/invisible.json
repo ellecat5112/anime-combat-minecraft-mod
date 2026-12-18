@@ -1,0 +1,115 @@
+{
+  "name": "Invisible",
+  "description": "Invisible anime.png|Anime Invisible.png|Manga |kanji = インビジブル |rōmaji = Inbijiburu |name = Invisible |alias = Visi |race = Fairy |gender = Female |status = Alive |birth = March 2 |eye = Blue |hair = Pink , Blonde |occupation = Deathpierce's",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/fairy",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:invisible/trial",
+      "hint": "Complete the quest 'Invisible — Fairy'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "levitation",
+      "name": "Levitation",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:invisible/levitation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:invisible/trial",
+          "hint": "Complete the quest 'Invisible — Fairy'."
+        }
+      ]
+    },
+    {
+      "id": "nature_manipulation",
+      "name": "Nature Manipulation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.2
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "pillar",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:oak_leaves",
+        "damage": 20.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:invisible/nature_manipulation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:invisible/trial",
+          "hint": "Complete the quest 'Invisible — Fairy'."
+        }
+      ]
+    },
+    {
+      "id": "invisibility",
+      "name": "Invisibility",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 42.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:invisible/invisibility",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:invisible/awaken",
+          "hint": "Complete the quest 'Invisible — Awakening'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

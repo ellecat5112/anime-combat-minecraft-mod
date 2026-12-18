@@ -1,0 +1,80 @@
+{
+  "name": "Hide-and-Seek",
+  "description": "The powers of Hide-and-Seek.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:hide_and_seek/trial",
+      "hint": "Complete the quest 'Hide-and-Seek — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "claw",
+      "name": "Claw Rend",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.9
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 14,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:hide_and_seek/claw",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:hide_and_seek/trial",
+          "hint": "Complete the quest 'Hide-and-Seek — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "vanish",
+      "name": "Vanish",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:hide_and_seek/vanish",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:hide_and_seek/trial",
+          "hint": "Complete the quest 'Hide-and-Seek — Wild'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

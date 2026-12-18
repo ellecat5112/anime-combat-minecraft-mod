@@ -1,0 +1,14 @@
+{
+  "name": "Path of Cath",
+  "description": "Every stage of Cath: Wild > Enraged.",
+  "steps": [
+    "sds:cath/trial",
+    "sds:cath/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

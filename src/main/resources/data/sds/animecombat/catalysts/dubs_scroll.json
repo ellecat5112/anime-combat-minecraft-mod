@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Dubs",
+  "hint": "Holds all of Dubs. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:dubs"
+    ],
+    "abilities": [
+      "sds:dubs/creation",
+      "sds:dubs/giant_stomp",
+      "sds:dubs/creation_strike"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Kimara",
+  "description": "Every stage of Kimara: Demon > Demon Mark.",
+  "steps": [
+    "sds:kimara/trial",
+    "sds:kimara/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

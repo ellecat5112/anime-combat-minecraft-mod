@@ -1,0 +1,13 @@
+{
+  "name": "Path of Luigi",
+  "description": "Every stage of Luigi: Trainee.",
+  "steps": [
+    "sds:luigi/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

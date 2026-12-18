@@ -1,0 +1,13 @@
+{
+  "name": "Path of Bourse",
+  "description": "Every stage of Bourse: Trainee.",
+  "steps": [
+    "sds:bourse/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

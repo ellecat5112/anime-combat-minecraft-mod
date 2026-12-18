@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Alioni",
+  "hint": "Holds all of Alioni. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:alioni"
+    ],
+    "abilities": [
+      "sds:alioni/sword_strike",
+      "sds:alioni/holy_knight_charge",
+      "sds:alioni/magic_strike"
+    ],
+    "modes": []
+  }
+}

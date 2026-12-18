@@ -1,0 +1,14 @@
+{
+  "name": "Path of Hraesvelgr",
+  "description": "Every stage of Hraesvelgr: Wild > Enraged.",
+  "steps": [
+    "sds:hraesvelgr/trial",
+    "sds:hraesvelgr/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

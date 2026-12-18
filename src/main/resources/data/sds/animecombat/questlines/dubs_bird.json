@@ -1,0 +1,14 @@
+{
+  "name": "Path of Dubs' Bird",
+  "description": "Every stage of Dubs' Bird: Wild > Enraged.",
+  "steps": [
+    "sds:dubs_bird/trial",
+    "sds:dubs_bird/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

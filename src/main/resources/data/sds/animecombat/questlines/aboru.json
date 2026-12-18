@@ -1,0 +1,14 @@
+{
+  "name": "Path of Aboru",
+  "description": "Every stage of Aboru: Demon > Demon Mark.",
+  "steps": [
+    "sds:aboru/trial",
+    "sds:aboru/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Parada",
+  "description": "Every stage of Parada: Trainee > Magic.",
+  "steps": [
+    "sds:parada/trial",
+    "sds:parada/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

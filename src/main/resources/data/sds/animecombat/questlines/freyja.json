@@ -1,0 +1,14 @@
+{
+  "name": "Path of Freyja",
+  "description": "Every stage of Freyja: God > Divinity.",
+  "steps": [
+    "sds:freyja/trial",
+    "sds:freyja/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

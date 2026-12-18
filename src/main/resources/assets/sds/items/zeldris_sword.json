@@ -1,0 +1,27 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "sword",
+        "model": {
+          "type": "minecraft:model",
+          "model": "sds:item/weapon/zeldris_sword_sword"
+        }
+      },
+      {
+        "when": "god",
+        "model": {
+          "type": "minecraft:model",
+          "model": "sds:item/weapon/zeldris_sword_god"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "sds:item/weapon/zeldris_sword_sword"
+    }
+  }
+}

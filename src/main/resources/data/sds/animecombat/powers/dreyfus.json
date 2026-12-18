@@ -1,0 +1,139 @@
+{
+  "name": "Dreyfus",
+  "description": "A Great Holy Knight of Liones, Griamore's father, possessed for years by Fraudrin.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/holy_knight",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:dreyfus/trial",
+      "hint": "Complete the quest 'Dreyfus — Great Holy Knight'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "break",
+      "name": "Break",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 19.9
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 7,
+        "angle": 60,
+        "knockback": 1.2,
+        "damage": 34,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:dreyfus/break",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dreyfus/trial",
+          "hint": "Complete the quest 'Dreyfus — Great Holy Knight'."
+        }
+      ]
+    },
+    {
+      "id": "great_slash",
+      "name": "Great Slash",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 18.5
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 8,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 30,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:dreyfus/great_slash",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dreyfus/trial",
+          "hint": "Complete the quest 'Dreyfus — Great Holy Knight'."
+        }
+      ]
+    },
+    {
+      "id": "full_size",
+      "name": "Full Size",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:15:2,resistance:15:1"
+      },
+      "vfx": "sds:dreyfus/full_size",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dreyfus/awaken",
+          "hint": "Complete the quest 'Dreyfus — Fraudrin's Host'."
+        }
+      ]
+    },
+    {
+      "id": "break_ultimate",
+      "name": "Break: Ultimate",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 36,
+        "width": 1.6,
+        "pierce": 1,
+        "damage": 80,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:dreyfus/break_ultimate",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dreyfus/awaken",
+          "hint": "Complete the quest 'Dreyfus — Fraudrin's Host'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

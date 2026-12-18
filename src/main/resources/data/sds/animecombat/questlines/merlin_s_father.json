@@ -1,0 +1,13 @@
+{
+  "name": "Path of Merlin's Father",
+  "description": "Every stage of Merlin's Father: Trainee.",
+  "steps": [
+    "sds:merlin_s_father/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

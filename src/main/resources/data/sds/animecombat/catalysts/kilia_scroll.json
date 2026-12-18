@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Kilia",
+  "hint": "Holds all of Kilia. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:kilia"
+    ],
+    "abilities": [
+      "sds:kilia/sword_strike",
+      "sds:kilia/holy_knight_charge"
+    ],
+    "modes": []
+  }
+}

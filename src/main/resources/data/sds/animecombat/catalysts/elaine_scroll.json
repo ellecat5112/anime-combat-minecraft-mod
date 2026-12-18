@@ -1,0 +1,24 @@
+{
+  "name": "Magic Scroll: Elaine",
+  "hint": "Holds all of Elaine. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:elaine"
+    ],
+    "abilities": [
+      "sds:elaine/levitation",
+      "sds:elaine/nature_manipulation",
+      "sds:elaine/miracle_wind",
+      "sds:elaine/manpu_no_gekirin",
+      "sds:elaine/soyokaze_no_gekirin",
+      "sds:elaine/konjiki_no_gekirin",
+      "sds:elaine/tsuigeki_no_tsumujikaze",
+      "sds:elaine/tempest_falls"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "name": "Gawain",
+  "description": "A Knight of the Apocalypse who carries Escanor's power, Dawn.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:gawain/trial",
+      "hint": "Complete the quest 'Gawain — Princess'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sunshine_burst",
+      "name": "Sunshine Burst",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 18.5
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "fire_seconds": 4,
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gawain/sunshine_burst",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gawain/trial",
+          "hint": "Complete the quest 'Gawain — Princess'."
+        }
+      ]
+    },
+    {
+      "id": "rising_impact",
+      "name": "Rising Impact",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 23.4
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 24,
+        "radius": 4,
+        "launch": 1.0,
+        "damage": 44,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gawain/rising_impact",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gawain/awaken",
+          "hint": "Complete the quest 'Gawain — Dawn'."
+        }
+      ]
+    },
+    {
+      "id": "passionate_sun",
+      "name": "Passionate Sun",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 25.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 6,
+        "knockback": 0.8,
+        "fire_seconds": 6,
+        "damage": 50,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gawain/passionate_sun",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gawain/awaken",
+          "hint": "Complete the quest 'Gawain — Dawn'."
+        }
+      ]
+    },
+    {
+      "id": "tyrant_style",
+      "name": "Tyrant Style",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 2.0,
+        "pierce": 1,
+        "fire_seconds": 8,
+        "damage": 110,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gawain/tyrant_style",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gawain/final",
+          "hint": "Complete the quest 'Gawain — Knight of Famine'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

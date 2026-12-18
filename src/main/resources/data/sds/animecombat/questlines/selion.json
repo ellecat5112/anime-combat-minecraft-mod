@@ -1,0 +1,13 @@
+{
+  "name": "Path of Selion",
+  "description": "Every stage of Selion: Trial.",
+  "steps": [
+    "sds:selion/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

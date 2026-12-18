@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Teaninich",
+  "hint": "Holds all of Teaninich. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:teaninich"
+    ],
+    "abilities": [
+      "sds:teaninich/sword_strike",
+      "sds:teaninich/holy_knight_charge",
+      "sds:teaninich/summon_creature"
+    ],
+    "modes": []
+  }
+}

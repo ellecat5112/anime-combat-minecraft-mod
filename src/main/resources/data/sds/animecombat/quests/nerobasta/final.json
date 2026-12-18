@@ -1,0 +1,43 @@
+{
+  "name": "Nerobasta — Mastery",
+  "description": "Awaken Mastery. Unlocks: Agitation Storm.",
+  "requirements": {
+    "stamina": 70
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 70,
+      "description": "Reach 70 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "sds:nerobasta/agitation",
+      "count": 16,
+      "description": "Use Agitation 16 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#sds:demons",
+      "count": 30,
+      "description": "Defeat 30 demons"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "sds:nerobasta/awaken"
+  ]
+}

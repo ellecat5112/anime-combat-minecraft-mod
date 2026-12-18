@@ -1,0 +1,52 @@
+{
+  "name": "Sylvan",
+  "description": "The powers of Sylvan.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:sylvan/trial",
+      "hint": "Complete the quest 'Sylvan — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "pegasus_dive",
+      "name": "Pegasus Dive",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 180,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 14,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:sylvan/pegasus_dive",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sylvan/awaken",
+          "hint": "Complete the quest 'Sylvan — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

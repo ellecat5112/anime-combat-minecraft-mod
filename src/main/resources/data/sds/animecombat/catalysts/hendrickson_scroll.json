@@ -1,0 +1,22 @@
+{
+  "name": "Magic Scroll: Hendrickson",
+  "hint": "Holds all of Hendrickson. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:hendrickson"
+    ],
+    "abilities": [
+      "sds:hendrickson/acid_down",
+      "sds:hendrickson/acid_tower",
+      "sds:hendrickson/purge",
+      "sds:hendrickson/dark_snow",
+      "sds:hendrickson/dead_end",
+      "sds:hendrickson/dark_nebula"
+    ],
+    "modes": []
+  }
+}

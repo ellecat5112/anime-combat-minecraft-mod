@@ -1,0 +1,13 @@
+{
+  "name": "Path of Eric",
+  "description": "Every stage of Eric: Trainee.",
+  "steps": [
+    "sds:eric/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

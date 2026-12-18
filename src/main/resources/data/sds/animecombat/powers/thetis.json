@@ -1,0 +1,113 @@
+{
+  "name": "Thetis",
+  "description": "Thetis (Anime).png|Anime (Part 1) Thetis (Part 2).png|Manga (Part 2) Thetis.png|Manga (Part 1) |kanji = ティティス |rōmaji = Titisu |race = Human |gender = Female |age =16 , 18 |status = Alive |height =170cm (5'6\") |weight =55kg (121 lbs) |hair ",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:thetis/trial",
+      "hint": "Complete the quest 'Thetis — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:thetis/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:thetis/trial",
+          "hint": "Complete the quest 'Thetis — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:thetis/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:thetis/trial",
+          "hint": "Complete the quest 'Thetis — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "change",
+      "name": "Change",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 16.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:thetis/change",
+      "tags": [
+        "category/base",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:thetis/trial",
+          "hint": "Complete the quest 'Thetis — Trainee'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

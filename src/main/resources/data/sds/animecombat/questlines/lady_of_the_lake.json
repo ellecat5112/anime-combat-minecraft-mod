@@ -1,0 +1,14 @@
+{
+  "name": "Path of Lady of the Lake",
+  "description": "Every stage of Lady of the Lake: Chaos Being > Chaos.",
+  "steps": [
+    "sds:lady_of_the_lake/trial",
+    "sds:lady_of_the_lake/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

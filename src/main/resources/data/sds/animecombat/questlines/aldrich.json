@@ -1,0 +1,14 @@
+{
+  "name": "Path of Aldrich",
+  "description": "Every stage of Aldrich: Trainee > Magic.",
+  "steps": [
+    "sds:aldrich/trial",
+    "sds:aldrich/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

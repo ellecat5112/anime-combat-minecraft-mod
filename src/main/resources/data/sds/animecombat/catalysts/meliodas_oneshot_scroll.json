@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Meliodas (One-shot)",
+  "hint": "Holds all of Meliodas (One-shot). Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:meliodas_oneshot"
+    ],
+    "abilities": [
+      "sds:meliodas_oneshot/sword_strike",
+      "sds:meliodas_oneshot/holy_knight_charge",
+      "sds:meliodas_oneshot/magic_strike"
+    ],
+    "modes": []
+  }
+}

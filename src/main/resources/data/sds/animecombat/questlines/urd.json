@@ -1,0 +1,14 @@
+{
+  "name": "Path of Urd",
+  "description": "Every stage of Urd: Giant > Creation.",
+  "steps": [
+    "sds:urd/trial",
+    "sds:urd/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

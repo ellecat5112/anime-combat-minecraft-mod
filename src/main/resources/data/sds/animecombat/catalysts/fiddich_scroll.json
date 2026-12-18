@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Fiddich",
+  "hint": "Holds all of Fiddich. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:fiddich"
+    ],
+    "abilities": [
+      "sds:fiddich/sword_strike",
+      "sds:fiddich/holy_knight_charge",
+      "sds:fiddich/haste"
+    ],
+    "modes": []
+  }
+}

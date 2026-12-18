@@ -1,0 +1,14 @@
+{
+  "name": "Path of Donny",
+  "description": "Every stage of Donny: Trainee > Magic.",
+  "steps": [
+    "sds:donny/trial",
+    "sds:donny/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

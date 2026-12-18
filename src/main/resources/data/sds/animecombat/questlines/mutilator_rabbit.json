@@ -1,0 +1,13 @@
+{
+  "name": "Path of Mutilator Rabbit",
+  "description": "Every stage of Mutilator Rabbit: Wild.",
+  "steps": [
+    "sds:mutilator_rabbit/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

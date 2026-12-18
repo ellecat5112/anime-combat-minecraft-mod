@@ -1,0 +1,14 @@
+{
+  "name": "Path of Testament Beast",
+  "description": "Every stage of Testament Beast: Wild > Enraged.",
+  "steps": [
+    "sds:testament_beast/trial",
+    "sds:testament_beast/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

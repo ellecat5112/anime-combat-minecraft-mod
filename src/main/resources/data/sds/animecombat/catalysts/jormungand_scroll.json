@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Jormungand",
+  "hint": "Holds all of Jormungand. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:jormungand"
+    ],
+    "abilities": [
+      "sds:jormungand/sword_strike",
+      "sds:jormungand/holy_knight_charge",
+      "sds:jormungand/world_serpent",
+      "sds:jormungand/earth_magic"
+    ],
+    "modes": []
+  }
+}

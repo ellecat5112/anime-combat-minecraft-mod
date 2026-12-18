@@ -1,0 +1,14 @@
+{
+  "name": "Path of Tyr",
+  "description": "Every stage of Tyr: God > Divinity.",
+  "steps": [
+    "sds:tyr/trial",
+    "sds:tyr/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

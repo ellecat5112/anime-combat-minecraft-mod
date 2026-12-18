@@ -1,0 +1,14 @@
+{
+  "name": "Path of Cernunnos",
+  "description": "Every stage of Cernunnos: Wild > Enraged.",
+  "steps": [
+    "sds:cernunnos/trial",
+    "sds:cernunnos/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

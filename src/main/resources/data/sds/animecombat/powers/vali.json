@@ -1,0 +1,111 @@
+{
+  "name": "Vali",
+  "description": "Vali.png|True form Priest Vali.png|As Priest Vali |kanji = ヴァーリ |rōmaji = Vāri |alias = Priest Vali, God of Vengeance |race = God, Human |gender = Male |status = Alive |hair = Grey |eye = Golden |occupation = Priest , God of Vengeance}} Val",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/god",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:vali/trial",
+      "hint": "Complete the quest 'Vali — God'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "divine_power",
+      "name": "Divine Power",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.2
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 20.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:vali/divine_power",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:vali/trial",
+          "hint": "Complete the quest 'Vali — God'."
+        }
+      ]
+    },
+    {
+      "id": "divine_guard",
+      "name": "Divine Guard",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 120,
+        "radius": 3.5,
+        "absorption": 20
+      },
+      "vfx": "sds:vali/divine_guard",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:vali/trial",
+          "hint": "Complete the quest 'Vali — God'."
+        }
+      ]
+    },
+    {
+      "id": "divinity_strike",
+      "name": "Divinity Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 45.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:vali/divinity_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:vali/awaken",
+          "hint": "Complete the quest 'Vali — Divinity'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

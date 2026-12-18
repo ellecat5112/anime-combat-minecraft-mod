@@ -1,0 +1,13 @@
+{
+  "name": "Path of Balin",
+  "description": "Every stage of Balin: Trainee.",
+  "steps": [
+    "sds:balin/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

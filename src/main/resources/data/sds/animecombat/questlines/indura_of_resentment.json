@@ -1,0 +1,14 @@
+{
+  "name": "Path of Indura of Resentment",
+  "description": "Every stage of Indura of Resentment: Demon > Demon Mark.",
+  "steps": [
+    "sds:indura_of_resentment/trial",
+    "sds:indura_of_resentment/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Dolores",
+  "description": "Every stage of Dolores: Giant > Creation.",
+  "steps": [
+    "sds:dolores/trial",
+    "sds:dolores/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

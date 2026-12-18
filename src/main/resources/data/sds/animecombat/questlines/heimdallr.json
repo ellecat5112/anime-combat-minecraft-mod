@@ -1,0 +1,14 @@
+{
+  "name": "Path of Heimdallr",
+  "description": "Every stage of Heimdallr: God > Divinity.",
+  "steps": [
+    "sds:heimdallr/trial",
+    "sds:heimdallr/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

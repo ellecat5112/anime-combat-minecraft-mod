@@ -1,0 +1,111 @@
+{
+  "name": "Teaninich",
+  "description": "Teaninich anime design.png|Anime Teaninich's profile picture.png|Manga |kanji = ティーニニック |rōmaji = Tīninikku |status = Deceased |race = Human |gender = Female |hair = Dark Purple |eye = Indigo |occupation = Holy Knight |affiliation = Holy Kn",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:teaninich/trial",
+      "hint": "Complete the quest 'Teaninich — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:teaninich/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:teaninich/trial",
+          "hint": "Complete the quest 'Teaninich — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:teaninich/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:teaninich/trial",
+          "hint": "Complete the quest 'Teaninich — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "summon_creature",
+      "name": "Summon Creature",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:wolf",
+        "count": 2,
+        "duration": 400,
+        "health": 30
+      },
+      "vfx": "sds:teaninich/summon_creature",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:teaninich/awaken",
+          "hint": "Complete the quest 'Teaninich — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

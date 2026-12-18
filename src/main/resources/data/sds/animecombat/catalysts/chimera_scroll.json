@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Chimera",
+  "hint": "Holds all of Chimera. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:chimera"
+    ],
+    "abilities": [
+      "sds:chimera/bite",
+      "sds:chimera/hammer_head"
+    ],
+    "modes": []
+  }
+}

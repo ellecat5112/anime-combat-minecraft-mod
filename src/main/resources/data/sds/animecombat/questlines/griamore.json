@@ -1,0 +1,14 @@
+{
+  "name": "Path of Griamore",
+  "description": "Every stage of Griamore: Holy Knight > Wall.",
+  "steps": [
+    "sds:griamore/trial",
+    "sds:griamore/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

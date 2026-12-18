@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Cernunnos",
+  "hint": "Holds all of Cernunnos. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:cernunnos"
+    ],
+    "abilities": [
+      "sds:cernunnos/bite",
+      "sds:cernunnos/purgatory_howl",
+      "sds:cernunnos/horn_of_cernunnos"
+    ],
+    "modes": []
+  }
+}

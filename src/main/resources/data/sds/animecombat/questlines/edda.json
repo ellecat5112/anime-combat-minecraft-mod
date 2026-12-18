@@ -1,0 +1,13 @@
+{
+  "name": "Path of Edda",
+  "description": "Every stage of Edda: Trainee.",
+  "steps": [
+    "sds:edda/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

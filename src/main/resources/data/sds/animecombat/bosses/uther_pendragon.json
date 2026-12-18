@@ -1,0 +1,12 @@
+{
+  "name": "Uther Pendragon",
+  "description": "Uther Pendragon is the former ruler of the Kingdom of Camelot and the father of Kay Pendragon who also adopted Arthur Pendragon.",
+  "entity": "sds:uther_pendragon",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

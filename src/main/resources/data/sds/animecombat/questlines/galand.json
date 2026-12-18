@@ -1,0 +1,15 @@
+{
+  "name": "Path of Galand",
+  "description": "Every stage of Galand: Truth > Critical Over > Mastery.",
+  "steps": [
+    "sds:galand/trial",
+    "sds:galand/awaken",
+    "sds:galand/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

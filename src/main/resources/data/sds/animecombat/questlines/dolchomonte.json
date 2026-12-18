@@ -1,0 +1,14 @@
+{
+  "name": "Path of Dolchomonte",
+  "description": "Every stage of Dolchomonte: Demon > Demon Mark.",
+  "steps": [
+    "sds:dolchomonte/trial",
+    "sds:dolchomonte/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

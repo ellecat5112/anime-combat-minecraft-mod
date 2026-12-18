@@ -1,0 +1,15 @@
+{
+  "name": "Path of Nasiens",
+  "description": "Every stage of Nasiens: Hybrid > Awakening > Mastery.",
+  "steps": [
+    "sds:nasiens/trial",
+    "sds:nasiens/awaken",
+    "sds:nasiens/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

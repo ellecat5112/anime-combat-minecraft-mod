@@ -1,0 +1,13 @@
+{
+  "name": "Path of Hide-and-Seek",
+  "description": "Every stage of Hide-and-Seek: Wild.",
+  "steps": [
+    "sds:hide_and_seek/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

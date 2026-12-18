@@ -1,0 +1,135 @@
+{
+  "name": "Brunhild",
+  "description": "Brunhild is one of Odin's children and was once the strongest warrior among the Valkyries.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/goddess",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:brunhild/trial",
+      "hint": "Complete the quest 'Brunhild — Goddess'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "ark",
+      "name": "Ark",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.2
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 20.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:brunhild/ark",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:brunhild/trial",
+          "hint": "Complete the quest 'Brunhild — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "healing",
+      "name": "Healing",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "sds:brunhild/healing",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:brunhild/trial",
+          "hint": "Complete the quest 'Brunhild — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "wings_of_light",
+      "name": "Wings of Light",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:brunhild/wings_of_light",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:brunhild/trial",
+          "hint": "Complete the quest 'Brunhild — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "ark_strike",
+      "name": "Ark Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 45.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:brunhild/ark_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:brunhild/awaken",
+          "hint": "Complete the quest 'Brunhild — Ark'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

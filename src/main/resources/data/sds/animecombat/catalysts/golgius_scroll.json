@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Golgius",
+  "hint": "Holds all of Golgius. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:golgius"
+    ],
+    "abilities": [
+      "sds:golgius/sword_strike",
+      "sds:golgius/holy_knight_charge",
+      "sds:golgius/transparency"
+    ],
+    "modes": []
+  }
+}

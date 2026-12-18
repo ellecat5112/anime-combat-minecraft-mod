@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Aldrich",
+  "hint": "Holds all of Aldrich. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:aldrich"
+    ],
+    "abilities": [
+      "sds:aldrich/sword_strike",
+      "sds:aldrich/holy_knight_charge",
+      "sds:aldrich/magic_strike"
+    ],
+    "modes": []
+  }
+}

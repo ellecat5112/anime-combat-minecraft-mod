@@ -1,0 +1,12 @@
+{
+  "name": "Shin",
+  "description": "Shin is a member of the Seven Catastrophes appearing in The Seven Deadly Sins: Grand Cross.",
+  "entity": "sds:shin",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

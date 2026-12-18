@@ -1,0 +1,166 @@
+{
+  "name": "Tristan",
+  "description": "Son of Meliodas and Elizabeth, with both demon and goddess blood.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:tristan_liones/trial",
+      "hint": "Complete the quest 'Tristan — Prince'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "full_counter",
+      "name": "Full Counter",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.0
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:repulse",
+      "params": {
+        "range": 20,
+        "radius": 3,
+        "knockback": 2.4,
+        "launch": 0.6,
+        "damage": 20,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:tristan_liones/full_counter",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tristan_liones/trial",
+          "hint": "Complete the quest 'Tristan — Prince'."
+        }
+      ]
+    },
+    {
+      "id": "ark",
+      "name": "Ark",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.0
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 20,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:tristan_liones/ark",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tristan_liones/trial",
+          "hint": "Complete the quest 'Tristan — Prince'."
+        }
+      ]
+    },
+    {
+      "id": "healing",
+      "name": "Healing",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "sds:tristan_liones/healing",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tristan_liones/awaken",
+          "hint": "Complete the quest 'Tristan — Goddess Light'."
+        }
+      ]
+    },
+    {
+      "id": "hellblaze",
+      "name": "Hellblaze",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 20.6
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 24,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 6,
+        "damage": 36,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:tristan_liones/hellblaze",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tristan_liones/awaken",
+          "hint": "Complete the quest 'Tristan — Goddess Light'."
+        }
+      ]
+    },
+    {
+      "id": "nova",
+      "name": "Nova",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 1.8,
+        "pierce": 1,
+        "damage": 100,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:tristan_liones/nova",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tristan_liones/final",
+          "hint": "Complete the quest 'Tristan — Knight of Pestilence'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

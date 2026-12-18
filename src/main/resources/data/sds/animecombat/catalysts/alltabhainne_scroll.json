@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Alltabhainne",
+  "hint": "Holds all of Alltabhainne. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:alltabhainne"
+    ],
+    "abilities": [
+      "sds:alltabhainne/sword_strike",
+      "sds:alltabhainne/holy_knight_charge",
+      "sds:alltabhainne/noise_explosion",
+      "sds:alltabhainne/echo"
+    ],
+    "modes": []
+  }
+}

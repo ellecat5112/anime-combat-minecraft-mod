@@ -1,0 +1,115 @@
+{
+  "name": "Puck",
+  "description": "Puck is a mischievous Fairy living in the Fairy Realm.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/fairy",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:puck/trial",
+      "hint": "Complete the quest 'Puck — Fairy'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "levitation",
+      "name": "Levitation",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:puck/levitation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:puck/trial",
+          "hint": "Complete the quest 'Puck — Fairy'."
+        }
+      ]
+    },
+    {
+      "id": "nature_manipulation",
+      "name": "Nature Manipulation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "pillar",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:oak_leaves",
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:puck/nature_manipulation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:puck/trial",
+          "hint": "Complete the quest 'Puck — Fairy'."
+        }
+      ]
+    },
+    {
+      "id": "awakening_strike",
+      "name": "Awakening Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 39.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:puck/awakening_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:puck/awaken",
+          "hint": "Complete the quest 'Puck — Awakening'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

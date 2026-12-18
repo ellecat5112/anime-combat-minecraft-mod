@@ -1,0 +1,15 @@
+{
+  "name": "Path of Cusack",
+  "description": "Every stage of Cusack: Zeldris' Mentor > Resonant > Original Demon.",
+  "steps": [
+    "sds:cusack/trial",
+    "sds:cusack/awaken",
+    "sds:cusack/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

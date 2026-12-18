@@ -1,0 +1,27 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "rapier",
+        "model": {
+          "type": "minecraft:model",
+          "model": "sds:item/weapon/guila_rapier_rapier"
+        }
+      },
+      {
+        "when": "explosion",
+        "model": {
+          "type": "minecraft:model",
+          "model": "sds:item/weapon/guila_rapier_explosion"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "sds:item/weapon/guila_rapier_rapier"
+    }
+  }
+}

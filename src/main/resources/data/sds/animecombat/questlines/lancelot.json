@@ -1,0 +1,15 @@
+{
+  "name": "Path of Lancelot",
+  "description": "Every stage of Lancelot: Fox > Hazy Moon > Knight of War.",
+  "steps": [
+    "sds:lancelot/trial",
+    "sds:lancelot/awaken",
+    "sds:lancelot/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

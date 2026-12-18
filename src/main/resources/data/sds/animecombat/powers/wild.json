@@ -1,0 +1,80 @@
+{
+  "name": "Wild",
+  "description": "The powers of Wild.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:wild/trial",
+      "hint": "Complete the quest 'Wild — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "tusk_charge",
+      "name": "Tusk Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.0
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 20,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:wild/tusk_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:wild/trial",
+          "hint": "Complete the quest 'Wild — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "wild_rush",
+      "name": "Wild Rush",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 8,
+        "radius": 5,
+        "damage": 30,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:wild/wild_rush",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:wild/awaken",
+          "hint": "Complete the quest 'Wild — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

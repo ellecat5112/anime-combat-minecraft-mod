@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Nidhoggr",
+  "hint": "Holds all of Nidhoggr. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:nidhoggr"
+    ],
+    "abilities": [
+      "sds:nidhoggr/bite",
+      "sds:nidhoggr/third_eye",
+      "sds:nidhoggr/world_root"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Path of Meliodas",
+  "description": "Every stage of Meliodas: Sin of Wrath > Demon Mark > Assault Mode.",
+  "steps": [
+    "sds:meliodas/trial",
+    "sds:meliodas/awaken",
+    "sds:meliodas/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

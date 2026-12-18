@@ -1,0 +1,14 @@
+{
+  "name": "Path of Thor",
+  "description": "Every stage of Thor: God > Divinity.",
+  "steps": [
+    "sds:thor/trial",
+    "sds:thor/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

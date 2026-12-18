@@ -1,0 +1,13 @@
+{
+  "name": "Path of Tracken",
+  "description": "Every stage of Tracken: Wild.",
+  "steps": [
+    "sds:tracken/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

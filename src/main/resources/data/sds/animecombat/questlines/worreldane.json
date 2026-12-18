@@ -1,0 +1,14 @@
+{
+  "name": "Path of Worreldane",
+  "description": "Every stage of Worreldane: Trainee > Magic.",
+  "steps": [
+    "sds:worreldane/trial",
+    "sds:worreldane/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

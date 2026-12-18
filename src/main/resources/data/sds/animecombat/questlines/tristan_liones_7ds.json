@@ -1,0 +1,15 @@
+{
+  "name": "Path of Tristan Liones",
+  "description": "Every stage of Tristan Liones: Goddess > Ark > Grace.",
+  "steps": [
+    "sds:tristan_liones_7ds/trial",
+    "sds:tristan_liones_7ds/awaken",
+    "sds:tristan_liones_7ds/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

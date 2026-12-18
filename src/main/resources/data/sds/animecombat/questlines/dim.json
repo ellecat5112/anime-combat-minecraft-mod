@@ -1,0 +1,14 @@
+{
+  "name": "Path of Dim",
+  "description": "Every stage of Dim: Demon > Demon Mark.",
+  "steps": [
+    "sds:dim/trial",
+    "sds:dim/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

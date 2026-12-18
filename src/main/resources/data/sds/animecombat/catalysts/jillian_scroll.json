@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Jillian",
+  "hint": "Holds all of Jillian. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:jillian"
+    ],
+    "abilities": [
+      "sds:jillian/sword_strike",
+      "sds:jillian/holy_knight_charge",
+      "sds:jillian/magic_strike"
+    ],
+    "modes": []
+  }
+}

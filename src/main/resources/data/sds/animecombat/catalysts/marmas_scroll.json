@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Marmas",
+  "hint": "Holds all of Marmas. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:marmas"
+    ],
+    "abilities": [
+      "sds:marmas/sword_strike",
+      "sds:marmas/holy_knight_charge",
+      "sds:marmas/gravity_manipulation"
+    ],
+    "modes": []
+  }
+}

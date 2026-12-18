@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Caroline Liones",
+  "hint": "Holds all of Caroline Liones. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:caroline_liones"
+    ],
+    "abilities": [
+      "sds:caroline_liones/sword_strike",
+      "sds:caroline_liones/holy_knight_charge"
+    ],
+    "modes": []
+  }
+}

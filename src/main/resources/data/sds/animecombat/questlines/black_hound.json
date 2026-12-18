@@ -1,0 +1,14 @@
+{
+  "name": "Path of Black Hound",
+  "description": "Every stage of Black Hound: Wild > Enraged.",
+  "steps": [
+    "sds:black_hound/trial",
+    "sds:black_hound/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

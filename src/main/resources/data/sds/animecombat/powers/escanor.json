@@ -1,0 +1,294 @@
+{
+  "name": "Escanor",
+  "description": "Weak at night; by noon the strongest man alive. The Lion's Sin of Pride.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/sin",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:escanor/trial",
+      "hint": "Complete the quest 'Escanor — Night'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "super_slash",
+      "name": "Super Slash",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.4
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 8,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 24,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:escanor/super_slash",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:escanor/trial",
+          "hint": "Complete the quest 'Escanor — Night'."
+        }
+      ]
+    },
+    {
+      "id": "pride",
+      "name": "Who Decided That?",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "sds:escanor/pride",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:escanor/trial",
+          "hint": "Complete the quest 'Escanor — Night'."
+        }
+      ]
+    },
+    {
+      "id": "cruel_sun",
+      "name": "Cruel Sun",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 23.4
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 34,
+        "explode": 2.5,
+        "fire_seconds": 8,
+        "damage": 44,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:escanor/cruel_sun",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:escanor/awaken",
+          "hint": "Complete the quest 'Escanor — Sunshine'."
+        }
+      ]
+    },
+    {
+      "id": "pride_flare",
+      "name": "Pride Flare",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 25.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 6,
+        "knockback": 0.8,
+        "fire_seconds": 6,
+        "damage": 50,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:escanor/pride_flare",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:escanor/awaken",
+          "hint": "Complete the quest 'Escanor — Sunshine'."
+        }
+      ]
+    },
+    {
+      "id": "divine_sword",
+      "name": "Divine Sword Escanor",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 29.0
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 10,
+        "count": 1,
+        "percent": 0.1,
+        "width": 2,
+        "knockback": 1.2,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:escanor/divine_sword",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:escanor/awaken",
+          "hint": "Complete the quest 'Escanor — Sunshine'."
+        }
+      ]
+    },
+    {
+      "id": "divine_spear",
+      "name": "Divine Spear Escanor",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 36.0
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 50,
+        "width": 1.6,
+        "pierce": 1,
+        "fire_seconds": 6,
+        "damage": 80,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:escanor/divine_spear",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:escanor/final",
+          "hint": "Complete the quest 'Escanor — The One'."
+        }
+      ]
+    },
+    {
+      "id": "the_one",
+      "name": "The One",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 80,
+        "absorption": 40,
+        "self_effects": "strength:30:4,resistance:30:2,fire_resistance:30:0"
+      },
+      "vfx": "sds:escanor/the_one",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:escanor/final",
+          "hint": "Complete the quest 'Escanor — The One'."
+        }
+      ]
+    },
+    {
+      "id": "crazy_prominence",
+      "name": "Crazy Prominence",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 18.5
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 30,
+        "range": 30,
+        "knockback": 0.6,
+        "fire_seconds": 6,
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:escanor/crazy_prominence",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:escanor/final",
+          "hint": "Complete the quest 'Escanor — The One'."
+        }
+      ]
+    },
+    {
+      "id": "final_prominence",
+      "name": "The One: Ultimate - Final Prominence",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 64.0,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 40,
+        "radius": 8,
+        "launch": 0.5,
+        "explode": 4,
+        "fire_seconds": 10,
+        "damage": 160,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:escanor/final_prominence",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:escanor/final",
+          "hint": "Complete the quest 'Escanor — The One'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

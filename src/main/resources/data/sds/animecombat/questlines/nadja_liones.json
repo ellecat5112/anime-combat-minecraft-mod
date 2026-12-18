@@ -1,0 +1,13 @@
+{
+  "name": "Path of Nadja Liones",
+  "description": "Every stage of Nadja Liones: Trainee.",
+  "steps": [
+    "sds:nadja_liones/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

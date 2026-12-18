@@ -1,0 +1,14 @@
+{
+  "name": "Path of Moss Dragon",
+  "description": "Every stage of Moss Dragon: Wild > Enraged.",
+  "steps": [
+    "sds:moss_dragon/trial",
+    "sds:moss_dragon/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

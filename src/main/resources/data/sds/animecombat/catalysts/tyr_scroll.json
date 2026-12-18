@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Tyr",
+  "hint": "Holds all of Tyr. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:tyr"
+    ],
+    "abilities": [
+      "sds:tyr/divine_power",
+      "sds:tyr/divine_guard",
+      "sds:tyr/art_of_war"
+    ],
+    "modes": []
+  }
+}

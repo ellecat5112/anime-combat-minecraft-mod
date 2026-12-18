@@ -1,0 +1,197 @@
+{
+  "name": "Elizabeth Liones",
+  "description": "Third princess of Liones and the reincarnation of the goddess Elizabeth.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/goddess",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:elizabeth_liones/trial",
+      "hint": "Complete the quest 'Elizabeth Liones — Princess'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "healing",
+      "name": "Healing",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40,
+        "self_effects": "regeneration:10:1"
+      },
+      "vfx": "sds:elizabeth_liones/healing",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elizabeth_liones/trial",
+          "hint": "Complete the quest 'Elizabeth Liones — Princess'."
+        }
+      ]
+    },
+    {
+      "id": "ark",
+      "name": "Ark",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "effects": "glowing:6:0",
+        "damage": 18,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:elizabeth_liones/ark",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elizabeth_liones/trial",
+          "hint": "Complete the quest 'Elizabeth Liones — Princess'."
+        }
+      ]
+    },
+    {
+      "id": "tranquilize",
+      "name": "Tranquilize",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 10.1
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:freeze_frame",
+      "params": {
+        "range": 14,
+        "duration": 60,
+        "freeze_seconds": 4,
+        "damage": 6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:elizabeth_liones/tranquilize",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elizabeth_liones/awaken",
+          "hint": "Complete the quest 'Elizabeth Liones — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "let_there_be_light",
+      "name": "Let There Be Light",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 18.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 7,
+        "knockback": 0.8,
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:elizabeth_liones/let_there_be_light",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elizabeth_liones/awaken",
+          "hint": "Complete the quest 'Elizabeth Liones — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "perfect_time",
+      "name": "Perfect Time",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 8,
+        "duration": 120,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "regeneration:4:2",
+        "damage": 0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:elizabeth_liones/perfect_time",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elizabeth_liones/final",
+          "hint": "Complete the quest 'Elizabeth Liones — Supreme Deity's Daughter'."
+        }
+      ]
+    },
+    {
+      "id": "time_regression",
+      "name": "Time Regression Spell",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 200,
+        "absorption": 40
+      },
+      "vfx": "sds:elizabeth_liones/time_regression",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elizabeth_liones/final",
+          "hint": "Complete the quest 'Elizabeth Liones — Supreme Deity's Daughter'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Weinheidt",
+  "hint": "Holds all of Weinheidt. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:weinheidt"
+    ],
+    "abilities": [
+      "sds:weinheidt/sword_strike",
+      "sds:weinheidt/holy_knight_charge",
+      "sds:weinheidt/magic_strike"
+    ],
+    "modes": []
+  }
+}

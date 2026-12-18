@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Puora",
+  "hint": "Holds all of Puora. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:puora"
+    ],
+    "abilities": [
+      "sds:puora/levitation",
+      "sds:puora/nature_manipulation",
+      "sds:puora/awakening_strike"
+    ],
+    "modes": []
+  }
+}

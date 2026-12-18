@@ -1,0 +1,12 @@
+{
+  "name": "Pellegarde",
+  "description": "Pellegarde True Face (Anime).png|Anime Pellegarde profile pic.png|Manga |kanji = ペルガルド |rōmaji = Perugarudo |alias = Black Knight |age = 40 , 42 |status = Alive |birth = March 6 |race = Human |height = 183cm (6'0\") |weight = 120kg (264 lbs)",
+  "entity": "sds:pellegarde",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Minika",
+  "description": "Every stage of Minika: Giant > Creation.",
+  "steps": [
+    "sds:minika/trial",
+    "sds:minika/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Sixtus",
+  "description": "Every stage of Sixtus: Hybrid > Awakening.",
+  "steps": [
+    "sds:sixtus/trial",
+    "sds:sixtus/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

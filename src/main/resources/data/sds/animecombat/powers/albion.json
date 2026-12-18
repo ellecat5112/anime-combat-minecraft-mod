@@ -1,0 +1,115 @@
+{
+  "name": "Albion",
+  "description": "The powers of Albion.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:albion/trial",
+      "hint": "Complete the quest 'Albion — Wild'."
+    },
+    {
+      "boss": "sds:albion",
+      "hint": "Defeat Albion (/function sds:summon/albion)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "albion_beam",
+      "name": "Albion Beam",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 36.0
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 50,
+        "width": 1.6,
+        "pierce": 1,
+        "damage": 80,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:albion/albion_beam",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:albion/trial",
+          "hint": "Complete the quest 'Albion — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "albion_stomp",
+      "name": "Stomp",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 29.0
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 8,
+        "radius": 5,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:albion/albion_stomp",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:albion/trial",
+          "hint": "Complete the quest 'Albion — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "albion_volley",
+      "name": "Annihilation Volley",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 30,
+        "range": 40,
+        "knockback": 0.6,
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:albion/albion_volley",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:albion/awaken",
+          "hint": "Complete the quest 'Albion — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

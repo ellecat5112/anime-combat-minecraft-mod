@@ -1,0 +1,14 @@
+{
+  "name": "Path of Knight",
+  "description": "Every stage of Knight: Demon > Demon Mark.",
+  "steps": [
+    "sds:knight/trial",
+    "sds:knight/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Galahad",
+  "description": "Every stage of Galahad: Fairy > Awakening.",
+  "steps": [
+    "sds:galahad/trial",
+    "sds:galahad/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

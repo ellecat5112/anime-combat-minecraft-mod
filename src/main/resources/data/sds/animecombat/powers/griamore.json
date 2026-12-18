@@ -1,0 +1,81 @@
+{
+  "name": "Griamore",
+  "description": "A Holy Knight of Liones whose magic is Wall.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/holy_knight",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:griamore/trial",
+      "hint": "Complete the quest 'Griamore — Holy Knight'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "wall",
+      "name": "Wall",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 160,
+        "radius": 3,
+        "absorption": 40
+      },
+      "vfx": "sds:griamore/wall",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:griamore/trial",
+          "hint": "Complete the quest 'Griamore — Holy Knight'."
+        }
+      ]
+    },
+    {
+      "id": "wall_crush",
+      "name": "Wall Crush",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:repulse",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "knockback": 3,
+        "launch": 0.6,
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:griamore/wall_crush",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:griamore/awaken",
+          "hint": "Complete the quest 'Griamore — Wall'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

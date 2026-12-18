@@ -1,0 +1,142 @@
+{
+  "name": "Gerheade",
+  "description": "Gerheade Anime.png|Anime Gerard full.png|Manga |kanji = ゲラード |rōmaji = Gerādo |alias = |age = approx.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/fairy",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:gerheade/trial",
+      "hint": "Complete the quest 'Gerheade — Fairy'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "levitation",
+      "name": "Levitation",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.9
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 25.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:gerheade/levitation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gerheade/trial",
+          "hint": "Complete the quest 'Gerheade — Fairy'."
+        }
+      ]
+    },
+    {
+      "id": "nature_manipulation",
+      "name": "Nature Manipulation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.9
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "pillar",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:oak_leaves",
+        "damage": 25.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gerheade/nature_manipulation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gerheade/trial",
+          "hint": "Complete the quest 'Gerheade — Fairy'."
+        }
+      ]
+    },
+    {
+      "id": "guardian",
+      "name": "Guardian",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 120,
+        "radius": 3.5,
+        "absorption": 20
+      },
+      "vfx": "sds:gerheade/guardian",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gerheade/trial",
+          "hint": "Complete the quest 'Gerheade — Fairy'."
+        }
+      ]
+    },
+    {
+      "id": "awakening_strike",
+      "name": "Awakening Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 55.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:gerheade/awakening_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gerheade/awaken",
+          "hint": "Complete the quest 'Gerheade — Awakening'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

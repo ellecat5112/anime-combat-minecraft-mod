@@ -1,0 +1,14 @@
+{
+  "name": "Path of Ioradio Velviger",
+  "description": "Every stage of Ioradio Velviger: Demon > Demon Mark.",
+  "steps": [
+    "sds:ioradio_velviger/trial",
+    "sds:ioradio_velviger/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Calmadios",
+  "description": "Calmadios Anime Closeup.png|Anime Calmadios.png|Manga |kanji = カルマディオス |rōmaji = Karumadiosu |alias = Calmadios the Piety (敬神のカルマディオス Keishin no Karumadiosu) |race = Demon |gender = Male |age = Unknown |status = Unknown |birth = January 25 ",
+  "entity": "sds:calmadios",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

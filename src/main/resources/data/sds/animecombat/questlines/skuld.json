@@ -1,0 +1,14 @@
+{
+  "name": "Path of Skuld",
+  "description": "Every stage of Skuld: Giant > Creation.",
+  "steps": [
+    "sds:skuld/trial",
+    "sds:skuld/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Dusk Bison",
+  "description": "The powers of Dusk Bison.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:dusk_bison/trial",
+      "hint": "Complete the quest 'Dusk Bison — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "stampede",
+      "name": "Stampede",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.4
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 24,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:dusk_bison/stampede",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dusk_bison/trial",
+          "hint": "Complete the quest 'Dusk Bison — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "horn_toss",
+      "name": "Horn Toss",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:repulse",
+      "params": {
+        "range": 20,
+        "radius": 4.5,
+        "knockback": 3,
+        "launch": 0.6,
+        "damage": 20,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:dusk_bison/horn_toss",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dusk_bison/awaken",
+          "hint": "Complete the quest 'Dusk Bison — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

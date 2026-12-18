@@ -1,0 +1,50 @@
+{
+  "name": "Tristan Liones — Grace",
+  "description": "Awaken Grace. Unlocks: Star Breaker, Falling Star, Annihilation.",
+  "requirements": {
+    "stamina": 70
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 70,
+      "description": "Reach 70 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "sds:tristan_liones_7ds/heal_nova",
+      "count": 16,
+      "description": "Use Heal Nova 16 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "sds:tristan_liones_7ds/purify_star",
+      "count": 16,
+      "description": "Use Purify Star 16 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#sds:demons",
+      "count": 30,
+      "description": "Defeat 30 demons"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "sds:tristan_liones_7ds/awaken"
+  ]
+}

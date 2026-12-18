@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Rosebank",
+  "hint": "Holds all of Rosebank. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:rosebank"
+    ],
+    "abilities": [
+      "sds:rosebank/sword_strike",
+      "sds:rosebank/holy_knight_charge",
+      "sds:rosebank/mimicry"
+    ],
+    "modes": []
+  }
+}

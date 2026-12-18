@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Zhivago",
+  "hint": "Holds all of Zhivago. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:zhivago"
+    ],
+    "abilities": [
+      "sds:zhivago/feral_claws",
+      "sds:zhivago/pounce",
+      "sds:zhivago/hide_cloak"
+    ],
+    "modes": []
+  }
+}

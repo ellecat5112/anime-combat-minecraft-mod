@@ -1,0 +1,168 @@
+{
+  "name": "Utgarda Elli",
+  "description": "Utgarda Elli is an original character made for The Seven Deadly Sins: Grand Cross mobile game.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:utgarda_elli/trial",
+      "hint": "Complete the quest 'Utgarda Elli — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:utgarda_elli/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:utgarda_elli/trial",
+          "hint": "Complete the quest 'Utgarda Elli — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:utgarda_elli/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:utgarda_elli/trial",
+          "hint": "Complete the quest 'Utgarda Elli — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "illusions",
+      "name": "Illusions",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 13.6
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 24,
+        "others": 1,
+        "effects": "nausea:5:0",
+        "damage": 16.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:utgarda_elli/illusions",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:utgarda_elli/trial",
+          "hint": "Complete the quest 'Utgarda Elli — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "teleportation",
+      "name": "Teleportation",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 13.6
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 16.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:utgarda_elli/teleportation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:utgarda_elli/trial",
+          "hint": "Complete the quest 'Utgarda Elli — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "illusion_magic",
+      "name": "Illusion Magic",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 180,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 24,
+        "others": 1,
+        "effects": "nausea:5:0",
+        "damage": 16.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:utgarda_elli/illusion_magic",
+      "tags": [
+        "category/base",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:utgarda_elli/trial",
+          "hint": "Complete the quest 'Utgarda Elli — Trainee'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

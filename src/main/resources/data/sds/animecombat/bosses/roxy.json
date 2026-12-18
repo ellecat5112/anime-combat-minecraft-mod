@@ -1,0 +1,12 @@
+{
+  "name": "Roxy",
+  "description": "Roxy is a member of the Seven Catastrophes appearing in The Seven Deadly Sins: Grand Cross.",
+  "entity": "sds:roxy",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

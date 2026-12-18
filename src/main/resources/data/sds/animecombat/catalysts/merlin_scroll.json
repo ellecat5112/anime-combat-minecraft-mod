@@ -1,0 +1,26 @@
+{
+  "name": "Magic Scroll: Merlin",
+  "hint": "Holds all of Merlin. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:merlin"
+    ],
+    "abilities": [
+      "sds:merlin/shunkan_ido",
+      "sds:merlin/fire_storm",
+      "sds:merlin/magic_cancel",
+      "sds:merlin/perfect_cube",
+      "sds:merlin/wave_dragon",
+      "sds:merlin/exterminate_ray",
+      "sds:merlin/power_amplify",
+      "sds:merlin/endless_whirl",
+      "sds:merlin/infinity",
+      "sds:merlin/chrono_coffin"
+    ],
+    "modes": []
+  }
+}

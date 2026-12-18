@@ -1,0 +1,50 @@
+{
+  "name": "Matrona — Full Strength",
+  "description": "Awaken Full Strength. Unlocks: Ryugekisho.",
+  "requirements": {
+    "stamina": 70
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 70,
+      "description": "Reach 70 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "sds:matrona/daichi_no_kiba",
+      "count": 16,
+      "description": "Use Daichi no Kiba 16 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "sds:matrona/saiha",
+      "count": 16,
+      "description": "Use Saiha 16 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#sds:demons",
+      "count": 30,
+      "description": "Defeat 30 demons"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "sds:matrona/awaken"
+  ]
+}

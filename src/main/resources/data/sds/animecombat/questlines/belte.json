@@ -1,0 +1,14 @@
+{
+  "name": "Path of Belte",
+  "description": "Every stage of Belte: Hybrid > Awakening.",
+  "steps": [
+    "sds:belte/trial",
+    "sds:belte/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

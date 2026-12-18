@@ -1,0 +1,14 @@
+{
+  "name": "Path of Verdandi",
+  "description": "Every stage of Verdandi: Giant > Creation.",
+  "steps": [
+    "sds:verdandi/trial",
+    "sds:verdandi/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

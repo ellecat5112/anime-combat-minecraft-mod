@@ -1,0 +1,14 @@
+{
+  "name": "Path of Gilthunder",
+  "description": "Every stage of Gilthunder: Holy Knight > Thunderbolt.",
+  "steps": [
+    "sds:gilthunder/trial",
+    "sds:gilthunder/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

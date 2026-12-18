@@ -1,0 +1,14 @@
+{
+  "name": "Path of Mod",
+  "description": "Every stage of Mod: Vampire > Bloodlust.",
+  "steps": [
+    "sds:mod/trial",
+    "sds:mod/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

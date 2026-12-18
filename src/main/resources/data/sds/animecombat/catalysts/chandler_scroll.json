@@ -1,0 +1,21 @@
+{
+  "name": "Magic Scroll: Chandler",
+  "hint": "Holds all of Chandler. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:chandler"
+    ],
+    "abilities": [
+      "sds:chandler/full_counter",
+      "sds:chandler/meteorworks",
+      "sds:chandler/dragon_claw",
+      "sds:chandler/punishment",
+      "sds:chandler/crimson_requiem"
+    ],
+    "modes": []
+  }
+}

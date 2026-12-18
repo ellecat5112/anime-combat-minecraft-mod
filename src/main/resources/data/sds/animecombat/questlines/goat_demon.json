@@ -1,0 +1,13 @@
+{
+  "name": "Path of Goat Demon",
+  "description": "Every stage of Goat Demon: Wild.",
+  "steps": [
+    "sds:goat_demon/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

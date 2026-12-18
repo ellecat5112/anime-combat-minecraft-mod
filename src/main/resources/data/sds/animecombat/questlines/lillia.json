@@ -1,0 +1,15 @@
+{
+  "name": "Path of Lillia",
+  "description": "Every stage of Lillia: Trial > Awakening > Mastery.",
+  "steps": [
+    "sds:lillia/trial",
+    "sds:lillia/awaken",
+    "sds:lillia/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

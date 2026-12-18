@@ -1,0 +1,14 @@
+{
+  "name": "Path of Meliodas (One-shot)",
+  "description": "Every stage of Meliodas (One-shot): Trainee > Magic.",
+  "steps": [
+    "sds:meliodas_oneshot/trial",
+    "sds:meliodas_oneshot/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Darak",
+  "hint": "Holds all of Darak. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:darak"
+    ],
+    "abilities": [
+      "sds:darak/maul",
+      "sds:darak/frenzy"
+    ],
+    "modes": []
+  }
+}

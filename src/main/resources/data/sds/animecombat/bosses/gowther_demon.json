@@ -1,0 +1,12 @@
+{
+  "name": "Gowther (Demon)",
+  "description": "Original Gowther Anime Infobox.png|Anime Demon Gowther.png|Manga |kanji = ゴウセル |rōmaji = Gouseru |alias = Gowther the Selflessness |race = Demon |gender = Male |status = Deceased |age= 460 |height= 178cm (5'10\") |weight= 75kg (165 lbs) |blo",
+  "entity": "sds:gowther_demon",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

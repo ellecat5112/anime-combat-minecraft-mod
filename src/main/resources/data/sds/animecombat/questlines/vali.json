@@ -1,0 +1,14 @@
+{
+  "name": "Path of Vali",
+  "description": "Every stage of Vali: God > Divinity.",
+  "steps": [
+    "sds:vali/trial",
+    "sds:vali/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

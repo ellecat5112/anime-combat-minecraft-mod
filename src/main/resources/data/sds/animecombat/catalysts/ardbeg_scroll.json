@@ -1,0 +1,25 @@
+{
+  "name": "Magic Scroll: Ardbeg",
+  "hint": "Holds all of Ardbeg. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:ardbeg"
+    ],
+    "abilities": [
+      "sds:ardbeg/sword_strike",
+      "sds:ardbeg/holy_knight_charge",
+      "sds:ardbeg/ardbeg_s_staff",
+      "sds:ardbeg/deathpierce_s_staff",
+      "sds:ardbeg/melascula_s_staff",
+      "sds:ardbeg/rosebank_s_staff",
+      "sds:ardbeg/talisker_s_staff",
+      "sds:ardbeg/kilbeggan_s_staff",
+      "sds:ardbeg/reverse"
+    ],
+    "modes": []
+  }
+}

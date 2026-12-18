@@ -1,0 +1,12 @@
+{
+  "name": "Deathpierce",
+  "description": "King Deathpierce in Grudge of Edinburgh.png|Anime Death Pierce.png|Manga |kanji = デスピアス |rōmaji = Desupiasu |age = 35 , 50 |status = Alive |birth = January 8 |gender = Male |eye = Fuchsia |hair = Lavender |race = Human |height = 179 cm |wei",
+  "entity": "sds:deathpierce",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

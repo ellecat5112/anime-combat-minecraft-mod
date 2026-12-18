@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Calden",
+  "hint": "Holds all of Calden. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:calden"
+    ],
+    "abilities": [
+      "sds:calden/sword_strike",
+      "sds:calden/holy_knight_charge"
+    ],
+    "modes": []
+  }
+}

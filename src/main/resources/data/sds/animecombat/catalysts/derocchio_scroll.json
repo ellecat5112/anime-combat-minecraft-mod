@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Derocchio",
+  "hint": "Holds all of Derocchio. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:derocchio"
+    ],
+    "abilities": [
+      "sds:derocchio/darkness",
+      "sds:derocchio/dark_claws",
+      "sds:derocchio/demon_mark",
+      "sds:derocchio/demon_mark_strike"
+    ],
+    "modes": []
+  }
+}

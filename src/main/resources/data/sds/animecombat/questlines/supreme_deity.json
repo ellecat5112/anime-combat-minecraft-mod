@@ -1,0 +1,14 @@
+{
+  "name": "Path of Supreme Deity",
+  "description": "Every stage of Supreme Deity: Goddess > Ark.",
+  "steps": [
+    "sds:supreme_deity/trial",
+    "sds:supreme_deity/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

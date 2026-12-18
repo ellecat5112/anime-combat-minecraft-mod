@@ -1,0 +1,347 @@
+{
+  "name": "Talisker",
+  "description": "Talisker (Anime).png|Anime Talisker.png|Manga |kanji = タリスカー |rōmaji = Tarisukā |alias = The Amber Knight |status = Alive |race = Human |gender = Male |age = 35 |birth = May 25 |height = 180cm (5'10\") |weight = 81kg (178 lbs) |bloodtype = A",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:talisker/trial",
+      "hint": "Complete the quest 'Talisker — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:talisker/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:talisker/trial",
+          "hint": "Complete the quest 'Talisker — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:talisker/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:talisker/trial",
+          "hint": "Complete the quest 'Talisker — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "hail_impact",
+      "name": "Hail Impact",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.8
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "explode": 2,
+        "damage": 25.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:talisker/hail_impact",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:talisker/trial",
+          "hint": "Complete the quest 'Talisker — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "riot_piercer",
+      "name": "Riot Piercer",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.8
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 25.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:talisker/riot_piercer",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:talisker/trial",
+          "hint": "Complete the quest 'Talisker — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "calamity_bird",
+      "name": "Calamity Bird",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 22.9
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:talisker/calamity_bird",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:talisker/awaken",
+          "hint": "Complete the quest 'Talisker — Magic'."
+        }
+      ]
+    },
+    {
+      "id": "ardbeg_s_staff",
+      "name": "Ardbeg's Staff",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 22.9
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:talisker/ardbeg_s_staff",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:talisker/awaken",
+          "hint": "Complete the quest 'Talisker — Magic'."
+        }
+      ]
+    },
+    {
+      "id": "deathpierce_s_staff",
+      "name": "Deathpierce's Staff",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "sds:talisker/deathpierce_s_staff",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:talisker/awaken",
+          "hint": "Complete the quest 'Talisker — Magic'."
+        }
+      ]
+    },
+    {
+      "id": "melascula_s_staff",
+      "name": "Melascula's Staff",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "stamina": 30.8
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 65.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:talisker/melascula_s_staff",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:talisker/final",
+          "hint": "Complete the quest 'Talisker — Mastery'."
+        }
+      ]
+    },
+    {
+      "id": "rosebank_s_staff",
+      "name": "Rosebank's Staff",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "stamina": 30.8
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 65.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:talisker/rosebank_s_staff",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:talisker/final",
+          "hint": "Complete the quest 'Talisker — Mastery'."
+        }
+      ]
+    },
+    {
+      "id": "talisker_s_staff",
+      "name": "Talisker's Staff",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "sds:talisker/talisker_s_staff",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:talisker/final",
+          "hint": "Complete the quest 'Talisker — Mastery'."
+        }
+      ]
+    },
+    {
+      "id": "calamity",
+      "name": "Calamity",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 22.9
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "explode": 2,
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:talisker/calamity",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:talisker/awaken",
+          "hint": "Complete the quest 'Talisker — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

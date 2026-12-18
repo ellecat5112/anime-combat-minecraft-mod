@@ -1,0 +1,17 @@
+{
+  "name": "Magic Scroll: Wandle",
+  "hint": "Holds all of Wandle. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:wandle"
+    ],
+    "abilities": [
+      "sds:wandle/peck"
+    ],
+    "modes": []
+  }
+}

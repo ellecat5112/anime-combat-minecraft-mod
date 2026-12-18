@@ -1,0 +1,115 @@
+{
+  "name": "Minika",
+  "description": "Minika is a young Giant who lives in Alpa Forest.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/giant",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:minika/trial",
+      "hint": "Complete the quest 'Minika — Giant'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "creation",
+      "name": "Creation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.2
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:stone",
+        "damage": 20.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:minika/creation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:minika/trial",
+          "hint": "Complete the quest 'Minika — Giant'."
+        }
+      ]
+    },
+    {
+      "id": "giant_stomp",
+      "name": "Giant Stomp",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 8,
+        "radius": 5,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:minika/giant_stomp",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:minika/trial",
+          "hint": "Complete the quest 'Minika — Giant'."
+        }
+      ]
+    },
+    {
+      "id": "creation_strike",
+      "name": "Creation Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 45.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:minika/creation_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:minika/awaken",
+          "hint": "Complete the quest 'Minika — Creation'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

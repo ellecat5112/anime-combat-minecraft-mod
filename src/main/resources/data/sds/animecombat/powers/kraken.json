@@ -1,0 +1,119 @@
+{
+  "name": "Kraken",
+  "description": "The powers of Kraken.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:kraken/trial",
+      "hint": "Complete the quest 'Kraken — Wild'."
+    },
+    {
+      "boss": "sds:kraken",
+      "hint": "Defeat Kraken (/function sds:summon/kraken)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "tentacle_grab",
+      "name": "Tentacle Grab",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 22.0
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:kraken/tentacle_grab",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:kraken/trial",
+          "hint": "Complete the quest 'Kraken — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "ink",
+      "name": "Ink Cloud",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 11.5
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "blindness:4:0",
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:kraken/ink",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:kraken/trial",
+          "hint": "Complete the quest 'Kraken — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "maelstrom",
+      "name": "Maelstrom",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 660,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 24,
+        "radius": 5,
+        "duration": 50,
+        "pull": 0.4,
+        "damage": 90,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:kraken/maelstrom",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:kraken/awaken",
+          "hint": "Complete the quest 'Kraken — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

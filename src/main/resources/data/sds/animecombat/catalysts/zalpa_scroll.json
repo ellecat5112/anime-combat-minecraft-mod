@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Zalpa",
+  "hint": "Holds all of Zalpa. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:zalpa"
+    ],
+    "abilities": [
+      "sds:zalpa/sword_strike",
+      "sds:zalpa/holy_knight_charge",
+      "sds:zalpa/magic_strike"
+    ],
+    "modes": []
+  }
+}

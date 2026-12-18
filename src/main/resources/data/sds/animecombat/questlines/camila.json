@@ -1,0 +1,14 @@
+{
+  "name": "Path of Camila",
+  "description": "Every stage of Camila: Trial > Awakening.",
+  "steps": [
+    "sds:camila/trial",
+    "sds:camila/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

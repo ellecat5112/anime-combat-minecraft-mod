@@ -1,0 +1,50 @@
+{
+  "name": "Hendrickson — Gray Demon",
+  "description": "Awaken Gray Demon. Unlocks: Dead End, Dark Nebula.",
+  "requirements": {
+    "stamina": 70
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 70,
+      "description": "Reach 70 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "sds:hendrickson/purge",
+      "count": 16,
+      "description": "Use Purge 16 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "sds:hendrickson/dark_snow",
+      "count": 16,
+      "description": "Use Dark Snow 16 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#sds:heroes",
+      "count": 30,
+      "description": "Defeat 30 heroes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "sds:hendrickson/awaken"
+  ]
+}

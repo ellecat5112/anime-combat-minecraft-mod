@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Livet",
+  "hint": "Holds all of Livet. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:livet"
+    ],
+    "abilities": [
+      "sds:livet/sword_strike",
+      "sds:livet/holy_knight_charge",
+      "sds:livet/dead_rain",
+      "sds:livet/petrification"
+    ],
+    "modes": []
+  }
+}

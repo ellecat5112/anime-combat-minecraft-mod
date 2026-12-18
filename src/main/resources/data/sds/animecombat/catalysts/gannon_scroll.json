@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Gannon",
+  "hint": "Holds all of Gannon. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:gannon"
+    ],
+    "abilities": [
+      "sds:gannon/sword_strike",
+      "sds:gannon/holy_knight_charge",
+      "sds:gannon/hollow_sound",
+      "sds:gannon/magic_strike"
+    ],
+    "modes": []
+  }
+}

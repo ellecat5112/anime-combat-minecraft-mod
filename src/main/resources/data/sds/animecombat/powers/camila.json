@@ -1,0 +1,178 @@
+{
+  "name": "Camila",
+  "description": "Camila.png|Human Beast Camila.png|Guardian Deity |kanji = カミラ |rōmaji = Kamira |alias = Guardian Deity, Executioner of Darkness, Heart of the Beast, Hybrid Instinct |race = Beastmen |gender = Female |age = 5,000 |status = Alive |birth = Aug",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/beastman",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:camila/trial",
+      "hint": "Complete the quest 'Camila — Trial'."
+    },
+    {
+      "boss": "sds:camila",
+      "hint": "Defeat Camila (/function sds:summon/camila)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "feral_claws",
+      "name": "Feral Claws",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:camila/feral_claws",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:camila/trial",
+          "hint": "Complete the quest 'Camila — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "pounce",
+      "name": "Pounce",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:camila/pounce",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:camila/trial",
+          "hint": "Complete the quest 'Camila — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "dark_blade",
+      "name": "Dark Blade",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 19.9
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 34.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:camila/dark_blade",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:camila/trial",
+          "hint": "Complete the quest 'Camila — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "dark_crescent",
+      "name": "Dark Crescent",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 19.9
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 34.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:camila/dark_crescent",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:camila/trial",
+          "hint": "Complete the quest 'Camila — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "shadow_trap",
+      "name": "Shadow Trap",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:freeze_frame",
+      "params": {
+        "range": 10,
+        "duration": 40,
+        "freeze_seconds": 4,
+        "damage": 57.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:camila/shadow_trap",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:camila/awaken",
+          "hint": "Complete the quest 'Camila — Awakening'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

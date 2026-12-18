@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Ganne",
+  "hint": "Holds all of Ganne. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:ganne"
+    ],
+    "abilities": [
+      "sds:ganne/blood_draining",
+      "sds:ganne/bat_swarm",
+      "sds:ganne/bloodlust_strike"
+    ],
+    "modes": []
+  }
+}

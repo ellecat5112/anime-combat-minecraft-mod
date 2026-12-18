@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Testament Beast",
+  "hint": "Holds all of Testament Beast. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:testament_beast"
+    ],
+    "abilities": [
+      "sds:testament_beast/testament_crush",
+      "sds:testament_beast/hellblaze",
+      "sds:testament_beast/testament_ray"
+    ],
+    "modes": []
+  }
+}

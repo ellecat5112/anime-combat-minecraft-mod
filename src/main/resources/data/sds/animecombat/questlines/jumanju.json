@@ -1,0 +1,14 @@
+{
+  "name": "Path of Jumanju",
+  "description": "Every stage of Jumanju: Wild > Enraged.",
+  "steps": [
+    "sds:jumanju/trial",
+    "sds:jumanju/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Blue Demon",
+  "hint": "Holds all of Blue Demon. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:blue_demon"
+    ],
+    "abilities": [
+      "sds:blue_demon/claw",
+      "sds:blue_demon/wing_gust",
+      "sds:blue_demon/dive_bomb"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Path of King",
+  "description": "Every stage of King: Grizzly > Disaster > Fairy King.",
+  "steps": [
+    "sds:king/trial",
+    "sds:king/awaken",
+    "sds:king/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

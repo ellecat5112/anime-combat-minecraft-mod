@@ -1,0 +1,285 @@
+{
+  "name": "Ardbeg",
+  "description": "Ardbeg (Anime).png|Anime Ardd.png|Manga |kanji = アードベック |rōmaji = Ādobekku |alias = Ardd |age = 39 |status = Deceased |birth = March 12 |race = Human |height = 178cm (5'10\") |weight = 80kg (176 lbs) |gender = Male |eye = Brown |hair = Dark ",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:ardbeg/trial",
+      "hint": "Complete the quest 'Ardbeg — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ardbeg/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ardbeg/trial",
+          "hint": "Complete the quest 'Ardbeg — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ardbeg/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ardbeg/trial",
+          "hint": "Complete the quest 'Ardbeg — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "ardbeg_s_staff",
+      "name": "Ardbeg's Staff",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.8
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 25.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:ardbeg/ardbeg_s_staff",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ardbeg/trial",
+          "hint": "Complete the quest 'Ardbeg — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "deathpierce_s_staff",
+      "name": "Deathpierce's Staff",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "sds:ardbeg/deathpierce_s_staff",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ardbeg/trial",
+          "hint": "Complete the quest 'Ardbeg — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "melascula_s_staff",
+      "name": "Melascula's Staff",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 22.9
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 42.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ardbeg/melascula_s_staff",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ardbeg/awaken",
+          "hint": "Complete the quest 'Ardbeg — Magic'."
+        }
+      ]
+    },
+    {
+      "id": "rosebank_s_staff",
+      "name": "Rosebank's Staff",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 22.9
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 42.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ardbeg/rosebank_s_staff",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ardbeg/awaken",
+          "hint": "Complete the quest 'Ardbeg — Magic'."
+        }
+      ]
+    },
+    {
+      "id": "talisker_s_staff",
+      "name": "Talisker's Staff",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "sds:ardbeg/talisker_s_staff",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ardbeg/awaken",
+          "hint": "Complete the quest 'Ardbeg — Magic'."
+        }
+      ]
+    },
+    {
+      "id": "kilbeggan_s_staff",
+      "name": "Kilbeggan's Staff",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 65.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ardbeg/kilbeggan_s_staff",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ardbeg/final",
+          "hint": "Complete the quest 'Ardbeg — Mastery'."
+        }
+      ]
+    },
+    {
+      "id": "reverse",
+      "name": "Reverse",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "sds:ardbeg/reverse",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ardbeg/awaken",
+          "hint": "Complete the quest 'Ardbeg — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

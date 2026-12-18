@@ -1,0 +1,144 @@
+{
+  "name": "Cusack",
+  "description": "Zeldris' teacher, a demon vampire and the other half of the Original Demon.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:cusack/trial",
+      "hint": "Complete the quest 'Cusack — Zeldris' Mentor'."
+    },
+    {
+      "boss": "sds:cusack",
+      "hint": "Defeat Cusack (/function sds:summon/cusack)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "resonant",
+      "name": "Resonant",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 11.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 20,
+        "others": 1,
+        "effects": "slowness:6:3",
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:cusack/resonant",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:cusack/trial",
+          "hint": "Complete the quest 'Cusack — Zeldris' Mentor'."
+        }
+      ]
+    },
+    {
+      "id": "twin_blades",
+      "name": "Twin Blade Dance",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 18.5
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 7,
+        "count": 2,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 30,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:cusack/twin_blades",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:cusack/trial",
+          "hint": "Complete the quest 'Cusack — Zeldris' Mentor'."
+        }
+      ]
+    },
+    {
+      "id": "kuroikazuchi",
+      "name": "Black Lightning",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 22.0
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 34,
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:cusack/kuroikazuchi",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:cusack/awaken",
+          "hint": "Complete the quest 'Cusack — Resonant'."
+        }
+      ]
+    },
+    {
+      "id": "resonant_sleep",
+      "name": "Resonant: Deep Sleep",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:freeze_frame",
+      "params": {
+        "range": 24,
+        "duration": 120,
+        "freeze_seconds": 6,
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:cusack/resonant_sleep",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:cusack/final",
+          "hint": "Complete the quest 'Cusack — Original Demon'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

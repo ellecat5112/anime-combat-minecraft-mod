@@ -1,0 +1,83 @@
+{
+  "name": "Dead Man",
+  "description": "The powers of Dead Man.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:dead_men/trial",
+      "hint": "Complete the quest 'Dead Man — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "claw",
+      "name": "Claw Rend",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.9
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 14,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:dead_men/claw",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dead_men/trial",
+          "hint": "Complete the quest 'Dead Man — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "grasp",
+      "name": "Grasp",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:dead_men/grasp",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dead_men/awaken",
+          "hint": "Complete the quest 'Dead Man — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

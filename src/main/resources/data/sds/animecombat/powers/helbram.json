@@ -1,0 +1,82 @@
+{
+  "name": "Helbram",
+  "description": "A fairy who wore a Holy Knight's armour for centuries.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/holy_knight",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:helbram/trial",
+      "hint": "Complete the quest 'Helbram — Fairy'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "link",
+      "name": "Link",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 11.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 20,
+        "others": 1,
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:helbram/link",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:helbram/trial",
+          "hint": "Complete the quest 'Helbram — Fairy'."
+        }
+      ]
+    },
+    {
+      "id": "enchantment_storm",
+      "name": "Enchantment Storm",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 26,
+        "range": 26,
+        "knockback": 0.6,
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:helbram/enchantment_storm",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:helbram/awaken",
+          "hint": "Complete the quest 'Helbram — Link'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

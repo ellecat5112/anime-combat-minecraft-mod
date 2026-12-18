@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Parada",
+  "hint": "Holds all of Parada. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:parada"
+    ],
+    "abilities": [
+      "sds:parada/sword_strike",
+      "sds:parada/holy_knight_charge",
+      "sds:parada/magic_strike"
+    ],
+    "modes": []
+  }
+}

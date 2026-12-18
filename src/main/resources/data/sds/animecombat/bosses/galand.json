@@ -1,0 +1,12 @@
+{
+  "name": "Galand",
+  "description": "The Commandment of Truth: lie in front of him and you turn to stone.",
+  "entity": "sds:galand",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

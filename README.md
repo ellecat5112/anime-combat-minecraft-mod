@@ -1,6 +1,6 @@
 # Anime Combat Framework
 
-A data-driven anime combat framework for Minecraft Java 26.4 (Fabric), with Naruto, Jujutsu Kaisen, Fullmetal Alchemist and Bleach content packs.
+A data-driven anime combat framework for Minecraft Java 26.4 (Fabric), with Naruto, Jujutsu Kaisen, Fullmetal Alchemist, Bleach and Seven Deadly Sins content packs.
 
 ## What is in this repository
 
@@ -16,6 +16,7 @@ The original project folder was not available, so this source was rebuilt from t
 | `combat/` | Pure-Java combat engine |
 | `vfx/` | Pure-Java VFX definitions |
 | `tools/bleach`, `tools/armor3d` | Python generators that produced the Bleach pack (roster, evolving zanpakuto, rigs, armor) and the 3D armor models |
+| `tools/sds` | Python generator for the Seven Deadly Sins pack (wiki snapshot, hand-modelled sacred treasures, roster, transformations, creatures, armor); `tools/sds/build.sh` regenerates it into `src/main/resources`. Contents are listed in `docs/SDS_CONTENTS.md` |
 | `INSTALL.txt`, `docs/` | Player install guide and preview images from the playable build |
 
 `core`, `combat` and `vfx` are nested inside the mod jar (jar-in-jar), as in the original build. They compile cleanly on their own; the Gradle build for the full mod is set up from the Fabric 26.x template and has not been run yet.

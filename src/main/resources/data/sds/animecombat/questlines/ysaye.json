@@ -1,0 +1,14 @@
+{
+  "name": "Path of Ysaÿe",
+  "description": "Every stage of Ysaÿe: Goddess > Ark.",
+  "steps": [
+    "sds:ysaye/trial",
+    "sds:ysaye/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

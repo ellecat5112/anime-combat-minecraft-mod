@@ -1,0 +1,22 @@
+{
+  "name": "Magic Scroll: Gustaf",
+  "hint": "Holds all of Gustaf. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:gustaf"
+    ],
+    "abilities": [
+      "sds:gustaf/sword_strike",
+      "sds:gustaf/holy_knight_charge",
+      "sds:gustaf/ice_fang",
+      "sds:gustaf/killer_iceberg",
+      "sds:gustaf/blizzard_axel",
+      "sds:gustaf/freezing_field"
+    ],
+    "modes": []
+  }
+}

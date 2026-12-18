@@ -1,0 +1,14 @@
+{
+  "name": "Path of Kardeiz",
+  "description": "Every stage of Kardeiz: Hybrid > Awakening.",
+  "steps": [
+    "sds:kardeiz/trial",
+    "sds:kardeiz/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Liz",
+  "description": "Every stage of Liz: Goddess > Ark.",
+  "steps": [
+    "sds:liz/trial",
+    "sds:liz/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

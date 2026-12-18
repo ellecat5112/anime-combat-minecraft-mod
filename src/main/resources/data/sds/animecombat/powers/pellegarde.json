@@ -1,0 +1,207 @@
+{
+  "name": "Pellegarde",
+  "description": "Pellegarde True Face (Anime).png|Anime Pellegarde profile pic.png|Manga |kanji = ペルガルド |rōmaji = Perugarudo |alias = Black Knight |age = 40 , 42 |status = Alive |birth = March 6 |race = Human |height = 183cm (6'0\") |weight = 120kg (264 lbs)",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:pellegarde/trial",
+      "hint": "Complete the quest 'Pellegarde — Trainee'."
+    },
+    {
+      "boss": "sds:pellegarde",
+      "hint": "Defeat Pellegarde (/function sds:summon/pellegarde)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:pellegarde/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:pellegarde/trial",
+          "hint": "Complete the quest 'Pellegarde — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:pellegarde/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:pellegarde/trial",
+          "hint": "Complete the quest 'Pellegarde — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "shiranui",
+      "name": "Shiranui",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 19.9
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 34.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:pellegarde/shiranui",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:pellegarde/trial",
+          "hint": "Complete the quest 'Pellegarde — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "kenran_goka",
+      "name": "Kenran Goka",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 19.9
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 34.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:pellegarde/kenran_goka",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:pellegarde/trial",
+          "hint": "Complete the quest 'Pellegarde — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "banka",
+      "name": "Banka",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 28.2
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 57.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:pellegarde/banka",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:pellegarde/awaken",
+          "hint": "Complete the quest 'Pellegarde — Magic'."
+        }
+      ]
+    },
+    {
+      "id": "pyre",
+      "name": "Pyre",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 57.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:pellegarde/pyre",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:pellegarde/awaken",
+          "hint": "Complete the quest 'Pellegarde — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

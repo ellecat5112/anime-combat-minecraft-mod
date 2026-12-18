@@ -1,0 +1,13 @@
+{
+  "name": "Path of Guinevere",
+  "description": "Every stage of Guinevere: Trainee.",
+  "steps": [
+    "sds:guinevere/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

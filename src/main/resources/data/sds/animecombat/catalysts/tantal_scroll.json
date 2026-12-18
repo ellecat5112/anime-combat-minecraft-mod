@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Tantal",
+  "hint": "Holds all of Tantal. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:tantal"
+    ],
+    "abilities": [
+      "sds:tantal/sword_strike",
+      "sds:tantal/holy_knight_charge",
+      "sds:tantal/magic_strike"
+    ],
+    "modes": []
+  }
+}

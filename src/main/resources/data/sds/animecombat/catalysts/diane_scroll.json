@@ -1,0 +1,25 @@
+{
+  "name": "Magic Scroll: Diane",
+  "hint": "Holds all of Diane. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:diane"
+    ],
+    "abilities": [
+      "sds:diane/sand_whirl",
+      "sds:diane/gideon_smash",
+      "sds:diane/heavy_metal",
+      "sds:diane/ground_gladius",
+      "sds:diane/double_hammer",
+      "sds:diane/rising_meteor",
+      "sds:diane/drole_dance",
+      "sds:diane/diamond_tower",
+      "sds:diane/mother_catastrophe"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Pump",
+  "description": "Every stage of Pump: Demon > Demon Mark.",
+  "steps": [
+    "sds:pump/trial",
+    "sds:pump/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

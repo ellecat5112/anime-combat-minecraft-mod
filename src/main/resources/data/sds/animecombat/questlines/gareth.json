@@ -1,0 +1,13 @@
+{
+  "name": "Path of Gareth",
+  "description": "Every stage of Gareth: Trainee.",
+  "steps": [
+    "sds:gareth/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

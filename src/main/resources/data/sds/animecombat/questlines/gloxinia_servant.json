@@ -1,0 +1,14 @@
+{
+  "name": "Path of Gloxinia Servant",
+  "description": "Every stage of Gloxinia Servant: Wild > Enraged.",
+  "steps": [
+    "sds:gloxinia_servant/trial",
+    "sds:gloxinia_servant/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

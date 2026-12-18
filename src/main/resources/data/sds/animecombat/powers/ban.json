@@ -1,0 +1,283 @@
+{
+  "name": "Ban",
+  "description": "An immortal bandit, the Fox's Sin of Greed, who once walked out of Purgatory.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/sin",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:ban/trial",
+      "hint": "Complete the quest 'Ban — Bandit'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "snatch",
+      "name": "Snatch",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 12.9
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.4,
+        "lifesteal": 0.6,
+        "damage": 14,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:ban/snatch",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ban/trial",
+          "hint": "Complete the quest 'Ban — Bandit'."
+        }
+      ]
+    },
+    {
+      "id": "physical_hunt",
+      "name": "Physical Hunt",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.0
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 10,
+        "pull": 1.2,
+        "lifesteal": 0.8,
+        "effects": "weakness:8:1",
+        "damage": 20,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:ban/physical_hunt",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ban/trial",
+          "hint": "Complete the quest 'Ban — Bandit'."
+        }
+      ]
+    },
+    {
+      "id": "undying",
+      "name": "Undying Regeneration",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 50,
+        "self_effects": "regeneration:8:2"
+      },
+      "vfx": "sds:ban/undying",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ban/trial",
+          "hint": "Complete the quest 'Ban — Bandit'."
+        }
+      ]
+    },
+    {
+      "id": "fox_hunt",
+      "name": "Fox Hunt",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 13.6
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 26,
+        "range": 20,
+        "knockback": 0.6,
+        "damage": 16,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:ban/fox_hunt",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ban/awaken",
+          "hint": "Complete the quest 'Ban — Snatch'."
+        }
+      ]
+    },
+    {
+      "id": "hunter_fest",
+      "name": "Hunter Fest",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:20:2,speed:20:1"
+      },
+      "vfx": "sds:ban/hunter_fest",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ban/awaken",
+          "hint": "Complete the quest 'Ban — Snatch'."
+        }
+      ]
+    },
+    {
+      "id": "banishing_kill",
+      "name": "Banishing Kill",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 19.9
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 12,
+        "knockback": 1.2,
+        "damage": 34,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ban/banishing_kill",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ban/awaken",
+          "hint": "Complete the quest 'Ban — Snatch'."
+        }
+      ]
+    },
+    {
+      "id": "crazy_hunt",
+      "name": "Crazy Hunt",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "stamina": 24.1
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 90,
+        "knockback": 1.2,
+        "damage": 46,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ban/crazy_hunt",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ban/final",
+          "hint": "Complete the quest 'Ban — Purgatory'."
+        }
+      ]
+    },
+    {
+      "id": "assault_hunt",
+      "name": "Assault Hunt",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "stamina": 29.0
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ban/assault_hunt",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ban/final",
+          "hint": "Complete the quest 'Ban — Purgatory'."
+        }
+      ]
+    },
+    {
+      "id": "gift",
+      "name": "Gift",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 200,
+        "absorption": 60,
+        "self_effects": "regeneration:20:3,resistance:20:2"
+      },
+      "vfx": "sds:ban/gift",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ban/final",
+          "hint": "Complete the quest 'Ban — Purgatory'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

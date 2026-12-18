@@ -1,0 +1,148 @@
+{
+  "name": "Gelda",
+  "description": "Gelda (4KOA Anime).png|Anime Gelda as the Demon Queen in 4KOA.png|Manga |7DSimage = Gelda Anime.png|Anime Gelda.png|Manga |kanji = ゲルダ |rōmaji = Geruda |alias = Gelda the Thousand Temptations, Queen of the Demon Realm |race = Vampire |gende",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/vampire",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:gelda/trial",
+      "hint": "Complete the quest 'Gelda — Vampire'."
+    },
+    {
+      "boss": "sds:gelda",
+      "hint": "Defeat Gelda (/function sds:summon/gelda)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "blood_draining",
+      "name": "Blood Draining",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.9
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "lifesteal": 0.8,
+        "damage": 25.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gelda/blood_draining",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gelda/trial",
+          "hint": "Complete the quest 'Gelda — Vampire'."
+        }
+      ]
+    },
+    {
+      "id": "bat_swarm",
+      "name": "Bat Swarm",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.9
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 25.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gelda/bat_swarm",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gelda/trial",
+          "hint": "Complete the quest 'Gelda — Vampire'."
+        }
+      ]
+    },
+    {
+      "id": "burning_ashes_power",
+      "name": "Burning Ashes Power",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 18.9
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 31.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gelda/burning_ashes_power",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gelda/trial",
+          "hint": "Complete the quest 'Gelda — Vampire'."
+        }
+      ]
+    },
+    {
+      "id": "bloodlust_strike",
+      "name": "Bloodlust Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 55.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:gelda/bloodlust_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gelda/awaken",
+          "hint": "Complete the quest 'Gelda — Bloodlust'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

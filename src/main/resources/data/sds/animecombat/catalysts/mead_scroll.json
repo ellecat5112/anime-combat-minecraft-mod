@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Mead",
+  "hint": "Holds all of Mead. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:mead"
+    ],
+    "abilities": [
+      "sds:mead/sword_strike",
+      "sds:mead/holy_knight_charge"
+    ],
+    "modes": []
+  }
+}

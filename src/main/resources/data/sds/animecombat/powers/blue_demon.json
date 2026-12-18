@@ -1,0 +1,113 @@
+{
+  "name": "Blue Demon",
+  "description": "The powers of Blue Demon.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:blue_demon/trial",
+      "hint": "Complete the quest 'Blue Demon — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "claw",
+      "name": "Claw Rend",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.9
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 14,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:blue_demon/claw",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:blue_demon/trial",
+          "hint": "Complete the quest 'Blue Demon — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "wing_gust",
+      "name": "Wing Gust",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.0
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:repulse",
+      "params": {
+        "range": 20,
+        "radius": 4.5,
+        "knockback": 3,
+        "launch": 0.6,
+        "damage": 20,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:blue_demon/wing_gust",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:blue_demon/trial",
+          "hint": "Complete the quest 'Blue Demon — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "dive_bomb",
+      "name": "Dive Bomb",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 180,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 40,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:blue_demon/dive_bomb",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:blue_demon/awaken",
+          "hint": "Complete the quest 'Blue Demon — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

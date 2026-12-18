@@ -1,0 +1,14 @@
+{
+  "name": "Path of Puora",
+  "description": "Every stage of Puora: Fairy > Awakening.",
+  "steps": [
+    "sds:puora/trial",
+    "sds:puora/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

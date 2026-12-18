@@ -1,0 +1,14 @@
+{
+  "name": "Path of Jenna",
+  "description": "Every stage of Jenna: Goddess > Ark.",
+  "steps": [
+    "sds:jenna/trial",
+    "sds:jenna/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

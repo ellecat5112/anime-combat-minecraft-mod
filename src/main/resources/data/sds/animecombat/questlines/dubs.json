@@ -1,0 +1,14 @@
+{
+  "name": "Path of Dubs",
+  "description": "Every stage of Dubs: Giant > Creation.",
+  "steps": [
+    "sds:dubs/trial",
+    "sds:dubs/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}
