@@ -36,11 +36,11 @@ public final class JjkRenderers {
    }
 
    static Identifier texture(CharacterDef def) {
-      return Identifier.fromNamespaceAndPath(def.ns(), "textures/entity/" + def.id() + ".png");
+      return Identifier.fromNamespaceAndPath(def.ns(), "textures/entity/" + def.rig() + ".png");
    }
 
    private static JsonObject loadRig(CharacterDef def) {
-      String path = "/assets/" + def.ns() + "/rigs/" + def.id() + ".json";
+      String path = "/assets/" + def.ns() + "/rigs/" + def.rig() + ".json";
 
       try {
          JsonObject var3;

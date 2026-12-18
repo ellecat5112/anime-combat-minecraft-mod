@@ -156,7 +156,7 @@ public class CursedToolItem extends Item {
    }
 
    public InteractionResult use(Level level, Player player, InteractionHand hand) {
-      if (!this.effect.equals("slash") && !this.effect.equals("lightning") && !this.effect.equals("chain") && !this.effect.equals("spark")) {
+      if (!this.effect.equals("slash") && !this.effect.equals("lightning") && !this.effect.equals("chain") && !this.effect.equals("spark") && !this.effect.equals("gun")) {
          return InteractionResult.PASS;
       } else {
          ItemStack stack = player.getItemInHand(hand);
@@ -167,7 +167,7 @@ public class CursedToolItem extends Item {
          } else {
             Vec3 eye = player.getEyePosition();
             Vec3 look = player.getLookAngle();
-            double range = this.effect.equals("chain") ? 18.0 : (this.effect.equals("slash") ? 14.0 : (this.effect.equals("spark") ? 20.0 : 32.0));
+            double range = this.effect.equals("chain") ? 18.0 : (this.effect.equals("slash") ? 14.0 : (this.effect.equals("spark") ? 20.0 : (this.effect.equals("gun") ? 48.0 : 32.0)));
             HitResult block = level.clip(new ClipContext(eye, eye.add(look.scale(range)), Block.COLLIDER, Fluid.NONE, player));
             Vec3 end = block.getLocation();
             LivingEntity hit = null;
@@ -186,6 +186,25 @@ public class CursedToolItem extends Item {
 
             String var23 = this.effect;
             switch (var23) {
+               case "gun": {
+                  Vec3 at = hit != null ? hit.position().add(0.0, hit.getBbHeight() * 0.6, 0.0) : end;
+                  Vec3 muzzle = eye.add(look.scale(0.8)).add(0.0, -0.15, 0.0);
+
+                  for (int i = 1; i < 24; i++) {
+                     Vec3 p = muzzle.add(at.subtract(muzzle).scale(i / 24.0));
+                     sl.sendParticles(ParticleTypes.CRIT, p.x, p.y, p.z, 1, 0.0, 0.0, 0.0, 0.0);
+                  }
+
+                  sl.sendParticles(ParticleTypes.SMOKE, muzzle.x, muzzle.y, muzzle.z, 4, 0.05, 0.05, 0.05, 0.01);
+                  if (hit != null) {
+                     hit.setInvulnerableTime(0);
+                     hit.hurtServer(sl, sl.damageSources().playerAttack(player), 6.0F);
+                  }
+
+                  sl.playSound(null, player.blockPosition(), SoundEvents.FIREWORK_ROCKET_BLAST, SoundSource.PLAYERS, 0.9F, 1.6F);
+                  player.getCooldowns().addCooldown(stack, 12);
+                  break;
+               }
                case "slash":
                   for (int i = 1; i <= 14; i++) {
                      Vec3 p = eye.add(look.scale(i));
