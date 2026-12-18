@@ -81,9 +81,9 @@ public final class LookLayer<S extends HumanoidRenderState, M extends HumanoidMo
             }
 
             float t = state.ageInTicks;
-            String bright = l.render();
+            String mode = l.render();
 
-            RenderType type = switch (bright) {
+            RenderType type = switch (mode) {
                case "glow" -> RenderTypes.eyes(tex);
                case "emissive" -> RenderTypes.entityTranslucentEmissive(tex);
                case "translucent" -> RenderTypes.entityTranslucent(tex);
