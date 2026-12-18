@@ -49,7 +49,7 @@ public final class UnlockCatalystItem extends Item {
    }
 
    public Component getName(ItemStack stack) {
-      return catalyst(stack).map(c -> Texts.text(c.display().name()).withStyle(ChatFormatting.LIGHT_PURPLE)).orElseGet(() -> super.getName(stack));
+      return catalyst(stack).map(c -> (Component)Texts.text(c.display().name()).withStyle(ChatFormatting.LIGHT_PURPLE)).orElseGet(() -> super.getName(stack));
    }
 
    public boolean isFoil(ItemStack stack) {

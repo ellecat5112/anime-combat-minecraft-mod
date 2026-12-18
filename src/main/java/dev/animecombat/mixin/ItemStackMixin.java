@@ -17,7 +17,7 @@ abstract class ItemStackMixin {
    )
    private void animecombat$onCrafted(Player player, int amount, CallbackInfo ci) {
       if (player instanceof ServerPlayer sp) {
-         ProgressionHooks.onCrafted(sp, (ItemStack)this);
+         ProgressionHooks.onCrafted(sp, (ItemStack)(Object)this);
       }
    }
 }

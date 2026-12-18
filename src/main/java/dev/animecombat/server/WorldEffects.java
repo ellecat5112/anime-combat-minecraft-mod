@@ -116,23 +116,23 @@ public final class WorldEffects {
       }
 
       due.forEach(r -> r.action().run());
-      it = TEMP_BLOCKS.values().iterator();
+      Iterator<WorldEffects.TempBlock> blocks = TEMP_BLOCKS.values().iterator();
 
-      while (it.hasNext()) {
-         WorldEffects.TempBlock b = (WorldEffects.TempBlock)it.next();
+      while (blocks.hasNext()) {
+         WorldEffects.TempBlock b = blocks.next();
          if (now >= b.until()) {
             revert(server, b);
-            it.remove();
+            blocks.remove();
          }
       }
 
-      it = SUMMONS.values().iterator();
+      Iterator<WorldEffects.Summon> summons = SUMMONS.values().iterator();
 
-      while (it.hasNext()) {
-         WorldEffects.Summon s = (WorldEffects.Summon)it.next();
+      while (summons.hasNext()) {
+         WorldEffects.Summon s = summons.next();
          if (now >= s.until() || !s.entity().isAlive()) {
             s.entity().discard();
-            it.remove();
+            summons.remove();
          }
       }
    }

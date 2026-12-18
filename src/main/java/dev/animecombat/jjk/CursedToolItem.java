@@ -199,7 +199,7 @@ public class CursedToolItem extends Item {
                   sl.playSound(null, player.blockPosition(), SoundEvents.PLAYER_ATTACK_SWEEP, SoundSource.PLAYERS, 1.0F, 0.8F);
                   player.getCooldowns().addCooldown(stack, 30);
                   break;
-               case "lightning":
+               case "lightning": {
                   Vec3 at = hit != null ? hit.position() : end;
                   LightningBolt bolt = (LightningBolt)EntityTypes.LIGHTNING_BOLT.create(sl, EntitySpawnReason.TRIGGERED);
                   if (bolt != null) {
@@ -210,6 +210,7 @@ public class CursedToolItem extends Item {
 
                   player.getCooldowns().addCooldown(stack, 80);
                   break;
+               }
                case "chain":
                   if (hit != null) {
                      Vec3 to = player.position().subtract(hit.position());
@@ -221,7 +222,7 @@ public class CursedToolItem extends Item {
                   sl.playSound(null, player.blockPosition(), SoundEvents.FISHING_BOBBER_THROW, SoundSource.PLAYERS, 1.0F, 0.7F);
                   player.getCooldowns().addCooldown(stack, 40);
                   break;
-               case "spark":
+               case "spark": {
                   Vec3 at = hit != null ? hit.position().add(0.0, hit.getBbHeight() * 0.5, 0.0) : end;
 
                   for (int i = 1; i < 12; i++) {
@@ -238,6 +239,7 @@ public class CursedToolItem extends Item {
                   }
 
                   player.getCooldowns().addCooldown(stack, 40);
+               }
             }
 
             return InteractionResult.SUCCESS_SERVER;

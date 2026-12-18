@@ -16,6 +16,6 @@ abstract class LivingEntityMixin {
       argsOnly = true
    )
    private float animecombat$modifyDamage(float amount, @Local(argsOnly = true) DamageSource source) {
-      return MeleeHooks.modifyDamage((LivingEntity)this, source, amount);
+      return MeleeHooks.modifyDamage((LivingEntity)(Object)this, source, amount);
    }
 }

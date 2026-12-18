@@ -162,7 +162,7 @@ public final class NinjaTools {
       return (EntityType<ThrownTool>)Registry.register(
          BuiltInRegistries.ENTITY_TYPE,
          key,
-         net.minecraft.world.entity.EntityType.Builder.of(ThrownTool::new, MobCategory.MISC)
+         net.minecraft.world.entity.EntityType.Builder.<ThrownTool>of(ThrownTool::new, MobCategory.MISC)
             .sized(0.3F, 0.3F)
             .clientTrackingRange(6)
             .updateInterval(10)

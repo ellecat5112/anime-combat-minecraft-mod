@@ -146,7 +146,7 @@ public final class ServerActions {
       PlayerDataManager.PlayerData d = this.data(p);
       if (!p.isSpectator() && !p.isPassenger() && !p.getAbilities().flying) {
          switch (m.kind()) {
-            case DASH:
+            case DASH: {
                boolean airborne = !p.onGround();
                Move move = engine().dash(d.slot(), d.session(), this.now(), airborne, new ServerRewardSink(p));
                if (!move.allowed()) {
@@ -161,7 +161,8 @@ public final class ServerActions {
                p.connection.send(new ClientboundSetEntityMotionPacket(p));
                VfxSender.send(p, DASH_VFX, p.position(), dir, null);
                break;
-            case DOUBLE_JUMP:
+            }
+            case DOUBLE_JUMP: {
                if (p.onGround()) {
                   return;
                }
@@ -177,6 +178,7 @@ public final class ServerActions {
                p.resetFallDistance();
                p.connection.send(new ClientboundSetEntityMotionPacket(p));
                VfxSender.send(p, DOUBLE_JUMP_VFX, p.position(), new Vec3(0.0, 1.0, 0.0), null);
+            }
          }
 
          this.stateChanged(p);

@@ -18,7 +18,7 @@ public final class ModItems {
    public static final DataComponentType<Identifier> CATALYST = (DataComponentType<Identifier>)Registry.register(
       BuiltInRegistries.DATA_COMPONENT_TYPE,
       AnimeCombat.id("catalyst"),
-      DataComponentType.builder().persistent(Identifier.CODEC).networkSynchronized(Identifier.STREAM_CODEC).build()
+      DataComponentType.<Identifier>builder().persistent(Identifier.CODEC).networkSynchronized(Identifier.STREAM_CODEC).build()
    );
    public static final Item UNLOCK_CATALYST = register("unlock_catalyst", UnlockCatalystItem::new, new Properties().stacksTo(16));
 

@@ -335,31 +335,8 @@ public final class AbilityExecutors {
       flat = flat.normalize();
       Vec3 vfxAt = caster.position();
       List<LivingEntity> hits = new ArrayList<>();
-      byte e = -1;
-      switch (shape.hashCode()) {
-         case -988208342:
-            if (shape.equals("pillar")) {
-               e = 2;
-            }
-            break;
-         case -979978869:
-            if (shape.equals("prison")) {
-               e = 1;
-            }
-            break;
-         case -895946451:
-            if (shape.equals("spikes")) {
-               e = 3;
-            }
-            break;
-         case 3089251:
-            if (shape.equals("dome")) {
-               e = 0;
-            }
-      }
-
-      var10_1 = switch (e) {
-         case 0 -> {
+      vfxAt = switch (shape) {
+         case "dome" -> {
             int r = (int)Math.round(ability.param("radius", 3.0));
             BlockPos c = caster.blockPosition();
 
@@ -373,8 +350,10 @@ public final class AbilityExecutors {
                   }
                }
             }
+
+            yield vfxAt;
          }
-         case 1 -> {
+         case "prison" -> {
             Vec3 eye = caster.getEyePosition();
             AbilityExecutors.Shot shot = shoot(caster, eye, look, ability.param("range", 16.0), false, 0.6);
             Vec3 at = shot.hits().isEmpty() ? shot.end() : shot.hits().get(0).position();
@@ -393,7 +372,7 @@ public final class AbilityExecutors {
             hits.addAll(shot.hits());
             yield at;
          }
-         case 2, 3 -> {
+         case "pillar", "spikes" -> {
             Vec3 at = targetPoint(caster, ability.param("range", 16.0));
             BlockPos c = BlockPos.containing(at);
             int height = (int)ability.param("height", 3.0);
@@ -421,22 +400,19 @@ public final class AbilityExecutors {
             yield at;
          }
          default -> {
-            label175: {
-               int width = (int)ability.param("width", 5.0);
-               int height = (int)ability.param("height", 3.0);
-               Vec3 side = new Vec3(-flat.z, 0.0, flat.x);
-               Vec3 base = caster.position().add(flat.scale(ability.param("distance", 3.0)));
+            int width = (int)ability.param("width", 5.0);
+            int height = (int)ability.param("height", 3.0);
+            Vec3 side = new Vec3(-flat.z, 0.0, flat.x);
+            Vec3 base = caster.position().add(flat.scale(ability.param("distance", 3.0)));
 
-               for (int w = -width / 2; w <= width / 2; w++) {
-                  for (int y = 0; y < height; y++) {
-                     WorldEffects.placeTemporary(level, BlockPos.containing(base.add(side.scale(w))).above(y), state, duration);
-                  }
+            for (int w = -width / 2; w <= width / 2; w++) {
+               for (int y = 0; y < height; y++) {
+                  WorldEffects.placeTemporary(level, BlockPos.containing(base.add(side.scale(w))).above(y), state, duration);
                }
-
-               hits.addAll(around(caster, base, Math.max(1.5, width / 2.0)));
-               yield base;
-               break label175;
             }
+
+            hits.addAll(around(caster, base, Math.max(1.5, width / 2.0)));
+            yield base;
          }
       };
 
