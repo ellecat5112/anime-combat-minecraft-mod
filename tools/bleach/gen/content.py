@@ -506,6 +506,7 @@ for make in ARMOR_SETS:
     LANG[f'{NS}.armor_set.{s["id"]}'] = f'{s["name"]} — Full set: ' + (', '.join(names[:-1]) + ' and ' + names[-1] if len(names) > 1 else names[0])
     armor_sets.append({'id': s['id'], 'ns': NS, 'name': s['name'], 'bonus': [{'effect': e, 'amplifier': a} for e, a in s['bonus']],
                        'pieces': pieces})
+w(f'assets/{NS}/looks/index.json', {'modes': {}, 'armor': {f'{NS}:{p["id"]}': f'armor/{p["id"]}' for st in armor_sets for p in st['pieces']}})
 w('animecombat/bleach_armor_sets.json', {'_comment': 'Bleach armour sets, merged into animecombat/armor.json by build.sh.', 'sets': armor_sets})
 
 LANG[f'itemGroup.{NS}.characters'] = 'Bleach: Characters & Hollows'
