@@ -1,0 +1,21 @@
+{
+  "name": "Magic Scroll: Roxy",
+  "hint": "Holds all of Roxy. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:roxy"
+    ],
+    "abilities": [
+      "sds:roxy/sword_strike",
+      "sds:roxy/holy_knight_charge",
+      "sds:roxy/magma_swing",
+      "sds:roxy/volcano_ash",
+      "sds:roxy/magic_strike"
+    ],
+    "modes": []
+  }
+}

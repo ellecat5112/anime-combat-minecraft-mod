@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Supreme Deity",
+  "hint": "Holds all of Supreme Deity. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:supreme_deity"
+    ],
+    "abilities": [
+      "sds:supreme_deity/ark",
+      "sds:supreme_deity/healing",
+      "sds:supreme_deity/wings_of_light",
+      "sds:supreme_deity/ark_strike"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "name": "Chandler",
+  "description": "Meliodas' teacher and one half of the Original Demon.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:chandler/trial",
+      "hint": "Complete the quest 'Chandler — Pacifist Butler'."
+    },
+    {
+      "boss": "sds:chandler",
+      "hint": "Defeat Chandler (/function sds:summon/chandler)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "full_counter",
+      "name": "Full Counter",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.4
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:repulse",
+      "params": {
+        "range": 20,
+        "radius": 3,
+        "knockback": 2.6,
+        "launch": 0.6,
+        "damage": 24,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:chandler/full_counter",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:chandler/trial",
+          "hint": "Complete the quest 'Chandler — Pacifist Butler'."
+        }
+      ]
+    },
+    {
+      "id": "meteorworks",
+      "name": "Meteorworks",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 26,
+        "range": 30,
+        "knockback": 0.6,
+        "fire_seconds": 3,
+        "damage": 18,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:chandler/meteorworks",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:chandler/trial",
+          "hint": "Complete the quest 'Chandler — Pacifist Butler'."
+        }
+      ]
+    },
+    {
+      "id": "dragon_claw",
+      "name": "Dragon Claw",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 22.0
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 8,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 40,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:chandler/dragon_claw",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:chandler/awaken",
+          "hint": "Complete the quest 'Chandler — Demon Mark'."
+        }
+      ]
+    },
+    {
+      "id": "punishment",
+      "name": "Punishment",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15.0
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:freeze_frame",
+      "params": {
+        "range": 20,
+        "duration": 60,
+        "freeze_seconds": 4,
+        "damage": 20,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:chandler/punishment",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:chandler/awaken",
+          "hint": "Complete the quest 'Chandler — Demon Mark'."
+        }
+      ]
+    },
+    {
+      "id": "crimson_requiem",
+      "name": "Crimson Requiem",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50.0,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 2.0,
+        "pierce": 1,
+        "fire_seconds": 6,
+        "damage": 120,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:chandler/crimson_requiem",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:chandler/final",
+          "hint": "Complete the quest 'Chandler — Original Demon'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

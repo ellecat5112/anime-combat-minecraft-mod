@@ -1,0 +1,82 @@
+{
+  "name": "Dick",
+  "description": "Dick is the deceased son of Pellegarde.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:dick/trial",
+      "hint": "Complete the quest 'Dick — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:dick/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dick/trial",
+          "hint": "Complete the quest 'Dick — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 180,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:dick/holy_knight_charge",
+      "tags": [
+        "category/base",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dick/trial",
+          "hint": "Complete the quest 'Dick — Trainee'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

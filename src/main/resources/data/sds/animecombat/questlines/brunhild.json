@@ -1,0 +1,14 @@
+{
+  "name": "Path of Brunhild",
+  "description": "Every stage of Brunhild: Goddess > Ark.",
+  "steps": [
+    "sds:brunhild/trial",
+    "sds:brunhild/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

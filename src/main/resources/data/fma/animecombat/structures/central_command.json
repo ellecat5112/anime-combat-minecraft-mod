@@ -1,0 +1,10 @@
+{
+  "name": "Central Command",
+  "structure": "fma:central_command",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

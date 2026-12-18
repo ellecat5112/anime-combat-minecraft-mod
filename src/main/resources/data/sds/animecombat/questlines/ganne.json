@@ -1,0 +1,14 @@
+{
+  "name": "Path of Ganne",
+  "description": "Every stage of Ganne: Vampire > Bloodlust.",
+  "steps": [
+    "sds:ganne/trial",
+    "sds:ganne/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

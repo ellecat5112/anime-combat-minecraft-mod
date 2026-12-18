@@ -1,0 +1,14 @@
+{
+  "name": "Path of Behemoth",
+  "description": "Every stage of Behemoth: Wild > Enraged.",
+  "steps": [
+    "sds:behemoth/trial",
+    "sds:behemoth/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

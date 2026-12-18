@@ -1,0 +1,14 @@
+{
+  "name": "Path of Odin",
+  "description": "Every stage of Odin: God > Divinity.",
+  "steps": [
+    "sds:odin/trial",
+    "sds:odin/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

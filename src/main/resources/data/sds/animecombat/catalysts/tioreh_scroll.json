@@ -1,0 +1,27 @@
+{
+  "name": "Magic Scroll: Tioreh",
+  "hint": "Holds all of Tioreh. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:tioreh"
+    ],
+    "abilities": [
+      "sds:tioreh/levitation",
+      "sds:tioreh/creation",
+      "sds:tioreh/boar_sin",
+      "sds:tioreh/tonsuto",
+      "sds:tioreh/grizzly_sin",
+      "sds:tioreh/fox_sin",
+      "sds:tioreh/foxy_heal",
+      "sds:tioreh/dragon_sin",
+      "sds:tioreh/lion_sin",
+      "sds:tioreh/lion_burn",
+      "sds:tioreh/summon_sin"
+    ],
+    "modes": []
+  }
+}

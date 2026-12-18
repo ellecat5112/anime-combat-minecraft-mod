@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Puck",
+  "hint": "Holds all of Puck. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:puck"
+    ],
+    "abilities": [
+      "sds:puck/levitation",
+      "sds:puck/nature_manipulation",
+      "sds:puck/awakening_strike"
+    ],
+    "modes": []
+  }
+}

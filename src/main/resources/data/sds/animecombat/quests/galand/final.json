@@ -1,0 +1,50 @@
+{
+  "name": "Galand — Mastery",
+  "description": "Awaken Mastery. Unlocks: Halberd Cleave.",
+  "requirements": {
+    "stamina": 70
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 70,
+      "description": "Reach 70 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "sds:galand/critical_over",
+      "count": 16,
+      "description": "Use Critical Over 16 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "sds:galand/truth_commandment",
+      "count": 16,
+      "description": "Use Commandment of Truth 16 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#sds:heroes",
+      "count": 30,
+      "description": "Defeat 30 heroes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "sds:galand/awaken"
+  ]
+}

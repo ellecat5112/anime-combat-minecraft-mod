@@ -1,0 +1,12 @@
+{
+  "name": "Testament Beast",
+  "description": "The powers of Testament Beast.",
+  "entity": "sds:testament_beast",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

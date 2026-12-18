@@ -498,7 +498,8 @@
           "count": 1
         }
       ],
-      "ability_scale": 0.55
+      "ability_scale": 0.55,
+      "structure": "jjk:malevolent_shrine"
     },
     {
       "id": "sukuna_yuji",

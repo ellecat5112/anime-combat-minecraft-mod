@@ -1,0 +1,14 @@
+{
+  "name": "Path of Ende",
+  "description": "Every stage of Ende: Fairy > Awakening.",
+  "steps": [
+    "sds:ende/trial",
+    "sds:ende/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

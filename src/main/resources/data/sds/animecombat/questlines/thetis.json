@@ -1,0 +1,13 @@
+{
+  "name": "Path of Thetis",
+  "description": "Every stage of Thetis: Trainee.",
+  "steps": [
+    "sds:thetis/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

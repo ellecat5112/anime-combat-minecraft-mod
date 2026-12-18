@@ -1,0 +1,114 @@
+{
+  "name": "Fenrir",
+  "description": "Human Fenrir Anime.png|Human Beast Fenrir Anime.png|Werewolf |kanji = フェンリル |rōmaji = Fenriru |race = Beastmen |gender = Male |age = 15 |status = Alive |birth = November 21 |height = 155 cm (5'1\") |weight = 47 kg (103 lbs) |hair = White |ey",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/beastman",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:fenrir/trial",
+      "hint": "Complete the quest 'Fenrir — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "feral_claws",
+      "name": "Feral Claws",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:fenrir/feral_claws",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:fenrir/trial",
+          "hint": "Complete the quest 'Fenrir — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "pounce",
+      "name": "Pounce",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:fenrir/pounce",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:fenrir/trial",
+          "hint": "Complete the quest 'Fenrir — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "awakening_strike",
+      "name": "Awakening Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 61.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:fenrir/awakening_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:fenrir/awaken",
+          "hint": "Complete the quest 'Fenrir — Awakening'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

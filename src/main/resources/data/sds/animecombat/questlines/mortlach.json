@@ -1,0 +1,14 @@
+{
+  "name": "Path of Mortlach",
+  "description": "Every stage of Mortlach: Trainee > Magic.",
+  "steps": [
+    "sds:mortlach/trial",
+    "sds:mortlach/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

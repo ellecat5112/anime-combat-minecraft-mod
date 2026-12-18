@@ -1,0 +1,13 @@
+{
+  "name": "Path of Della",
+  "description": "Every stage of Della: Trainee.",
+  "steps": [
+    "sds:della/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

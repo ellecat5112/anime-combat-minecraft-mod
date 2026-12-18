@@ -1,0 +1,13 @@
+{
+  "name": "Path of Ibaya",
+  "description": "Every stage of Ibaya: Trainee.",
+  "steps": [
+    "sds:ibaya/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

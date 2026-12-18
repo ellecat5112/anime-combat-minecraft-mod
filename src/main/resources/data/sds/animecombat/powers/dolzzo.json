@@ -1,0 +1,138 @@
+{
+  "name": "Dolzzo",
+  "description": "Dolzzo_Anime.png|Anime Dolzzo.png|Manga |kanji = ドルツォ |rōmaji = Dorutso |alias = |age = n/a |status = Deceased |race = Demon |gender = Male |height = |weight = |eye = |hair = |bloodtype = |abilities = |equipment = |family = |occupation = |a",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/demon",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:dolzzo/trial",
+      "hint": "Complete the quest 'Dolzzo — Demon'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "darkness",
+      "name": "Darkness",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.2
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 20.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:dolzzo/darkness",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dolzzo/trial",
+          "hint": "Complete the quest 'Dolzzo — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "dark_claws",
+      "name": "Dark Claws",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:dolzzo/dark_claws",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dolzzo/trial",
+          "hint": "Complete the quest 'Dolzzo — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "demon_mark",
+      "name": "Demon Mark",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:2"
+      },
+      "vfx": "sds:dolzzo/demon_mark",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dolzzo/trial",
+          "hint": "Complete the quest 'Dolzzo — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "demon_mark_strike",
+      "name": "Demon Mark Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 45.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:dolzzo/demon_mark_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dolzzo/awaken",
+          "hint": "Complete the quest 'Dolzzo — Demon Mark'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

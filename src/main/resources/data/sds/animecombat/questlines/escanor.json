@@ -1,0 +1,15 @@
+{
+  "name": "Path of Escanor",
+  "description": "Every stage of Escanor: Night > Sunshine > The One.",
+  "steps": [
+    "sds:escanor/trial",
+    "sds:escanor/awaken",
+    "sds:escanor/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

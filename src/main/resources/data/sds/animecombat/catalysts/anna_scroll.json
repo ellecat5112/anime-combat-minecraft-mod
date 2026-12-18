@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Anna",
+  "hint": "Holds all of Anna. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:anna"
+    ],
+    "abilities": [
+      "sds:anna/sword_strike",
+      "sds:anna/holy_knight_charge"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Fraudrin",
+  "hint": "Holds all of Fraudrin. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:fraudrin"
+    ],
+    "abilities": [
+      "sds:fraudrin/soshin_no_jutsu",
+      "sds:fraudrin/darkness_fist",
+      "sds:fraudrin/full_size",
+      "sds:fraudrin/full_size_crush"
+    ],
+    "modes": []
+  }
+}

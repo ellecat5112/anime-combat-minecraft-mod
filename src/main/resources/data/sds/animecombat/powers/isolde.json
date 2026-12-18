@@ -1,0 +1,170 @@
+{
+  "name": "Isolde",
+  "description": "Isolde (Part 2).png|Manga (Part 2) Isolde anime design 2.png|Anime Isolde New Outfit.png|Manga (Part 1) |kanji = イゾルデ |rōmaji = Izorude |age = 16 , 18 |status = Alive |birth = April 25 |race = Human |height = 195cm (6'4\") |gender = Female |",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:isolde/trial",
+      "hint": "Complete the quest 'Isolde — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:isolde/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:isolde/trial",
+          "hint": "Complete the quest 'Isolde — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:isolde/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:isolde/trial",
+          "hint": "Complete the quest 'Isolde — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "time_bomb",
+      "name": "Time Bomb",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.8
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "explode": 2,
+        "damage": 25.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:isolde/time_bomb",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:isolde/trial",
+          "hint": "Complete the quest 'Isolde — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "lovers_mine",
+      "name": "Lovers' Mine",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.8
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "explode": 2,
+        "damage": 25.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:isolde/lovers_mine",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:isolde/trial",
+          "hint": "Complete the quest 'Isolde — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "love_bomb",
+      "name": "Love Bomb",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "explode": 2,
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:isolde/love_bomb",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:isolde/awaken",
+          "hint": "Complete the quest 'Isolde — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

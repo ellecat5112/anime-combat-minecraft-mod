@@ -1,0 +1,21 @@
+{
+  "name": "Magic Scroll: Drole",
+  "hint": "Holds all of Drole. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:drole"
+    ],
+    "abilities": [
+      "sds:drole/ground",
+      "sds:drole/drole_dance",
+      "sds:drole/magical_eye",
+      "sds:drole/oath_commandment",
+      "sds:drole/drole_ground"
+    ],
+    "modes": []
+  }
+}

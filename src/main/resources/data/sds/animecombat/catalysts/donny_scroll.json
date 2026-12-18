@@ -1,0 +1,23 @@
+{
+  "name": "Magic Scroll: Donny",
+  "hint": "Holds all of Donny. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:donny"
+    ],
+    "abilities": [
+      "sds:donny/sword_strike",
+      "sds:donny/holy_knight_charge",
+      "sds:donny/ground_strike",
+      "sds:donny/nine_smash",
+      "sds:donny/break_throw",
+      "sds:donny/blast_rush",
+      "sds:donny/telekinesis"
+    ],
+    "modes": []
+  }
+}

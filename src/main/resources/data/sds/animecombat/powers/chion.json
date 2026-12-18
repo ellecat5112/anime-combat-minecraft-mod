@@ -1,0 +1,111 @@
+{
+  "name": "Chion",
+  "description": "Chion (Part 2).png|Manga (Part 2) Chion anime design 2.png|Anime Chion New Outfit.png|Manga (Part 1) |name=Chion |kanji = キオン |rōmaji = Kion |age =16 , 18 |status = Alive |birth = September 13 |race = Human |height = 175cm (5'8\") |weight = ",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:chion/trial",
+      "hint": "Complete the quest 'Chion — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:chion/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:chion/trial",
+          "hint": "Complete the quest 'Chion — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:chion/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:chion/trial",
+          "hint": "Complete the quest 'Chion — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "summon_elemental",
+      "name": "Summon Elemental",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:wolf",
+        "count": 2,
+        "duration": 400,
+        "health": 30
+      },
+      "vfx": "sds:chion/summon_elemental",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:chion/awaken",
+          "hint": "Complete the quest 'Chion — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

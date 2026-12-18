@@ -1,0 +1,14 @@
+{
+  "name": "Path of Zaneri",
+  "description": "Every stage of Zaneri: Goddess > Ark.",
+  "steps": [
+    "sds:zaneri/trial",
+    "sds:zaneri/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

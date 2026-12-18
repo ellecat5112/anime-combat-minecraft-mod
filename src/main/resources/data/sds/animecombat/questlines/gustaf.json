@@ -1,0 +1,14 @@
+{
+  "name": "Path of Gustaf",
+  "description": "Every stage of Gustaf: Trainee > Magic.",
+  "steps": [
+    "sds:gustaf/trial",
+    "sds:gustaf/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

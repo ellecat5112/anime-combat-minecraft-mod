@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Twigo",
+  "hint": "Holds all of Twigo. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:twigo"
+    ],
+    "abilities": [
+      "sds:twigo/sword_strike",
+      "sds:twigo/holy_knight_charge",
+      "sds:twigo/magic_strike"
+    ],
+    "modes": []
+  }
+}

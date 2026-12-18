@@ -1,0 +1,26 @@
+{
+  "name": "Magic Scroll: Elizabeth (Goddess)",
+  "hint": "Holds all of Elizabeth (Goddess). Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:elizabeth_goddess_2"
+    ],
+    "abilities": [
+      "sds:elizabeth_goddess_2/ark",
+      "sds:elizabeth_goddess_2/healing",
+      "sds:elizabeth_goddess_2/wings_of_light",
+      "sds:elizabeth_goddess_2/let_there_be_light",
+      "sds:elizabeth_goddess_2/time_regression_spell",
+      "sds:elizabeth_goddess_2/invigorate",
+      "sds:elizabeth_goddess_2/jonah_no_junan",
+      "sds:elizabeth_goddess_2/manipulate",
+      "sds:elizabeth_goddess_2/saint_coat",
+      "sds:elizabeth_goddess_2/empathy"
+    ],
+    "modes": []
+  }
+}

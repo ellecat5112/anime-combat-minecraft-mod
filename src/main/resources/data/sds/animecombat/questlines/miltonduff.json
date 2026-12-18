@@ -1,0 +1,14 @@
+{
+  "name": "Path of Miltonduff",
+  "description": "Every stage of Miltonduff: Trainee > Magic.",
+  "steps": [
+    "sds:miltonduff/trial",
+    "sds:miltonduff/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

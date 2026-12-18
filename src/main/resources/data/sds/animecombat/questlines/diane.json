@@ -1,0 +1,15 @@
+{
+  "name": "Path of Diane",
+  "description": "Every stage of Diane: Human Size > Giant > Drole's Trial.",
+  "steps": [
+    "sds:diane/trial",
+    "sds:diane/awaken",
+    "sds:diane/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Tanto",
+  "description": "Every stage of Tanto: Trainee.",
+  "steps": [
+    "sds:tanto/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

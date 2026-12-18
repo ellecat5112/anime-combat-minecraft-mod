@@ -1,0 +1,15 @@
+{
+  "name": "Path of Matrona",
+  "description": "Every stage of Matrona: Giant > Creation > Full Strength.",
+  "steps": [
+    "sds:matrona/trial",
+    "sds:matrona/awaken",
+    "sds:matrona/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

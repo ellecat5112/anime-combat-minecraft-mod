@@ -1,0 +1,13 @@
+{
+  "name": "Path of Zeal",
+  "description": "Every stage of Zeal: Trainee.",
+  "steps": [
+    "sds:zeal/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

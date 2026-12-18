@@ -1,0 +1,14 @@
+{
+  "name": "Path of Dreyfus",
+  "description": "Every stage of Dreyfus: Great Holy Knight > Fraudrin's Host.",
+  "steps": [
+    "sds:dreyfus/trial",
+    "sds:dreyfus/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

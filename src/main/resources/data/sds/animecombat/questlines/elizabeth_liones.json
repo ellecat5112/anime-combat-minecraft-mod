@@ -1,0 +1,15 @@
+{
+  "name": "Path of Elizabeth Liones",
+  "description": "Every stage of Elizabeth Liones: Princess > Goddess > Supreme Deity's Daughter.",
+  "steps": [
+    "sds:elizabeth_liones/trial",
+    "sds:elizabeth_liones/awaken",
+    "sds:elizabeth_liones/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

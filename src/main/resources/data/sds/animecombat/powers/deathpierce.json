@@ -1,0 +1,289 @@
+{
+  "name": "Deathpierce",
+  "description": "King Deathpierce in Grudge of Edinburgh.png|Anime Death Pierce.png|Manga |kanji = デスピアス |rōmaji = Desupiasu |age = 35 , 50 |status = Alive |birth = January 8 |gender = Male |eye = Fuchsia |hair = Lavender |race = Human |height = 179 cm |wei",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:deathpierce/trial",
+      "hint": "Complete the quest 'Deathpierce — Trainee'."
+    },
+    {
+      "boss": "sds:deathpierce",
+      "hint": "Defeat Deathpierce (/function sds:summon/deathpierce)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.9
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 25.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:deathpierce/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:deathpierce/trial",
+          "hint": "Complete the quest 'Deathpierce — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.9
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 25.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:deathpierce/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:deathpierce/trial",
+          "hint": "Complete the quest 'Deathpierce — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "melody",
+      "name": "Melody",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "sds:deathpierce/melody",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:deathpierce/trial",
+          "hint": "Complete the quest 'Deathpierce — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "ardbeg_s_staff",
+      "name": "Ardbeg's Staff",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 18.9
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 31.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:deathpierce/ardbeg_s_staff",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:deathpierce/trial",
+          "hint": "Complete the quest 'Deathpierce — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "deathpierce_s_staff",
+      "name": "Deathpierce's Staff",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "sds:deathpierce/deathpierce_s_staff",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:deathpierce/awaken",
+          "hint": "Complete the quest 'Deathpierce — Magic'."
+        }
+      ]
+    },
+    {
+      "id": "melascula_s_staff",
+      "name": "Melascula's Staff",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 26.4
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 52.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:deathpierce/melascula_s_staff",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:deathpierce/awaken",
+          "hint": "Complete the quest 'Deathpierce — Magic'."
+        }
+      ]
+    },
+    {
+      "id": "rosebank_s_staff",
+      "name": "Rosebank's Staff",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 26.4
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 52.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:deathpierce/rosebank_s_staff",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:deathpierce/awaken",
+          "hint": "Complete the quest 'Deathpierce — Magic'."
+        }
+      ]
+    },
+    {
+      "id": "talisker_s_staff",
+      "name": "Talisker's Staff",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "sds:deathpierce/talisker_s_staff",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:deathpierce/final",
+          "hint": "Complete the quest 'Deathpierce — Mastery'."
+        }
+      ]
+    },
+    {
+      "id": "kilbeggan_s_staff",
+      "name": "Kilbeggan's Staff",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 80.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:deathpierce/kilbeggan_s_staff",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:deathpierce/final",
+          "hint": "Complete the quest 'Deathpierce — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

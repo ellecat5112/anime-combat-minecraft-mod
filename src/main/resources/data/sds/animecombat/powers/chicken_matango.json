@@ -1,0 +1,50 @@
+{
+  "name": "Chicken-Matango",
+  "description": "The powers of Chicken-Matango.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:chicken_matango/trial",
+      "hint": "Complete the quest 'Chicken-Matango — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "spores",
+      "name": "Spores",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 10.8
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "effects": "nausea:4:0",
+        "damage": 8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:chicken_matango/spores",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:chicken_matango/trial",
+          "hint": "Complete the quest 'Chicken-Matango — Wild'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

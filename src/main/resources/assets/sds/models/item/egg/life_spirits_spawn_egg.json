@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "sds:item/egg/life_spirits_spawn_egg"
+  }
+}

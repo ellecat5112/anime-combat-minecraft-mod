@@ -1,0 +1,145 @@
+{
+  "name": "Deldry",
+  "description": "Deldry_Anime.png|Anime Deldry.png|Manga |kanji = デルドレー |rōmaji = Derudorē |race = Human |gender = Female |age = 23 |status = Alive |birth = May 23 |hair = Green |eye = Blue-Green |family = |affiliation = Holy Knight, Pleiades of the Azure S",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:deldry/trial",
+      "hint": "Complete the quest 'Deldry — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:deldry/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:deldry/trial",
+          "hint": "Complete the quest 'Deldry — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:deldry/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:deldry/trial",
+          "hint": "Complete the quest 'Deldry — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "love_drive",
+      "name": "Love Drive",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.8
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 25.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:deldry/love_drive",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:deldry/trial",
+          "hint": "Complete the quest 'Deldry — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "magic_strike",
+      "name": "Magic Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 45.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:deldry/magic_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:deldry/awaken",
+          "hint": "Complete the quest 'Deldry — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

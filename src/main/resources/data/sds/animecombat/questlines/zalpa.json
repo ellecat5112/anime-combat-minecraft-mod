@@ -1,0 +1,14 @@
+{
+  "name": "Path of Zalpa",
+  "description": "Every stage of Zalpa: Trainee > Magic.",
+  "steps": [
+    "sds:zalpa/trial",
+    "sds:zalpa/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

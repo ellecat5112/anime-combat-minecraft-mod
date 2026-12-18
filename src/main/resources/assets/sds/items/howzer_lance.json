@@ -1,0 +1,27 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "lance",
+        "model": {
+          "type": "minecraft:model",
+          "model": "sds:item/weapon/howzer_lance_lance"
+        }
+      },
+      {
+        "when": "tempest",
+        "model": {
+          "type": "minecraft:model",
+          "model": "sds:item/weapon/howzer_lance_tempest"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "sds:item/weapon/howzer_lance_lance"
+    }
+  }
+}

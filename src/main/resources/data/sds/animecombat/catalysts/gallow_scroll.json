@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Gallow",
+  "hint": "Holds all of Gallow. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:gallow"
+    ],
+    "abilities": [
+      "sds:gallow/darkness",
+      "sds:gallow/dark_claws",
+      "sds:gallow/demon_mark",
+      "sds:gallow/demon_mark_strike"
+    ],
+    "modes": []
+  }
+}

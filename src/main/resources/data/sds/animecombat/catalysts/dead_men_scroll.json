@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Dead Man",
+  "hint": "Holds all of Dead Man. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:dead_men"
+    ],
+    "abilities": [
+      "sds:dead_men/claw",
+      "sds:dead_men/grasp"
+    ],
+    "modes": []
+  }
+}

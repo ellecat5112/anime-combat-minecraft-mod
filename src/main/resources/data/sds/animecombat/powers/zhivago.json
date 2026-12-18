@@ -1,0 +1,107 @@
+{
+  "name": "Zhivago",
+  "description": "Zhivago anime (werefox).png|Anime (Werefox) Zhivago anime (human).png|Anime (Human) Zhivago apologizing to Ban.png|Manga (Werefox) Zhivago.png|Manga (Human) |kanji = ジバゴ |rōmaji = Jibago |alias = |age = 65 |status = Deceased |birth = Decemb",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/beastman",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:zhivago/trial",
+      "hint": "Complete the quest 'Zhivago — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "feral_claws",
+      "name": "Feral Claws",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:zhivago/feral_claws",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:zhivago/trial",
+          "hint": "Complete the quest 'Zhivago — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "pounce",
+      "name": "Pounce",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:zhivago/pounce",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:zhivago/trial",
+          "hint": "Complete the quest 'Zhivago — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "hide_cloak",
+      "name": "Hide Cloak",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "sds:zhivago/hide_cloak",
+      "tags": [
+        "category/base",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:zhivago/trial",
+          "hint": "Complete the quest 'Zhivago — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

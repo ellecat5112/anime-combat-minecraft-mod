@@ -1,0 +1,14 @@
+{
+  "name": "Path of Lohengrin",
+  "description": "Every stage of Lohengrin: Trainee > Magic.",
+  "steps": [
+    "sds:lohengrin/trial",
+    "sds:lohengrin/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

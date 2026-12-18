@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Black Hound",
+  "hint": "Holds all of Black Hound. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:black_hound"
+    ],
+    "abilities": [
+      "sds:black_hound/bite",
+      "sds:black_hound/pounce",
+      "sds:black_hound/shadow_warp"
+    ],
+    "modes": []
+  }
+}

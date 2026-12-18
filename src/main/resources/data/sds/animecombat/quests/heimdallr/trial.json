@@ -1,0 +1,33 @@
+{
+  "name": "Heimdallr — God",
+  "description": "Prove you can wield the power of Heimdallr.",
+  "requirements": {
+    "stamina": 15
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 20,
+      "description": "Reach 20 Stamina"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "sds:spar/heimdallr",
+      "count": 1,
+      "description": "Spar with Heimdallr until they yield"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:stamina"
+    }
+  ]
+}

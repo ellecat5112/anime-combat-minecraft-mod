@@ -1,0 +1,13 @@
+{
+  "name": "Path of Wandle",
+  "description": "Every stage of Wandle: Wild.",
+  "steps": [
+    "sds:wandle/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

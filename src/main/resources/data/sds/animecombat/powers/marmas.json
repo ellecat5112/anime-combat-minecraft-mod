@@ -1,0 +1,112 @@
+{
+  "name": "Marmas",
+  "description": "Marmas_Face_Anime.png|Anime Marmas face.png|Manga |kanji = マルマス |rōmaji = Marumasu |alias = Roly-poly |race = Human |gender = Male |age = n/a |status = Deceased |birth = March 7 |height = 170cm (5'7\") |hair = Brown |eye = Brown |affiliation",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:marmas/trial",
+      "hint": "Complete the quest 'Marmas — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:marmas/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:marmas/trial",
+          "hint": "Complete the quest 'Marmas — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:marmas/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:marmas/trial",
+          "hint": "Complete the quest 'Marmas — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "gravity_manipulation",
+      "name": "Gravity Manipulation",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "lifesteal": 0.5,
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:marmas/gravity_manipulation",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:marmas/awaken",
+          "hint": "Complete the quest 'Marmas — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

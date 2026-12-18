@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "sds:rigs/armor/commandment_helm_3d",
+      "texture": "sds:textures/look/armor/commandment_helm_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

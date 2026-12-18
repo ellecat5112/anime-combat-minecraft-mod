@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Hati",
+  "hint": "Holds all of Hati. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:hati"
+    ],
+    "abilities": [
+      "sds:hati/bite",
+      "sds:hati/pounce",
+      "sds:hati/night_howl"
+    ],
+    "modes": []
+  }
+}

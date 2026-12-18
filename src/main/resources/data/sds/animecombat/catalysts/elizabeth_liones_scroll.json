@@ -1,0 +1,22 @@
+{
+  "name": "Magic Scroll: Elizabeth Liones",
+  "hint": "Holds all of Elizabeth Liones. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:elizabeth_liones"
+    ],
+    "abilities": [
+      "sds:elizabeth_liones/healing",
+      "sds:elizabeth_liones/ark",
+      "sds:elizabeth_liones/tranquilize",
+      "sds:elizabeth_liones/let_there_be_light",
+      "sds:elizabeth_liones/perfect_time",
+      "sds:elizabeth_liones/time_regression"
+    ],
+    "modes": []
+  }
+}

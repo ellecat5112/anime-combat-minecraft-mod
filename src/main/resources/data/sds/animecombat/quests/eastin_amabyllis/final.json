@@ -1,0 +1,50 @@
+{
+  "name": "Eastin Amabyllis — Mastery",
+  "description": "Awaken Mastery. Unlocks: Water Cannon, Bubble Shower, Abyss Explosion.",
+  "requirements": {
+    "stamina": 70
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 70,
+      "description": "Reach 70 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "sds:eastin_amabyllis/triste_fin",
+      "count": 16,
+      "description": "Use Triste Fin 16 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "sds:eastin_amabyllis/pheasor_dew",
+      "count": 16,
+      "description": "Use Pheasor Dew 16 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#sds:heroes",
+      "count": 30,
+      "description": "Defeat 30 heroes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "sds:eastin_amabyllis/awaken"
+  ]
+}

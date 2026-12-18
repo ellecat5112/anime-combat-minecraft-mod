@@ -1,0 +1,13 @@
+{
+  "name": "Path of White Demon",
+  "description": "Every stage of White Demon: Wild.",
+  "steps": [
+    "sds:white_demon/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

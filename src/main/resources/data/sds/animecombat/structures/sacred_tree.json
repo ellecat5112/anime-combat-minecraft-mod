@@ -1,0 +1,10 @@
+{
+  "name": "Sacred Tree, Fairy King's Forest",
+  "structure": "sds:sacred_tree",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

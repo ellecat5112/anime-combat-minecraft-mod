@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Nora",
+  "hint": "Holds all of Nora. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:nora"
+    ],
+    "abilities": [
+      "sds:nora/darkness",
+      "sds:nora/dark_claws",
+      "sds:nora/demon_mark",
+      "sds:nora/demon_mark_strike"
+    ],
+    "modes": []
+  }
+}

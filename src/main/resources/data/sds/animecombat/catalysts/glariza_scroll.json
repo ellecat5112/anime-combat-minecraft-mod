@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Glariza",
+  "hint": "Holds all of Glariza. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:glariza"
+    ],
+    "abilities": [
+      "sds:glariza/darkness",
+      "sds:glariza/dark_claws",
+      "sds:glariza/demon_mark",
+      "sds:glariza/demon_mark_strike"
+    ],
+    "modes": []
+  }
+}

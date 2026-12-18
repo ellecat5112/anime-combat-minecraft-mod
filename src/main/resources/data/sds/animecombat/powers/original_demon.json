@@ -1,0 +1,221 @@
+{
+  "name": "Original Demon",
+  "description": "Original Demon Anime.png|Anime Original Demon full appearance.png|Manga |kanji = 原初の魔神 |rōmaji = Gensho no Majin |alias = The Sinner |race = Demon |gender = Male |status = Deceased |age= 6,000 |affiliation = Demon Clan |abilities = Crisis, ",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/demon",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:original_demon/trial",
+      "hint": "Complete the quest 'Original Demon — Demon'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "darkness",
+      "name": "Darkness",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.2
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 20.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:original_demon/darkness",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:original_demon/trial",
+          "hint": "Complete the quest 'Original Demon — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "dark_claws",
+      "name": "Dark Claws",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:original_demon/dark_claws",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:original_demon/trial",
+          "hint": "Complete the quest 'Original Demon — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "demon_mark",
+      "name": "Demon Mark",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:2"
+      },
+      "vfx": "sds:original_demon/demon_mark",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:original_demon/trial",
+          "hint": "Complete the quest 'Original Demon — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "crisis",
+      "name": "Crisis",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "sds:original_demon/crisis",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:original_demon/trial",
+          "hint": "Complete the quest 'Original Demon — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "death_drive",
+      "name": "Death Drive",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.8
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 25.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:original_demon/death_drive",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:original_demon/trial",
+          "hint": "Complete the quest 'Original Demon — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "hellblaze",
+      "name": "Hellblaze",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 22.9
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:original_demon/hellblaze",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:original_demon/awaken",
+          "hint": "Complete the quest 'Original Demon — Demon Mark'."
+        }
+      ]
+    },
+    {
+      "id": "hellblaze_omega",
+      "name": "Hellblaze Omega",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:original_demon/hellblaze_omega",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:original_demon/awaken",
+          "hint": "Complete the quest 'Original Demon — Demon Mark'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

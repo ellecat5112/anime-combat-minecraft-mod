@@ -1,0 +1,14 @@
+{
+  "name": "Path of Fraudrin",
+  "description": "Every stage of Fraudrin: Selflessness > Full Size.",
+  "steps": [
+    "sds:fraudrin/trial",
+    "sds:fraudrin/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Mortlach",
+  "hint": "Holds all of Mortlach. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:mortlach"
+    ],
+    "abilities": [
+      "sds:mortlach/sword_strike",
+      "sds:mortlach/holy_knight_charge",
+      "sds:mortlach/duelist"
+    ],
+    "modes": []
+  }
+}

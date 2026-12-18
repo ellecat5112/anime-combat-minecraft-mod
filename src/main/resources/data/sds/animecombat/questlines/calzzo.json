@@ -1,0 +1,14 @@
+{
+  "name": "Path of Calzzo",
+  "description": "Every stage of Calzzo: Demon > Demon Mark.",
+  "steps": [
+    "sds:calzzo/trial",
+    "sds:calzzo/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

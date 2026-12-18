@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Diodora",
+  "hint": "Holds all of Diodora. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:diodora"
+    ],
+    "abilities": [
+      "sds:diodora/sword_strike",
+      "sds:diodora/holy_knight_charge",
+      "sds:diodora/despair"
+    ],
+    "modes": []
+  }
+}

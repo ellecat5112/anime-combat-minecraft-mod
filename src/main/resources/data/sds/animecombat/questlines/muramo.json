@@ -1,0 +1,14 @@
+{
+  "name": "Path of Muramo",
+  "description": "Every stage of Muramo: Trainee > Magic.",
+  "steps": [
+    "sds:muramo/trial",
+    "sds:muramo/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

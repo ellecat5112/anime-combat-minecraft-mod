@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Carfen",
+  "hint": "Holds all of Carfen. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:carfen"
+    ],
+    "abilities": [
+      "sds:carfen/sword_strike",
+      "sds:carfen/holy_knight_charge",
+      "sds:carfen/mumyo_no_mai",
+      "sds:carfen/deathpecker"
+    ],
+    "modes": []
+  }
+}

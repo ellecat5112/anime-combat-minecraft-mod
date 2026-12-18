@@ -1,0 +1,14 @@
+{
+  "name": "Path of Doronach",
+  "description": "Every stage of Doronach: Trainee > Magic.",
+  "steps": [
+    "sds:doronach/trial",
+    "sds:doronach/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

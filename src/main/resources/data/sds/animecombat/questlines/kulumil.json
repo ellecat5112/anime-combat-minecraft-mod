@@ -1,0 +1,14 @@
+{
+  "name": "Path of Kulumil",
+  "description": "Every stage of Kulumil: Fairy > Awakening.",
+  "steps": [
+    "sds:kulumil/trial",
+    "sds:kulumil/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

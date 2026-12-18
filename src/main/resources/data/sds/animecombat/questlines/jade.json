@@ -1,0 +1,14 @@
+{
+  "name": "Path of Jade",
+  "description": "Every stage of Jade: Trainee > Magic.",
+  "steps": [
+    "sds:jade/trial",
+    "sds:jade/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

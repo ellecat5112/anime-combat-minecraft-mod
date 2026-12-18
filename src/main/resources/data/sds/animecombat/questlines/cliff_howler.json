@@ -1,0 +1,14 @@
+{
+  "name": "Path of Cliff Howler",
+  "description": "Every stage of Cliff Howler: Wild > Enraged.",
+  "steps": [
+    "sds:cliff_howler/trial",
+    "sds:cliff_howler/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

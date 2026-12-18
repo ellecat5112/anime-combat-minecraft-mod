@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Aggressive Chimera",
+  "hint": "Holds all of Aggressive Chimera. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:aggressive_chimera"
+    ],
+    "abilities": [
+      "sds:aggressive_chimera/bite",
+      "sds:aggressive_chimera/triple_bite",
+      "sds:aggressive_chimera/howl"
+    ],
+    "modes": []
+  }
+}

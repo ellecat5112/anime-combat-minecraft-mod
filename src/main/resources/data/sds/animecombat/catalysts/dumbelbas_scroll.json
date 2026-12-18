@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Dumbelbas",
+  "hint": "Holds all of Dumbelbas. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:dumbelbas"
+    ],
+    "abilities": [
+      "sds:dumbelbas/creation",
+      "sds:dumbelbas/giant_stomp",
+      "sds:dumbelbas/creation_strike"
+    ],
+    "modes": []
+  }
+}

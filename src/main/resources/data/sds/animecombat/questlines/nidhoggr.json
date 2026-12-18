@@ -1,0 +1,14 @@
+{
+  "name": "Path of Nidhoggr",
+  "description": "Every stage of Nidhoggr: Wild > Enraged.",
+  "steps": [
+    "sds:nidhoggr/trial",
+    "sds:nidhoggr/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

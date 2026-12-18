@@ -1,0 +1,194 @@
+{
+  "name": "Bellion",
+  "description": "Berlion.png|Anime Bellion manga.png|Manga |name = Bellion |kanji = ベルリオン |rōmaji = Berurion |race = Demon |status = Deceased |gender = Male |hair = Purple |eye = Red |affiliation = Demon Clan, Six Knights of Black |occupation = Leader of th",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/demon",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:bellion/trial",
+      "hint": "Complete the quest 'Bellion — Demon'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "darkness",
+      "name": "Darkness",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.2
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 20.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:bellion/darkness",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:bellion/trial",
+          "hint": "Complete the quest 'Bellion — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "dark_claws",
+      "name": "Dark Claws",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:bellion/dark_claws",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:bellion/trial",
+          "hint": "Complete the quest 'Bellion — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "demon_mark",
+      "name": "Demon Mark",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:2"
+      },
+      "vfx": "sds:bellion/demon_mark",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:bellion/trial",
+          "hint": "Complete the quest 'Bellion — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "telekinesis",
+      "name": "Telekinesis",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.8
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 25.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:bellion/telekinesis",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:bellion/trial",
+          "hint": "Complete the quest 'Bellion — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "death_burn",
+      "name": "Death Burn",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.8
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 25.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:bellion/death_burn",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:bellion/trial",
+          "hint": "Complete the quest 'Bellion — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "electrokinesis",
+      "name": "Electrokinesis",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:bellion/electrokinesis",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:bellion/awaken",
+          "hint": "Complete the quest 'Bellion — Demon Mark'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

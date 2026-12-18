@@ -1,0 +1,14 @@
+{
+  "name": "Path of Clay Dragon",
+  "description": "Every stage of Clay Dragon: Wild > Enraged.",
+  "steps": [
+    "sds:clay_dragon/trial",
+    "sds:clay_dragon/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

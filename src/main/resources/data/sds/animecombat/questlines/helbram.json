@@ -1,0 +1,14 @@
+{
+  "name": "Path of Helbram",
+  "description": "Every stage of Helbram: Fairy > Link.",
+  "steps": [
+    "sds:helbram/trial",
+    "sds:helbram/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

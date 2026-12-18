@@ -1,0 +1,82 @@
+{
+  "name": "Arakdo",
+  "description": "The powers of Arakdo.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:arakdo/trial",
+      "hint": "Complete the quest 'Arakdo — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "bite",
+      "name": "Bite",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.2
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 12,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:arakdo/bite",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:arakdo/trial",
+          "hint": "Complete the quest 'Arakdo — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "coil",
+      "name": "Coil",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "damage": 24,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:arakdo/coil",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:arakdo/awaken",
+          "hint": "Complete the quest 'Arakdo — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Ironside",
+  "hint": "Holds all of Ironside. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:ironside"
+    ],
+    "abilities": [
+      "sds:ironside/sword_strike",
+      "sds:ironside/holy_knight_charge",
+      "sds:ironside/summon_elemental"
+    ],
+    "modes": []
+  }
+}

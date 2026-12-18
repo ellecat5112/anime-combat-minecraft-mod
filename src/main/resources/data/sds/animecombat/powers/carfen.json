@@ -1,0 +1,143 @@
+{
+  "name": "Carfen",
+  "description": "Carfen anime.png|Anime Carfen.png|Manga |kanji = カルフェン |rōmaji = Karufen |race = Human |gender = Male |status = Deceased |occupation = King |equipment = Excalibur |manga = Chapter 255 |anime = |gallery = no }} Carfen was a human king and ma",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:carfen/trial",
+      "hint": "Complete the quest 'Carfen — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:carfen/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:carfen/trial",
+          "hint": "Complete the quest 'Carfen — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:carfen/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:carfen/trial",
+          "hint": "Complete the quest 'Carfen — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "mumyo_no_mai",
+      "name": "Mumyo no Mai",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 13.6
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:repulse",
+      "params": {
+        "range": 20,
+        "radius": 4.5,
+        "knockback": 2.4,
+        "launch": 0.6,
+        "damage": 16.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:carfen/mumyo_no_mai",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:carfen/trial",
+          "hint": "Complete the quest 'Carfen — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "deathpecker",
+      "name": "Deathpecker",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 16.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:carfen/deathpecker",
+      "tags": [
+        "category/base",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:carfen/trial",
+          "hint": "Complete the quest 'Carfen — Trainee'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

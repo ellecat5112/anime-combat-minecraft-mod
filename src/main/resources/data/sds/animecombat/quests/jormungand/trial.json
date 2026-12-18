@@ -1,0 +1,33 @@
+{
+  "name": "Jormungand — Trainee",
+  "description": "Prove you can wield the power of Jormungand.",
+  "requirements": {
+    "stamina": 15
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 20,
+      "description": "Reach 20 Stamina"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "sds:spar/jormungand",
+      "count": 1,
+      "description": "Spar with Jormungand until they yield"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:stamina"
+    }
+  ]
+}

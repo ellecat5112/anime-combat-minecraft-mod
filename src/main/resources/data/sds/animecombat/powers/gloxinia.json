@@ -1,0 +1,177 @@
+{
+  "name": "Gloxinia",
+  "description": "The first Fairy King, who joined the demons after his sister's death.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/commandment",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:gloxinia/trial",
+      "hint": "Complete the quest 'Gloxinia — Repose'."
+    },
+    {
+      "boss": "sds:gloxinia",
+      "hint": "Defeat Gloxinia (/function sds:summon/gloxinia)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "gloxinia_servant",
+      "name": "Gloxinia Servant",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "sds:gloxinia_servant",
+        "count": 1,
+        "duration": 400,
+        "health": 30
+      },
+      "vfx": "sds:gloxinia/gloxinia_servant",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gloxinia/trial",
+          "hint": "Complete the quest 'Gloxinia — Repose'."
+        }
+      ]
+    },
+    {
+      "id": "basquias_form",
+      "name": "Basquias: Exterminate Ray",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 20.6
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 36,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 36,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gloxinia/basquias_form",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gloxinia/trial",
+          "hint": "Complete the quest 'Gloxinia — Repose'."
+        }
+      ]
+    },
+    {
+      "id": "repose_commandment",
+      "name": "Commandment of Repose",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 10.1
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 8,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 0,
+        "follow": 1,
+        "effects": "slowness:5:2,weakness:5:1",
+        "damage": 6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gloxinia/repose_commandment",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gloxinia/awaken",
+          "hint": "Complete the quest 'Gloxinia — Fairy King'."
+        }
+      ]
+    },
+    {
+      "id": "jumanju",
+      "name": "Jumanju",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "sds:jumanju",
+        "count": 1,
+        "duration": 400,
+        "health": 30
+      },
+      "vfx": "sds:gloxinia/jumanju",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gloxinia/awaken",
+          "hint": "Complete the quest 'Gloxinia — Fairy King'."
+        }
+      ]
+    },
+    {
+      "id": "ko_ju_orudora",
+      "name": "Ko-ju Orudora",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 7,
+        "launch": 0.5,
+        "damage": 90,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gloxinia/ko_ju_orudora",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gloxinia/awaken",
+          "hint": "Complete the quest 'Gloxinia — Fairy King'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

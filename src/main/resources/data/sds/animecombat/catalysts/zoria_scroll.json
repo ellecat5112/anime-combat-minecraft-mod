@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Zoria",
+  "hint": "Holds all of Zoria. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:zoria"
+    ],
+    "abilities": [
+      "sds:zoria/ark",
+      "sds:zoria/healing",
+      "sds:zoria/wings_of_light",
+      "sds:zoria/ark_strike"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Sol",
+  "description": "Every stage of Sol: Trainee.",
+  "steps": [
+    "sds:sol/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Anghalhad",
+  "hint": "Holds all of Anghalhad. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:anghalhad"
+    ],
+    "abilities": [
+      "sds:anghalhad/sword_strike",
+      "sds:anghalhad/holy_knight_charge",
+      "sds:anghalhad/squall_stinger_v2",
+      "sds:anghalhad/interrogator"
+    ],
+    "modes": []
+  }
+}

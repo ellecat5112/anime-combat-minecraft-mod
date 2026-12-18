@@ -1,0 +1,14 @@
+{
+  "name": "Path of Glariza",
+  "description": "Every stage of Glariza: Demon > Demon Mark.",
+  "steps": [
+    "sds:glariza/trial",
+    "sds:glariza/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

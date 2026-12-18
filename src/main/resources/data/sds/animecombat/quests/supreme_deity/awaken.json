@@ -1,0 +1,50 @@
+{
+  "name": "Supreme Deity — Ark",
+  "description": "Awaken Ark. Unlocks: Ark Strike.",
+  "requirements": {
+    "stamina": 40
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "sds:supreme_deity/ark",
+      "count": 12,
+      "description": "Use Ark 12 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "sds:supreme_deity/healing",
+      "count": 12,
+      "description": "Use Healing 12 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#sds:heroes",
+      "count": 15,
+      "description": "Defeat 15 heroes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "sds:supreme_deity/trial"
+  ]
+}

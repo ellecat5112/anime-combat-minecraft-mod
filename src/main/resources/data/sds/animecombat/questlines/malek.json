@@ -1,0 +1,14 @@
+{
+  "name": "Path of Malek",
+  "description": "Every stage of Malek: Demon > Demon Mark.",
+  "steps": [
+    "sds:malek/trial",
+    "sds:malek/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

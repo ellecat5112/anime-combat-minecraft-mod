@@ -1,0 +1,14 @@
+{
+  "name": "Path of Burgie",
+  "description": "Every stage of Burgie: Trainee > Magic.",
+  "steps": [
+    "sds:burgie/trial",
+    "sds:burgie/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

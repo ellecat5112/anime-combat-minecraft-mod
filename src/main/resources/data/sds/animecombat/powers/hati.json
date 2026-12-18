@@ -1,0 +1,111 @@
+{
+  "name": "Hati",
+  "description": "The powers of Hati.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:hati/trial",
+      "hint": "Complete the quest 'Hati — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "bite",
+      "name": "Bite",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.2
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 12,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:hati/bite",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:hati/trial",
+          "hint": "Complete the quest 'Hati — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "pounce",
+      "name": "Pounce",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.2
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 12,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:hati/pounce",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:hati/trial",
+          "hint": "Complete the quest 'Hati — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "night_howl",
+      "name": "Night Howl",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "effects": "blindness:4:0",
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:hati/night_howl",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:hati/awaken",
+          "hint": "Complete the quest 'Hati — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

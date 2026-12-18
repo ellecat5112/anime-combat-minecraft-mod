@@ -1,0 +1,14 @@
+{
+  "name": "Path of Life Spirits",
+  "description": "Every stage of Life Spirits: Wild > Enraged.",
+  "steps": [
+    "sds:life_spirits/trial",
+    "sds:life_spirits/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

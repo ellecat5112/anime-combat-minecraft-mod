@@ -1,0 +1,14 @@
+{
+  "name": "Path of Rou",
+  "description": "Every stage of Rou: Trainee > Magic.",
+  "steps": [
+    "sds:rou/trial",
+    "sds:rou/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

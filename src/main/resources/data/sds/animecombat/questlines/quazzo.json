@@ -1,0 +1,14 @@
+{
+  "name": "Path of Quazzo",
+  "description": "Every stage of Quazzo: Demon > Demon Mark.",
+  "steps": [
+    "sds:quazzo/trial",
+    "sds:quazzo/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

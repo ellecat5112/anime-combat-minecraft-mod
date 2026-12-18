@@ -1,0 +1,86 @@
+{
+  "name": "Cath",
+  "description": "The powers of Cath.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:cath/trial",
+      "hint": "Complete the quest 'Cath — Wild'."
+    },
+    {
+      "boss": "sds:cath",
+      "hint": "Defeat Cath (/function sds:summon/cath)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "devour",
+      "name": "Devour",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 18.5
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "lifesteal": 1.0,
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:cath/devour",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:cath/trial",
+          "hint": "Complete the quest 'Cath — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "chaos_bite",
+      "name": "Chaos Bite",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 70,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:cath/chaos_bite",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:cath/awaken",
+          "hint": "Complete the quest 'Cath — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

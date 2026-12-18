@@ -1,0 +1,13 @@
+{
+  "name": "Path of Carfen",
+  "description": "Every stage of Carfen: Trainee.",
+  "steps": [
+    "sds:carfen/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

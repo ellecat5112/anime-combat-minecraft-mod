@@ -1,0 +1,14 @@
+{
+  "name": "Path of Jillian",
+  "description": "Every stage of Jillian: Trainee > Magic.",
+  "steps": [
+    "sds:jillian/trial",
+    "sds:jillian/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Solaseed",
+  "description": "Every stage of Solaseed: Trainee.",
+  "steps": [
+    "sds:solaseed/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

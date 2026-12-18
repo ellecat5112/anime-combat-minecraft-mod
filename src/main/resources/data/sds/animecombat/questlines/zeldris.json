@@ -1,0 +1,15 @@
+{
+  "name": "Path of Zeldris",
+  "description": "Every stage of Zeldris: Piety > Demon Mark > Demon King's Power.",
+  "steps": [
+    "sds:zeldris/trial",
+    "sds:zeldris/awaken",
+    "sds:zeldris/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

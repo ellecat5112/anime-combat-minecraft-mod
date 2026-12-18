@@ -1,0 +1,12 @@
+{
+  "name": "Worreldane",
+  "description": "Worreldane is a Holy Knight of Camelot and one of the Four Evils.",
+  "entity": "sds:worreldane",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

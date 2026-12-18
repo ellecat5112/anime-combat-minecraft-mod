@@ -1,0 +1,260 @@
+{
+  "name": "Elaine",
+  "description": "Elaine (4KOA).png|Manga |7DSimage = Elaine_Wings_Anime.png|Anime Elaine with wings.png|Manga |kanji = エレイン |rōmaji = Erein |race = Fairy |gender = Female |age = approx.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/fairy",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:elaine/trial",
+      "hint": "Complete the quest 'Elaine — Fairy'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "levitation",
+      "name": "Levitation",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.9
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 25.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:elaine/levitation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elaine/trial",
+          "hint": "Complete the quest 'Elaine — Fairy'."
+        }
+      ]
+    },
+    {
+      "id": "nature_manipulation",
+      "name": "Nature Manipulation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.9
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "pillar",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:oak_leaves",
+        "damage": 25.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:elaine/nature_manipulation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elaine/trial",
+          "hint": "Complete the quest 'Elaine — Fairy'."
+        }
+      ]
+    },
+    {
+      "id": "miracle_wind",
+      "name": "Miracle Wind",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 18.9
+      },
+      "cooldown": 220,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 24,
+        "radius": 5,
+        "duration": 50,
+        "pull": 0.4,
+        "damage": 31.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:elaine/miracle_wind",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elaine/trial",
+          "hint": "Complete the quest 'Elaine — Fairy'."
+        }
+      ]
+    },
+    {
+      "id": "manpu_no_gekirin",
+      "name": "Manpu no Gekirin",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 18.9
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "effects": "slowness:3:1",
+        "damage": 31.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:elaine/manpu_no_gekirin",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elaine/trial",
+          "hint": "Complete the quest 'Elaine — Fairy'."
+        }
+      ]
+    },
+    {
+      "id": "soyokaze_no_gekirin",
+      "name": "Soyokaze no Gekirin",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 120,
+        "radius": 3.5,
+        "absorption": 20
+      },
+      "vfx": "sds:elaine/soyokaze_no_gekirin",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elaine/awaken",
+          "hint": "Complete the quest 'Elaine — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "konjiki_no_gekirin",
+      "name": "Konjiki no Gekirin",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 26.4
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "effects": "slowness:3:1",
+        "damage": 52.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:elaine/konjiki_no_gekirin",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elaine/awaken",
+          "hint": "Complete the quest 'Elaine — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "tsuigeki_no_tsumujikaze",
+      "name": "Tsuigeki no Tsumujikaze",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 26.4
+      },
+      "cooldown": 220,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 24,
+        "radius": 5,
+        "duration": 50,
+        "pull": 0.4,
+        "damage": 52.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:elaine/tsuigeki_no_tsumujikaze",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elaine/awaken",
+          "hint": "Complete the quest 'Elaine — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "tempest_falls",
+      "name": "Tempest Falls",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 660,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 24,
+        "radius": 5,
+        "duration": 50,
+        "pull": 0.4,
+        "damage": 80.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:elaine/tempest_falls",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elaine/final",
+          "hint": "Complete the quest 'Elaine — Fairy King's Blessing'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

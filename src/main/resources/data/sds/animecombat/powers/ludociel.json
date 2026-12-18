@@ -1,0 +1,198 @@
+{
+  "name": "Ludociel",
+  "description": "Leader of the Four Archangels, gifted the grace Flash.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/goddess",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:ludociel/trial",
+      "hint": "Complete the quest 'Ludociel — Ark'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "ark",
+      "name": "Ark",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.1
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 34,
+        "damage": 26,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:ludociel/ark",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ludociel/trial",
+          "hint": "Complete the quest 'Ludociel — Ark'."
+        }
+      ]
+    },
+    {
+      "id": "lightning_spree",
+      "name": "Lightning Spree",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 18.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 16,
+        "knockback": 1.2,
+        "damage": 30,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ludociel/lightning_spree",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ludociel/trial",
+          "hint": "Complete the quest 'Ludociel — Ark'."
+        }
+      ]
+    },
+    {
+      "id": "flash",
+      "name": "Flash",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 15.0
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 20,
+        "radius": 0,
+        "damage": 20,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ludociel/flash",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ludociel/awaken",
+          "hint": "Complete the quest 'Ludociel — Flash'."
+        }
+      ]
+    },
+    {
+      "id": "ruby_shine",
+      "name": "Ruby Shine",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15.0
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 20,
+        "range": 30,
+        "knockback": 0.6,
+        "damage": 20,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:ludociel/ruby_shine",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ludociel/awaken",
+          "hint": "Complete the quest 'Ludociel — Flash'."
+        }
+      ]
+    },
+    {
+      "id": "gold_shining",
+      "name": "Gold Shining",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 29.0
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 1.4,
+        "pierce": 1,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:ludociel/gold_shining",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ludociel/final",
+          "hint": "Complete the quest 'Ludociel — Grace'."
+        }
+      ]
+    },
+    {
+      "id": "sparking_drive",
+      "name": "Sparking Drive",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 8,
+        "knockback": 0.8,
+        "explode": 2,
+        "damage": 100,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:ludociel/sparking_drive",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ludociel/final",
+          "hint": "Complete the quest 'Ludociel — Grace'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

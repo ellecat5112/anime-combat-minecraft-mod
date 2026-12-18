@@ -1,0 +1,14 @@
+{
+  "name": "Path of Original Demon",
+  "description": "Every stage of Original Demon: Demon > Demon Mark.",
+  "steps": [
+    "sds:original_demon/trial",
+    "sds:original_demon/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

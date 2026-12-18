@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "sds:rigs/armor/chaos_knight_boots_3d",
+      "texture": "sds:textures/look/armor/chaos_knight_boots_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

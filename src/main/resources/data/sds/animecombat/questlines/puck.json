@@ -1,0 +1,14 @@
+{
+  "name": "Path of Puck",
+  "description": "Every stage of Puck: Fairy > Awakening.",
+  "steps": [
+    "sds:puck/trial",
+    "sds:puck/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

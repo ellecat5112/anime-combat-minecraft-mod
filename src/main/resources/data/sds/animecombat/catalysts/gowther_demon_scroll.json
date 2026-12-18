@@ -1,0 +1,28 @@
+{
+  "name": "Magic Scroll: Gowther (Demon)",
+  "hint": "Holds all of Gowther (Demon). Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:gowther_demon"
+    ],
+    "abilities": [
+      "sds:gowther_demon/darkness",
+      "sds:gowther_demon/dark_claws",
+      "sds:gowther_demon/demon_mark",
+      "sds:gowther_demon/invasion",
+      "sds:gowther_demon/forbidden_spell",
+      "sds:gowther_demon/searchlight",
+      "sds:gowther_demon/broadcast",
+      "sds:gowther_demon/playback",
+      "sds:gowther_demon/rewrite_light",
+      "sds:gowther_demon/lost_world",
+      "sds:gowther_demon/nightmare_teller",
+      "sds:gowther_demon/create"
+    ],
+    "modes": []
+  }
+}

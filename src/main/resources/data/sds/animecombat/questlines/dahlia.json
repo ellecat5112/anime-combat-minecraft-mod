@@ -1,0 +1,14 @@
+{
+  "name": "Path of Dahlia",
+  "description": "Every stage of Dahlia: Fairy > Awakening.",
+  "steps": [
+    "sds:dahlia/trial",
+    "sds:dahlia/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

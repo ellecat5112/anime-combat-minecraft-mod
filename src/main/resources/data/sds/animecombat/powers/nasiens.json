@@ -1,0 +1,352 @@
+{
+  "name": "Nasiens",
+  "description": "Current Nasiens.png|Manga (Part 2) Nasiens anime design 4.png|Anime (Part 1) Nasiens New Outfit.png|Manga (Part 1) |kanji = ナシエンス |rōmaji = Nashiensu |alias = Mad Herbalist, Future Fourth Fairy King |race = Fairy/Giant Hybrid |gender = Sexl",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/hybrid",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:nasiens/trial",
+      "hint": "Complete the quest 'Nasiens — Hybrid'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "levitation",
+      "name": "Levitation",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.9
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 25.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:nasiens/levitation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:nasiens/trial",
+          "hint": "Complete the quest 'Nasiens — Hybrid'."
+        }
+      ]
+    },
+    {
+      "id": "creation",
+      "name": "Creation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.9
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:mossy_cobblestone",
+        "damage": 25.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:nasiens/creation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:nasiens/trial",
+          "hint": "Complete the quest 'Nasiens — Hybrid'."
+        }
+      ]
+    },
+    {
+      "id": "misty_rain",
+      "name": "Misty Rain",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 18.9
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "effects": "slowness:3:1",
+        "damage": 31.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:nasiens/misty_rain",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:nasiens/trial",
+          "hint": "Complete the quest 'Nasiens — Hybrid'."
+        }
+      ]
+    },
+    {
+      "id": "misty_rain_belladonna",
+      "name": "Misty Rain: Belladonna",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 18.9
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "effects": "slowness:3:1",
+        "damage": 31.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:nasiens/misty_rain_belladonna",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:nasiens/trial",
+          "hint": "Complete the quest 'Nasiens — Hybrid'."
+        }
+      ]
+    },
+    {
+      "id": "misty_rain_wither",
+      "name": "Misty Rain: Wither",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 26.4
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "effects": "slowness:3:1",
+        "damage": 52.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:nasiens/misty_rain_wither",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:nasiens/awaken",
+          "hint": "Complete the quest 'Nasiens — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "misty_rain_detoxification",
+      "name": "Misty Rain: Detoxification",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 26.4
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "effects": "slowness:3:1",
+        "damage": 52.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:nasiens/misty_rain_detoxification",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:nasiens/awaken",
+          "hint": "Complete the quest 'Nasiens — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "misty_rain_chicken_matango",
+      "name": "Misty Rain: Chicken-Matango",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 26.4
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "effects": "slowness:3:1",
+        "damage": 52.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:nasiens/misty_rain_chicken_matango",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:nasiens/awaken",
+          "hint": "Complete the quest 'Nasiens — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "misty_rain_snow_coral",
+      "name": "Misty Rain: Snow Coral",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 36.2
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:packed_ice",
+        "freeze_seconds": 5,
+        "damage": 80.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:nasiens/misty_rain_snow_coral",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:nasiens/final",
+          "hint": "Complete the quest 'Nasiens — Mastery'."
+        }
+      ]
+    },
+    {
+      "id": "marigold_green_berry_giant_s_toenail",
+      "name": "Marigold+Green Berry+Giant's Toenail",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "stamina": 36.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 80.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:nasiens/marigold_green_berry_giant_s_toenail",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:nasiens/final",
+          "hint": "Complete the quest 'Nasiens — Mastery'."
+        }
+      ]
+    },
+    {
+      "id": "henbane_stellaria",
+      "name": "Henbane+Stellaria",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "sds:nasiens/henbane_stellaria",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:nasiens/final",
+          "hint": "Complete the quest 'Nasiens — Mastery'."
+        }
+      ]
+    },
+    {
+      "id": "mix_venom",
+      "name": "Mix Venom",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 26.4
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "poison:6:1",
+        "damage": 52.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:nasiens/mix_venom",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:nasiens/awaken",
+          "hint": "Complete the quest 'Nasiens — Awakening'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Haifan",
+  "hint": "Holds all of Haifan. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:haifan"
+    ],
+    "abilities": [
+      "sds:haifan/sword_strike",
+      "sds:haifan/holy_knight_charge"
+    ],
+    "modes": []
+  }
+}

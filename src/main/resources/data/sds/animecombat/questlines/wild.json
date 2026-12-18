@@ -1,0 +1,14 @@
+{
+  "name": "Path of Wild",
+  "description": "Every stage of Wild: Wild > Enraged.",
+  "steps": [
+    "sds:wild/trial",
+    "sds:wild/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Tyrone",
+  "description": "Every stage of Tyrone: Fairy > Awakening.",
+  "steps": [
+    "sds:tyrone/trial",
+    "sds:tyrone/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

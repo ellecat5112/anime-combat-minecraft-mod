@@ -1,0 +1,14 @@
+{
+  "name": "Path of Goliath",
+  "description": "Every stage of Goliath: Wild > Enraged.",
+  "steps": [
+    "sds:goliath/trial",
+    "sds:goliath/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

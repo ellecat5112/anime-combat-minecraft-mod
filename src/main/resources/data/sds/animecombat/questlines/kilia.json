@@ -1,0 +1,13 @@
+{
+  "name": "Path of Kilia",
+  "description": "Every stage of Kilia: Trainee.",
+  "steps": [
+    "sds:kilia/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

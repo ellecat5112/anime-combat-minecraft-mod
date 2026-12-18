@@ -1,0 +1,50 @@
+{
+  "name": "Sabunak — Enraged",
+  "description": "Awaken Enraged. Unlocks: Nightmare Ray.",
+  "requirements": {
+    "stamina": 40
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "sds:sabunak/nightmare_creation",
+      "count": 12,
+      "description": "Use Nightmare Creation 12 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "sds:sabunak/beast_creation",
+      "count": 12,
+      "description": "Use Beast Creation 12 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#sds:heroes",
+      "count": 15,
+      "description": "Defeat 15 heroes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "sds:sabunak/trial"
+  ]
+}

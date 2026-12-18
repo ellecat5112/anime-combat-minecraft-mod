@@ -1,0 +1,140 @@
+{
+  "name": "Sabunak",
+  "description": "The powers of Sabunak.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:sabunak/trial",
+      "hint": "Complete the quest 'Sabunak — Wild'."
+    },
+    {
+      "boss": "sds:sabunak",
+      "hint": "Defeat Sabunak (/function sds:summon/sabunak)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "nightmare_creation",
+      "name": "Nightmare Creation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "sds:hide_and_seek",
+        "count": 3,
+        "duration": 300,
+        "health": 30
+      },
+      "vfx": "sds:sabunak/nightmare_creation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sabunak/trial",
+          "hint": "Complete the quest 'Sabunak — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "beast_creation",
+      "name": "Beast Creation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "sds:sword_wolf",
+        "count": 2,
+        "duration": 300,
+        "health": 30
+      },
+      "vfx": "sds:sabunak/beast_creation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sabunak/trial",
+          "hint": "Complete the quest 'Sabunak — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "darkness",
+      "name": "Darkness",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 13.6
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 16,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:sabunak/darkness",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sabunak/trial",
+          "hint": "Complete the quest 'Sabunak — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "nightmare_ray",
+      "name": "Nightmare Ray",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:sabunak/nightmare_ray",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sabunak/awaken",
+          "hint": "Complete the quest 'Sabunak — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

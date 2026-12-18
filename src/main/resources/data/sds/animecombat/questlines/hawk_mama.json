@@ -1,0 +1,14 @@
+{
+  "name": "Path of Hawk Mama",
+  "description": "Every stage of Hawk Mama: Wild > Enraged.",
+  "steps": [
+    "sds:hawk_mama/trial",
+    "sds:hawk_mama/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

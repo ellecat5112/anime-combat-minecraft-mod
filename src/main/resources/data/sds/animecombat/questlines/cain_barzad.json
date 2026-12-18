@@ -1,0 +1,14 @@
+{
+  "name": "Path of Cain Barzad",
+  "description": "Every stage of Cain Barzad: Trainee > Magic.",
+  "steps": [
+    "sds:cain_barzad/trial",
+    "sds:cain_barzad/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

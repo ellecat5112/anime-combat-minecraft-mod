@@ -1,0 +1,82 @@
+{
+  "name": "Mead",
+  "description": "Adult Mead.png|Manga (4KOA) Mead Anime.png|Anime (7DS) Mead.png|Manga (7DS) |kanji = ミード |rōmaji = Mīdo |alias = |age = n/a |status = Alive |birth = October 7 |race = Human |height = |weight = |gender = Male |eye = Light Brown |hair = Light",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:mead/trial",
+      "hint": "Complete the quest 'Mead — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:mead/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:mead/trial",
+          "hint": "Complete the quest 'Mead — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 180,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:mead/holy_knight_charge",
+      "tags": [
+        "category/base",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:mead/trial",
+          "hint": "Complete the quest 'Mead — Trainee'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

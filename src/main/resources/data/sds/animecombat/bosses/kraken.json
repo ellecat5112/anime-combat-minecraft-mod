@@ -1,0 +1,12 @@
+{
+  "name": "Kraken",
+  "description": "The powers of Kraken.",
+  "entity": "sds:kraken",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

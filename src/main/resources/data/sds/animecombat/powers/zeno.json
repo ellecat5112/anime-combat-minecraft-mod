@@ -1,0 +1,142 @@
+{
+  "name": "Zeno",
+  "description": "Patience Zeno Anime .png|Anime Zeno.png|Manga |kanji = ゼノ |rōmaji = Zeno |alias = Zeno the Patience |race = Demon |gender = Male |age = Unknown |birth = December 1 |status = Deceased |affiliation = Demon Clan, Ten Commandments |occupation =",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/demon",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:zeno/trial",
+      "hint": "Complete the quest 'Zeno — Demon'."
+    },
+    {
+      "boss": "sds:zeno",
+      "hint": "Defeat Zeno (/function sds:summon/zeno)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "darkness",
+      "name": "Darkness",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:zeno/darkness",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:zeno/trial",
+          "hint": "Complete the quest 'Zeno — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "dark_claws",
+      "name": "Dark Claws",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:zeno/dark_claws",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:zeno/trial",
+          "hint": "Complete the quest 'Zeno — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "demon_mark",
+      "name": "Demon Mark",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:2"
+      },
+      "vfx": "sds:zeno/demon_mark",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:zeno/trial",
+          "hint": "Complete the quest 'Zeno — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "demon_mark_strike",
+      "name": "Demon Mark Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 61.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:zeno/demon_mark_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:zeno/awaken",
+          "hint": "Complete the quest 'Zeno — Demon Mark'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Zeldris",
+  "description": "Youngest son of the Demon King and leader of the Ten Commandments.",
+  "entity": "sds:zeldris",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

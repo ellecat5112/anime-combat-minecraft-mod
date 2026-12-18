@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Indura of Resentment",
+  "hint": "Holds all of Indura of Resentment. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:indura_of_resentment"
+    ],
+    "abilities": [
+      "sds:indura_of_resentment/darkness",
+      "sds:indura_of_resentment/dark_claws",
+      "sds:indura_of_resentment/demon_mark",
+      "sds:indura_of_resentment/demon_mark_strike"
+    ],
+    "modes": []
+  }
+}

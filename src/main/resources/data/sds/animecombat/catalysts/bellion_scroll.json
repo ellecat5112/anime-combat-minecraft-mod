@@ -1,0 +1,22 @@
+{
+  "name": "Magic Scroll: Bellion",
+  "hint": "Holds all of Bellion. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:bellion"
+    ],
+    "abilities": [
+      "sds:bellion/darkness",
+      "sds:bellion/dark_claws",
+      "sds:bellion/demon_mark",
+      "sds:bellion/telekinesis",
+      "sds:bellion/death_burn",
+      "sds:bellion/electrokinesis"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Derieri — Demon Mark",
+  "description": "Awaken Demon Mark. Unlocks: Commandment of Purity, Combo Star: Thousand Blows.",
+  "requirements": {
+    "stamina": 40
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "sds:derieri/combo_star",
+      "count": 12,
+      "description": "Use Combo Star 12 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "sds:derieri/combo_rush",
+      "count": 12,
+      "description": "Use Combo Rush 12 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#sds:heroes",
+      "count": 15,
+      "description": "Defeat 15 heroes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "sds:derieri/trial"
+  ]
+}

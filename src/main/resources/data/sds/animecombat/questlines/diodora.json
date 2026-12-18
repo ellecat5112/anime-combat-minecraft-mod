@@ -1,0 +1,13 @@
+{
+  "name": "Path of Diodora",
+  "description": "Every stage of Diodora: Trainee.",
+  "steps": [
+    "sds:diodora/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

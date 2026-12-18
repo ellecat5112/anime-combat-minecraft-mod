@@ -1,0 +1,14 @@
+{
+  "name": "Path of Rajine",
+  "description": "Every stage of Rajine: Demon > Demon Mark.",
+  "steps": [
+    "sds:rajine/trial",
+    "sds:rajine/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

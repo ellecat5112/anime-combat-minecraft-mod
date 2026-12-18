@@ -1,0 +1,14 @@
+{
+  "name": "Path of Alioni",
+  "description": "Every stage of Alioni: Trainee > Magic.",
+  "steps": [
+    "sds:alioni/trial",
+    "sds:alioni/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "name": "Kardeiz",
+  "description": "Kardeizis the son of Percival and Nasiens and a Holy Knight, serving the Kingdom of Camelot as one of the Knights of the Holy Grail.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/hybrid",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:kardeiz/trial",
+      "hint": "Complete the quest 'Kardeiz — Hybrid'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "levitation",
+      "name": "Levitation",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:kardeiz/levitation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:kardeiz/trial",
+          "hint": "Complete the quest 'Kardeiz — Hybrid'."
+        }
+      ]
+    },
+    {
+      "id": "creation",
+      "name": "Creation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.2
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:mossy_cobblestone",
+        "damage": 20.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:kardeiz/creation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:kardeiz/trial",
+          "hint": "Complete the quest 'Kardeiz — Hybrid'."
+        }
+      ]
+    },
+    {
+      "id": "awakening_strike",
+      "name": "Awakening Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 45.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:kardeiz/awakening_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:kardeiz/awaken",
+          "hint": "Complete the quest 'Kardeiz — Awakening'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

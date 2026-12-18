@@ -1,0 +1,113 @@
+{
+  "name": "Gray Demon",
+  "description": "The powers of Gray Demon.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:gray_demon/trial",
+      "hint": "Complete the quest 'Gray Demon — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "claw",
+      "name": "Claw Rend",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.9
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 14,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:gray_demon/claw",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gray_demon/trial",
+          "hint": "Complete the quest 'Gray Demon — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "kill_light",
+      "name": "Dark Ray",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 22.0
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gray_demon/kill_light",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gray_demon/trial",
+          "hint": "Complete the quest 'Gray Demon — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "gray_curse",
+      "name": "Soul Grip",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "lifesteal": 0.6,
+        "damage": 50,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gray_demon/gray_curse",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gray_demon/awaken",
+          "hint": "Complete the quest 'Gray Demon — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

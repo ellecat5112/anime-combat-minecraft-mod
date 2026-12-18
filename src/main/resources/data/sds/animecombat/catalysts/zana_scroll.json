@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Zana",
+  "hint": "Holds all of Zana. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:zana"
+    ],
+    "abilities": [
+      "sds:zana/levitation",
+      "sds:zana/creation",
+      "sds:zana/quad_hammer",
+      "sds:zana/awakening_strike"
+    ],
+    "modes": []
+  }
+}

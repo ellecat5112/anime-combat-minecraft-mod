@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Gjalga",
+  "hint": "Holds all of Gjalga. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:gjalga"
+    ],
+    "abilities": [
+      "sds:gjalga/creation",
+      "sds:gjalga/giant_stomp",
+      "sds:gjalga/creation_strike"
+    ],
+    "modes": []
+  }
+}

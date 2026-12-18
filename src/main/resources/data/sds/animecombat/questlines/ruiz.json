@@ -1,0 +1,14 @@
+{
+  "name": "Path of Ruiz",
+  "description": "Every stage of Ruiz: Trainee > Magic.",
+  "steps": [
+    "sds:ruiz/trial",
+    "sds:ruiz/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

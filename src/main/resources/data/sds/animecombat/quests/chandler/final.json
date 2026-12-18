@@ -1,0 +1,50 @@
+{
+  "name": "Chandler — Original Demon",
+  "description": "Awaken Original Demon. Unlocks: Crimson Requiem.",
+  "requirements": {
+    "stamina": 70
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 70,
+      "description": "Reach 70 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "sds:chandler/dragon_claw",
+      "count": 16,
+      "description": "Use Dragon Claw 16 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "sds:chandler/punishment",
+      "count": 16,
+      "description": "Use Punishment 16 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#sds:heroes",
+      "count": 30,
+      "description": "Defeat 30 heroes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "sds:chandler/awaken"
+  ]
+}

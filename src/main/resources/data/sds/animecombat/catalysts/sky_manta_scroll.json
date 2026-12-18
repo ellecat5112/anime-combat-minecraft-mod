@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Sky Manta",
+  "hint": "Holds all of Sky Manta. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:sky_manta"
+    ],
+    "abilities": [
+      "sds:sky_manta/glide",
+      "sds:sky_manta/sky_ray"
+    ],
+    "modes": []
+  }
+}

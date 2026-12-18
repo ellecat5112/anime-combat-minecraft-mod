@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Mono",
+  "hint": "Holds all of Mono. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:mono"
+    ],
+    "abilities": [
+      "sds:mono/sword_strike",
+      "sds:mono/holy_knight_charge",
+      "sds:mono/magic_strike"
+    ],
+    "modes": []
+  }
+}

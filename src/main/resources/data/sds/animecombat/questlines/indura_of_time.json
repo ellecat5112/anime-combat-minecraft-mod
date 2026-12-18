@@ -1,0 +1,14 @@
+{
+  "name": "Path of Indura of Time",
+  "description": "Every stage of Indura of Time: Demon > Demon Mark.",
+  "steps": [
+    "sds:indura_of_time/trial",
+    "sds:indura_of_time/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

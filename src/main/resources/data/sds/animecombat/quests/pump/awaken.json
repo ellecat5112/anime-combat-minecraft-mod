@@ -1,0 +1,50 @@
+{
+  "name": "Pump — Demon Mark",
+  "description": "Awaken Demon Mark. Unlocks: Demon Mark Strike.",
+  "requirements": {
+    "stamina": 40
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "sds:pump/darkness",
+      "count": 12,
+      "description": "Use Darkness 12 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "sds:pump/dark_claws",
+      "count": 12,
+      "description": "Use Dark Claws 12 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#sds:heroes",
+      "count": 15,
+      "description": "Defeat 15 heroes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "sds:pump/trial"
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "name": "Gustaf",
+  "description": "Gustaf Anime Infobox.png|Anime Gustav small.png|Manga |kanji = グスタフ |rōmaji = Gusutafu |alias = Sir Gustaf |age = 21 |status = Deceased |birth = June 6th |gender = Male |eye = Light Brown |hair = Lavender |race = Human |height = 175cm (5'9\"",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:gustaf/trial",
+      "hint": "Complete the quest 'Gustaf — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:gustaf/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gustaf/trial",
+          "hint": "Complete the quest 'Gustaf — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:gustaf/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gustaf/trial",
+          "hint": "Complete the quest 'Gustaf — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "ice_fang",
+      "name": "Ice Fang",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.8
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:packed_ice",
+        "freeze_seconds": 5,
+        "damage": 25.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gustaf/ice_fang",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gustaf/trial",
+          "hint": "Complete the quest 'Gustaf — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "killer_iceberg",
+      "name": "Killer Iceberg",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.8
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:packed_ice",
+        "freeze_seconds": 5,
+        "damage": 25.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gustaf/killer_iceberg",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gustaf/trial",
+          "hint": "Complete the quest 'Gustaf — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "blizzard_axel",
+      "name": "Blizzard Axel",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 22.9
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:packed_ice",
+        "freeze_seconds": 5,
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gustaf/blizzard_axel",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gustaf/awaken",
+          "hint": "Complete the quest 'Gustaf — Magic'."
+        }
+      ]
+    },
+    {
+      "id": "freezing_field",
+      "name": "Freezing Field",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:packed_ice",
+        "freeze_seconds": 5,
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gustaf/freezing_field",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gustaf/awaken",
+          "hint": "Complete the quest 'Gustaf — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

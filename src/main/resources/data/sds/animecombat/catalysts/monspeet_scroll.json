@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Monspeet",
+  "hint": "Holds all of Monspeet. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:monspeet"
+    ],
+    "abilities": [
+      "sds:monspeet/trick_star",
+      "sds:monspeet/gokuencho",
+      "sds:monspeet/hellblaze",
+      "sds:monspeet/kaijinryu"
+    ],
+    "modes": []
+  }
+}

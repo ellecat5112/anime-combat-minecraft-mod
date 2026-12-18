@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Dolchomonte",
+  "hint": "Holds all of Dolchomonte. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:dolchomonte"
+    ],
+    "abilities": [
+      "sds:dolchomonte/darkness",
+      "sds:dolchomonte/dark_claws",
+      "sds:dolchomonte/demon_mark",
+      "sds:dolchomonte/demon_mark_strike"
+    ],
+    "modes": []
+  }
+}

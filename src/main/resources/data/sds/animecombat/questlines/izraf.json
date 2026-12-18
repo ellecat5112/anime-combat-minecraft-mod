@@ -1,0 +1,14 @@
+{
+  "name": "Path of Izraf",
+  "description": "Every stage of Izraf: Vampire > Bloodlust.",
+  "steps": [
+    "sds:izraf/trial",
+    "sds:izraf/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

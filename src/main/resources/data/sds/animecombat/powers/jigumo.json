@@ -1,0 +1,115 @@
+{
+  "name": "Jigumo",
+  "description": "Jigumo anime.png|Anime Jigmo.png|Manga |kanji = ジグモ |rōmaji = Jigumo |race = Human |gender = Male |status = Deceased |birth = March 6 |family = Estaro , Torah |affiliation = Kingdom of Malachia |occupation = Assassin |equipment = Poison |ma",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:jigumo/trial",
+      "hint": "Complete the quest 'Jigumo — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:jigumo/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:jigumo/trial",
+          "hint": "Complete the quest 'Jigumo — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:jigumo/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:jigumo/trial",
+          "hint": "Complete the quest 'Jigumo — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "poison_snake_whip",
+      "name": "Poison Snake Whip",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "poison:6:1",
+        "damage": 16.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:jigumo/poison_snake_whip",
+      "tags": [
+        "category/base",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:jigumo/trial",
+          "hint": "Complete the quest 'Jigumo — Trainee'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

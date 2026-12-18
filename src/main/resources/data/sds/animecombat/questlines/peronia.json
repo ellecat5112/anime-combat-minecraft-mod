@@ -1,0 +1,14 @@
+{
+  "name": "Path of Peronia",
+  "description": "Every stage of Peronia: Demon > Demon Mark.",
+  "steps": [
+    "sds:peronia/trial",
+    "sds:peronia/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

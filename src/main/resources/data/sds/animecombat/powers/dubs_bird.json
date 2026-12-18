@@ -1,0 +1,82 @@
+{
+  "name": "Dubs' Bird",
+  "description": "The powers of Dubs' Bird.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:dubs_bird/trial",
+      "hint": "Complete the quest 'Dubs' Bird — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "dive",
+      "name": "Dive",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.9
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 14,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:dubs_bird/dive",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dubs_bird/trial",
+          "hint": "Complete the quest 'Dubs' Bird — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "gust",
+      "name": "Wing Gust",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:repulse",
+      "params": {
+        "range": 20,
+        "radius": 4.5,
+        "knockback": 3,
+        "launch": 0.6,
+        "damage": 14,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:dubs_bird/gust",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dubs_bird/awaken",
+          "hint": "Complete the quest 'Dubs' Bird — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

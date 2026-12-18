@@ -1,0 +1,14 @@
+{
+  "name": "Path of Atollah",
+  "description": "Every stage of Atollah: Demon > Demon Mark.",
+  "steps": [
+    "sds:atollah/trial",
+    "sds:atollah/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

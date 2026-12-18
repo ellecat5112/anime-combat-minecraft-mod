@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Copper Demon",
+  "hint": "Holds all of Copper Demon. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:copper_demon"
+    ],
+    "abilities": [
+      "sds:copper_demon/claw",
+      "sds:copper_demon/darkness",
+      "sds:copper_demon/slam"
+    ],
+    "modes": []
+  }
+}

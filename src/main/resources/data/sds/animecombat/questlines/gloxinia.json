@@ -1,0 +1,14 @@
+{
+  "name": "Path of Gloxinia",
+  "description": "Every stage of Gloxinia: Repose > Fairy King.",
+  "steps": [
+    "sds:gloxinia/trial",
+    "sds:gloxinia/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

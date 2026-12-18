@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Thetis",
+  "hint": "Holds all of Thetis. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:thetis"
+    ],
+    "abilities": [
+      "sds:thetis/sword_strike",
+      "sds:thetis/holy_knight_charge",
+      "sds:thetis/change"
+    ],
+    "modes": []
+  }
+}

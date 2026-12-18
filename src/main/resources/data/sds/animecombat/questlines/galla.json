@@ -1,0 +1,14 @@
+{
+  "name": "Path of Galla",
+  "description": "Every stage of Galla: Demon > Demon Mark.",
+  "steps": [
+    "sds:galla/trial",
+    "sds:galla/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

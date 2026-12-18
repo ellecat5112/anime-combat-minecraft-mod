@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Verdandi",
+  "hint": "Holds all of Verdandi. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:verdandi"
+    ],
+    "abilities": [
+      "sds:verdandi/creation",
+      "sds:verdandi/giant_stomp",
+      "sds:verdandi/creation_strike"
+    ],
+    "modes": []
+  }
+}

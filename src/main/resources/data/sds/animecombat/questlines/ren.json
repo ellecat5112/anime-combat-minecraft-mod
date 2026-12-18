@@ -1,0 +1,14 @@
+{
+  "name": "Path of Ren",
+  "description": "Every stage of Ren: Vampire > Bloodlust.",
+  "steps": [
+    "sds:ren/trial",
+    "sds:ren/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Zana",
+  "description": "Every stage of Zana: Hybrid > Awakening.",
+  "steps": [
+    "sds:zana/trial",
+    "sds:zana/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

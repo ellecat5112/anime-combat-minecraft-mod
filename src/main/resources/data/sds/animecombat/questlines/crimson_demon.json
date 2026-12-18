@@ -1,0 +1,14 @@
+{
+  "name": "Path of Crimson Demon",
+  "description": "Every stage of Crimson Demon: Wild > Enraged.",
+  "steps": [
+    "sds:crimson_demon/trial",
+    "sds:crimson_demon/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

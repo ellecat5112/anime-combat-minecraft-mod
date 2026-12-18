@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Pelliot",
+  "hint": "Holds all of Pelliot. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:pelliot"
+    ],
+    "abilities": [
+      "sds:pelliot/sword_strike",
+      "sds:pelliot/holy_knight_charge",
+      "sds:pelliot/perverseness"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Dolores",
+  "hint": "Holds all of Dolores. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:dolores"
+    ],
+    "abilities": [
+      "sds:dolores/creation",
+      "sds:dolores/giant_stomp",
+      "sds:dolores/heavy_metal",
+      "sds:dolores/creation_strike"
+    ],
+    "modes": []
+  }
+}

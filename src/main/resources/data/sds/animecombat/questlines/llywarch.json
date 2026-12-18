@@ -1,0 +1,14 @@
+{
+  "name": "Path of Llywarch",
+  "description": "Every stage of Llywarch: Trainee > Magic.",
+  "steps": [
+    "sds:llywarch/trial",
+    "sds:llywarch/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Lady of the Lake",
+  "description": "Lady of the Lake (True Form).png|Manga Lady of the Lake (Anime).png|Anime |name = Lady of the Lake |kanji = 湖の姫 |rōmaji = Mizūmi no Hime |alias = Priestess of Chaos, \"Infinity Pool of Magic\" |gender = Female |status = Alive |manga = Chapter",
+  "entity": "sds:lady_of_the_lake",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

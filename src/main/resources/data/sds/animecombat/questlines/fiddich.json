@@ -1,0 +1,14 @@
+{
+  "name": "Path of Fiddich",
+  "description": "Every stage of Fiddich: Trainee > Magic.",
+  "steps": [
+    "sds:fiddich/trial",
+    "sds:fiddich/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

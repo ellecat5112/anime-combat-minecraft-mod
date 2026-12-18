@@ -1,0 +1,14 @@
+{
+  "name": "Path of Hel",
+  "description": "Every stage of Hel: God > Divinity.",
+  "steps": [
+    "sds:hel/trial",
+    "sds:hel/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

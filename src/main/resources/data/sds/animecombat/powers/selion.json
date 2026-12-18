@@ -1,0 +1,82 @@
+{
+  "name": "Selion",
+  "description": "Selion Anime.png|Anime Selion.png|Manga |kanji = セリオン |rōmaji = Serion |alias = |age = 10 |status = Deceased |birth = February 6 |race = Beastmen |gender = Male |height = 89cm (2'11\") |weight = 36kg (79 Ibs) |eye = n/a |hair = |family = Zhi",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/beastman",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:selion/trial",
+      "hint": "Complete the quest 'Selion — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "feral_claws",
+      "name": "Feral Claws",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:selion/feral_claws",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:selion/trial",
+          "hint": "Complete the quest 'Selion — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "pounce",
+      "name": "Pounce",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 180,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:selion/pounce",
+      "tags": [
+        "category/base",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:selion/trial",
+          "hint": "Complete the quest 'Selion — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

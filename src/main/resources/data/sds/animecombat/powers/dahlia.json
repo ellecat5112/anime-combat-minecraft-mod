@@ -1,0 +1,169 @@
+{
+  "name": "Dahlia",
+  "description": "Dahlia Movie.png|Movie Dahlia.png|Game |kanji = ダリア |rōmaji = Daria |alias = Second Fairy King |race = Fairy |gender = Male |age =approx.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/fairy",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:dahlia/trial",
+      "hint": "Complete the quest 'Dahlia — Fairy'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "levitation",
+      "name": "Levitation",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.9
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 25.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:dahlia/levitation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dahlia/trial",
+          "hint": "Complete the quest 'Dahlia — Fairy'."
+        }
+      ]
+    },
+    {
+      "id": "nature_manipulation",
+      "name": "Nature Manipulation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.9
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "pillar",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:oak_leaves",
+        "damage": 25.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:dahlia/nature_manipulation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dahlia/trial",
+          "hint": "Complete the quest 'Dahlia — Fairy'."
+        }
+      ]
+    },
+    {
+      "id": "disaster",
+      "name": "Disaster",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "sds:dahlia/disaster",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dahlia/trial",
+          "hint": "Complete the quest 'Dahlia — Fairy'."
+        }
+      ]
+    },
+    {
+      "id": "hypnosis",
+      "name": "Hypnosis",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 18.9
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 24,
+        "others": 1,
+        "effects": "nausea:5:0",
+        "damage": 31.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:dahlia/hypnosis",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dahlia/trial",
+          "hint": "Complete the quest 'Dahlia — Fairy'."
+        }
+      ]
+    },
+    {
+      "id": "awakening_strike",
+      "name": "Awakening Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 55.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:dahlia/awakening_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:dahlia/awaken",
+          "hint": "Complete the quest 'Dahlia — Awakening'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Path of Eastin Amabyllis",
+  "description": "Every stage of Eastin Amabyllis: Trainee > Magic > Mastery.",
+  "steps": [
+    "sds:eastin_amabyllis/trial",
+    "sds:eastin_amabyllis/awaken",
+    "sds:eastin_amabyllis/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

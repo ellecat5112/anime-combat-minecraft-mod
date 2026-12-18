@@ -1,0 +1,14 @@
+{
+  "name": "Path of Howzer",
+  "description": "Every stage of Howzer: Holy Knight > Tempest.",
+  "steps": [
+    "sds:howzer/trial",
+    "sds:howzer/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

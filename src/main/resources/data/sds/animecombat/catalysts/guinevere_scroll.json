@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Guinevere",
+  "hint": "Holds all of Guinevere. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:guinevere"
+    ],
+    "abilities": [
+      "sds:guinevere/sword_strike",
+      "sds:guinevere/holy_knight_charge",
+      "sds:guinevere/kaleidoscope"
+    ],
+    "modes": []
+  }
+}

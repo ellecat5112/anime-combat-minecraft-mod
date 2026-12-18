@@ -1,0 +1,14 @@
+{
+  "name": "Path of Hati",
+  "description": "Every stage of Hati: Wild > Enraged.",
+  "steps": [
+    "sds:hati/trial",
+    "sds:hati/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

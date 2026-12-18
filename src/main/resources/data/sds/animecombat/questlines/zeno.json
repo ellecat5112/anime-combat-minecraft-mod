@@ -1,0 +1,14 @@
+{
+  "name": "Path of Zeno",
+  "description": "Every stage of Zeno: Demon > Demon Mark.",
+  "steps": [
+    "sds:zeno/trial",
+    "sds:zeno/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "name": "Beltreipe",
+  "description": "His real identity is revealed to be Daymond, Escanor's older brother and the former prince of the Kingdom of Castellio.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:beltreipe/trial",
+      "hint": "Complete the quest 'Beltreipe — Trainee'."
+    },
+    {
+      "boss": "sds:beltreipe",
+      "hint": "Defeat Beltreipe (/function sds:summon/beltreipe)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:beltreipe/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:beltreipe/trial",
+          "hint": "Complete the quest 'Beltreipe — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:beltreipe/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:beltreipe/trial",
+          "hint": "Complete the quest 'Beltreipe — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "gokumon_no_justice",
+      "name": "Gokumon no Justice",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 19.9
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:packed_ice",
+        "freeze_seconds": 5,
+        "damage": 34.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:beltreipe/gokumon_no_justice",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:beltreipe/trial",
+          "hint": "Complete the quest 'Beltreipe — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "division",
+      "name": "Division",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 57.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:beltreipe/division",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:beltreipe/awaken",
+          "hint": "Complete the quest 'Beltreipe — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

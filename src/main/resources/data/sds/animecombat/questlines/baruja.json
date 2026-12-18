@@ -1,0 +1,14 @@
+{
+  "name": "Path of Baruja",
+  "description": "Every stage of Baruja: Demon > Demon Mark.",
+  "steps": [
+    "sds:baruja/trial",
+    "sds:baruja/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

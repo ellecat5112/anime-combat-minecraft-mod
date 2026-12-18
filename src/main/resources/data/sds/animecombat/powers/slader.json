@@ -1,0 +1,83 @@
+{
+  "name": "Slader",
+  "description": "Leader of the Holy Knight order Dawn Roar.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/holy_knight",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:slader/trial",
+      "hint": "Complete the quest 'Slader — Dawn Roar'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "overpower",
+      "name": "Overpower",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 11.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:freeze_frame",
+      "params": {
+        "range": 16,
+        "duration": 60,
+        "freeze_seconds": 4,
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:slader/overpower",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:slader/trial",
+          "hint": "Complete the quest 'Slader — Dawn Roar'."
+        }
+      ]
+    },
+    {
+      "id": "dawn_roar_strike",
+      "name": "Dawn Roar Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 40,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:slader/dawn_roar_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:slader/awaken",
+          "hint": "Complete the quest 'Slader — Overpower'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

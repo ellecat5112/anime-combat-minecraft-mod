@@ -1,0 +1,13 @@
+{
+  "name": "Path of Estarossa the Dog",
+  "description": "Every stage of Estarossa the Dog: Wild.",
+  "steps": [
+    "sds:estarossa_dog/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

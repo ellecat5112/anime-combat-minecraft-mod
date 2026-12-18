@@ -1,0 +1,50 @@
+{
+  "name": "Jillian — Magic",
+  "description": "Awaken Magic. Unlocks: Magic Strike.",
+  "requirements": {
+    "stamina": 40
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "sds:jillian/sword_strike",
+      "count": 12,
+      "description": "Use Sword Strike 12 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "sds:jillian/holy_knight_charge",
+      "count": 12,
+      "description": "Use Holy Knight Charge 12 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#sds:demons",
+      "count": 15,
+      "description": "Defeat 15 demons"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "sds:jillian/trial"
+  ]
+}

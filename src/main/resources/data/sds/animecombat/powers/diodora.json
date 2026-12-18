@@ -1,0 +1,115 @@
+{
+  "name": "Diodora",
+  "description": "Diodora full body.png|Manga (Part 2) Diodora (Anime).png|Anime (Part 1) Diodora.png|Manga (Part 1) |kanji = ディオドラ |rōmaji = Diodora |race = Human |gender = Male |age = 16 , 18 |status = Alive |hair = Platinum Blond |eye = Dark Purple |affil",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:diodora/trial",
+      "hint": "Complete the quest 'Diodora — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:diodora/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:diodora/trial",
+          "hint": "Complete the quest 'Diodora — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:diodora/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:diodora/trial",
+          "hint": "Complete the quest 'Diodora — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "despair",
+      "name": "Despair",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "poison:6:1",
+        "damage": 16.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:diodora/despair",
+      "tags": [
+        "category/base",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:diodora/trial",
+          "hint": "Complete the quest 'Diodora — Trainee'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

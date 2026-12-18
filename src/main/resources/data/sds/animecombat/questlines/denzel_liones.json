@@ -1,0 +1,14 @@
+{
+  "name": "Path of Denzel Liones",
+  "description": "Every stage of Denzel Liones: Holy Knight > Judgement.",
+  "steps": [
+    "sds:denzel_liones/trial",
+    "sds:denzel_liones/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

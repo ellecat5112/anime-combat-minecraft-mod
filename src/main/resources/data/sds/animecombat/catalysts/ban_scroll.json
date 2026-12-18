@@ -1,0 +1,25 @@
+{
+  "name": "Magic Scroll: Ban",
+  "hint": "Holds all of Ban. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:ban"
+    ],
+    "abilities": [
+      "sds:ban/snatch",
+      "sds:ban/physical_hunt",
+      "sds:ban/undying",
+      "sds:ban/fox_hunt",
+      "sds:ban/hunter_fest",
+      "sds:ban/banishing_kill",
+      "sds:ban/crazy_hunt",
+      "sds:ban/assault_hunt",
+      "sds:ban/gift"
+    ],
+    "modes": []
+  }
+}

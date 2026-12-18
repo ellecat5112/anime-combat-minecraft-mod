@@ -1,0 +1,50 @@
+{
+  "name": "Melascula — Mastery",
+  "description": "Awaken Mastery. Unlocks: Antan no Mayu.",
+  "requirements": {
+    "stamina": 70
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 70,
+      "description": "Reach 70 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "sds:melascula/hell_gate",
+      "count": 16,
+      "description": "Use Hell Gate 16 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "sds:melascula/akujiki_no_reishin",
+      "count": 16,
+      "description": "Use Akujiki no Reishin 16 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#sds:heroes",
+      "count": 30,
+      "description": "Defeat 30 heroes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "sds:melascula/awaken"
+  ]
+}

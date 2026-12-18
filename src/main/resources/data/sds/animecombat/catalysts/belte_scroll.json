@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Belte",
+  "hint": "Holds all of Belte. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:belte"
+    ],
+    "abilities": [
+      "sds:belte/levitation",
+      "sds:belte/creation",
+      "sds:belte/awakening_strike"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "name": "Sariel",
+  "description": "Archangel granted the grace Tornado.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/goddess",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:sariel/trial",
+      "hint": "Complete the quest 'Sariel — Ark'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "ark",
+      "name": "Ark",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.4
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 34,
+        "damage": 24,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:sariel/ark",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sariel/trial",
+          "hint": "Complete the quest 'Sariel — Ark'."
+        }
+      ]
+    },
+    {
+      "id": "tornado",
+      "name": "Tornado",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 22.0
+      },
+      "cooldown": 220,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 30,
+        "radius": 6,
+        "duration": 50,
+        "pull": 0.4,
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:sariel/tornado",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sariel/awaken",
+          "hint": "Complete the quest 'Sariel — Tornado'."
+        }
+      ]
+    },
+    {
+      "id": "tornado_burst",
+      "name": "Tornado Burst",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:repulse",
+      "params": {
+        "range": 24,
+        "radius": 6,
+        "knockback": 4,
+        "launch": 1.4,
+        "damage": 80,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:sariel/tornado_burst",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sariel/final",
+          "hint": "Complete the quest 'Sariel — Grace'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

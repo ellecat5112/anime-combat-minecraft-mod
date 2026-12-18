@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Zaratras",
+  "hint": "Holds all of Zaratras. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:zaratras"
+    ],
+    "abilities": [
+      "sds:zaratras/great_thunder",
+      "sds:zaratras/purge"
+    ],
+    "modes": []
+  }
+}

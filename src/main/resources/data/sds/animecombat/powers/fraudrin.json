@@ -1,0 +1,140 @@
+{
+  "name": "Fraudrin",
+  "description": "The Commandment of Selflessness, who hid inside Dreyfus for ten years.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/commandment",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:fraudrin/trial",
+      "hint": "Complete the quest 'Fraudrin — Selflessness'."
+    },
+    {
+      "boss": "sds:fraudrin",
+      "hint": "Defeat Fraudrin (/function sds:summon/fraudrin)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "soshin_no_jutsu",
+      "name": "Soshin no Jutsu",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 10.8
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 16,
+        "others": 1,
+        "damage": 8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:fraudrin/soshin_no_jutsu",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:fraudrin/trial",
+          "hint": "Complete the quest 'Fraudrin — Selflessness'."
+        }
+      ]
+    },
+    {
+      "id": "darkness_fist",
+      "name": "Darkness Fist",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.4
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 24,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:fraudrin/darkness_fist",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:fraudrin/trial",
+          "hint": "Complete the quest 'Fraudrin — Selflessness'."
+        }
+      ]
+    },
+    {
+      "id": "full_size",
+      "name": "Full Size",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:20:3,resistance:20:1"
+      },
+      "vfx": "sds:fraudrin/full_size",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:fraudrin/awaken",
+          "hint": "Complete the quest 'Fraudrin — Full Size'."
+        }
+      ]
+    },
+    {
+      "id": "full_size_crush",
+      "name": "Full Size Crush",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 6,
+        "radius": 7,
+        "damage": 70,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:fraudrin/full_size_crush",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:fraudrin/awaken",
+          "hint": "Complete the quest 'Fraudrin — Full Size'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

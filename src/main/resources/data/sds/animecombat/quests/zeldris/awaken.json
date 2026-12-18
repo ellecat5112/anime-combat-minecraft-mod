@@ -1,0 +1,50 @@
+{
+  "name": "Zeldris — Demon Mark",
+  "description": "Awaken Demon Mark. Unlocks: Ominous Bind, Ominous Nebula, God.",
+  "requirements": {
+    "stamina": 40
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "sds:zeldris/shiden_issen",
+      "count": 12,
+      "description": "Use Shiden Issen 12 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "sds:zeldris/hellblaze",
+      "count": 12,
+      "description": "Use Hellblaze 12 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#sds:heroes",
+      "count": 15,
+      "description": "Defeat 15 heroes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "sds:zeldris/trial"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Rosa",
+  "description": "Every stage of Rosa: Trainee.",
+  "steps": [
+    "sds:rosa/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

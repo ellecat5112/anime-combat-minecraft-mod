@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Hugo",
+  "hint": "Holds all of Hugo. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:hugo"
+    ],
+    "abilities": [
+      "sds:hugo/sword_strike",
+      "sds:hugo/holy_knight_charge",
+      "sds:hugo/magic_strike"
+    ],
+    "modes": []
+  }
+}

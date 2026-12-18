@@ -1,0 +1,12 @@
+{
+  "name": "Gelda",
+  "description": "Gelda (4KOA Anime).png|Anime Gelda as the Demon Queen in 4KOA.png|Manga |7DSimage = Gelda Anime.png|Anime Gelda.png|Manga |kanji = ゲルダ |rōmaji = Geruda |alias = Gelda the Thousand Temptations, Queen of the Demon Realm |race = Vampire |gende",
+  "entity": "sds:gelda",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Dredrin",
+  "description": "Every stage of Dredrin: Trainee > Magic.",
+  "steps": [
+    "sds:dredrin/trial",
+    "sds:dredrin/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

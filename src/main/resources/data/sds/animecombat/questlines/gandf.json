@@ -1,0 +1,14 @@
+{
+  "name": "Path of Gandf",
+  "description": "Every stage of Gandf: Giant > Creation.",
+  "steps": [
+    "sds:gandf/trial",
+    "sds:gandf/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

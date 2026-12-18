@@ -1,0 +1,82 @@
+{
+  "name": "Troll",
+  "description": "The powers of Troll.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:troll/trial",
+      "hint": "Complete the quest 'Troll — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "club",
+      "name": "Club Smash",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.1
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 26,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:troll/club",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:troll/trial",
+          "hint": "Complete the quest 'Troll — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "slam",
+      "name": "Ground Slam",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 8,
+        "radius": 5,
+        "damage": 24,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:troll/slam",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:troll/awaken",
+          "hint": "Complete the quest 'Troll — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

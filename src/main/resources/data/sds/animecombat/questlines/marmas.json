@@ -1,0 +1,14 @@
+{
+  "name": "Path of Marmas",
+  "description": "Every stage of Marmas: Trainee > Magic.",
+  "steps": [
+    "sds:marmas/trial",
+    "sds:marmas/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

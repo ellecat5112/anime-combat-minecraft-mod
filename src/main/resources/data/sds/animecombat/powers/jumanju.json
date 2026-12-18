@@ -1,0 +1,86 @@
+{
+  "name": "Jumanju",
+  "description": "The powers of Jumanju.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:jumanju/trial",
+      "hint": "Complete the quest 'Jumanju — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "tentacle_sweep",
+      "name": "Tentacle Sweep",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 19.9
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 140,
+        "knockback": 1.2,
+        "damage": 34,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:jumanju/tentacle_sweep",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:jumanju/trial",
+          "hint": "Complete the quest 'Jumanju — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "cursed_vines",
+      "name": "Cursed Vines",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "poison:5:1",
+        "damage": 14,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:jumanju/cursed_vines",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:jumanju/awaken",
+          "hint": "Complete the quest 'Jumanju — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Goliath",
+  "hint": "Holds all of Goliath. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:goliath"
+    ],
+    "abilities": [
+      "sds:goliath/goliath_smash",
+      "sds:goliath/goliath_charge"
+    ],
+    "modes": []
+  }
+}

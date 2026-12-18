@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Zilian",
+  "hint": "Holds all of Zilian. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:zilian"
+    ],
+    "abilities": [
+      "sds:zilian/levitation",
+      "sds:zilian/creation",
+      "sds:zilian/quad_hammer",
+      "sds:zilian/awakening_strike"
+    ],
+    "modes": []
+  }
+}

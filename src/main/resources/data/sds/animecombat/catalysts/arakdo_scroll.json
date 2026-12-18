@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Arakdo",
+  "hint": "Holds all of Arakdo. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:arakdo"
+    ],
+    "abilities": [
+      "sds:arakdo/bite",
+      "sds:arakdo/coil"
+    ],
+    "modes": []
+  }
+}

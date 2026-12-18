@@ -1,0 +1,14 @@
+{
+  "name": "Path of Veronica Liones",
+  "description": "Every stage of Veronica Liones: Trainee > Magic.",
+  "steps": [
+    "sds:veronica_liones/trial",
+    "sds:veronica_liones/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

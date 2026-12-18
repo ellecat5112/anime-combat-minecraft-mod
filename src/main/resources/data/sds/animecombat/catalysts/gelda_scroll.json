@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Gelda",
+  "hint": "Holds all of Gelda. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:gelda"
+    ],
+    "abilities": [
+      "sds:gelda/blood_draining",
+      "sds:gelda/bat_swarm",
+      "sds:gelda/burning_ashes_power",
+      "sds:gelda/bloodlust_strike"
+    ],
+    "modes": []
+  }
+}

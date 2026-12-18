@@ -1,0 +1,13 @@
+{
+  "name": "Path of Calden",
+  "description": "Every stage of Calden: Trainee.",
+  "steps": [
+    "sds:calden/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

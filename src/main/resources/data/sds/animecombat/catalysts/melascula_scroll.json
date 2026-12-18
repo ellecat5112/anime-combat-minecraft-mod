@@ -1,0 +1,21 @@
+{
+  "name": "Magic Scroll: Melascula",
+  "hint": "Holds all of Melascula. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:melascula"
+    ],
+    "abilities": [
+      "sds:melascula/deadly_poison",
+      "sds:melascula/shoraikon",
+      "sds:melascula/hell_gate",
+      "sds:melascula/akujiki_no_reishin",
+      "sds:melascula/antan_no_mayu"
+    ],
+    "modes": []
+  }
+}

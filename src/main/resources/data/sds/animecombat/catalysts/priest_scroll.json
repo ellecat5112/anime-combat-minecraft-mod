@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Priest",
+  "hint": "Holds all of Priest. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:priest"
+    ],
+    "abilities": [
+      "sds:priest/darkness",
+      "sds:priest/dark_claws",
+      "sds:priest/demon_mark",
+      "sds:priest/demon_mark_strike"
+    ],
+    "modes": []
+  }
+}

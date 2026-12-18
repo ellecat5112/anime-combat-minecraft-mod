@@ -1,0 +1,14 @@
+{
+  "name": "Path of Nora",
+  "description": "Every stage of Nora: Demon > Demon Mark.",
+  "steps": [
+    "sds:nora/trial",
+    "sds:nora/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

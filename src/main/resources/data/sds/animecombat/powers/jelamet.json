@@ -1,0 +1,195 @@
+{
+  "name": "Jelamet",
+  "description": "Jelamet (Cursed by Light).png|Anime Jelamet.png|Manga |kanji = ジェラメット |rōmaji = Jerametto |alias = Troll Queen, Lady Jelamet |age= 3300 |bloodtype= AB |race = Goddess |gender = Female |height = |weight = |status = Alive |birth = March 8 |ey",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/goddess",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:jelamet/trial",
+      "hint": "Complete the quest 'Jelamet — Goddess'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "ark",
+      "name": "Ark",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.2
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 20.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:jelamet/ark",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:jelamet/trial",
+          "hint": "Complete the quest 'Jelamet — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "healing",
+      "name": "Healing",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "sds:jelamet/healing",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:jelamet/trial",
+          "hint": "Complete the quest 'Jelamet — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "wings_of_light",
+      "name": "Wings of Light",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:jelamet/wings_of_light",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:jelamet/trial",
+          "hint": "Complete the quest 'Jelamet — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "breath_of_bless",
+      "name": "Breath of Bless",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.8
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 25.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:jelamet/breath_of_bless",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:jelamet/trial",
+          "hint": "Complete the quest 'Jelamet — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "job_no_shiren",
+      "name": "Job no Shiren",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.8
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 25.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:jelamet/job_no_shiren",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:jelamet/trial",
+          "hint": "Complete the quest 'Jelamet — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "ark_strike",
+      "name": "Ark Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 45.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:jelamet/ark_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:jelamet/awaken",
+          "hint": "Complete the quest 'Jelamet — Ark'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

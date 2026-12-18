@@ -1,0 +1,137 @@
+{
+  "name": "Brackla",
+  "description": "Brackla is a Holy Knight serving the Kingdom of Camelot.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:brackla/trial",
+      "hint": "Complete the quest 'Brackla — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:brackla/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:brackla/trial",
+          "hint": "Complete the quest 'Brackla — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:brackla/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:brackla/trial",
+          "hint": "Complete the quest 'Brackla — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "death_angle_shot",
+      "name": "Death Angle Shot",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.8
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 25.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:brackla/death_angle_shot",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:brackla/trial",
+          "hint": "Complete the quest 'Brackla — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 135,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:brackla/snipe",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:brackla/awaken",
+          "hint": "Complete the quest 'Brackla — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

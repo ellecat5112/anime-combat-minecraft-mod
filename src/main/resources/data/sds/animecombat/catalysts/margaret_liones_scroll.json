@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Margaret Liones",
+  "hint": "Holds all of Margaret Liones. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:margaret_liones"
+    ],
+    "abilities": [
+      "sds:margaret_liones/sword_strike",
+      "sds:margaret_liones/holy_knight_charge"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Mertyl",
+  "hint": "Holds all of Mertyl. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:mertyl"
+    ],
+    "abilities": [
+      "sds:mertyl/sword_strike",
+      "sds:mertyl/holy_knight_charge"
+    ],
+    "modes": []
+  }
+}

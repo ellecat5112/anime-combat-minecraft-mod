@@ -1,0 +1,81 @@
+{
+  "name": "Sky Manta",
+  "description": "The powers of Sky Manta.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:sky_manta/trial",
+      "hint": "Complete the quest 'Sky Manta — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "glide",
+      "name": "Glide Ram",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 18,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:sky_manta/glide",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sky_manta/trial",
+          "hint": "Complete the quest 'Sky Manta — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "sky_ray",
+      "name": "Sky Ray",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 26,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:sky_manta/sky_ray",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sky_manta/awaken",
+          "hint": "Complete the quest 'Sky Manta — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

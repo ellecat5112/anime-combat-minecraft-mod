@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Goat Demon",
+  "hint": "Holds all of Goat Demon. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:goat_demon"
+    ],
+    "abilities": [
+      "sds:goat_demon/claw",
+      "sds:goat_demon/horn_charge",
+      "sds:goat_demon/darkness"
+    ],
+    "modes": []
+  }
+}

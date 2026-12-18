@@ -1,0 +1,51 @@
+{
+  "name": "Escanor the Horse",
+  "description": "The powers of Escanor the Horse.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:escanor_horse/trial",
+      "hint": "Complete the quest 'Escanor the Horse — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "kick",
+      "name": "Hind Kick",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 10.8
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:escanor_horse/kick",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:escanor_horse/trial",
+          "hint": "Complete the quest 'Escanor the Horse — Wild'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

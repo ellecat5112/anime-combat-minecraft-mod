@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Denzel Liones",
+  "hint": "Holds all of Denzel Liones. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:denzel_liones"
+    ],
+    "abilities": [
+      "sds:denzel_liones/judgement",
+      "sds:denzel_liones/druid_blades"
+    ],
+    "modes": []
+  }
+}

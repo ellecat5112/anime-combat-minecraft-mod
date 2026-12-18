@@ -1,0 +1,135 @@
+{
+  "name": "Ysaÿe",
+  "description": "Ysaÿe.png |kanji = イセ |rōmaji = Ise |gender=Male |age=22 |status=Alive |race = Nephilim/Human Hybrid |hair =Blonde |eye =Blue |family=Tristan Liones , Isolde , Meliodas , Elizabeth Liones , Bartra Liones , Caroline Liones † , Demon King † ,",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/goddess",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:ysaye/trial",
+      "hint": "Complete the quest 'Ysaÿe — Goddess'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "ark",
+      "name": "Ark",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.2
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 20.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:ysaye/ark",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ysaye/trial",
+          "hint": "Complete the quest 'Ysaÿe — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "healing",
+      "name": "Healing",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "sds:ysaye/healing",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ysaye/trial",
+          "hint": "Complete the quest 'Ysaÿe — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "wings_of_light",
+      "name": "Wings of Light",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ysaye/wings_of_light",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ysaye/trial",
+          "hint": "Complete the quest 'Ysaÿe — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "ark_strike",
+      "name": "Ark Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 45.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ysaye/ark_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ysaye/awaken",
+          "hint": "Complete the quest 'Ysaÿe — Ark'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

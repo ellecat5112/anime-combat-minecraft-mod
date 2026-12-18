@@ -1,0 +1,14 @@
+{
+  "name": "Path of Valenti",
+  "description": "Every stage of Valenti: Trainee > Magic.",
+  "steps": [
+    "sds:valenti/trial",
+    "sds:valenti/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

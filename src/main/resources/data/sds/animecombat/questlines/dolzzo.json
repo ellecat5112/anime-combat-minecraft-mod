@@ -1,0 +1,14 @@
+{
+  "name": "Path of Dolzzo",
+  "description": "Every stage of Dolzzo: Demon > Demon Mark.",
+  "steps": [
+    "sds:dolzzo/trial",
+    "sds:dolzzo/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

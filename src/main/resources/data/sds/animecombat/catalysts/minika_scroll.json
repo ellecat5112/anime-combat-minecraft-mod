@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Minika",
+  "hint": "Holds all of Minika. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:minika"
+    ],
+    "abilities": [
+      "sds:minika/creation",
+      "sds:minika/giant_stomp",
+      "sds:minika/creation_strike"
+    ],
+    "modes": []
+  }
+}

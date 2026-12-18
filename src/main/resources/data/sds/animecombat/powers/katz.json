@@ -1,0 +1,110 @@
+{
+  "name": "Katz",
+  "description": "Katz.png|Manga |7DSimage = Katts Anime.png|Anime Katts.png|Manga |kanji = カッツ |rōmaji = Kattsu |alias = \"Fox's Sin of Greed\" |age = 11 , 27 , 29 |status = Alive |birth = March 13 , November 3 |race = Human |height = 199cm (6'6\") |weight = 1",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:katz/trial",
+      "hint": "Complete the quest 'Katz — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:katz/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:katz/trial",
+          "hint": "Complete the quest 'Katz — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:katz/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:katz/trial",
+          "hint": "Complete the quest 'Katz — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "spark",
+      "name": "Spark",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 135,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "effects": "slowness:3:1",
+        "damage": 16.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:katz/spark",
+      "tags": [
+        "category/base",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:katz/trial",
+          "hint": "Complete the quest 'Katz — Trainee'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

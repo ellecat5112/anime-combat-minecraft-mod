@@ -1,0 +1,14 @@
+{
+  "name": "Path of Freyr",
+  "description": "Every stage of Freyr: God > Divinity.",
+  "steps": [
+    "sds:freyr/trial",
+    "sds:freyr/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

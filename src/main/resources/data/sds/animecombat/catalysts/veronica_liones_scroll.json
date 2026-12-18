@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Veronica Liones",
+  "hint": "Holds all of Veronica Liones. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:veronica_liones"
+    ],
+    "abilities": [
+      "sds:veronica_liones/sword_strike",
+      "sds:veronica_liones/holy_knight_charge",
+      "sds:veronica_liones/magic_strike"
+    ],
+    "modes": []
+  }
+}

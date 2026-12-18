@@ -1,0 +1,13 @@
+{
+  "name": "Path of Katz",
+  "description": "Every stage of Katz: Trainee.",
+  "steps": [
+    "sds:katz/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

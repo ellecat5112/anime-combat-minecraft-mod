@@ -1,0 +1,23 @@
+{
+  "name": "Magic Scroll: Zeldris",
+  "hint": "Holds all of Zeldris. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:zeldris"
+    ],
+    "abilities": [
+      "sds:zeldris/shiden_issen",
+      "sds:zeldris/hellblaze",
+      "sds:zeldris/ominous_bind",
+      "sds:zeldris/ominous_nebula",
+      "sds:zeldris/god",
+      "sds:zeldris/kuro_mikazuchi",
+      "sds:zeldris/dies_irae"
+    ],
+    "modes": []
+  }
+}

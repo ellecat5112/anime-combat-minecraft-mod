@@ -1,0 +1,214 @@
+{
+  "name": "Demon King",
+  "description": "Ruler of the Demon Realm and father of Meliodas and Zeldris.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/commandment",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:demon_king/trial",
+      "hint": "Complete the quest 'Demon King — Demon King'."
+    },
+    {
+      "boss": "sds:demon_king",
+      "hint": "Defeat Demon King (/function sds:summon/demon_king)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "tansoku_no_kenjin",
+      "name": "Tansoku no Kenjin",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 25.5
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 10,
+        "count": 3,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 50,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:demon_king/tansoku_no_kenjin",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:demon_king/trial",
+          "hint": "Complete the quest 'Demon King — Demon King'."
+        }
+      ]
+    },
+    {
+      "id": "setsuna_no_inja",
+      "name": "Setsuna no Inja",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 18.5
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 12,
+        "spread": 30,
+        "range": 30,
+        "knockback": 0.6,
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:demon_king/setsuna_no_inja",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:demon_king/trial",
+          "hint": "Complete the quest 'Demon King — Demon King'."
+        }
+      ]
+    },
+    {
+      "id": "beast_of_darkness",
+      "name": "Beast of Darkness",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "sds:red_demon",
+        "count": 3,
+        "duration": 400,
+        "health": 30
+      },
+      "vfx": "sds:demon_king/beast_of_darkness",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:demon_king/awaken",
+          "hint": "Complete the quest 'Demon King — The Ruler'."
+        }
+      ]
+    },
+    {
+      "id": "gokumon_tou",
+      "name": "Gokumon-tou",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 29.0
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "pillar",
+        "range": 20,
+        "height": 6,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:obsidian",
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:demon_king/gokumon_tou",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:demon_king/awaken",
+          "hint": "Complete the quest 'Demon King — The Ruler'."
+        }
+      ]
+    },
+    {
+      "id": "the_ruler",
+      "name": "The Ruler",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 22.0
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 14,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 400,
+        "barrier": 1,
+        "effects": "weakness:10:2,slowness:10:1",
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:demon_king/the_ruler",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:demon_king/final",
+          "hint": "Complete the quest 'Demon King — Death Zero'."
+        }
+      ]
+    },
+    {
+      "id": "death_zero",
+      "name": "Death Zero",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 85.0,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 60,
+        "width": 3,
+        "pierce": 1,
+        "explode": 4,
+        "damage": 220,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:demon_king/death_zero",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:demon_king/final",
+          "hint": "Complete the quest 'Demon King — Death Zero'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

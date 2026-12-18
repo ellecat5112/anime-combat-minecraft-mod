@@ -1,0 +1,10 @@
+{
+  "name": "Ruins of Xerxes",
+  "structure": "fma:xerxes_ruins",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

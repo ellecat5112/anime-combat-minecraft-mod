@@ -1,0 +1,14 @@
+{
+  "name": "Path of Bug",
+  "description": "Every stage of Bug: Demon > Demon Mark.",
+  "steps": [
+    "sds:bug/trial",
+    "sds:bug/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

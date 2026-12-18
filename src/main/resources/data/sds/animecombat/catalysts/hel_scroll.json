@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Hel",
+  "hint": "Holds all of Hel. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:hel"
+    ],
+    "abilities": [
+      "sds:hel/divine_power",
+      "sds:hel/divine_guard",
+      "sds:hel/divinity_strike"
+    ],
+    "modes": []
+  }
+}

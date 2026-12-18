@@ -1,0 +1,12 @@
+{
+  "name": "Camila",
+  "description": "Camila.png|Human Beast Camila.png|Guardian Deity |kanji = カミラ |rōmaji = Kamira |alias = Guardian Deity, Executioner of Darkness, Heart of the Beast, Hybrid Instinct |race = Beastmen |gender = Female |age = 5,000 |status = Alive |birth = Aug",
+  "entity": "sds:camila",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

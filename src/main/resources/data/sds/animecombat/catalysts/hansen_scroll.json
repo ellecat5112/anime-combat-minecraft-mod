@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Hansen",
+  "hint": "Holds all of Hansen. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:hansen"
+    ],
+    "abilities": [
+      "sds:hansen/sword_strike",
+      "sds:hansen/holy_knight_charge",
+      "sds:hansen/magic_strike"
+    ],
+    "modes": []
+  }
+}

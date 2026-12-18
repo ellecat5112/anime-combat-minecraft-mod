@@ -1,0 +1,117 @@
+{
+  "name": "Ancient Dragon",
+  "description": "The powers of Ancient Dragon.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:ancient_dragon/trial",
+      "hint": "Complete the quest 'Ancient Dragon — Wild'."
+    },
+    {
+      "boss": "sds:ancient_dragon",
+      "hint": "Defeat Ancient Dragon (/function sds:summon/ancient_dragon)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "bite",
+      "name": "Bite",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.2
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 12,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ancient_dragon/bite",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ancient_dragon/trial",
+          "hint": "Complete the quest 'Ancient Dragon — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "breath",
+      "name": "Dragon Breath",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "fire_seconds": 5,
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:ancient_dragon/breath",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ancient_dragon/awaken",
+          "hint": "Complete the quest 'Ancient Dragon — Enraged'."
+        }
+      ]
+    },
+    {
+      "id": "tail_crush",
+      "name": "Tail Crush",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 25.5
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 160,
+        "knockback": 1.2,
+        "damage": 50,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ancient_dragon/tail_crush",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ancient_dragon/trial",
+          "hint": "Complete the quest 'Ancient Dragon — Wild'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

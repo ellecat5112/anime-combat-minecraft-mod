@@ -1,0 +1,10 @@
+{
+  "name": "Boar Hat",
+  "structure": "sds:boar_hat",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

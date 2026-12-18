@@ -1,0 +1,13 @@
+{
+  "name": "Path of Northern Barbarian Chief",
+  "description": "Every stage of Northern Barbarian Chief: Trainee.",
+  "steps": [
+    "sds:northern_barbarian_chief/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

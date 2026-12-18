@@ -1,0 +1,14 @@
+{
+  "name": "Path of Rothes",
+  "description": "Every stage of Rothes: Trainee > Magic.",
+  "steps": [
+    "sds:rothes/trial",
+    "sds:rothes/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

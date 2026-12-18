@@ -1,0 +1,14 @@
+{
+  "name": "Path of Roxy",
+  "description": "Every stage of Roxy: Trainee > Magic.",
+  "steps": [
+    "sds:roxy/trial",
+    "sds:roxy/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

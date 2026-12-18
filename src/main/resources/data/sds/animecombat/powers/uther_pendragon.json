@@ -1,0 +1,118 @@
+{
+  "name": "Uther Pendragon",
+  "description": "Uther Pendragon is the former ruler of the Kingdom of Camelot and the father of Kay Pendragon who also adopted Arthur Pendragon.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:uther_pendragon/trial",
+      "hint": "Complete the quest 'Uther Pendragon — Trainee'."
+    },
+    {
+      "boss": "sds:uther_pendragon",
+      "hint": "Defeat Uther Pendragon (/function sds:summon/uther_pendragon)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.9
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 25.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:uther_pendragon/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:uther_pendragon/trial",
+          "hint": "Complete the quest 'Uther Pendragon — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.9
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 25.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:uther_pendragon/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:uther_pendragon/trial",
+          "hint": "Complete the quest 'Uther Pendragon — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "magic_strike",
+      "name": "Magic Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 55.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:uther_pendragon/magic_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:uther_pendragon/awaken",
+          "hint": "Complete the quest 'Uther Pendragon — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

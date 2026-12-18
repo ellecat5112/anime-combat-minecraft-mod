@@ -1,0 +1,14 @@
+{
+  "name": "Path of Jelamet",
+  "description": "Every stage of Jelamet: Goddess > Ark.",
+  "steps": [
+    "sds:jelamet/trial",
+    "sds:jelamet/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

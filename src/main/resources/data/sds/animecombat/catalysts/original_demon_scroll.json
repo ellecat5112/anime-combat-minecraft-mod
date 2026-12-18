@@ -1,0 +1,23 @@
+{
+  "name": "Magic Scroll: Original Demon",
+  "hint": "Holds all of Original Demon. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:original_demon"
+    ],
+    "abilities": [
+      "sds:original_demon/darkness",
+      "sds:original_demon/dark_claws",
+      "sds:original_demon/demon_mark",
+      "sds:original_demon/crisis",
+      "sds:original_demon/death_drive",
+      "sds:original_demon/hellblaze",
+      "sds:original_demon/hellblaze_omega"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "name": "Chimera Indura",
+  "description": "The powers of Chimera Indura.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:chimera_indura/trial",
+      "hint": "Complete the quest 'Chimera Indura — Wild'."
+    },
+    {
+      "boss": "sds:chimera_indura",
+      "hint": "Defeat Chimera Indura (/function sds:summon/chimera_indura)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "five_heads",
+      "name": "Five-Headed Bite",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 22.0
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 5,
+        "spread": 30,
+        "range": 12,
+        "knockback": 0.6,
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:chimera_indura/five_heads",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:chimera_indura/trial",
+          "hint": "Complete the quest 'Chimera Indura — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "breath",
+      "name": "Dragon Breath",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "fire_seconds": 5,
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:chimera_indura/breath",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:chimera_indura/awaken",
+          "hint": "Complete the quest 'Chimera Indura — Enraged'."
+        }
+      ]
+    },
+    {
+      "id": "chimera_rampage",
+      "name": "Rampage",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 60.5,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 10,
+        "knockback": 0.8,
+        "explode": 4,
+        "damage": 150,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:chimera_indura/chimera_rampage",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:chimera_indura/awaken",
+          "hint": "Complete the quest 'Chimera Indura — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

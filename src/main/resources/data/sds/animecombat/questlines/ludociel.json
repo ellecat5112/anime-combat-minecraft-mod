@@ -1,0 +1,15 @@
+{
+  "name": "Path of Ludociel",
+  "description": "Every stage of Ludociel: Ark > Flash > Grace.",
+  "steps": [
+    "sds:ludociel/trial",
+    "sds:ludociel/awaken",
+    "sds:ludociel/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

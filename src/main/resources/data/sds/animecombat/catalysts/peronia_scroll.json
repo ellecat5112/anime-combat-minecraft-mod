@@ -1,0 +1,21 @@
+{
+  "name": "Magic Scroll: Peronia",
+  "hint": "Holds all of Peronia. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:peronia"
+    ],
+    "abilities": [
+      "sds:peronia/darkness",
+      "sds:peronia/dark_claws",
+      "sds:peronia/demon_mark",
+      "sds:peronia/marchen_maze",
+      "sds:peronia/demon_mark_strike"
+    ],
+    "modes": []
+  }
+}

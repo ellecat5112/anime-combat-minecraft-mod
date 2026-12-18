@@ -1,0 +1,12 @@
+{
+  "name": "Arthur Pendragon",
+  "description": "The young king of Camelot, who became the vessel of Chaos.",
+  "entity": "sds:arthur_pendragon",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

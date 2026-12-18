@@ -1,0 +1,14 @@
+{
+  "name": "Path of Schwarz",
+  "description": "Every stage of Schwarz: Demon > Demon Mark.",
+  "steps": [
+    "sds:schwarz/trial",
+    "sds:schwarz/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

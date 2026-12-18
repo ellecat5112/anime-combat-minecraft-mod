@@ -1,0 +1,14 @@
+{
+  "name": "Path of Sabunak",
+  "description": "Every stage of Sabunak: Wild > Enraged.",
+  "steps": [
+    "sds:sabunak/trial",
+    "sds:sabunak/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

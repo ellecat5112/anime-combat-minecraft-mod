@@ -1,0 +1,14 @@
+{
+  "name": "Path of Turret",
+  "description": "Every stage of Turret: Trainee > Magic.",
+  "steps": [
+    "sds:turret/trial",
+    "sds:turret/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

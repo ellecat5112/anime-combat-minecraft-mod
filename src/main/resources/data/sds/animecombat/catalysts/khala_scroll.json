@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Khala",
+  "hint": "Holds all of Khala. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:khala"
+    ],
+    "abilities": [
+      "sds:khala/sword_strike",
+      "sds:khala/holy_knight_charge",
+      "sds:khala/shaper"
+    ],
+    "modes": []
+  }
+}

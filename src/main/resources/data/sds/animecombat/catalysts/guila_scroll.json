@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Guila",
+  "hint": "Holds all of Guila. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:guila"
+    ],
+    "abilities": [
+      "sds:guila/explosion",
+      "sds:guila/chain_explosion",
+      "sds:guila/hellblaze"
+    ],
+    "modes": []
+  }
+}

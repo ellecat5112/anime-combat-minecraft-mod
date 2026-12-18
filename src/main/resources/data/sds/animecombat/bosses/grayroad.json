@@ -1,0 +1,12 @@
+{
+  "name": "Grayroad",
+  "description": "The Commandment of Pacifism, a Gray Demon with seven lives.",
+  "entity": "sds:grayroad",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

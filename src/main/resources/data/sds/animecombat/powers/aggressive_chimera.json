@@ -1,0 +1,113 @@
+{
+  "name": "Aggressive Chimera",
+  "description": "The powers of Aggressive Chimera.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:aggressive_chimera/trial",
+      "hint": "Complete the quest 'Aggressive Chimera — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "bite",
+      "name": "Bite",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.2
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 12,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:aggressive_chimera/bite",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:aggressive_chimera/trial",
+          "hint": "Complete the quest 'Aggressive Chimera — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "triple_bite",
+      "name": "Triple Bite",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 12.9
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 3,
+        "spread": 20,
+        "range": 6,
+        "knockback": 0.6,
+        "damage": 14,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:aggressive_chimera/triple_bite",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:aggressive_chimera/trial",
+          "hint": "Complete the quest 'Aggressive Chimera — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "howl",
+      "name": "Howl",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "effects": "weakness:5:1",
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:aggressive_chimera/howl",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:aggressive_chimera/awaken",
+          "hint": "Complete the quest 'Aggressive Chimera — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

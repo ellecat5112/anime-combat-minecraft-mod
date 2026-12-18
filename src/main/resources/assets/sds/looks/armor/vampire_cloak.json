@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "sds:rigs/armor/vampire_cloak_3d",
+      "texture": "sds:textures/look/armor/vampire_cloak_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

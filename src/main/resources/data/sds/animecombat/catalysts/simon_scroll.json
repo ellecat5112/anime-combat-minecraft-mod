@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Simon",
+  "hint": "Holds all of Simon. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:simon"
+    ],
+    "abilities": [
+      "sds:simon/sword_strike",
+      "sds:simon/holy_knight_charge",
+      "sds:simon/stance_sword"
+    ],
+    "modes": []
+  }
+}

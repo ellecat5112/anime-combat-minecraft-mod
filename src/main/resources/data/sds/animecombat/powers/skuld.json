@@ -1,0 +1,115 @@
+{
+  "name": "Skuld",
+  "description": "Skuld.png|True form Shall.png|As Shall |kanji = スクルド |rōmaji = Sukurudo |alias = Goddess of Fate, |race = Giant |gender = Female |age = Unknown (physically 13 years old as Shall) |status = Alive |birth = October 13 |height = 173 cm, 152 cm ",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/giant",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:skuld/trial",
+      "hint": "Complete the quest 'Skuld — Giant'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "creation",
+      "name": "Creation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:stone",
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:skuld/creation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:skuld/trial",
+          "hint": "Complete the quest 'Skuld — Giant'."
+        }
+      ]
+    },
+    {
+      "id": "giant_stomp",
+      "name": "Giant Stomp",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 8,
+        "radius": 5,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:skuld/giant_stomp",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:skuld/trial",
+          "hint": "Complete the quest 'Skuld — Giant'."
+        }
+      ]
+    },
+    {
+      "id": "creation_strike",
+      "name": "Creation Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 61.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:skuld/creation_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:skuld/awaken",
+          "hint": "Complete the quest 'Skuld — Creation'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

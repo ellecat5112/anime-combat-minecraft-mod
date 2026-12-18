@@ -1,0 +1,262 @@
+{
+  "name": "Matrona",
+  "description": "Matrona Anime.png|Anime Matrona appearing before Diane.png|Manga |kanji = マトローナ |rōmaji = Matorōna |alias = Fang of the Great Earth |age = approx.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/giant",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:matrona/trial",
+      "hint": "Complete the quest 'Matrona — Giant'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "creation",
+      "name": "Creation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.2
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:stone",
+        "damage": 20.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:matrona/creation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:matrona/trial",
+          "hint": "Complete the quest 'Matrona — Giant'."
+        }
+      ]
+    },
+    {
+      "id": "giant_stomp",
+      "name": "Giant Stomp",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 8,
+        "radius": 5,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:matrona/giant_stomp",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:matrona/trial",
+          "hint": "Complete the quest 'Matrona — Giant'."
+        }
+      ]
+    },
+    {
+      "id": "drole_s_dance",
+      "name": "Drole's Dance",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.8
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 8,
+        "radius": 5,
+        "damage": 25.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:matrona/drole_s_dance",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:matrona/trial",
+          "hint": "Complete the quest 'Matrona — Giant'."
+        }
+      ]
+    },
+    {
+      "id": "heavy_metal",
+      "name": "Heavy Metal",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.8
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 25.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:matrona/heavy_metal",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:matrona/trial",
+          "hint": "Complete the quest 'Matrona — Giant'."
+        }
+      ]
+    },
+    {
+      "id": "daichi_no_kiba",
+      "name": "Daichi no Kiba",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 22.9
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "explode": 2,
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:matrona/daichi_no_kiba",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:matrona/awaken",
+          "hint": "Complete the quest 'Matrona — Creation'."
+        }
+      ]
+    },
+    {
+      "id": "saiha",
+      "name": "Saiha",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 22.9
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 42.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:matrona/saiha",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:matrona/awaken",
+          "hint": "Complete the quest 'Matrona — Creation'."
+        }
+      ]
+    },
+    {
+      "id": "gokuaku",
+      "name": "Gokuaku",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 22.9
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:matrona/gokuaku",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:matrona/awaken",
+          "hint": "Complete the quest 'Matrona — Creation'."
+        }
+      ]
+    },
+    {
+      "id": "ryugekisho",
+      "name": "Ryugekisho",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 120,
+        "radius": 3.5,
+        "absorption": 20
+      },
+      "vfx": "sds:matrona/ryugekisho",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:matrona/final",
+          "hint": "Complete the quest 'Matrona — Full Strength'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}
