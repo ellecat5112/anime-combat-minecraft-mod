@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "fma:rigs/armor/ishvalan_trousers_3d",
+      "texture": "fma:textures/look/armor/ishvalan_trousers_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

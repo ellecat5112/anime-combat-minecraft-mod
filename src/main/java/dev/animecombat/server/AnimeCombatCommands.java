@@ -19,6 +19,7 @@ import dev.animecombat.core.progression.Milestone;
 import dev.animecombat.core.progression.MilestoneKind;
 import dev.animecombat.core.quest.ObjectiveTypes;
 import dev.animecombat.core.quest.QuestEvent;
+import dev.animecombat.core.result.Outcome;
 import dev.animecombat.core.registry.ContentRegistry;
 import dev.animecombat.core.slot.CharacterSlot;
 import dev.animecombat.core.slot.PlayerProfile;
@@ -127,10 +128,14 @@ public final class AnimeCombatCommands {
                                                    .executes(
                                                       c -> forEach(
                                                          c,
-                                                         p -> CombatServer.progression()
-                                                            .statService()
-                                                            .setBase(slot(p), id(c, "stat"), IntegerArgument.getInteger(c, "value"))
-                                                            .feedback()
+                                                         p -> {
+                                                            Outcome o = CombatServer.progression()
+                                                               .statService()
+                                                               .setBase(slot(p), id(c, "stat"), IntegerArgument.getInteger(c, "value"));
+                                                            return o.success()
+                                                               ? o.plus(CombatServer.progression().quests().refreshStatObjectives(slot(p), new ServerRewardSink(p))).feedback()
+                                                               : o.feedback();
+                                                         }
                                                       )
                                                    )
                                              )

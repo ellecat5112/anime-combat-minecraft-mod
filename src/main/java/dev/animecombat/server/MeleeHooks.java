@@ -58,7 +58,7 @@ public final class MeleeHooks {
          }
 
          if (data.session().combatMode()) {
-            Step step = engine.comboInput(data.slot(), data.session(), Input.LIGHT, now, new ServerRewardSink(sp));
+            Step step = CombatServer.get().actions().comboInput(sp, Input.LIGHT);
             mult *= stepVisuals(sp, step, target);
          }
 

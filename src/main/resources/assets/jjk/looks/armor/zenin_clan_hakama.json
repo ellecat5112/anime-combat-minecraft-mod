@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "jjk:rigs/armor/zenin_clan_hakama_3d",
+      "texture": "jjk:textures/look/armor/zenin_clan_hakama_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

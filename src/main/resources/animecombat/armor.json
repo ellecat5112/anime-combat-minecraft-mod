@@ -4792,6 +4792,300 @@
       ]
     },
     {
+      "id": "mist_swordsman",
+      "ns": "naruto",
+      "name": "Mist Swordsman Gear",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:water_breathing",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "mist_swordsman_wrap",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "mist_swordsman",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "defense": [
+              3,
+              6,
+              8,
+              3
+            ],
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite"
+          },
+          "label": "naruto.armor_set.mist_swordsman"
+        },
+        {
+          "id": "mist_swordsman_vest",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "mist_swordsman",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "defense": [
+              3,
+              6,
+              8,
+              3
+            ],
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite"
+          },
+          "label": "naruto.armor_set.mist_swordsman"
+        },
+        {
+          "id": "mist_swordsman_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "mist_swordsman",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "defense": [
+              3,
+              6,
+              8,
+              3
+            ],
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite"
+          },
+          "label": "naruto.armor_set.mist_swordsman"
+        },
+        {
+          "id": "mist_swordsman_sandals",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "mist_swordsman",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "defense": [
+              3,
+              6,
+              8,
+              3
+            ],
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite"
+          },
+          "label": "naruto.armor_set.mist_swordsman"
+        }
+      ]
+    },
+    {
+      "id": "zenin_clan",
+      "ns": "jjk",
+      "name": "Zenin Clan Formal Wear",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "zenin_clan_haori",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "zenin_clan",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "defense": [
+              3,
+              6,
+              8,
+              3
+            ],
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite"
+          },
+          "label": "jjk.armor_set.zenin_clan"
+        },
+        {
+          "id": "zenin_clan_hakama",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "zenin_clan",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "defense": [
+              3,
+              6,
+              8,
+              3
+            ],
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite"
+          },
+          "label": "jjk.armor_set.zenin_clan"
+        },
+        {
+          "id": "zenin_clan_zori",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "zenin_clan",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "defense": [
+              3,
+              6,
+              8,
+              3
+            ],
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite"
+          },
+          "label": "jjk.armor_set.zenin_clan"
+        }
+      ]
+    },
+    {
+      "id": "ishvalan_warrior",
+      "ns": "fma",
+      "name": "Ishvalan Warrior Garb",
+      "bonus": [
+        {
+          "effect": "minecraft:fire_resistance",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "ishvalan_head_wrap",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "ishvalan_warrior",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "defense": [
+              3,
+              6,
+              8,
+              3
+            ],
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite"
+          },
+          "label": "fma.armor_set.ishvalan_warrior"
+        },
+        {
+          "id": "ishvalan_battle_jacket",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "ishvalan_warrior",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "defense": [
+              3,
+              6,
+              8,
+              3
+            ],
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite"
+          },
+          "label": "fma.armor_set.ishvalan_warrior"
+        },
+        {
+          "id": "ishvalan_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "ishvalan_warrior",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "defense": [
+              3,
+              6,
+              8,
+              3
+            ],
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite"
+          },
+          "label": "fma.armor_set.ishvalan_warrior"
+        },
+        {
+          "id": "ishvalan_wrapped_sandals",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "ishvalan_warrior",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "defense": [
+              3,
+              6,
+              8,
+              3
+            ],
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite"
+          },
+          "label": "fma.armor_set.ishvalan_warrior"
+        }
+      ]
+    },
+    {
       "id": "zero",
       "ns": "codegeass",
       "name": "Zero's Costume",

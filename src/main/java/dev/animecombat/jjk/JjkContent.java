@@ -405,12 +405,15 @@ public final class JjkContent {
                grant.add(UnlockTarget.power(contracts));
             }
 
+            boolean alreadyBound = slot.isUnlocked(ContentType.ABILITY, contractAbility(def.id()));
             grant.add(UnlockTarget.ability(contractAbility(def.id())));
             if (CombatServer.get().actions().grant(player, grant)) {
                player.sendSystemMessage(
                   Component.translatable(def.ns() + ".contract.bound", new Object[]{Component.translatable(def.langKey())})
                      .withStyle(new ChatFormatting[]{ChatFormatting.AQUA, ChatFormatting.BOLD})
                );
+               questTrigger(player, def.ns() + ":contract/" + def.id());
+            } else if (alreadyBound) {
                questTrigger(player, def.ns() + ":contract/" + def.id());
             }
          }

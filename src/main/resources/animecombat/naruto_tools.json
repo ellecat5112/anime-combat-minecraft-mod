@@ -5709,6 +5709,20 @@
       "tier": 2,
       "element": null,
       "canon": false
+    },
+    {
+      "id": "mist_executioner_cleaver",
+      "archetype": "greatsword",
+      "tier": 3,
+      "element": "water",
+      "canon": true
+    },
+    {
+      "id": "chakra_trident_kunai",
+      "archetype": "kunai",
+      "tier": 3,
+      "element": "lightning",
+      "canon": true
     }
   ]
 }

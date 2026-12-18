@@ -28,6 +28,7 @@ import dev.animecombat.core.slot.SlotService;
 import dev.animecombat.core.text.Feedback;
 import dev.animecombat.core.unlock.UnlockResult;
 import dev.animecombat.network.Payloads;
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 import java.util.function.BiConsumer;
@@ -126,15 +127,14 @@ public final class ServerActions {
       if (!d.session().combatMode()) {
          PlayerDataManager.hint(p, new CombatModeOff().feedback());
       } else {
-         ServerRewardSink sink = new ServerRewardSink(p);
          switch (key) {
             case HEAVY:
-               Step step = engine().comboInput(d.slot(), d.session(), Input.HEAVY, this.now(), sink);
+               Step step = this.comboInput(p, Input.HEAVY);
                MeleeHooks.heavyStrike(p, step);
                break;
             case GUARD:
                d.guardUntil = this.now() + 10L;
-               engine().comboInput(d.slot(), d.session(), Input.GUARD, this.now(), sink);
+               this.comboInput(p, Input.GUARD);
                break;
             case GUARD_HOLD:
                d.guardUntil = this.now() + 10L;
@@ -148,11 +148,14 @@ public final class ServerActions {
          switch (m.kind()) {
             case DASH: {
                boolean airborne = !p.onGround();
-               Move move = engine().dash(d.slot(), d.session(), this.now(), airborne, new ServerRewardSink(p));
+               List<Feedback> questFeedback = new ArrayList<>();
+               Move move = engine().dash(d.slot(), d.session(), this.now(), airborne, new ServerRewardSink(p), questFeedback);
                if (!move.allowed()) {
                   deny(p, move.gate());
                   return;
                }
+
+               this.questFeedback(p, questFeedback);
 
                Vec3 dir = dashDirection(p, m.forward(), m.strafe());
                double speed = 1.1 * move.distanceMultiplier();
@@ -385,6 +388,21 @@ public final class ServerActions {
 
    public void refresh(ServerPlayer p) {
       this.changed(p);
+   }
+
+   public Step comboInput(ServerPlayer p, Input input) {
+      PlayerDataManager.PlayerData d = this.data(p);
+      List<Feedback> fb = new ArrayList<>();
+      Step step = engine().comboInput(d.slot(), d.session(), input, this.now(), new ServerRewardSink(p), fb);
+      this.questFeedback(p, fb);
+      return step;
+   }
+
+   private void questFeedback(ServerPlayer p, List<Feedback> fb) {
+      if (!fb.isEmpty()) {
+         PlayerDataManager.tell(p, fb);
+         this.changed(p);
+      }
    }
 
    public void questEvent(ServerPlayer p, QuestEvent event) {
