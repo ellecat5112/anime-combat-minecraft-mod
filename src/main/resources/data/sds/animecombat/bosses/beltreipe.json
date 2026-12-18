@@ -1,0 +1,12 @@
+{
+  "name": "Beltreipe",
+  "description": "His real identity is revealed to be Daymond, Escanor's older brother and the former prince of the Kingdom of Castellio.",
+  "entity": "sds:beltreipe",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

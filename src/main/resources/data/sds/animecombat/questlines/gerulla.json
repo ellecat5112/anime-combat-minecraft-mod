@@ -1,0 +1,14 @@
+{
+  "name": "Path of Gerulla",
+  "description": "Every stage of Gerulla: Wild > Enraged.",
+  "steps": [
+    "sds:gerulla/trial",
+    "sds:gerulla/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

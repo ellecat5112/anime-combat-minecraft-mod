@@ -1,0 +1,14 @@
+{
+  "name": "Path of Gerheade",
+  "description": "Every stage of Gerheade: Fairy > Awakening.",
+  "steps": [
+    "sds:gerheade/trial",
+    "sds:gerheade/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

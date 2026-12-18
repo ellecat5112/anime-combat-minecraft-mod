@@ -1,0 +1,107 @@
+{
+  "name": "Goat Demon",
+  "description": "The powers of Goat Demon.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:goat_demon/trial",
+      "hint": "Complete the quest 'Goat Demon — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "claw",
+      "name": "Claw Rend",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.9
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 14,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:goat_demon/claw",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:goat_demon/trial",
+          "hint": "Complete the quest 'Goat Demon — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "horn_charge",
+      "name": "Horn Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 13.6
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 16,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:goat_demon/horn_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:goat_demon/trial",
+          "hint": "Complete the quest 'Goat Demon — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "darkness",
+      "name": "Darkness",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 13.6
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 16,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:goat_demon/darkness",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:goat_demon/trial",
+          "hint": "Complete the quest 'Goat Demon — Wild'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

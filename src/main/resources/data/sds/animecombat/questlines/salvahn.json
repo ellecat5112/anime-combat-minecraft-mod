@@ -1,0 +1,14 @@
+{
+  "name": "Path of Salvahn",
+  "description": "Every stage of Salvahn: Wild > Enraged.",
+  "steps": [
+    "sds:salvahn/trial",
+    "sds:salvahn/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

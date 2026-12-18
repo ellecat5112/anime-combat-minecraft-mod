@@ -1,0 +1,21 @@
+{
+  "name": "Magic Scroll: Percival",
+  "hint": "Holds all of Percival. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:percival"
+    ],
+    "abilities": [
+      "sds:percival/meteor_hand",
+      "sds:percival/hope",
+      "sds:percival/slash_squall",
+      "sds:percival/magic_golem",
+      "sds:percival/zarura_n_du"
+    ],
+    "modes": []
+  }
+}

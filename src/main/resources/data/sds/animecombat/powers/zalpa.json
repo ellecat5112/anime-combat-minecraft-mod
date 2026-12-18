@@ -1,0 +1,114 @@
+{
+  "name": "Zalpa",
+  "description": "Zalpa anime.png|Anime Zarpa2.png|Manga |kanji =ザルパ |rōmaji = Zarupa |alias = |age = 51 |status = Alive |birth = May 25 |race = Human |gender = Male |height = 162 cm (5'4\") |weight = 62 kg (137 Ibs) |bloodtype = A |eye = |family = Matrona (s",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:zalpa/trial",
+      "hint": "Complete the quest 'Zalpa — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 13.4
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 15.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:zalpa/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:zalpa/trial",
+          "hint": "Complete the quest 'Zalpa — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 13.4
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 15.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:zalpa/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:zalpa/trial",
+          "hint": "Complete the quest 'Zalpa — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "magic_strike",
+      "name": "Magic Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 34.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:zalpa/magic_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:zalpa/awaken",
+          "hint": "Complete the quest 'Zalpa — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Path of Tarmiel",
+  "description": "Every stage of Tarmiel: Ark > Ocean > Grace.",
+  "steps": [
+    "sds:tarmiel/trial",
+    "sds:tarmiel/awaken",
+    "sds:tarmiel/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

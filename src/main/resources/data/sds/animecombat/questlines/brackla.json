@@ -1,0 +1,14 @@
+{
+  "name": "Path of Brackla",
+  "description": "Every stage of Brackla: Trainee > Magic.",
+  "steps": [
+    "sds:brackla/trial",
+    "sds:brackla/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

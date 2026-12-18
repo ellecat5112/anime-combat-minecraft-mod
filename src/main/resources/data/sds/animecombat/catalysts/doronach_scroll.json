@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Doronach",
+  "hint": "Holds all of Doronach. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:doronach"
+    ],
+    "abilities": [
+      "sds:doronach/sword_strike",
+      "sds:doronach/holy_knight_charge",
+      "sds:doronach/impact"
+    ],
+    "modes": []
+  }
+}

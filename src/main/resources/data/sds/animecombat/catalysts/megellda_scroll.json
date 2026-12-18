@@ -1,0 +1,22 @@
+{
+  "name": "Magic Scroll: Megellda",
+  "hint": "Holds all of Megellda. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:megellda"
+    ],
+    "abilities": [
+      "sds:megellda/ark",
+      "sds:megellda/healing",
+      "sds:megellda/wings_of_light",
+      "sds:megellda/valkyrie_s_prayer",
+      "sds:megellda/requiescat",
+      "sds:megellda/ark_strike"
+    ],
+    "modes": []
+  }
+}

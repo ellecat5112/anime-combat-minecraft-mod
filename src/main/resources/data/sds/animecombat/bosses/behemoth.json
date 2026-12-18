@@ -1,0 +1,12 @@
+{
+  "name": "Behemoth",
+  "description": "The powers of Behemoth.",
+  "entity": "sds:behemoth",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

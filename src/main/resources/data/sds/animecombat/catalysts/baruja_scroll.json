@@ -1,0 +1,22 @@
+{
+  "name": "Magic Scroll: Baruja",
+  "hint": "Holds all of Baruja. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:baruja"
+    ],
+    "abilities": [
+      "sds:baruja/darkness",
+      "sds:baruja/dark_claws",
+      "sds:baruja/demon_mark",
+      "sds:baruja/energy_beam",
+      "sds:baruja/demonic_cannon",
+      "sds:baruja/blade_of_hell"
+    ],
+    "modes": []
+  }
+}

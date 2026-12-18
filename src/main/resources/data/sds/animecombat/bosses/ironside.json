@@ -1,0 +1,12 @@
+{
+  "name": "Ironside",
+  "description": "Armorless Ironside (Anime).png|Anime Iroside without his Chaos Knight Armor.png|Manga |name=Ironside |kanji = イロンシッド |rōmaji = Ironshiddo |alias = Red Knight, Ironside The Assassin |age = 37 , 39 |status = Alive |birth = June 18 |race = Hum",
+  "entity": "sds:ironside",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

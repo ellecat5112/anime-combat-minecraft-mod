@@ -1,0 +1,182 @@
+{
+  "name": "Drole",
+  "description": "The first Giant King, who took a Commandment to save his people.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/commandment",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:drole/trial",
+      "hint": "Complete the quest 'Drole — Patience'."
+    },
+    {
+      "boss": "sds:drole",
+      "hint": "Defeat Drole (/function sds:summon/drole)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "ground",
+      "name": "Ground",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 18.5
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 20,
+        "height": 4,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:stone",
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:drole/ground",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:drole/trial",
+          "hint": "Complete the quest 'Drole — Patience'."
+        }
+      ]
+    },
+    {
+      "id": "drole_dance",
+      "name": "Drole's Dance",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 13.6
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 7,
+        "duration": 120,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "slowness:4:2",
+        "damage": 16,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:drole/drole_dance",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:drole/trial",
+          "hint": "Complete the quest 'Drole — Patience'."
+        }
+      ]
+    },
+    {
+      "id": "magical_eye",
+      "name": "Magical Eye",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 10.8
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:mark",
+      "params": {
+        "range": 30,
+        "duration": 300,
+        "count": 1,
+        "spread": 10,
+        "effects": "glowing:15:0",
+        "damage": 8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:drole/magical_eye",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:drole/awaken",
+          "hint": "Complete the quest 'Drole — Giant King'."
+        }
+      ]
+    },
+    {
+      "id": "oath_commandment",
+      "name": "Commandment of Patience",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 160,
+        "radius": 4,
+        "absorption": 40
+      },
+      "vfx": "sds:drole/oath_commandment",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:drole/awaken",
+          "hint": "Complete the quest 'Drole — Giant King'."
+        }
+      ]
+    },
+    {
+      "id": "drole_ground",
+      "name": "Ground Gladius",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 8,
+        "launch": 1.2,
+        "damage": 90,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:drole/drole_ground",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:drole/awaken",
+          "hint": "Complete the quest 'Drole — Giant King'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

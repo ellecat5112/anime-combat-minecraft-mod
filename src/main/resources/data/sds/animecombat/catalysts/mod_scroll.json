@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Mod",
+  "hint": "Holds all of Mod. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:mod"
+    ],
+    "abilities": [
+      "sds:mod/blood_draining",
+      "sds:mod/bat_swarm",
+      "sds:mod/black_whirlwind",
+      "sds:mod/bloodlust_strike"
+    ],
+    "modes": []
+  }
+}

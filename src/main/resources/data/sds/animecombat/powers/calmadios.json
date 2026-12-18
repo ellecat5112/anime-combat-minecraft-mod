@@ -1,0 +1,172 @@
+{
+  "name": "Calmadios",
+  "description": "Calmadios Anime Closeup.png|Anime Calmadios.png|Manga |kanji = カルマディオス |rōmaji = Karumadiosu |alias = Calmadios the Piety (敬神のカルマディオス Keishin no Karumadiosu) |race = Demon |gender = Male |age = Unknown |status = Unknown |birth = January 25 ",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/demon",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:calmadios/trial",
+      "hint": "Complete the quest 'Calmadios — Demon'."
+    },
+    {
+      "boss": "sds:calmadios",
+      "hint": "Defeat Calmadios (/function sds:summon/calmadios)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "darkness",
+      "name": "Darkness",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:calmadios/darkness",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:calmadios/trial",
+          "hint": "Complete the quest 'Calmadios — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "dark_claws",
+      "name": "Dark Claws",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:calmadios/dark_claws",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:calmadios/trial",
+          "hint": "Complete the quest 'Calmadios — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "demon_mark",
+      "name": "Demon Mark",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:2"
+      },
+      "vfx": "sds:calmadios/demon_mark",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:calmadios/trial",
+          "hint": "Complete the quest 'Calmadios — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "evil_breath",
+      "name": "Evil Breath",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 19.9
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 34.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:calmadios/evil_breath",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:calmadios/trial",
+          "hint": "Complete the quest 'Calmadios — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "demon_mark_strike",
+      "name": "Demon Mark Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 61.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:calmadios/demon_mark_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:calmadios/awaken",
+          "hint": "Complete the quest 'Calmadios — Demon Mark'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

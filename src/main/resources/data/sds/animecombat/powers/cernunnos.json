@@ -1,0 +1,116 @@
+{
+  "name": "Cernunnos",
+  "description": "The powers of Cernunnos.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:cernunnos/trial",
+      "hint": "Complete the quest 'Cernunnos — Wild'."
+    },
+    {
+      "boss": "sds:cernunnos",
+      "hint": "Defeat Cernunnos (/function sds:summon/cernunnos)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "bite",
+      "name": "Bite",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.2
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 12,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:cernunnos/bite",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:cernunnos/trial",
+          "hint": "Complete the quest 'Cernunnos — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "purgatory_howl",
+      "name": "Purgatory Howl",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 22.0
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "effects": "weakness:6:2",
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:cernunnos/purgatory_howl",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:cernunnos/trial",
+          "hint": "Complete the quest 'Cernunnos — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "horn_of_cernunnos",
+      "name": "Horn of Cernunnos",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 80,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:cernunnos/horn_of_cernunnos",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:cernunnos/awaken",
+          "hint": "Complete the quest 'Cernunnos — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

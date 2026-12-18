@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Sennett",
+  "hint": "Holds all of Sennett. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:sennett"
+    ],
+    "abilities": [
+      "sds:sennett/sword_strike",
+      "sds:sennett/holy_knight_charge"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Magic Scroll: Melagaland",
+  "hint": "Holds all of Melagaland. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:melagaland"
+    ],
+    "abilities": [
+      "sds:melagaland/chaos",
+      "sds:melagaland/chaos_creation",
+      "sds:melagaland/venom_waltz",
+      "sds:melagaland/meifu_no_bansan",
+      "sds:melagaland/meian_no_ori",
+      "sds:melagaland/deadly_poison",
+      "sds:melagaland/critical_over"
+    ],
+    "modes": []
+  }
+}

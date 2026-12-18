@@ -1,0 +1,114 @@
+{
+  "name": "Orlondi",
+  "description": "Orlondi Eye Anime.png|Anime Orlondi's_eye_form.png|Manga |race = Vampire |gender = Male |age = 262 |status = Alive |height = 153cm (5'0\") |weight = 48kg (106 Ibs) |bloodtype = AB |birth = January 1 |eye = Red |hair = Yellow |family = n/a |o",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/vampire",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:orlondi/trial",
+      "hint": "Complete the quest 'Orlondi — Vampire'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "blood_draining",
+      "name": "Blood Draining",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "lifesteal": 0.8,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:orlondi/blood_draining",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:orlondi/trial",
+          "hint": "Complete the quest 'Orlondi — Vampire'."
+        }
+      ]
+    },
+    {
+      "id": "bat_swarm",
+      "name": "Bat Swarm",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:orlondi/bat_swarm",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:orlondi/trial",
+          "hint": "Complete the quest 'Orlondi — Vampire'."
+        }
+      ]
+    },
+    {
+      "id": "bloodlust_strike",
+      "name": "Bloodlust Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 39.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:orlondi/bloodlust_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:orlondi/awaken",
+          "hint": "Complete the quest 'Orlondi — Bloodlust'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

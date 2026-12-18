@@ -1,0 +1,315 @@
+{
+  "name": "Lillia",
+  "description": "Lilia Grand Cross.png|Normal Awakened Lilia.png|Awakened |kanji = リリア |rōmaji = Riria |alias = Doombringer, Mastermind, Lillia of Desire |race = Human (Druid) |gender = Female |age = Unknown |status = Alive |birth = November 13 |height = 16",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/druid",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:lillia/trial",
+      "hint": "Complete the quest 'Lillia — Trial'."
+    },
+    {
+      "boss": "sds:lillia",
+      "hint": "Defeat Lillia (/function sds:summon/lillia)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "purification",
+      "name": "Purification",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:lillia/purification",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:lillia/trial",
+          "hint": "Complete the quest 'Lillia — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "druid_healing",
+      "name": "Druid Healing",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 30
+      },
+      "vfx": "sds:lillia/druid_healing",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:lillia/trial",
+          "hint": "Complete the quest 'Lillia — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "la_sylphide",
+      "name": "La Sylphide",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 19.9
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 34.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:lillia/la_sylphide",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:lillia/trial",
+          "hint": "Complete the quest 'Lillia — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "requiem",
+      "name": "Requiem",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 19.9
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 34.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:lillia/requiem",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:lillia/trial",
+          "hint": "Complete the quest 'Lillia — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "star_link",
+      "name": "Star Link",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:wolf",
+        "count": 2,
+        "duration": 400,
+        "health": 30
+      },
+      "vfx": "sds:lillia/star_link",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:lillia/awaken",
+          "hint": "Complete the quest 'Lillia — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "pathetique",
+      "name": "Pathetique",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 28.2
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 57.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:lillia/pathetique",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:lillia/awaken",
+          "hint": "Complete the quest 'Lillia — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "eroica",
+      "name": "Eroica",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "sds:lillia/eroica",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:lillia/awaken",
+          "hint": "Complete the quest 'Lillia — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "free_shooter",
+      "name": "Free Shooter",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 38.9
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 88.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:lillia/free_shooter",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:lillia/final",
+          "hint": "Complete the quest 'Lillia — Mastery'."
+        }
+      ]
+    },
+    {
+      "id": "la_traviata",
+      "name": "La Traviata",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "stamina": 38.9
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 88.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:lillia/la_traviata",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:lillia/final",
+          "hint": "Complete the quest 'Lillia — Mastery'."
+        }
+      ]
+    },
+    {
+      "id": "leviathan",
+      "name": "Leviathan",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "explode": 2,
+        "damage": 88.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:lillia/leviathan",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:lillia/final",
+          "hint": "Complete the quest 'Lillia — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

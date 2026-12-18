@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Empty",
+  "hint": "Holds all of Empty. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:empties"
+    ],
+    "abilities": [
+      "sds:empties/claw",
+      "sds:empties/empty_slash"
+    ],
+    "modes": []
+  }
+}

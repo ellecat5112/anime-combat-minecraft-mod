@@ -1,0 +1,15 @@
+{
+  "name": "Path of Tristan",
+  "description": "Every stage of Tristan: Prince > Goddess Light > Knight of Pestilence.",
+  "steps": [
+    "sds:tristan_liones/trial",
+    "sds:tristan_liones/awaken",
+    "sds:tristan_liones/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

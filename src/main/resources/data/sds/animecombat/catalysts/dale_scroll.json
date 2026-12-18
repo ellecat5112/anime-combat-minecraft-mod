@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Dale",
+  "hint": "Holds all of Dale. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:dale"
+    ],
+    "abilities": [
+      "sds:dale/sword_strike",
+      "sds:dale/holy_knight_charge",
+      "sds:dale/mute"
+    ],
+    "modes": []
+  }
+}

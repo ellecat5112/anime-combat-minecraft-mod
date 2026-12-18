@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Arden",
+  "hint": "Holds all of Arden. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:arden"
+    ],
+    "abilities": [
+      "sds:arden/sword_strike",
+      "sds:arden/holy_knight_charge",
+      "sds:arden/vain",
+      "sds:arden/magic_strike"
+    ],
+    "modes": []
+  }
+}

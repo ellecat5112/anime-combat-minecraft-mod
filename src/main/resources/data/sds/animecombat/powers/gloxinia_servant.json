@@ -1,0 +1,84 @@
+{
+  "name": "Gloxinia Servant",
+  "description": "The powers of Gloxinia Servant.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:gloxinia_servant/trial",
+      "hint": "Complete the quest 'Gloxinia Servant — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "vine_lash",
+      "name": "Vine Lash",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.0
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:gloxinia_servant/vine_lash",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gloxinia_servant/trial",
+          "hint": "Complete the quest 'Gloxinia Servant — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "root_bind",
+      "name": "Root Bind",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:freeze_frame",
+      "params": {
+        "range": 10,
+        "duration": 40,
+        "freeze_seconds": 4,
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gloxinia_servant/root_bind",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gloxinia_servant/awaken",
+          "hint": "Complete the quest 'Gloxinia Servant — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

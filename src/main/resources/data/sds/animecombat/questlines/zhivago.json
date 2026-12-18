@@ -1,0 +1,13 @@
+{
+  "name": "Path of Zhivago",
+  "description": "Every stage of Zhivago: Trial.",
+  "steps": [
+    "sds:zhivago/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "name": "Tyr",
+  "description": "Tyr, also known as the God of War, is an original character in The Seven Deadly Sins: Grand Cross mobile game appearing in Ragnarok: Fate of Gods.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/god",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:tyr/trial",
+      "hint": "Complete the quest 'Tyr — God'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "divine_power",
+      "name": "Divine Power",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.2
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 20.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:tyr/divine_power",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tyr/trial",
+          "hint": "Complete the quest 'Tyr — God'."
+        }
+      ]
+    },
+    {
+      "id": "divine_guard",
+      "name": "Divine Guard",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 120,
+        "radius": 3.5,
+        "absorption": 20
+      },
+      "vfx": "sds:tyr/divine_guard",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tyr/trial",
+          "hint": "Complete the quest 'Tyr — God'."
+        }
+      ]
+    },
+    {
+      "id": "art_of_war",
+      "name": "Art of War",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 42.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:tyr/art_of_war",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tyr/awaken",
+          "hint": "Complete the quest 'Tyr — Divinity'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

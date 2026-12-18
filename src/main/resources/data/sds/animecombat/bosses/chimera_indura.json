@@ -1,0 +1,12 @@
+{
+  "name": "Chimera Indura",
+  "description": "The powers of Chimera Indura.",
+  "entity": "sds:chimera_indura",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

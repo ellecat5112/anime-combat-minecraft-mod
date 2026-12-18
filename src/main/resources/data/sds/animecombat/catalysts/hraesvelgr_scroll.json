@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Hraesvelgr",
+  "hint": "Holds all of Hraesvelgr. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:hraesvelgr"
+    ],
+    "abilities": [
+      "sds:hraesvelgr/gale",
+      "sds:hraesvelgr/dive",
+      "sds:hraesvelgr/corpse_wind"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "name": "Nanashi",
+  "description": "Nanashi (4KOA Anime).png|Anime (4KOA) Nanashi (4KOA).png|Manga (4KOA) Nanashi Anime (WotG).png|Anime (7DS) Nanashi current appearance.png|Manga (7DS) |kanji = ななし |rōmaji = Nanashi |race = Goddess |gender = Male |age = 3,500 |height = 176 c",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/goddess",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:nanashi/trial",
+      "hint": "Complete the quest 'Nanashi — Goddess'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "ark",
+      "name": "Ark",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.2
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 20.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:nanashi/ark",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:nanashi/trial",
+          "hint": "Complete the quest 'Nanashi — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "healing",
+      "name": "Healing",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "sds:nanashi/healing",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:nanashi/trial",
+          "hint": "Complete the quest 'Nanashi — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "wings_of_light",
+      "name": "Wings of Light",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:nanashi/wings_of_light",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:nanashi/trial",
+          "hint": "Complete the quest 'Nanashi — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "iai",
+      "name": "Iai",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.8
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 25.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:nanashi/iai",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:nanashi/trial",
+          "hint": "Complete the quest 'Nanashi — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "mujo_no_taki",
+      "name": "Mujo no Taki",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.8
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 25.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:nanashi/mujo_no_taki",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:nanashi/trial",
+          "hint": "Complete the quest 'Nanashi — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "hijo_no_oroshi",
+      "name": "Hijo no Oroshi",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 22.9
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:nanashi/hijo_no_oroshi",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:nanashi/awaken",
+          "hint": "Complete the quest 'Nanashi — Ark'."
+        }
+      ]
+    },
+    {
+      "id": "invigorate",
+      "name": "Invigorate",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "sds:nanashi/invigorate",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:nanashi/awaken",
+          "hint": "Complete the quest 'Nanashi — Ark'."
+        }
+      ]
+    },
+    {
+      "id": "saint_coat",
+      "name": "Saint Coat",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 120,
+        "radius": 3.5,
+        "absorption": 20
+      },
+      "vfx": "sds:nanashi/saint_coat",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:nanashi/awaken",
+          "hint": "Complete the quest 'Nanashi — Ark'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

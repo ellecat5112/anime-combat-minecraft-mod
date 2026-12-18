@@ -1,0 +1,14 @@
+{
+  "name": "Path of Teaninich",
+  "description": "Every stage of Teaninich: Trainee > Magic.",
+  "steps": [
+    "sds:teaninich/trial",
+    "sds:teaninich/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

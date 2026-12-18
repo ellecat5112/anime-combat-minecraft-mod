@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Brackla",
+  "hint": "Holds all of Brackla. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:brackla"
+    ],
+    "abilities": [
+      "sds:brackla/sword_strike",
+      "sds:brackla/holy_knight_charge",
+      "sds:brackla/death_angle_shot",
+      "sds:brackla/snipe"
+    ],
+    "modes": []
+  }
+}

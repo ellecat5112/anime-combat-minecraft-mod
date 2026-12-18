@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "sds:item/egg/dubs_full_size_spawn_egg"
+  }
+}

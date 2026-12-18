@@ -1,0 +1,144 @@
+{
+  "name": "Ruin",
+  "description": "Ruin armorless.png|Anime Ruin face.png|Manga |kanji = ルイン |rōmaji = Ruin |alias = Lord Ruin, Bringer of Ruin to the Seven Deadly Sins |status = Deceased |birth = September 15 |race = Human |height = 200cm (6'6½\") |gender = Male |eye = Black",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:ruin/trial",
+      "hint": "Complete the quest 'Ruin — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ruin/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ruin/trial",
+          "hint": "Complete the quest 'Ruin — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ruin/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ruin/trial",
+          "hint": "Complete the quest 'Ruin — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "hypnotic_illusion",
+      "name": "Hypnotic Illusion",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 22.9
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 24,
+        "others": 1,
+        "effects": "nausea:5:0",
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:ruin/hypnotic_illusion",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ruin/awaken",
+          "hint": "Complete the quest 'Ruin — Magic'."
+        }
+      ]
+    },
+    {
+      "id": "hardening",
+      "name": "Hardening",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 42.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ruin/hardening",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ruin/awaken",
+          "hint": "Complete the quest 'Ruin — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Estia",
+  "description": "Every stage of Estia: Trainee.",
+  "steps": [
+    "sds:estia/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

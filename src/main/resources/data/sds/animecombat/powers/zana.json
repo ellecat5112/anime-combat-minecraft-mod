@@ -1,0 +1,143 @@
+{
+  "name": "Zana",
+  "description": "Zanais King and Diane's fourthborn child and a princess of the Fairy Realm.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/hybrid",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:zana/trial",
+      "hint": "Complete the quest 'Zana — Hybrid'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "levitation",
+      "name": "Levitation",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:zana/levitation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:zana/trial",
+          "hint": "Complete the quest 'Zana — Hybrid'."
+        }
+      ]
+    },
+    {
+      "id": "creation",
+      "name": "Creation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:mossy_cobblestone",
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:zana/creation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:zana/trial",
+          "hint": "Complete the quest 'Zana — Hybrid'."
+        }
+      ]
+    },
+    {
+      "id": "quad_hammer",
+      "name": "Quad Hammer",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.7
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 8,
+        "radius": 5,
+        "damage": 22.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:zana/quad_hammer",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:zana/trial",
+          "hint": "Complete the quest 'Zana — Hybrid'."
+        }
+      ]
+    },
+    {
+      "id": "awakening_strike",
+      "name": "Awakening Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 39.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:zana/awakening_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:zana/awaken",
+          "hint": "Complete the quest 'Zana — Awakening'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

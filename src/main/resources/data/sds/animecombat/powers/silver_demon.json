@@ -1,0 +1,110 @@
+{
+  "name": "Silver Demon",
+  "description": "The powers of Silver Demon.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:silver_demon/trial",
+      "hint": "Complete the quest 'Silver Demon — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "claw",
+      "name": "Claw Rend",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.9
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 14,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:silver_demon/claw",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:silver_demon/trial",
+          "hint": "Complete the quest 'Silver Demon — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "iron_body",
+      "name": "Iron Body",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "resistance:10:2"
+      },
+      "vfx": "sds:silver_demon/iron_body",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:silver_demon/trial",
+          "hint": "Complete the quest 'Silver Demon — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "hellblaze",
+      "name": "Hellblaze",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:silver_demon/hellblaze",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:silver_demon/awaken",
+          "hint": "Complete the quest 'Silver Demon — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

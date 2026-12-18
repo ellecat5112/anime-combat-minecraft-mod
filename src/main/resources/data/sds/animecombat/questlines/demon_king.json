@@ -1,0 +1,15 @@
+{
+  "name": "Path of Demon King",
+  "description": "Every stage of Demon King: Demon King > The Ruler > Death Zero.",
+  "steps": [
+    "sds:demon_king/trial",
+    "sds:demon_king/awaken",
+    "sds:demon_king/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

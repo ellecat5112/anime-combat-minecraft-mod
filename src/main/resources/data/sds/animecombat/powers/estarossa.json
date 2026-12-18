@@ -1,0 +1,243 @@
+{
+  "name": "Estarossa",
+  "description": "Meliodas' \"brother\" and Commandment of Love, really the Archangel Mael under a spell.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/commandment",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:estarossa/trial",
+      "hint": "Complete the quest 'Estarossa — Love'."
+    },
+    {
+      "boss": "sds:estarossa",
+      "hint": "Defeat Estarossa (/function sds:summon/estarossa)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "full_counter",
+      "name": "Full Counter",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.0
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:repulse",
+      "params": {
+        "range": 20,
+        "radius": 3,
+        "knockback": 2.4,
+        "launch": 0.6,
+        "damage": 20,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:estarossa/full_counter",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:estarossa/trial",
+          "hint": "Complete the quest 'Estarossa — Love'."
+        }
+      ]
+    },
+    {
+      "id": "darkness",
+      "name": "Darkness",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.7
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 22,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:estarossa/darkness",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:estarossa/trial",
+          "hint": "Complete the quest 'Estarossa — Love'."
+        }
+      ]
+    },
+    {
+      "id": "hellblaze",
+      "name": "Hellblaze",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 19.9
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 24,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 6,
+        "damage": 34,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:estarossa/hellblaze",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:estarossa/awaken",
+          "hint": "Complete the quest 'Estarossa — Demon Mark'."
+        }
+      ]
+    },
+    {
+      "id": "divine_slash",
+      "name": "Divine Slash",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 18.5
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 8,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 30,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:estarossa/divine_slash",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:estarossa/awaken",
+          "hint": "Complete the quest 'Estarossa — Demon Mark'."
+        }
+      ]
+    },
+    {
+      "id": "love_commandment",
+      "name": "Commandment of Love",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 9.4
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 8,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 0,
+        "follow": 1,
+        "effects": "weakness:5:3",
+        "damage": 4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:estarossa/love_commandment",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:estarossa/awaken",
+          "hint": "Complete the quest 'Estarossa — Demon Mark'."
+        }
+      ]
+    },
+    {
+      "id": "greatest_sun",
+      "name": "Greatest Sun",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 39.5
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 40,
+        "radius": 7,
+        "launch": 0.5,
+        "fire_seconds": 8,
+        "damage": 90,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:estarossa/greatest_sun",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:estarossa/final",
+          "hint": "Complete the quest 'Estarossa — Mael'."
+        }
+      ]
+    },
+    {
+      "id": "helios_fair",
+      "name": "Helios Fair",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 3,
+        "damage": 110,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:estarossa/helios_fair",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:estarossa/final",
+          "hint": "Complete the quest 'Estarossa — Mael'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

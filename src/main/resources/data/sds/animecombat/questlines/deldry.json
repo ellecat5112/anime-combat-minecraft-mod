@@ -1,0 +1,14 @@
+{
+  "name": "Path of Deldry",
+  "description": "Every stage of Deldry: Trainee > Magic.",
+  "steps": [
+    "sds:deldry/trial",
+    "sds:deldry/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

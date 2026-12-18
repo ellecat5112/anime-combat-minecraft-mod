@@ -1,0 +1,50 @@
+{
+  "name": "Ban — Snatch",
+  "description": "Awaken Snatch. Unlocks: Fox Hunt, Hunter Fest, Banishing Kill.",
+  "requirements": {
+    "stamina": 40
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "sds:ban/snatch",
+      "count": 12,
+      "description": "Use Snatch 12 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "sds:ban/physical_hunt",
+      "count": 12,
+      "description": "Use Physical Hunt 12 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#sds:demons",
+      "count": 15,
+      "description": "Defeat 15 demons"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "sds:ban/trial"
+  ]
+}

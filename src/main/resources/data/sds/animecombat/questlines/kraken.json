@@ -1,0 +1,14 @@
+{
+  "name": "Path of Kraken",
+  "description": "Every stage of Kraken: Wild > Enraged.",
+  "steps": [
+    "sds:kraken/trial",
+    "sds:kraken/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

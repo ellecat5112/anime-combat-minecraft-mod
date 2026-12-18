@@ -1,0 +1,14 @@
+{
+  "name": "Path of Skadi",
+  "description": "Every stage of Skadi: Giant > Creation.",
+  "steps": [
+    "sds:skadi/trial",
+    "sds:skadi/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Magic Scroll: Escanor",
+  "hint": "Holds all of Escanor. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:escanor"
+    ],
+    "abilities": [
+      "sds:escanor/super_slash",
+      "sds:escanor/pride",
+      "sds:escanor/cruel_sun",
+      "sds:escanor/pride_flare",
+      "sds:escanor/divine_sword",
+      "sds:escanor/divine_spear",
+      "sds:escanor/the_one",
+      "sds:escanor/crazy_prominence",
+      "sds:escanor/final_prominence"
+    ],
+    "modes": []
+  }
+}

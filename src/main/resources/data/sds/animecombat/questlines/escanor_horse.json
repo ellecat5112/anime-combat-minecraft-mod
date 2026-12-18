@@ -1,0 +1,13 @@
+{
+  "name": "Path of Escanor the Horse",
+  "description": "Every stage of Escanor the Horse: Wild.",
+  "steps": [
+    "sds:escanor_horse/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

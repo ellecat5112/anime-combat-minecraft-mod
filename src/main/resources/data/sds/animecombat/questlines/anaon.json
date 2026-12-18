@@ -1,0 +1,14 @@
+{
+  "name": "Path of Anaon",
+  "description": "Every stage of Anaon: Wild > Enraged.",
+  "steps": [
+    "sds:anaon/trial",
+    "sds:anaon/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

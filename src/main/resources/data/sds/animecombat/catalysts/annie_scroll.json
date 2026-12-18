@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Annie",
+  "hint": "Holds all of Annie. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:annie"
+    ],
+    "abilities": [
+      "sds:annie/sword_strike",
+      "sds:annie/holy_knight_charge"
+    ],
+    "modes": []
+  }
+}

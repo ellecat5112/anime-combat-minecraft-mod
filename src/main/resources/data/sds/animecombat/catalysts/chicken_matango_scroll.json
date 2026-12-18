@@ -1,0 +1,17 @@
+{
+  "name": "Magic Scroll: Chicken-Matango",
+  "hint": "Holds all of Chicken-Matango. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:chicken_matango"
+    ],
+    "abilities": [
+      "sds:chicken_matango/spores"
+    ],
+    "modes": []
+  }
+}

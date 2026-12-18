@@ -1,0 +1,14 @@
+{
+  "name": "Path of Sword Wolf",
+  "description": "Every stage of Sword Wolf: Wild > Enraged.",
+  "steps": [
+    "sds:sword_wolf/trial",
+    "sds:sword_wolf/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

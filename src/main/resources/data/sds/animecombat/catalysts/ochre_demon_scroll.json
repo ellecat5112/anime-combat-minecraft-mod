@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Ochre Demon",
+  "hint": "Holds all of Ochre Demon. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:ochre_demon"
+    ],
+    "abilities": [
+      "sds:ochre_demon/claw",
+      "sds:ochre_demon/sting",
+      "sds:ochre_demon/six_arm_rend"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Copper Demon",
+  "description": "Every stage of Copper Demon: Wild > Enraged.",
+  "steps": [
+    "sds:copper_demon/trial",
+    "sds:copper_demon/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,2637 @@
+{
+  "_comment": "Seven Deadly Sins: weapon stages (unlocked by abilities for players, by health for mobs) and transformations (a mob becomes its next form at mob_health).",
+  "weapons": {
+    "sds:lostvayne": {
+      "stages": [
+        {
+          "id": "dragon_handle",
+          "name": "Dragon Handle",
+          "damage": 7,
+          "speed": -2.0,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "lostvayne",
+          "name": "Lostvayne (Sacred Treasure)",
+          "damage": 11,
+          "speed": -1.6,
+          "reach": 0.3,
+          "mob_health": 0.7,
+          "shout": "Lostvayne! Pilot Phantoms!",
+          "rarity": "rare",
+          "ability": "sds:meliodas/jitsuzo_bunshin"
+        },
+        {
+          "id": "assault",
+          "name": "Lostvayne (Assault Mode)",
+          "damage": 17,
+          "speed": -1.4,
+          "reach": 0.5,
+          "mob_health": 0.35,
+          "shout": "I'll show you true despair.",
+          "rarity": "epic",
+          "ability": "sds:meliodas/kami_chigiri"
+        }
+      ]
+    },
+    "sds:gideon": {
+      "stages": [
+        {
+          "id": "gideon",
+          "name": "War Hammer Gideon",
+          "damage": 12,
+          "speed": -3.2,
+          "reach": 1.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "heavy_metal",
+          "name": "Gideon (Heavy Metal)",
+          "damage": 16,
+          "speed": -3.2,
+          "reach": 1.0,
+          "mob_health": 0.7,
+          "shout": "Heavy Metal!",
+          "rarity": "rare",
+          "ability": "sds:diane/ground_gladius"
+        },
+        {
+          "id": "drole",
+          "name": "Gideon (Drole's Trial)",
+          "damage": 21,
+          "speed": -3.0,
+          "reach": 1.5,
+          "mob_health": 0.35,
+          "shout": "Ground Gladius!",
+          "rarity": "epic",
+          "ability": "sds:diane/drole_dance"
+        }
+      ]
+    },
+    "sds:courechouse": {
+      "stages": [
+        {
+          "id": "three",
+          "name": "Three-Section Staff",
+          "damage": 7,
+          "speed": -2.2,
+          "reach": 1.5,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "courechouse",
+          "name": "Courechouse (Sacred Treasure)",
+          "damage": 10,
+          "speed": -2.0,
+          "reach": 2.5,
+          "mob_health": 0.7,
+          "shout": "Fox Hunt!",
+          "rarity": "rare",
+          "ability": "sds:ban/fox_hunt"
+        },
+        {
+          "id": "purgatory",
+          "name": "Courechouse (Purgatory)",
+          "damage": 15,
+          "speed": -1.8,
+          "reach": 3.0,
+          "mob_health": 0.35,
+          "shout": "Snatch... everything!",
+          "rarity": "epic",
+          "ability": "sds:ban/crazy_hunt"
+        }
+      ]
+    },
+    "sds:chastiefol": {
+      "stages": [
+        {
+          "id": "pillow",
+          "name": "Chastiefol (Guardian Pillow)",
+          "damage": 5,
+          "speed": -2.0,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "spear",
+          "name": "Spirit Spear Chastiefol",
+          "damage": 11,
+          "speed": -2.6,
+          "reach": 2.0,
+          "mob_health": 0.7,
+          "shout": "Chastiefol, first form: Spirit Spear!",
+          "rarity": "rare",
+          "ability": "sds:king/sunflower"
+        },
+        {
+          "id": "true",
+          "name": "Chastiefol (True Spirit Spear)",
+          "damage": 17,
+          "speed": -2.4,
+          "reach": 3.0,
+          "mob_health": 0.35,
+          "shout": "Fairy King's Forest, answer me!",
+          "rarity": "epic",
+          "ability": "sds:king/fall_of_heaven"
+        }
+      ]
+    },
+    "sds:herritt": {
+      "stages": [
+        {
+          "id": "herritt",
+          "name": "Twin Bow Herritt",
+          "damage": 7,
+          "speed": -1.2,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "nightmare",
+          "name": "Herritt (Nightmare Teller)",
+          "damage": 12,
+          "speed": -1.0,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Nightmare Teller.",
+          "rarity": "epic",
+          "ability": "sds:gowther/blackout_arrow"
+        }
+      ]
+    },
+    "sds:aldan": {
+      "stages": [
+        {
+          "id": "staff",
+          "name": "Merlin's Staff",
+          "damage": 6,
+          "speed": -2.0,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "aldan",
+          "name": "Morning Star Aldan",
+          "damage": 10,
+          "speed": -2.0,
+          "reach": 0.5,
+          "mob_health": 0.7,
+          "shout": "Aldan, fly.",
+          "rarity": "rare",
+          "ability": "sds:merlin/perfect_cube"
+        },
+        {
+          "id": "infinity",
+          "name": "Aldan (Infinity)",
+          "damage": 15,
+          "speed": -1.8,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Infinity. My spells never end.",
+          "rarity": "epic",
+          "ability": "sds:merlin/endless_whirl"
+        }
+      ]
+    },
+    "sds:rhitta": {
+      "stages": [
+        {
+          "id": "night",
+          "name": "Divine Axe Rhitta (Night)",
+          "damage": 8,
+          "speed": -3.2,
+          "reach": 0.5,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "rhitta",
+          "name": "Divine Axe Rhitta (Sunshine)",
+          "damage": 15,
+          "speed": -3.0,
+          "reach": 1.0,
+          "mob_health": 0.7,
+          "shout": "Who decided that?",
+          "rarity": "rare",
+          "ability": "sds:escanor/cruel_sun"
+        },
+        {
+          "id": "the_one",
+          "name": "Divine Axe Rhitta (The One)",
+          "damage": 22,
+          "speed": -2.8,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "The One... Escanor!",
+          "rarity": "epic",
+          "ability": "sds:escanor/divine_spear"
+        }
+      ]
+    },
+    "sds:excalibur": {
+      "stages": [
+        {
+          "id": "knight",
+          "name": "Arthur's Sword",
+          "damage": 7,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "excalibur",
+          "name": "Holy Sword Excalibur",
+          "damage": 13,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.7,
+          "shout": "Excalibur, lend me your strength!",
+          "rarity": "rare",
+          "ability": "sds:arthur_pendragon/sequence"
+        },
+        {
+          "id": "chaos",
+          "name": "Excalibur (King of Chaos)",
+          "damage": 19,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Chaos, obey your king.",
+          "rarity": "epic",
+          "ability": "sds:arthur_pendragon/chaos"
+        }
+      ]
+    },
+    "sds:basquias": {
+      "stages": [
+        {
+          "id": "basquias",
+          "name": "Spirit Spear Basquias",
+          "damage": 13,
+          "speed": -2.4,
+          "reach": 2.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "dark",
+          "name": "Basquias (Commandment of Repose)",
+          "damage": 18,
+          "speed": -2.2,
+          "reach": 2.5,
+          "mob_health": 0.5,
+          "shout": "Basquias, fourth form: Exterminate Ray!",
+          "rarity": "epic",
+          "ability": "sds:gloxinia/repose_commandment"
+        }
+      ]
+    },
+    "sds:galand_halberd": {
+      "stages": [
+        {
+          "id": "halberd",
+          "name": "Galand's Halberd",
+          "damage": 14,
+          "speed": -3.0,
+          "reach": 1.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "critical",
+          "name": "Halberd (Critical Over)",
+          "damage": 20,
+          "speed": -2.8,
+          "reach": 1.5,
+          "mob_health": 0.5,
+          "shout": "Critical Over!",
+          "rarity": "epic",
+          "ability": "sds:galand/critical_over"
+        }
+      ]
+    },
+    "sds:zeldris_sword": {
+      "stages": [
+        {
+          "id": "sword",
+          "name": "Zeldris' Sword",
+          "damage": 13,
+          "speed": -2.2,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "god",
+          "name": "Zeldris' Sword (God)",
+          "damage": 19,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.45,
+          "shout": "Ominous Nebula.",
+          "rarity": "epic",
+          "ability": "sds:zeldris/ominous_bind"
+        }
+      ]
+    },
+    "sds:demon_king_sword": {
+      "stages": [
+        {
+          "id": "sword",
+          "name": "Demon King's Broadsword",
+          "damage": 24,
+          "speed": -2.8,
+          "reach": 1.5,
+          "mob_health": 1.0,
+          "rarity": "epic"
+        }
+      ]
+    },
+    "sds:chandler_cane": {
+      "stages": [
+        {
+          "id": "cane",
+          "name": "Chandler's Cane",
+          "damage": 8,
+          "speed": -2.0,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "drawn",
+          "name": "Sword Cane (Drawn)",
+          "damage": 16,
+          "speed": -1.6,
+          "reach": 1.0,
+          "mob_health": 0.5,
+          "shout": "Young Master, I shall end this.",
+          "rarity": "epic",
+          "ability": "sds:chandler/dragon_claw"
+        }
+      ]
+    },
+    "sds:cusack_hilts": {
+      "stages": [
+        {
+          "id": "hilts",
+          "name": "Dual Sword Hilts",
+          "damage": 8,
+          "speed": -1.6,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "blades",
+          "name": "Dual Sword Hilts (Resonant)",
+          "damage": 16,
+          "speed": -1.6,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Resonant.",
+          "rarity": "epic",
+          "ability": "sds:cusack/kuroikazuchi"
+        }
+      ]
+    },
+    "sds:melagaland_halberd": {
+      "stages": [
+        {
+          "id": "halberd",
+          "name": "Chaos Halberd",
+          "damage": 18,
+          "speed": -2.8,
+          "reach": 1.5,
+          "mob_health": 1.0,
+          "rarity": "epic"
+        }
+      ]
+    },
+    "sds:liz_sword": {
+      "stages": [
+        {
+          "id": "sword",
+          "name": "Liz's Sword",
+          "damage": 7,
+          "speed": -2.0,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:ark_sword": {
+      "stages": [
+        {
+          "id": "blade",
+          "name": "Blade of Light",
+          "damage": 12,
+          "speed": -2.0,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "flash",
+          "name": "Blade of Light (Flash)",
+          "damage": 17,
+          "speed": -1.8,
+          "reach": 1.0,
+          "mob_health": 0.5,
+          "shout": "Flash!",
+          "rarity": "epic",
+          "ability": "sds:ludociel/flash"
+        }
+      ]
+    },
+    "sds:chaos_staff": {
+      "stages": [
+        {
+          "id": "staff",
+          "name": "Chaos Staff",
+          "damage": 8,
+          "speed": -2.2,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Chaos Staff (Awakened)",
+          "damage": 13,
+          "speed": -2.0,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Chaos, answer!",
+          "rarity": "rare"
+        }
+      ]
+    },
+    "sds:gilthunder_sword": {
+      "stages": [
+        {
+          "id": "sword",
+          "name": "Gilthunder's Sword",
+          "damage": 9,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "thunderbolt",
+          "name": "Gilthunder's Sword (Thunderbolt)",
+          "damage": 13,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.6,
+          "shout": "Thunderbolt!",
+          "rarity": "rare",
+          "ability": "sds:gilthunder/thunderbolt"
+        }
+      ]
+    },
+    "sds:howzer_lance": {
+      "stages": [
+        {
+          "id": "lance",
+          "name": "Howzer's Lance",
+          "damage": 9,
+          "speed": -2.8,
+          "reach": 1.5,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "tempest",
+          "name": "Howzer's Lance (Tempest)",
+          "damage": 13,
+          "speed": -2.6,
+          "reach": 2.0,
+          "mob_health": 0.6,
+          "shout": "Tempest!",
+          "rarity": "rare",
+          "ability": "sds:howzer/double_tornado"
+        }
+      ]
+    },
+    "sds:dreyfus_sword": {
+      "stages": [
+        {
+          "id": "sword",
+          "name": "Dreyfus' Sword",
+          "damage": 11,
+          "speed": -2.8,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "fraudrin",
+          "name": "Dreyfus' Sword (Fraudrin)",
+          "damage": 16,
+          "speed": -2.6,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Full Size!",
+          "rarity": "epic",
+          "ability": "sds:dreyfus/full_size"
+        }
+      ]
+    },
+    "sds:hendrickson_sword": {
+      "stages": [
+        {
+          "id": "sword",
+          "name": "Hendrickson's Sword",
+          "damage": 8,
+          "speed": -2.0,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "acid",
+          "name": "Hendrickson's Sword (Acid)",
+          "damage": 12,
+          "speed": -2.0,
+          "reach": 0.5,
+          "mob_health": 0.6,
+          "shout": "Acid Down!",
+          "rarity": "rare",
+          "ability": "sds:hendrickson/purge"
+        }
+      ]
+    },
+    "sds:guila_rapier": {
+      "stages": [
+        {
+          "id": "rapier",
+          "name": "Guila's Rapier",
+          "damage": 8,
+          "speed": -1.6,
+          "reach": 0.5,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "explosion",
+          "name": "Guila's Rapier (Explosion)",
+          "damage": 12,
+          "speed": -1.6,
+          "reach": 0.5,
+          "mob_health": 0.6,
+          "shout": "Explosion!",
+          "rarity": "rare",
+          "ability": "sds:guila/chain_explosion"
+        }
+      ]
+    },
+    "sds:jericho_sword": {
+      "stages": [
+        {
+          "id": "sword",
+          "name": "Jericho's Sword",
+          "damage": 8,
+          "speed": -2.2,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "blizzard",
+          "name": "Jericho's Sword (Blizzard)",
+          "damage": 12,
+          "speed": -2.0,
+          "reach": 0.5,
+          "mob_health": 0.6,
+          "shout": "Blizzard!",
+          "rarity": "rare",
+          "ability": "sds:jericho/blizzard"
+        }
+      ]
+    },
+    "sds:ruin_staff": {
+      "stages": [
+        {
+          "id": "staff",
+          "name": "Circular Bell Staff",
+          "damage": 8,
+          "speed": -2.4,
+          "reach": 0.5,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:golgius_blades": {
+      "stages": [
+        {
+          "id": "blades",
+          "name": "Crescent-Shaped Blades",
+          "damage": 10,
+          "speed": -2.0,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:simon_katana": {
+      "stages": [
+        {
+          "id": "katana",
+          "name": "Long Katana",
+          "damage": 11,
+          "speed": -2.2,
+          "reach": 1.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:hugo_axe": {
+      "stages": [
+        {
+          "id": "axe",
+          "name": "Twin Circle-Saw Axe",
+          "damage": 11,
+          "speed": -2.6,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:isolde_morning_star": {
+      "stages": [
+        {
+          "id": "morning_star",
+          "name": "Morning Star",
+          "damage": 9,
+          "speed": -2.6,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:force_circular": {
+      "stages": [
+        {
+          "id": "sword",
+          "name": "Percival's Sword",
+          "damage": 6,
+          "speed": -2.0,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "circular",
+          "name": "Force Circular",
+          "damage": 11,
+          "speed": -2.0,
+          "reach": 0.5,
+          "mob_health": 0.7,
+          "shout": "Force Circular!",
+          "rarity": "rare",
+          "ability": "sds:percival/slash_squall"
+        },
+        {
+          "id": "hope",
+          "name": "Force Circular (Hope)",
+          "damage": 16,
+          "speed": -1.8,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "This is my Hope!",
+          "rarity": "epic",
+          "ability": "sds:percival/zarura_n_du"
+        }
+      ]
+    },
+    "sds:shirojika": {
+      "stages": [
+        {
+          "id": "shirojika",
+          "name": "Shirojika",
+          "damage": 12,
+          "speed": -2.0,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "hazy_moon",
+          "name": "Shirojika (Hazy Moon)",
+          "damage": 17,
+          "speed": -1.8,
+          "reach": 1.0,
+          "mob_health": 0.5,
+          "shout": "Hazy Moon.",
+          "rarity": "epic",
+          "ability": "sds:lancelot/stomach_ray"
+        }
+      ]
+    },
+    "sds:rhitta_sword": {
+      "stages": [
+        {
+          "id": "sword",
+          "name": "Sacred Sword Rhitta",
+          "damage": 12,
+          "speed": -2.2,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "dawn",
+          "name": "Sacred Sword Rhitta (Dawn)",
+          "damage": 18,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.5,
+          "shout": "Behold the dawn!",
+          "rarity": "epic",
+          "ability": "sds:gawain/rising_impact"
+        }
+      ]
+    },
+    "sds:tristan_sword": {
+      "stages": [
+        {
+          "id": "sword",
+          "name": "Tristan's Sword",
+          "damage": 9,
+          "speed": -2.2,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Tristan's Sword (Light and Dark)",
+          "damage": 15,
+          "speed": -2.0,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Light and darkness, as one!",
+          "rarity": "epic",
+          "ability": "sds:tristan_liones/healing"
+        }
+      ]
+    },
+    "sds:guard_oldman": {
+      "stages": [
+        {
+          "id": "guard",
+          "name": "Guard Oldman",
+          "damage": 6,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:magliastira": {
+      "stages": [
+        {
+          "id": "spear",
+          "name": "Spirit Spear Magliastira",
+          "damage": 12,
+          "speed": -2.4,
+          "reach": 2.0,
+          "mob_health": 1.0,
+          "rarity": "rare"
+        }
+      ]
+    },
+    "sds:darrenheart": {
+      "stages": [
+        {
+          "id": "spear",
+          "name": "Spirit Spear Darrenheart",
+          "damage": 12,
+          "speed": -2.4,
+          "reach": 2.0,
+          "mob_health": 1.0,
+          "rarity": "rare"
+        }
+      ]
+    },
+    "sds:spirit_spear_pendant": {
+      "stages": [
+        {
+          "id": "pendant",
+          "name": "Spirit Spear Pendant",
+          "damage": 10,
+          "speed": -2.2,
+          "reach": 1.5,
+          "mob_health": 1.0,
+          "rarity": "rare"
+        }
+      ]
+    },
+    "sds:spirit_spear_necklace": {
+      "stages": [
+        {
+          "id": "necklace",
+          "name": "Spirit Spear Necklace",
+          "damage": 12,
+          "speed": -2.2,
+          "reach": 1.5,
+          "mob_health": 1.0,
+          "rarity": "rare"
+        }
+      ]
+    },
+    "sds:mirage_stinger": {
+      "stages": [
+        {
+          "id": "rapier",
+          "name": "Mirage Stinger",
+          "damage": 9,
+          "speed": -1.4,
+          "reach": 0.5,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:soul_free": {
+      "stages": [
+        {
+          "id": "sword",
+          "name": "Soul Free",
+          "damage": 10,
+          "speed": -2.0,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "rare"
+        }
+      ]
+    },
+    "sds:gram": {
+      "stages": [
+        {
+          "id": "sword",
+          "name": "Legendary Sword Gram",
+          "damage": 14,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 1.0,
+          "rarity": "epic"
+        }
+      ]
+    },
+    "sds:brunhild_spear": {
+      "stages": [
+        {
+          "id": "spear",
+          "name": "Valkyrie Spear",
+          "damage": 11,
+          "speed": -2.4,
+          "reach": 2.0,
+          "mob_health": 1.0,
+          "rarity": "rare"
+        }
+      ]
+    },
+    "sds:carnwennan": {
+      "stages": [
+        {
+          "id": "dagger",
+          "name": "Carnwennan",
+          "damage": 8,
+          "speed": -1.2,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "rare"
+        }
+      ]
+    },
+    "sds:winged_sword": {
+      "stages": [
+        {
+          "id": "sword",
+          "name": "Winged Sword",
+          "damage": 10,
+          "speed": -2.0,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "rare"
+        }
+      ]
+    },
+    "sds:staff_four_elements": {
+      "stages": [
+        {
+          "id": "staff",
+          "name": "Staff of the Four Elements",
+          "damage": 8,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 1.0,
+          "rarity": "rare"
+        }
+      ]
+    },
+    "sds:heat_fork": {
+      "stages": [
+        {
+          "id": "fork",
+          "name": "Heat Fork",
+          "damage": 9,
+          "speed": -2.6,
+          "reach": 1.5,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:sennett_dagger": {
+      "stages": [
+        {
+          "id": "dagger",
+          "name": "Sennett's Dagger",
+          "damage": 6,
+          "speed": -1.2,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:ouroboros": {
+      "stages": [
+        {
+          "id": "pendant",
+          "name": "Ouroboros",
+          "damage": 4,
+          "speed": -1.0,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "rare"
+        }
+      ]
+    },
+    "sds:incantation_orb": {
+      "stages": [
+        {
+          "id": "orb",
+          "name": "Incantation Orb",
+          "damage": 5,
+          "speed": -1.6,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:sequence": {
+      "stages": [
+        {
+          "id": "orbs",
+          "name": "Sequence",
+          "damage": 6,
+          "speed": -1.6,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "epic"
+        }
+      ]
+    },
+    "sds:fairy_bow": {
+      "stages": [
+        {
+          "id": "bow",
+          "name": "Fairy Bow",
+          "damage": 8,
+          "speed": -1.2,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "rare"
+        }
+      ]
+    },
+    "sds:holy_knight_sword": {
+      "stages": [
+        {
+          "id": "sword",
+          "name": "Holy Knight Sword",
+          "damage": 8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "dark",
+          "name": "Holy Knight Sword (Demon Blood)",
+          "damage": 12,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "The demon blood... burns!",
+          "rarity": "rare"
+        }
+      ]
+    },
+    "sds:satellite_cannon": {
+      "stages": [
+        {
+          "id": "cannon",
+          "name": "Satellite Cannon",
+          "damage": 7,
+          "speed": -2.0,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:aldrich_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Aldrich's Broadsword",
+          "damage": 7.7,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:andre_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Drill-tipped spear",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 1.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Drill-tipped spear (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:andre/magic_strike"
+        }
+      ]
+    },
+    "sds:arbus_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Arbus's Staff",
+          "damage": 6.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:arden_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Bow and Arrows",
+          "damage": 9.5,
+          "speed": -1.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Bow and Arrows (Magic)",
+          "damage": 14.5,
+          "speed": -1.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:arden/magic_strike"
+        }
+      ]
+    },
+    "sds:baldr_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Sword & Shield",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:balin_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Balin's Greatsword",
+          "damage": 6.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:bellion_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Bellion's Sword",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Bellion's Sword (Demon Mark)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Demon Mark!",
+          "rarity": "rare",
+          "ability": "sds:bellion/electrokinesis"
+        }
+      ]
+    },
+    "sds:beltreipe_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Beltreipe's Sword",
+          "damage": 12.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Beltreipe's Sword (Magic)",
+          "damage": 18.4,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:beltreipe/division"
+        }
+      ]
+    },
+    "sds:brunhild_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Brunhild's Spear",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 1.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Brunhild's Spear (Ark)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Ark!",
+          "rarity": "rare",
+          "ability": "sds:brunhild/ark_strike"
+        }
+      ]
+    },
+    "sds:bug_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Bug's Axe",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Bug's Axe (Demon Mark)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Demon Mark!",
+          "rarity": "rare",
+          "ability": "sds:bug/demon_mark_strike"
+        }
+      ]
+    },
+    "sds:chion_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Poleaxe",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 1.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Poleaxe (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:chion/summon_elemental"
+        }
+      ]
+    },
+    "sds:dale_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Dale's Sword",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Dale's Sword (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:dale/mute"
+        }
+      ]
+    },
+    "sds:deldry_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Deldry's Staff",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Deldry's Staff (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:deldry/magic_strike"
+        }
+      ]
+    },
+    "sds:doronach_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Doronach's Axe",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Doronach's Axe (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:doronach/impact"
+        }
+      ]
+    },
+    "sds:dredrin_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Dredrin's Longsword",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Dredrin's Longsword (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:dredrin/garden"
+        }
+      ]
+    },
+    "sds:edlin_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Edlin's Sword",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Edlin's Sword (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:edlin/imitation"
+        }
+      ]
+    },
+    "sds:elgin_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Elgin's Sword",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Elgin's Sword (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:elgin/wither"
+        }
+      ]
+    },
+    "sds:elva_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Hoops",
+          "damage": 6.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:freyr_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Freyr's Sword",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:friesia_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Bladed Whip",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 1.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Bladed Whip (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:friesia/insect_manipulation"
+        }
+      ]
+    },
+    "sds:grimnir_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Lute",
+          "damage": 12.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Lute (Magic)",
+          "damage": 18.4,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:grimnir/magic_strike"
+        }
+      ]
+    },
+    "sds:hansen_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Hansen's Broadsword",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Hansen's Broadsword (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:hansen/magic_strike"
+        }
+      ]
+    },
+    "sds:hugo_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Twin Circle-saw Axes",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Twin Circle-saw Axes (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:hugo/magic_strike"
+        }
+      ]
+    },
+    "sds:ironside_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Ironside's Sword",
+          "damage": 12.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Ironside's Sword (Magic)",
+          "damage": 18.4,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:ironside/summon_elemental"
+        }
+      ]
+    },
+    "sds:jade_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Jade's Sword",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Jade's Sword (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:jade/monochrome"
+        }
+      ]
+    },
+    "sds:jillian_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Curved Sword",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Curved Sword (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:jillian/magic_strike"
+        }
+      ]
+    },
+    "sds:jormungand_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Jormungand's Whip",
+          "damage": 12.2,
+          "speed": -2.4,
+          "reach": 1.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Jormungand's Whip (Magic)",
+          "damage": 18.4,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:jormungand/earth_magic"
+        }
+      ]
+    },
+    "sds:jude_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Spiked Shield",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 1.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Spiked Shield (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:jude/magic_strike"
+        }
+      ]
+    },
+    "sds:knight_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Knight's Sword",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Knight's Sword (Demon Mark)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Demon Mark!",
+          "rarity": "rare",
+          "ability": "sds:knight/creation"
+        }
+      ]
+    },
+    "sds:mage_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Wand",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Wand (Demon Mark)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Demon Mark!",
+          "rarity": "rare",
+          "ability": "sds:mage/demon_mark_strike"
+        }
+      ]
+    },
+    "sds:malek_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Malek's Sword",
+          "damage": 14.0,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Malek's Sword (Demon Mark)",
+          "damage": 21.0,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Demon Mark!",
+          "rarity": "rare",
+          "ability": "sds:malek/demon_mark_strike"
+        }
+      ]
+    },
+    "sds:megellda_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Sword and Shield",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Sword and Shield (Ark)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Ark!",
+          "rarity": "rare",
+          "ability": "sds:megellda/ark_strike"
+        }
+      ]
+    },
+    "sds:meliodas_oneshot_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Gigantic Sword",
+          "damage": 12.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Gigantic Sword (Magic)",
+          "damage": 18.4,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:meliodas_oneshot/magic_strike"
+        }
+      ]
+    },
+    "sds:merlin_s_father_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Merlin's Father's Staff",
+          "damage": 6.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:mertyl_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Mertyl's Sword",
+          "damage": 6.8,
+          "speed": -2.4,
+          "reach": 1.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:mortlach_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Mortlach's Sword",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Mortlach's Sword (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:mortlach/duelist"
+        }
+      ]
+    },
+    "sds:muramo_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Muramo's Sword",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Muramo's Sword (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:muramo/magic_strike"
+        }
+      ]
+    },
+    "sds:northern_barbarian_chief_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Northern Barbarian Chief's Sword",
+          "damage": 6.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:puora_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Golf Club",
+          "damage": 8.6,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Golf Club (Awakening)",
+          "damage": 13.2,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Awakening!",
+          "rarity": "rare",
+          "ability": "sds:puora/awakening_strike"
+        }
+      ]
+    },
+    "sds:rothes_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Rothes's Sword",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Rothes's Sword (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:rothes/gatekeeper"
+        }
+      ]
+    },
+    "sds:rou_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Rou's Shortsword",
+          "damage": 11.3,
+          "speed": -1.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Rou's Shortsword (Magic)",
+          "damage": 17.1,
+          "speed": -1.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:rou/magic_strike"
+        }
+      ]
+    },
+    "sds:ruin_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Circular Staff",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Circular Staff (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:ruin/hypnotic_illusion"
+        }
+      ]
+    },
+    "sds:schwarz_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Large sword",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Large sword (Demon Mark)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Demon Mark!",
+          "rarity": "rare",
+          "ability": "sds:schwarz/demon_mark_strike"
+        }
+      ]
+    },
+    "sds:skadi_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Ice Blade",
+          "damage": 9.5,
+          "speed": -1.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Ice Blade (Creation)",
+          "damage": 14.5,
+          "speed": -1.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Creation!",
+          "rarity": "rare",
+          "ability": "sds:skadi/creation_strike"
+        }
+      ]
+    },
+    "sds:solaseed_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Lute",
+          "damage": 6.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:tamdhu_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Tamdhu's Spears",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 1.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Tamdhu's Spears (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:tamdhu/homing"
+        }
+      ]
+    },
+    "sds:teaninich_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Teaninich's Bow",
+          "damage": 9.5,
+          "speed": -1.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Teaninich's Bow (Magic)",
+          "damage": 14.5,
+          "speed": -1.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:teaninich/summon_creature"
+        }
+      ]
+    },
+    "sds:tioreh_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Book",
+          "damage": 8.6,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Book (Awakening)",
+          "damage": 13.2,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Awakening!",
+          "rarity": "rare",
+          "ability": "sds:tioreh/grizzly_sin"
+        }
+      ]
+    },
+    "sds:turret_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Turret's Whip",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 1.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Turret's Whip (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:turret/invocation"
+        }
+      ]
+    },
+    "sds:twigo_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Twigo's Broadsword",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Twigo's Broadsword (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:twigo/magic_strike"
+        }
+      ]
+    },
+    "sds:tyr_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Battle Axe",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "sds:veronica_liones_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Veronica Liones's Broadsword",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Veronica Liones's Broadsword (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:veronica_liones/magic_strike"
+        }
+      ]
+    },
+    "sds:vivian_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Vivian's Staff",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Vivian's Staff (Magic)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:vivian/magic_strike"
+        }
+      ]
+    },
+    "sds:weinheidt_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Bow and Arrows",
+          "damage": 9.5,
+          "speed": -1.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Bow and Arrows (Magic)",
+          "damage": 14.5,
+          "speed": -1.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Magic!",
+          "rarity": "rare",
+          "ability": "sds:weinheidt/magic_strike"
+        }
+      ]
+    },
+    "sds:ysaye_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Ysaÿe's Spear",
+          "damage": 9.5,
+          "speed": -2.4,
+          "reach": 1.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "awakened",
+          "name": "Ysaÿe's Spear (Ark)",
+          "damage": 14.5,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Ark!",
+          "rarity": "rare",
+          "ability": "sds:ysaye/ark_strike"
+        }
+      ]
+    }
+  },
+  "forms": {
+    "sds:meliodas": {
+      "into": "sds:meliodas_demon",
+      "mob_health": 0.6,
+      "shout": "You asked for it."
+    },
+    "sds:meliodas_demon": {
+      "into": "sds:meliodas_assault",
+      "mob_health": 0.3,
+      "shout": "Assault Mode."
+    },
+    "sds:diane": {
+      "into": "sds:diane_giant",
+      "mob_health": 0.65,
+      "shout": "No more holding back!"
+    },
+    "sds:diane_giant": {
+      "into": "sds:diane_awakened",
+      "mob_health": 0.3,
+      "shout": "King Drole, lend me your strength!"
+    },
+    "sds:ban": {
+      "into": "sds:ban_purgatory",
+      "mob_health": 0.35,
+      "shout": "I came back from Purgatory. You think you can kill me?"
+    },
+    "sds:king": {
+      "into": "sds:king_fairy_king",
+      "mob_health": 0.35,
+      "shout": "As the Fairy King, I will protect everyone!"
+    },
+    "sds:escanor": {
+      "into": "sds:escanor_sunshine",
+      "mob_health": 0.65,
+      "shout": "Who decided that?"
+    },
+    "sds:escanor_sunshine": {
+      "into": "sds:escanor_the_one",
+      "mob_health": 0.3,
+      "shout": "The One... Escanor."
+    },
+    "sds:elizabeth_liones": {
+      "into": "sds:elizabeth_goddess",
+      "mob_health": 0.4,
+      "shout": "I remember everything now."
+    },
+    "sds:zeldris": {
+      "into": "sds:zeldris_demon",
+      "mob_health": 0.35,
+      "shout": "Ominous Nebula."
+    },
+    "sds:estarossa": {
+      "into": "sds:mael",
+      "mob_health": 0.35,
+      "shout": "I remember who I am. I am Mael!"
+    },
+    "sds:melascula": {
+      "into": "sds:melascula_snake",
+      "mob_health": 0.4,
+      "shout": "I will swallow your soul whole!"
+    },
+    "sds:fraudrin": {
+      "into": "sds:fraudrin_full_size",
+      "mob_health": 0.4,
+      "shout": "Full Size!"
+    },
+    "sds:chandler": {
+      "into": "sds:chandler_demon",
+      "mob_health": 0.4,
+      "shout": "Young Master, watch closely."
+    },
+    "sds:hendrickson": {
+      "into": "sds:hendrickson_gray",
+      "mob_health": 0.35,
+      "shout": "Behold the power of the demon clan!"
+    },
+    "sds:arthur_pendragon": {
+      "into": "sds:arthur_chaos",
+      "mob_health": 0.35,
+      "shout": "Chaos is mine to rule."
+    },
+    "sds:tristan_liones": {
+      "into": "sds:tristan_demon",
+      "mob_health": 0.35,
+      "shout": "Father, I won't hold back!"
+    },
+    "sds:baruja": {
+      "into": "sds:baruja_demon_form",
+      "mob_health": 0.4,
+      "shout": "You will see my true form!"
+    },
+    "sds:brunhild": {
+      "into": "sds:brunhild_awakened",
+      "mob_health": 0.4,
+      "shout": "By the grace of the Goddesses!"
+    },
+    "sds:bug": {
+      "into": "sds:bug_demon_form",
+      "mob_health": 0.4,
+      "shout": "You will see my true form!"
+    },
+    "sds:dahaaka": {
+      "into": "sds:dahaaka_demon_form",
+      "mob_health": 0.4,
+      "shout": "You will see my true form!"
+    },
+    "sds:dolchomonte": {
+      "into": "sds:dolchomonte_demon_form",
+      "mob_health": 0.4,
+      "shout": "You will see my true form!"
+    },
+    "sds:dolores": {
+      "into": "sds:dolores_full_size",
+      "mob_health": 0.4,
+      "shout": "Feel the might of the Giants!"
+    },
+    "sds:doni": {
+      "into": "sds:doni_transformed",
+      "mob_health": 0.4,
+      "shout": "Now, my true power!"
+    },
+    "sds:dubs": {
+      "into": "sds:dubs_full_size",
+      "mob_health": 0.4,
+      "shout": "Feel the might of the Giants!"
+    },
+    "sds:dumbelbas": {
+      "into": "sds:dumbelbas_full_size",
+      "mob_health": 0.4,
+      "shout": "Feel the might of the Giants!"
+    },
+    "sds:elizabeth_goddess_2": {
+      "into": "sds:elizabeth_goddess_awakened",
+      "mob_health": 0.4,
+      "shout": "By the grace of the Goddesses!"
+    },
+    "sds:elizabeth_savage_tribe": {
+      "into": "sds:elizabeth_savage_tribe_awakened",
+      "mob_health": 0.4,
+      "shout": "By the grace of the Goddesses!"
+    },
+    "sds:ellatt": {
+      "into": "sds:ellatt_awakened",
+      "mob_health": 0.4,
+      "shout": "By the grace of the Goddesses!"
+    },
+    "sds:gandf": {
+      "into": "sds:gandf_full_size",
+      "mob_health": 0.4,
+      "shout": "Feel the might of the Giants!"
+    },
+    "sds:gelda": {
+      "into": "sds:gelda_transformed",
+      "mob_health": 0.4,
+      "shout": "Now, my true power!"
+    },
+    "sds:gjalga": {
+      "into": "sds:gjalga_full_size",
+      "mob_health": 0.4,
+      "shout": "Feel the might of the Giants!"
+    },
+    "sds:gowther_demon": {
+      "into": "sds:gowther_demon_demon_form",
+      "mob_health": 0.4,
+      "shout": "You will see my true form!"
+    },
+    "sds:greib": {
+      "into": "sds:greib_full_size",
+      "mob_health": 0.4,
+      "shout": "Feel the might of the Giants!"
+    },
+    "sds:indura_of_resentment": {
+      "into": "sds:indura_of_resentment_demon_form",
+      "mob_health": 0.4,
+      "shout": "You will see my true form!"
+    },
+    "sds:indura_of_time": {
+      "into": "sds:indura_of_time_demon_form",
+      "mob_health": 0.4,
+      "shout": "You will see my true form!"
+    },
+    "sds:ioradio_velviger": {
+      "into": "sds:ioradio_velviger_demon_form",
+      "mob_health": 0.4,
+      "shout": "You will see my true form!"
+    },
+    "sds:izraf": {
+      "into": "sds:izraf_transformed",
+      "mob_health": 0.4,
+      "shout": "Now, my true power!"
+    },
+    "sds:jelamet": {
+      "into": "sds:jelamet_awakened",
+      "mob_health": 0.4,
+      "shout": "By the grace of the Goddesses!"
+    },
+    "sds:jenna": {
+      "into": "sds:jenna_awakened",
+      "mob_health": 0.4,
+      "shout": "By the grace of the Goddesses!"
+    },
+    "sds:lillia": {
+      "into": "sds:lillia_transformed",
+      "mob_health": 0.4,
+      "shout": "Now, my true power!"
+    },
+    "sds:liz": {
+      "into": "sds:liz_awakened",
+      "mob_health": 0.4,
+      "shout": "By the grace of the Goddesses!"
+    },
+    "sds:loki": {
+      "into": "sds:loki_full_size",
+      "mob_health": 0.4,
+      "shout": "Feel the might of the Giants!"
+    },
+    "sds:matrona": {
+      "into": "sds:matrona_full_size",
+      "mob_health": 0.4,
+      "shout": "Feel the might of the Giants!"
+    },
+    "sds:megellda": {
+      "into": "sds:megellda_awakened",
+      "mob_health": 0.4,
+      "shout": "By the grace of the Goddesses!"
+    },
+    "sds:minika": {
+      "into": "sds:minika_full_size",
+      "mob_health": 0.4,
+      "shout": "Feel the might of the Giants!"
+    },
+    "sds:nanashi": {
+      "into": "sds:nanashi_awakened",
+      "mob_health": 0.4,
+      "shout": "By the grace of the Goddesses!"
+    },
+    "sds:original_demon": {
+      "into": "sds:original_demon_demon_form",
+      "mob_health": 0.4,
+      "shout": "You will see my true form!"
+    },
+    "sds:priest": {
+      "into": "sds:priest_demon_form",
+      "mob_health": 0.4,
+      "shout": "You will see my true form!"
+    },
+    "sds:rajine": {
+      "into": "sds:rajine_demon_form",
+      "mob_health": 0.4,
+      "shout": "You will see my true form!"
+    },
+    "sds:schwarz": {
+      "into": "sds:schwarz_demon_form",
+      "mob_health": 0.4,
+      "shout": "You will see my true form!"
+    },
+    "sds:skadi": {
+      "into": "sds:skadi_full_size",
+      "mob_health": 0.4,
+      "shout": "Feel the might of the Giants!"
+    },
+    "sds:skuld": {
+      "into": "sds:skuld_full_size",
+      "mob_health": 0.4,
+      "shout": "Feel the might of the Giants!"
+    },
+    "sds:solaad": {
+      "into": "sds:solaad_awakened",
+      "mob_health": 0.4,
+      "shout": "By the grace of the Goddesses!"
+    },
+    "sds:supreme_deity": {
+      "into": "sds:supreme_deity_awakened",
+      "mob_health": 0.4,
+      "shout": "By the grace of the Goddesses!"
+    },
+    "sds:tristan_liones_7ds": {
+      "into": "sds:tristan_liones_7ds_awakened",
+      "mob_health": 0.4,
+      "shout": "By the grace of the Goddesses!"
+    },
+    "sds:urd": {
+      "into": "sds:urd_full_size",
+      "mob_health": 0.4,
+      "shout": "Feel the might of the Giants!"
+    },
+    "sds:vaness": {
+      "into": "sds:vaness_awakened",
+      "mob_health": 0.4,
+      "shout": "By the grace of the Goddesses!"
+    },
+    "sds:verdandi": {
+      "into": "sds:verdandi_full_size",
+      "mob_health": 0.4,
+      "shout": "Feel the might of the Giants!"
+    },
+    "sds:ysaye": {
+      "into": "sds:ysaye_awakened",
+      "mob_health": 0.4,
+      "shout": "By the grace of the Goddesses!"
+    },
+    "sds:zaneri": {
+      "into": "sds:zaneri_awakened",
+      "mob_health": 0.4,
+      "shout": "By the grace of the Goddesses!"
+    },
+    "sds:zoria": {
+      "into": "sds:zoria_awakened",
+      "mob_health": 0.4,
+      "shout": "By the grace of the Goddesses!"
+    }
+  },
+  "min_stage": {
+    "sds:meliodas_demon": 1,
+    "sds:meliodas_assault": 2,
+    "sds:diane_giant": 1,
+    "sds:diane_awakened": 2,
+    "sds:ban_purgatory": 2,
+    "sds:king_fairy_king": 2,
+    "sds:escanor_sunshine": 1,
+    "sds:escanor_the_one": 2,
+    "sds:zeldris_demon": 1,
+    "sds:chandler_demon": 1,
+    "sds:hendrickson_gray": 1,
+    "sds:arthur_chaos": 2,
+    "sds:tristan_demon": 1,
+    "sds:baruja_demon_form": 1,
+    "sds:brunhild_awakened": 1,
+    "sds:bug_demon_form": 1,
+    "sds:dahaaka_demon_form": 1,
+    "sds:dolchomonte_demon_form": 1,
+    "sds:dolores_full_size": 1,
+    "sds:doni_transformed": 1,
+    "sds:dubs_full_size": 1,
+    "sds:dumbelbas_full_size": 1,
+    "sds:elizabeth_goddess_awakened": 1,
+    "sds:elizabeth_savage_tribe_awakened": 1,
+    "sds:ellatt_awakened": 1,
+    "sds:gandf_full_size": 1,
+    "sds:gelda_transformed": 1,
+    "sds:gjalga_full_size": 1,
+    "sds:gowther_demon_demon_form": 1,
+    "sds:greib_full_size": 1,
+    "sds:indura_of_resentment_demon_form": 1,
+    "sds:indura_of_time_demon_form": 1,
+    "sds:ioradio_velviger_demon_form": 1,
+    "sds:izraf_transformed": 1,
+    "sds:jelamet_awakened": 1,
+    "sds:jenna_awakened": 1,
+    "sds:lillia_transformed": 1,
+    "sds:liz_awakened": 1,
+    "sds:loki_full_size": 1,
+    "sds:matrona_full_size": 1,
+    "sds:megellda_awakened": 1,
+    "sds:minika_full_size": 1,
+    "sds:nanashi_awakened": 1,
+    "sds:original_demon_demon_form": 1,
+    "sds:priest_demon_form": 1,
+    "sds:rajine_demon_form": 1,
+    "sds:schwarz_demon_form": 1,
+    "sds:skadi_full_size": 1,
+    "sds:skuld_full_size": 1,
+    "sds:solaad_awakened": 1,
+    "sds:supreme_deity_awakened": 1,
+    "sds:tristan_liones_7ds_awakened": 1,
+    "sds:urd_full_size": 1,
+    "sds:vaness_awakened": 1,
+    "sds:verdandi_full_size": 1,
+    "sds:ysaye_awakened": 1,
+    "sds:zaneri_awakened": 1,
+    "sds:zoria_awakened": 1
+  }
+}

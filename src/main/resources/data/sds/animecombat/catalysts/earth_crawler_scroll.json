@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Earth Crawler",
+  "hint": "Holds all of Earth Crawler. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:earth_crawler"
+    ],
+    "abilities": [
+      "sds:earth_crawler/bite",
+      "sds:earth_crawler/burrow"
+    ],
+    "modes": []
+  }
+}

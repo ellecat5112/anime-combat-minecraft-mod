@@ -1,0 +1,14 @@
+{
+  "name": "Path of Sacred Tree",
+  "description": "Every stage of Sacred Tree: Fairy > Awakening.",
+  "steps": [
+    "sds:sacred_tree/trial",
+    "sds:sacred_tree/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

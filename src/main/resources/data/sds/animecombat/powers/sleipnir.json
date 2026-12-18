@@ -1,0 +1,80 @@
+{
+  "name": "Sleipnir",
+  "description": "The powers of Sleipnir.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:sleipnir/trial",
+      "hint": "Complete the quest 'Sleipnir — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "gallop",
+      "name": "Eight-Legged Gallop",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 18.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 30,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:sleipnir/gallop",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sleipnir/trial",
+          "hint": "Complete the quest 'Sleipnir — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "trample",
+      "name": "Trample",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 8,
+        "radius": 5,
+        "damage": 40,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:sleipnir/trample",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sleipnir/awaken",
+          "hint": "Complete the quest 'Sleipnir — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

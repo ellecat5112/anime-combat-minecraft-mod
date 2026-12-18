@@ -1,0 +1,143 @@
+{
+  "name": "Gannon",
+  "description": "Gannon Anime.png|Anime Gannon.png|Manga |kanji = ギャノン |rōmaji = Gyanon |alias = Lord Gannon |age = n/a |status = Deceased |birth = January 25 |gender = Male |eye = Brown |hair = Brown |race = Human |height = |weight = |abilities = Hollow So",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:gannon/trial",
+      "hint": "Complete the quest 'Gannon — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:gannon/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gannon/trial",
+          "hint": "Complete the quest 'Gannon — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:gannon/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gannon/trial",
+          "hint": "Complete the quest 'Gannon — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "hollow_sound",
+      "name": "Hollow Sound",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.8
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 24,
+        "others": 1,
+        "effects": "nausea:5:0",
+        "damage": 25.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gannon/hollow_sound",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gannon/trial",
+          "hint": "Complete the quest 'Gannon — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "magic_strike",
+      "name": "Magic Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 45.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:gannon/magic_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gannon/awaken",
+          "hint": "Complete the quest 'Gannon — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

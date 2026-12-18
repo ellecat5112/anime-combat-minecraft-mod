@@ -1,0 +1,21 @@
+{
+  "name": "Magic Scroll: Dogedo",
+  "hint": "Holds all of Dogedo. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:dogedo"
+    ],
+    "abilities": [
+      "sds:dogedo/sword_strike",
+      "sds:dogedo/holy_knight_charge",
+      "sds:dogedo/boost",
+      "sds:dogedo/boost_hammer",
+      "sds:dogedo/magic_strike"
+    ],
+    "modes": []
+  }
+}

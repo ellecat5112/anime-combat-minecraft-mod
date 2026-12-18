@@ -1,0 +1,150 @@
+{
+  "name": "Grayroad",
+  "description": "The Commandment of Pacifism, a Gray Demon with seven lives.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/commandment",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:grayroad/trial",
+      "hint": "Complete the quest 'Grayroad — Pacifism'."
+    },
+    {
+      "boss": "sds:grayroad",
+      "hint": "Defeat Grayroad (/function sds:summon/grayroad)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "curse",
+      "name": "Curse",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 11.5
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:mark",
+      "params": {
+        "range": 20,
+        "duration": 300,
+        "count": 1,
+        "spread": 10,
+        "effects": "wither:8:1",
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:grayroad/curse",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:grayroad/trial",
+          "hint": "Complete the quest 'Grayroad — Pacifism'."
+        }
+      ]
+    },
+    {
+      "id": "shapeshift",
+      "name": "Shapeshifting",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 10.1
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 14,
+        "others": 1,
+        "damage": 6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:grayroad/shapeshift",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:grayroad/trial",
+          "hint": "Complete the quest 'Grayroad — Pacifism'."
+        }
+      ]
+    },
+    {
+      "id": "pacifism",
+      "name": "Commandment of Pacifism",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 11.5
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 8,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "wither:4:2",
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:grayroad/pacifism",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:grayroad/awaken",
+          "hint": "Complete the quest 'Grayroad — Gray Demon'."
+        }
+      ]
+    },
+    {
+      "id": "soul_drain",
+      "name": "Soul Drain",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 10,
+        "pull": 1.2,
+        "lifesteal": 1.0,
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:grayroad/soul_drain",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:grayroad/awaken",
+          "hint": "Complete the quest 'Grayroad — Gray Demon'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

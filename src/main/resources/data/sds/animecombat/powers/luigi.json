@@ -1,0 +1,82 @@
+{
+  "name": "Luigi",
+  "description": "Luigi.png|Anime Luigi manga.png|Manga |kanji = ルイジ |rōmaji = Ruiji |status = Deceased |birth = May 14 |race = Human |gender = Male |eye = Brown |hair = Brown |occupation = \"Keeper\" of the Capital of the Dead |family = Ellen |affiliation = C",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:luigi/trial",
+      "hint": "Complete the quest 'Luigi — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:luigi/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:luigi/trial",
+          "hint": "Complete the quest 'Luigi — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 180,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:luigi/holy_knight_charge",
+      "tags": [
+        "category/base",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:luigi/trial",
+          "hint": "Complete the quest 'Luigi — Trainee'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

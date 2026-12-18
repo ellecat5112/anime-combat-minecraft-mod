@@ -1,0 +1,14 @@
+{
+  "name": "Path of Ellatt",
+  "description": "Every stage of Ellatt: Goddess > Ark.",
+  "steps": [
+    "sds:ellatt/trial",
+    "sds:ellatt/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

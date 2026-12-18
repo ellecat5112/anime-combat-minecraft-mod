@@ -1,0 +1,22 @@
+{
+  "name": "Magic Scroll: Ludociel",
+  "hint": "Holds all of Ludociel. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:ludociel"
+    ],
+    "abilities": [
+      "sds:ludociel/ark",
+      "sds:ludociel/lightning_spree",
+      "sds:ludociel/flash",
+      "sds:ludociel/ruby_shine",
+      "sds:ludociel/gold_shining",
+      "sds:ludociel/sparking_drive"
+    ],
+    "modes": []
+  }
+}

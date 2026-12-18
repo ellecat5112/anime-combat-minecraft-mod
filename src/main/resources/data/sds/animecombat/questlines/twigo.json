@@ -1,0 +1,14 @@
+{
+  "name": "Path of Twigo",
+  "description": "Every stage of Twigo: Trainee > Magic.",
+  "steps": [
+    "sds:twigo/trial",
+    "sds:twigo/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

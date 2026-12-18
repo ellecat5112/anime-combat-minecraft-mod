@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Behemoth",
+  "hint": "Holds all of Behemoth. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:behemoth"
+    ],
+    "abilities": [
+      "sds:behemoth/horn_gore",
+      "sds:behemoth/mountain_quake",
+      "sds:behemoth/breath"
+    ],
+    "modes": []
+  }
+}

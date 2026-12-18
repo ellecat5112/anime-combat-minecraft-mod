@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Green Demon",
+  "hint": "Holds all of Green Demon. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:green_demon"
+    ],
+    "abilities": [
+      "sds:green_demon/claw",
+      "sds:green_demon/sting",
+      "sds:green_demon/acid_spit"
+    ],
+    "modes": []
+  }
+}

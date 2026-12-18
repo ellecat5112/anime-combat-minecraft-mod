@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Phao",
+  "hint": "Holds all of Phao. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:phao"
+    ],
+    "abilities": [
+      "sds:phao/levitation",
+      "sds:phao/creation",
+      "sds:phao/awakening_strike"
+    ],
+    "modes": []
+  }
+}

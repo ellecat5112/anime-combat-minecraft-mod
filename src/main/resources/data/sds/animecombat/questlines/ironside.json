@@ -1,0 +1,14 @@
+{
+  "name": "Path of Ironside",
+  "description": "Every stage of Ironside: Trainee > Magic.",
+  "steps": [
+    "sds:ironside/trial",
+    "sds:ironside/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

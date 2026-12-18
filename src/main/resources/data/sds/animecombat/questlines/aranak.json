@@ -1,0 +1,14 @@
+{
+  "name": "Path of Aranak",
+  "description": "Every stage of Aranak: Demon > Demon Mark.",
+  "steps": [
+    "sds:aranak/trial",
+    "sds:aranak/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

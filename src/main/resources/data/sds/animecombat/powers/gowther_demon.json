@@ -1,0 +1,377 @@
+{
+  "name": "Gowther (Demon)",
+  "description": "Original Gowther Anime Infobox.png|Anime Demon Gowther.png|Manga |kanji = ゴウセル |rōmaji = Gouseru |alias = Gowther the Selflessness |race = Demon |gender = Male |status = Deceased |age= 460 |height= 178cm (5'10\") |weight= 75kg (165 lbs) |blo",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/demon",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:gowther_demon/trial",
+      "hint": "Complete the quest 'Gowther (Demon) — Demon'."
+    },
+    {
+      "boss": "sds:gowther_demon",
+      "hint": "Defeat Gowther (Demon) (/function sds:summon/gowther_demon)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "darkness",
+      "name": "Darkness",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gowther_demon/darkness",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gowther_demon/trial",
+          "hint": "Complete the quest 'Gowther (Demon) — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "dark_claws",
+      "name": "Dark Claws",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:gowther_demon/dark_claws",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gowther_demon/trial",
+          "hint": "Complete the quest 'Gowther (Demon) — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "demon_mark",
+      "name": "Demon Mark",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:2"
+      },
+      "vfx": "sds:gowther_demon/demon_mark",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gowther_demon/trial",
+          "hint": "Complete the quest 'Gowther (Demon) — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "invasion",
+      "name": "Invasion",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "sds:gowther_demon/invasion",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gowther_demon/trial",
+          "hint": "Complete the quest 'Gowther (Demon) — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "forbidden_spell",
+      "name": "Forbidden Spell",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "sds:gowther_demon/forbidden_spell",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gowther_demon/trial",
+          "hint": "Complete the quest 'Gowther (Demon) — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "searchlight",
+      "name": "Searchlight",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 28.2
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 57.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gowther_demon/searchlight",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gowther_demon/awaken",
+          "hint": "Complete the quest 'Gowther (Demon) — Demon Mark'."
+        }
+      ]
+    },
+    {
+      "id": "broadcast",
+      "name": "Broadcast",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 28.2
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 57.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gowther_demon/broadcast",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gowther_demon/awaken",
+          "hint": "Complete the quest 'Gowther (Demon) — Demon Mark'."
+        }
+      ]
+    },
+    {
+      "id": "playback",
+      "name": "Playback",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 28.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 57.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:gowther_demon/playback",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gowther_demon/awaken",
+          "hint": "Complete the quest 'Gowther (Demon) — Demon Mark'."
+        }
+      ]
+    },
+    {
+      "id": "rewrite_light",
+      "name": "Rewrite Light",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 38.9
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 88.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gowther_demon/rewrite_light",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gowther_demon/final",
+          "hint": "Complete the quest 'Gowther (Demon) — Full Power'."
+        }
+      ]
+    },
+    {
+      "id": "lost_world",
+      "name": "Lost World",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 38.9
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "damage": 88.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gowther_demon/lost_world",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gowther_demon/final",
+          "hint": "Complete the quest 'Gowther (Demon) — Full Power'."
+        }
+      ]
+    },
+    {
+      "id": "nightmare_teller",
+      "name": "Nightmare Teller",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 180,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 24,
+        "others": 1,
+        "effects": "nausea:5:0",
+        "damage": 88.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:gowther_demon/nightmare_teller",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gowther_demon/final",
+          "hint": "Complete the quest 'Gowther (Demon) — Full Power'."
+        }
+      ]
+    },
+    {
+      "id": "create",
+      "name": "Create",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 28.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 57.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:gowther_demon/create",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:gowther_demon/awaken",
+          "hint": "Complete the quest 'Gowther (Demon) — Demon Mark'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

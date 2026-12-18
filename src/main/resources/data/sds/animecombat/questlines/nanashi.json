@@ -1,0 +1,14 @@
+{
+  "name": "Path of Nanashi",
+  "description": "Every stage of Nanashi: Goddess > Ark.",
+  "steps": [
+    "sds:nanashi/trial",
+    "sds:nanashi/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

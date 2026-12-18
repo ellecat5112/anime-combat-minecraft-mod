@@ -1,0 +1,114 @@
+{
+  "name": "Friesia",
+  "description": "Friesia armorless.png|Anime Friesia face.png|Manga |kanji = フリージア |rōmaji = Furījia |race = Human |gender = Female |age = n/a |status = Deceased |birth = June 4 |height = 170cm (5'7\") |hair = Light Brown |eye = Brown |affiliation = Holy Kni",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:friesia/trial",
+      "hint": "Complete the quest 'Friesia — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:friesia/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:friesia/trial",
+          "hint": "Complete the quest 'Friesia — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:friesia/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:friesia/trial",
+          "hint": "Complete the quest 'Friesia — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "insect_manipulation",
+      "name": "Insect Manipulation",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 42.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:friesia/insect_manipulation",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:friesia/awaken",
+          "hint": "Complete the quest 'Friesia — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

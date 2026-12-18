@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Crimson Demon",
+  "hint": "Holds all of Crimson Demon. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:crimson_demon"
+    ],
+    "abilities": [
+      "sds:crimson_demon/claw",
+      "sds:crimson_demon/four_arm_flurry",
+      "sds:crimson_demon/hellblaze"
+    ],
+    "modes": []
+  }
+}

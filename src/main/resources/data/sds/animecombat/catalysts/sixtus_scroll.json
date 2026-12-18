@@ -1,0 +1,23 @@
+{
+  "name": "Magic Scroll: Sixtus",
+  "hint": "Holds all of Sixtus. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:sixtus"
+    ],
+    "abilities": [
+      "sds:sixtus/levitation",
+      "sds:sixtus/creation",
+      "sds:sixtus/form_one_magliastira",
+      "sds:sixtus/scorpion_stinger",
+      "sds:sixtus/form_two_hummingbird",
+      "sds:sixtus/quiet_storm",
+      "sds:sixtus/form_three_hexagonal_wall"
+    ],
+    "modes": []
+  }
+}

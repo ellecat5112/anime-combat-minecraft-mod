@@ -1,0 +1,14 @@
+{
+  "name": "Path of Greib",
+  "description": "Every stage of Greib: Giant > Creation.",
+  "steps": [
+    "sds:greib/trial",
+    "sds:greib/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

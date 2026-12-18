@@ -1,0 +1,85 @@
+{
+  "name": "Jericho",
+  "description": "A Holy Knight whose magic became Blizzard.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/holy_knight",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:jericho/trial",
+      "hint": "Complete the quest 'Jericho — Holy Knight'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "godspeed",
+      "name": "Godspeed",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 13.6
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 12,
+        "knockback": 1.2,
+        "damage": 16,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:jericho/godspeed",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:jericho/trial",
+          "hint": "Complete the quest 'Jericho — Holy Knight'."
+        }
+      ]
+    },
+    {
+      "id": "blizzard",
+      "name": "Blizzard",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:packed_ice",
+        "freeze_seconds": 5,
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:jericho/blizzard",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:jericho/awaken",
+          "hint": "Complete the quest 'Jericho — Blizzard'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

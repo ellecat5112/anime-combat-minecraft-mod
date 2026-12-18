@@ -1,0 +1,21 @@
+{
+  "name": "Magic Scroll: Lancelot",
+  "hint": "Holds all of Lancelot. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:lancelot"
+    ],
+    "abilities": [
+      "sds:lancelot/shining_road",
+      "sds:lancelot/crushing_barrage",
+      "sds:lancelot/stomach_ray",
+      "sds:lancelot/hazy_moon",
+      "sds:lancelot/moon_of_eighteen"
+    ],
+    "modes": []
+  }
+}

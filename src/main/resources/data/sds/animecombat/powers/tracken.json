@@ -1,0 +1,52 @@
+{
+  "name": "Tracken",
+  "description": "The powers of Tracken.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:tracken/trial",
+      "hint": "Complete the quest 'Tracken — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "vine_whip",
+      "name": "Vine Whip",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 11.5
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 10,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:tracken/vine_whip",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tracken/trial",
+          "hint": "Complete the quest 'Tracken — Wild'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Eikthyrnir",
+  "hint": "Holds all of Eikthyrnir. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:eikthyrnir"
+    ],
+    "abilities": [
+      "sds:eikthyrnir/antler_charge",
+      "sds:eikthyrnir/frost_bloom"
+    ],
+    "modes": []
+  }
+}

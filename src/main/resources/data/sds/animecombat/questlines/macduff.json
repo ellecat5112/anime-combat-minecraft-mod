@@ -1,0 +1,14 @@
+{
+  "name": "Path of Macduff",
+  "description": "Every stage of Macduff: Trainee > Magic.",
+  "steps": [
+    "sds:macduff/trial",
+    "sds:macduff/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

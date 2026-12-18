@@ -1,0 +1,14 @@
+{
+  "name": "Path of Zoria",
+  "description": "Every stage of Zoria: Goddess > Ark.",
+  "steps": [
+    "sds:zoria/trial",
+    "sds:zoria/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

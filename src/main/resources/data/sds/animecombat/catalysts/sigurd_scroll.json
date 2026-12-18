@@ -1,0 +1,22 @@
+{
+  "name": "Magic Scroll: Sigurd",
+  "hint": "Holds all of Sigurd. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:sigurd"
+    ],
+    "abilities": [
+      "sds:sigurd/darkness",
+      "sds:sigurd/dark_claws",
+      "sds:sigurd/demon_mark",
+      "sds:sigurd/guardian_slash",
+      "sds:sigurd/slay_fafnir",
+      "sds:sigurd/demon_mark_strike"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "name": "Earth Crawler",
+  "description": "The powers of Earth Crawler.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:earth_crawler/trial",
+      "hint": "Complete the quest 'Earth Crawler — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "bite",
+      "name": "Bite",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.2
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 12,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:earth_crawler/bite",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:earth_crawler/trial",
+          "hint": "Complete the quest 'Earth Crawler — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "burrow",
+      "name": "Burrow",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 10,
+        "radius": 0,
+        "damage": 0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:earth_crawler/burrow",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:earth_crawler/trial",
+          "hint": "Complete the quest 'Earth Crawler — Wild'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

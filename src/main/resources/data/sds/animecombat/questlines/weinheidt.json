@@ -1,0 +1,14 @@
+{
+  "name": "Path of Weinheidt",
+  "description": "Every stage of Weinheidt: Trainee > Magic.",
+  "steps": [
+    "sds:weinheidt/trial",
+    "sds:weinheidt/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

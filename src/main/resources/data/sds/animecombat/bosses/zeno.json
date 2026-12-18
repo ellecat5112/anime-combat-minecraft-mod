@@ -1,0 +1,12 @@
+{
+  "name": "Zeno",
+  "description": "Patience Zeno Anime .png|Anime Zeno.png|Manga |kanji = ゼノ |rōmaji = Zeno |alias = Zeno the Patience |race = Demon |gender = Male |age = Unknown |birth = December 1 |status = Deceased |affiliation = Demon Clan, Ten Commandments |occupation =",
+  "entity": "sds:zeno",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

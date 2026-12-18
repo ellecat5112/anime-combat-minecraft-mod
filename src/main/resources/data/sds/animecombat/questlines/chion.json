@@ -1,0 +1,14 @@
+{
+  "name": "Path of Chion",
+  "description": "Every stage of Chion: Trainee > Magic.",
+  "steps": [
+    "sds:chion/trial",
+    "sds:chion/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

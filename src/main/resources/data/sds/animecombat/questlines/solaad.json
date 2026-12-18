@@ -1,0 +1,14 @@
+{
+  "name": "Path of Solaad",
+  "description": "Every stage of Solaad: Goddess > Ark.",
+  "steps": [
+    "sds:solaad/trial",
+    "sds:solaad/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

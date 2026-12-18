@@ -1,0 +1,14 @@
+{
+  "name": "Path of Tamdhu",
+  "description": "Every stage of Tamdhu: Trainee > Magic.",
+  "steps": [
+    "sds:tamdhu/trial",
+    "sds:tamdhu/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

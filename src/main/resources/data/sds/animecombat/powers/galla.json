@@ -1,0 +1,190 @@
+{
+  "name": "Galla",
+  "description": "Galla is a member of the Demon Clan and part of the Six Knights of Black.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/demon",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:galla/trial",
+      "hint": "Complete the quest 'Galla — Demon'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "darkness",
+      "name": "Darkness",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.2
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 20.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:galla/darkness",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:galla/trial",
+          "hint": "Complete the quest 'Galla — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "dark_claws",
+      "name": "Dark Claws",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:galla/dark_claws",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:galla/trial",
+          "hint": "Complete the quest 'Galla — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "demon_mark",
+      "name": "Demon Mark",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:2"
+      },
+      "vfx": "sds:galla/demon_mark",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:galla/trial",
+          "hint": "Complete the quest 'Galla — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "flesh_crush",
+      "name": "Flesh Crush",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.8
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 25.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:galla/flesh_crush",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:galla/trial",
+          "hint": "Complete the quest 'Galla — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "enhancement",
+      "name": "Enhancement",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "sds:galla/enhancement",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:galla/trial",
+          "hint": "Complete the quest 'Galla — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "body_clone",
+      "name": "Body Clone",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:wolf",
+        "count": 2,
+        "duration": 400,
+        "health": 30
+      },
+      "vfx": "sds:galla/body_clone",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:galla/awaken",
+          "hint": "Complete the quest 'Galla — Demon Mark'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

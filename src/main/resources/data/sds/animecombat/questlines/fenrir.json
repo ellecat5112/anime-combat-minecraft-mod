@@ -1,0 +1,14 @@
+{
+  "name": "Path of Fenrir",
+  "description": "Every stage of Fenrir: Trial > Awakening.",
+  "steps": [
+    "sds:fenrir/trial",
+    "sds:fenrir/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Chaos",
+  "description": "Chaos_Anime.png|Anime Chaos.png|Manga |kanji = 混沌 |rōmaji = Konton |alias = Mother of Chaos , Great Oshiro |affiliation = Demon Clan, Goddess Clan, Fairy Clan, Giant Clan, Humans, Lady of the Lake, Cath Palug, Arthur Pendragon, Four Evils |",
+  "entity": "sds:chaos",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

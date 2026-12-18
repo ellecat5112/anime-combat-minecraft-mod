@@ -1,0 +1,14 @@
+{
+  "name": "Path of Recela",
+  "description": "Every stage of Recela: Fairy > Awakening.",
+  "steps": [
+    "sds:recela/trial",
+    "sds:recela/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

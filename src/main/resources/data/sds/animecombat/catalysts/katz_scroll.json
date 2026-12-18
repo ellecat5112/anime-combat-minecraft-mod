@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Katz",
+  "hint": "Holds all of Katz. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:katz"
+    ],
+    "abilities": [
+      "sds:katz/sword_strike",
+      "sds:katz/holy_knight_charge",
+      "sds:katz/spark"
+    ],
+    "modes": []
+  }
+}

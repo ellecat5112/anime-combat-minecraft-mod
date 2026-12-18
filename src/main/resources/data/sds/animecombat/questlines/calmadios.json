@@ -1,0 +1,14 @@
+{
+  "name": "Path of Calmadios",
+  "description": "Every stage of Calmadios: Demon > Demon Mark.",
+  "steps": [
+    "sds:calmadios/trial",
+    "sds:calmadios/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

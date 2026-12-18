@@ -1,0 +1,114 @@
+{
+  "name": "Rou",
+  "description": "Rou anime.png|Anime Rou.png|Manga |kanji = ロウ |rōmaji = Rō |alias = |status = Deceased |race = Human |gender = Male |age= 29 |height= 200cm (6'6\") |weight= 85kg (187 lbs) |bloodtype= B |birth = June 20 |eye = Red |hair = Blond |abilities = ",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:rou/trial",
+      "hint": "Complete the quest 'Rou — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.9
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 25.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:rou/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:rou/trial",
+          "hint": "Complete the quest 'Rou — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.9
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 25.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:rou/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:rou/trial",
+          "hint": "Complete the quest 'Rou — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "magic_strike",
+      "name": "Magic Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 55.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:rou/magic_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:rou/awaken",
+          "hint": "Complete the quest 'Rou — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

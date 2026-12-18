@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Shin",
+  "hint": "Holds all of Shin. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:shin"
+    ],
+    "abilities": [
+      "sds:shin/sword_strike",
+      "sds:shin/holy_knight_charge",
+      "sds:shin/magic_strike"
+    ],
+    "modes": []
+  }
+}

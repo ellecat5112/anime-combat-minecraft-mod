@@ -1,0 +1,50 @@
+{
+  "name": "Screamer",
+  "description": "The powers of Screamer.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:screamer/trial",
+      "hint": "Complete the quest 'Screamer — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "scream",
+      "name": "Scream",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 10.1
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "effects": "nausea:5:0",
+        "damage": 6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:screamer/scream",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:screamer/trial",
+          "hint": "Complete the quest 'Screamer — Wild'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

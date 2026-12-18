@@ -1,0 +1,14 @@
+{
+  "name": "Path of Vaness",
+  "description": "Every stage of Vaness: Goddess > Ark.",
+  "steps": [
+    "sds:vaness/trial",
+    "sds:vaness/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

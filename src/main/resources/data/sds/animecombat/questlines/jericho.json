@@ -1,0 +1,14 @@
+{
+  "name": "Path of Jericho",
+  "description": "Every stage of Jericho: Holy Knight > Blizzard.",
+  "steps": [
+    "sds:jericho/trial",
+    "sds:jericho/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

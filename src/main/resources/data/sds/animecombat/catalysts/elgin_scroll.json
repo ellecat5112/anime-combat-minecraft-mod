@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Elgin",
+  "hint": "Holds all of Elgin. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:elgin"
+    ],
+    "abilities": [
+      "sds:elgin/sword_strike",
+      "sds:elgin/holy_knight_charge",
+      "sds:elgin/epicurean_slaver",
+      "sds:elgin/wither"
+    ],
+    "modes": []
+  }
+}

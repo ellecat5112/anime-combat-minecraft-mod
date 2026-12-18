@@ -1,0 +1,21 @@
+{
+  "name": "Magic Scroll: Hawk",
+  "hint": "Holds all of Hawk. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:hawk"
+    ],
+    "abilities": [
+      "sds:hawk/rolling_ham_attack",
+      "sds:hawk/chorizo_strike",
+      "sds:hawk/super_pork_loin",
+      "sds:hawk/final_pork_stomping",
+      "sds:hawk/atomic_chorizo"
+    ],
+    "modes": []
+  }
+}

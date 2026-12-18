@@ -1,0 +1,110 @@
+{
+  "name": "Black Hound",
+  "description": "The powers of Black Hound.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:black_hound/trial",
+      "hint": "Complete the quest 'Black Hound — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "bite",
+      "name": "Bite",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.2
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 12,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:black_hound/bite",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:black_hound/trial",
+          "hint": "Complete the quest 'Black Hound — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "pounce",
+      "name": "Pounce",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.2
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 12,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:black_hound/pounce",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:black_hound/trial",
+          "hint": "Complete the quest 'Black Hound — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "shadow_warp",
+      "name": "Shadow Warp",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 16,
+        "radius": 0,
+        "damage": 0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:black_hound/shadow_warp",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:black_hound/awaken",
+          "hint": "Complete the quest 'Black Hound — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

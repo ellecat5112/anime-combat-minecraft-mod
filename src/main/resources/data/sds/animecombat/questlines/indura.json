@@ -1,0 +1,14 @@
+{
+  "name": "Path of Indura",
+  "description": "Every stage of Indura: Wild > Enraged.",
+  "steps": [
+    "sds:indura/trial",
+    "sds:indura/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

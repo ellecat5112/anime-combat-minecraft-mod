@@ -1,0 +1,14 @@
+{
+  "name": "Path of Shin",
+  "description": "Every stage of Shin: Trainee > Magic.",
+  "steps": [
+    "sds:shin/trial",
+    "sds:shin/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

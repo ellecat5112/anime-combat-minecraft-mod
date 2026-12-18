@@ -1,0 +1,115 @@
+{
+  "name": "Ironside",
+  "description": "Armorless Ironside (Anime).png|Anime Iroside without his Chaos Knight Armor.png|Manga |name=Ironside |kanji = イロンシッド |rōmaji = Ironshiddo |alias = Red Knight, Ironside The Assassin |age = 37 , 39 |status = Alive |birth = June 18 |race = Hum",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:ironside/trial",
+      "hint": "Complete the quest 'Ironside — Trainee'."
+    },
+    {
+      "boss": "sds:ironside",
+      "hint": "Defeat Ironside (/function sds:summon/ironside)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ironside/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ironside/trial",
+          "hint": "Complete the quest 'Ironside — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ironside/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ironside/trial",
+          "hint": "Complete the quest 'Ironside — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "summon_elemental",
+      "name": "Summon Elemental",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:wolf",
+        "count": 2,
+        "duration": 400,
+        "health": 30
+      },
+      "vfx": "sds:ironside/summon_elemental",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ironside/awaken",
+          "hint": "Complete the quest 'Ironside — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

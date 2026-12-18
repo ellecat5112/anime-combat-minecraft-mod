@@ -3431,6 +3431,1365 @@
           "label": "bleach.armor_set.luppi_fragment"
         }
       ]
+    },
+    {
+      "id": "holy_knight",
+      "ns": "sds",
+      "name": "Holy Knight Armour of Liones",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "holy_knight_helm",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "holy_knight",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              3,
+              7,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.holy_knight"
+        },
+        {
+          "id": "holy_knight_cuirass",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "holy_knight",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              3,
+              7,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.holy_knight"
+        },
+        {
+          "id": "holy_knight_greaves",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "holy_knight",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              3,
+              7,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.holy_knight"
+        },
+        {
+          "id": "holy_knight_sabatons",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "holy_knight",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              3,
+              7,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.holy_knight"
+        }
+      ]
+    },
+    {
+      "id": "deadly_sin",
+      "ns": "sds",
+      "name": "Captain's Outfit (Seven Deadly Sins)",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "sin_vest",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "deadly_sin",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              0,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.deadly_sin"
+        },
+        {
+          "id": "sin_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "deadly_sin",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              0,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.deadly_sin"
+        },
+        {
+          "id": "sin_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "deadly_sin",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              0,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.deadly_sin"
+        }
+      ]
+    },
+    {
+      "id": "ten_commandments",
+      "ns": "sds",
+      "name": "Armour of the Ten Commandments",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:night_vision",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:fire_resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "commandment_helm",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "ten_commandments",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "sds.armor_set.ten_commandments"
+        },
+        {
+          "id": "commandment_plate",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "ten_commandments",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "sds.armor_set.ten_commandments"
+        },
+        {
+          "id": "commandment_greaves",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "ten_commandments",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "sds.armor_set.ten_commandments"
+        },
+        {
+          "id": "commandment_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "ten_commandments",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "sds.armor_set.ten_commandments"
+        }
+      ]
+    },
+    {
+      "id": "archangel",
+      "ns": "sds",
+      "name": "Raiment of the Four Archangels",
+      "bonus": [
+        {
+          "effect": "minecraft:slow_falling",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:regeneration",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "archangel_halo",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "archangel",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              7,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.archangel"
+        },
+        {
+          "id": "archangel_robe",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "archangel",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              7,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.archangel"
+        },
+        {
+          "id": "archangel_skirt",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "archangel",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              7,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.archangel"
+        },
+        {
+          "id": "archangel_sandals",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "archangel",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              7,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.archangel"
+        }
+      ]
+    },
+    {
+      "id": "fairy_king",
+      "ns": "sds",
+      "name": "Fairy King's Garb",
+      "bonus": [
+        {
+          "effect": "minecraft:slow_falling",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:regeneration",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "fairy_king_crown",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "fairy_king",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              4,
+              2
+            ]
+          },
+          "label": "sds.armor_set.fairy_king"
+        },
+        {
+          "id": "fairy_king_hoodie",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "fairy_king",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              4,
+              2
+            ]
+          },
+          "label": "sds.armor_set.fairy_king"
+        },
+        {
+          "id": "fairy_king_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "fairy_king",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              4,
+              2
+            ]
+          },
+          "label": "sds.armor_set.fairy_king"
+        },
+        {
+          "id": "fairy_king_shoes",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "fairy_king",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              4,
+              2
+            ]
+          },
+          "label": "sds.armor_set.fairy_king"
+        }
+      ]
+    },
+    {
+      "id": "giant_clan",
+      "ns": "sds",
+      "name": "Giant Clan Warrior Gear",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:health_boost",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "giant_hairband",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "giant_clan",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              0,
+              3
+            ]
+          },
+          "label": "sds.armor_set.giant_clan"
+        },
+        {
+          "id": "giant_leotard",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "giant_clan",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              0,
+              3
+            ]
+          },
+          "label": "sds.armor_set.giant_clan"
+        },
+        {
+          "id": "giant_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "giant_clan",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              0,
+              3
+            ]
+          },
+          "label": "sds.armor_set.giant_clan"
+        }
+      ]
+    },
+    {
+      "id": "lion_pride",
+      "ns": "sds",
+      "name": "Lion's Pride Cape",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:fire_resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "pride_cape",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "lion_pride",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              0,
+              7,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.lion_pride"
+        },
+        {
+          "id": "pride_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "lion_pride",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              0,
+              7,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.lion_pride"
+        },
+        {
+          "id": "pride_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "lion_pride",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              0,
+              7,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.lion_pride"
+        }
+      ]
+    },
+    {
+      "id": "fox_greed",
+      "ns": "sds",
+      "name": "Fox's Greed Jacket",
+      "bonus": [
+        {
+          "effect": "minecraft:regeneration",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "greed_jacket",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "fox_greed",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              0,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.fox_greed"
+        },
+        {
+          "id": "greed_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "fox_greed",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              0,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.fox_greed"
+        },
+        {
+          "id": "greed_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "fox_greed",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              0,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.fox_greed"
+        }
+      ]
+    },
+    {
+      "id": "boar_gluttony",
+      "ns": "sds",
+      "name": "Boar's Gluttony Robe",
+      "bonus": [
+        {
+          "effect": "minecraft:haste",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:night_vision",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "gluttony_circlet",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "boar_gluttony",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.boar_gluttony"
+        },
+        {
+          "id": "gluttony_robe",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "boar_gluttony",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.boar_gluttony"
+        },
+        {
+          "id": "gluttony_stockings",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "boar_gluttony",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.boar_gluttony"
+        },
+        {
+          "id": "gluttony_heels",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "boar_gluttony",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.boar_gluttony"
+        }
+      ]
+    },
+    {
+      "id": "chaos_knight",
+      "ns": "sds",
+      "name": "Chaos Knight Armour of Camelot",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:jump_boost",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "chaos_knight_helm",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "chaos_knight",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "sds.armor_set.chaos_knight"
+        },
+        {
+          "id": "chaos_knight_plate",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "chaos_knight",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "sds.armor_set.chaos_knight"
+        },
+        {
+          "id": "chaos_knight_greaves",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "chaos_knight",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "sds.armor_set.chaos_knight"
+        },
+        {
+          "id": "chaos_knight_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "chaos_knight",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "sds.armor_set.chaos_knight"
+        }
+      ]
+    },
+    {
+      "id": "pleiades",
+      "ns": "sds",
+      "name": "Pleiades of the Azure Sky Uniform",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:invisibility",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "pleiades_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "pleiades",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.pleiades"
+        },
+        {
+          "id": "pleiades_coat",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "pleiades",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.pleiades"
+        },
+        {
+          "id": "pleiades_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "pleiades",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.pleiades"
+        },
+        {
+          "id": "pleiades_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "pleiades",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.pleiades"
+        }
+      ]
+    },
+    {
+      "id": "vampire_of_edinburgh",
+      "ns": "sds",
+      "name": "Vampire of Edinburgh Cloak",
+      "bonus": [
+        {
+          "effect": "minecraft:night_vision",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "vampire_collar",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "vampire_of_edinburgh",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              0,
+              2
+            ]
+          },
+          "label": "sds.armor_set.vampire_of_edinburgh"
+        },
+        {
+          "id": "vampire_cloak",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "vampire_of_edinburgh",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              0,
+              2
+            ]
+          },
+          "label": "sds.armor_set.vampire_of_edinburgh"
+        },
+        {
+          "id": "vampire_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "vampire_of_edinburgh",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              0,
+              2
+            ]
+          },
+          "label": "sds.armor_set.vampire_of_edinburgh"
+        }
+      ]
+    },
+    {
+      "id": "druid",
+      "ns": "sds",
+      "name": "Druid Robes of Istar",
+      "bonus": [
+        {
+          "effect": "minecraft:regeneration",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:luck",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "druid_hood",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "druid",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              0,
+              1
+            ]
+          },
+          "label": "sds.armor_set.druid"
+        },
+        {
+          "id": "druid_robe",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "druid",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              0,
+              1
+            ]
+          },
+          "label": "sds.armor_set.druid"
+        },
+        {
+          "id": "druid_sandals",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "druid",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              0,
+              1
+            ]
+          },
+          "label": "sds.armor_set.druid"
+        }
+      ]
+    },
+    {
+      "id": "liones_royal",
+      "ns": "sds",
+      "name": "Royal Regalia of Liones",
+      "bonus": [
+        {
+          "effect": "minecraft:health_boost",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:hero_of_the_village",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "liones_crown",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "liones_royal",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.liones_royal"
+        },
+        {
+          "id": "liones_regalia",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "liones_royal",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.liones_royal"
+        },
+        {
+          "id": "liones_hose",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "liones_royal",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.liones_royal"
+        },
+        {
+          "id": "liones_shoes",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "liones_royal",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "sds.armor_set.liones_royal"
+        }
+      ]
+    },
+    {
+      "id": "demon_mark",
+      "ns": "sds",
+      "name": "Demon Mark",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "demon_mark",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "demon_mark",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              1,
+              3,
+              0,
+              0
+            ]
+          },
+          "label": "sds.armor_set.demon_mark"
+        },
+        {
+          "id": "assault_markings",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "demon_mark",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              1,
+              3,
+              0,
+              0
+            ]
+          },
+          "label": "sds.armor_set.demon_mark"
+        }
+      ]
     }
   ]
 }

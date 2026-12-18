@@ -1,0 +1,14 @@
+{
+  "name": "Path of Friesia",
+  "description": "Every stage of Friesia: Trainee > Magic.",
+  "steps": [
+    "sds:friesia/trial",
+    "sds:friesia/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

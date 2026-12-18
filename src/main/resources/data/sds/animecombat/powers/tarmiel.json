@@ -1,0 +1,114 @@
+{
+  "name": "Tarmiel",
+  "description": "Archangel granted the grace Ocean.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/goddess",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:tarmiel/trial",
+      "hint": "Complete the quest 'Tarmiel — Ark'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "ark",
+      "name": "Ark",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.7
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 34,
+        "damage": 22,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:tarmiel/ark",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tarmiel/trial",
+          "hint": "Complete the quest 'Tarmiel — Ark'."
+        }
+      ]
+    },
+    {
+      "id": "ocean",
+      "name": "Ocean",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 12.9
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 7,
+        "duration": 120,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "slowness:5:2",
+        "damage": 14,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:tarmiel/ocean",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tarmiel/awaken",
+          "hint": "Complete the quest 'Tarmiel — Ocean'."
+        }
+      ]
+    },
+    {
+      "id": "ocean_wave",
+      "name": "Ocean Torrent",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 2.2,
+        "pierce": 1,
+        "damage": 80,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:tarmiel/ocean_wave",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tarmiel/final",
+          "hint": "Complete the quest 'Tarmiel — Grace'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

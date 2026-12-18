@@ -1,0 +1,26 @@
+{
+  "name": "Magic Scroll: Lillia",
+  "hint": "Holds all of Lillia. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:lillia"
+    ],
+    "abilities": [
+      "sds:lillia/purification",
+      "sds:lillia/druid_healing",
+      "sds:lillia/la_sylphide",
+      "sds:lillia/requiem",
+      "sds:lillia/star_link",
+      "sds:lillia/pathetique",
+      "sds:lillia/eroica",
+      "sds:lillia/free_shooter",
+      "sds:lillia/la_traviata",
+      "sds:lillia/leviathan"
+    ],
+    "modes": []
+  }
+}

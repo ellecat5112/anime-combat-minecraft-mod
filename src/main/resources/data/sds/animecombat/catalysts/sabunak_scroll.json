@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Sabunak",
+  "hint": "Holds all of Sabunak. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:sabunak"
+    ],
+    "abilities": [
+      "sds:sabunak/nightmare_creation",
+      "sds:sabunak/beast_creation",
+      "sds:sabunak/darkness",
+      "sds:sabunak/nightmare_ray"
+    ],
+    "modes": []
+  }
+}

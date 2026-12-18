@@ -1,0 +1,14 @@
+{
+  "name": "Path of Green Demon",
+  "description": "Every stage of Green Demon: Wild > Enraged.",
+  "steps": [
+    "sds:green_demon/trial",
+    "sds:green_demon/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "name": "Derieri",
+  "description": "The Commandment of Purity, whose Combo Star punches never stop.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/commandment",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:derieri/trial",
+      "hint": "Complete the quest 'Derieri — Purity'."
+    },
+    {
+      "boss": "sds:derieri",
+      "hint": "Defeat Derieri (/function sds:summon/derieri)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "combo_star",
+      "name": "Combo Star",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "chance": 0.6,
+        "crit": 2.2,
+        "knockback": 0.8,
+        "damage": 18,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:derieri/combo_star",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:derieri/trial",
+          "hint": "Complete the quest 'Derieri — Purity'."
+        }
+      ]
+    },
+    {
+      "id": "combo_rush",
+      "name": "Combo Rush",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 11.5
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 12,
+        "spread": 10,
+        "range": 6,
+        "knockback": 0.6,
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:derieri/combo_rush",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:derieri/trial",
+          "hint": "Complete the quest 'Derieri — Purity'."
+        }
+      ]
+    },
+    {
+      "id": "purity_commandment",
+      "name": "Commandment of Purity",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:15:2,speed:15:2"
+      },
+      "vfx": "sds:derieri/purity_commandment",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:derieri/awaken",
+          "hint": "Complete the quest 'Derieri — Demon Mark'."
+        }
+      ]
+    },
+    {
+      "id": "star_flurry",
+      "name": "Combo Star: Thousand Blows",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 5,
+        "chance": 1.0,
+        "crit": 2.5,
+        "knockback": 0.8,
+        "damage": 90,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:derieri/star_flurry",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:derieri/awaken",
+          "hint": "Complete the quest 'Derieri — Demon Mark'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

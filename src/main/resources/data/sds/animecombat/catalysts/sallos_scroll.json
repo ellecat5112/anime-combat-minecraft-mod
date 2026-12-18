@@ -1,0 +1,21 @@
+{
+  "name": "Magic Scroll: Sallos",
+  "hint": "Holds all of Sallos. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:sallos"
+    ],
+    "abilities": [
+      "sds:sallos/nightmare",
+      "sds:sallos/nightmare_claws",
+      "sds:sallos/wave_of_torment",
+      "sds:sallos/guillotine",
+      "sds:sallos/embrace_of_death"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Theo",
+  "description": "Every stage of Theo: Trial > Awakening.",
+  "steps": [
+    "sds:theo/trial",
+    "sds:theo/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

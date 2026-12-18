@@ -1,0 +1,15 @@
+{
+  "name": "Path of Chandler",
+  "description": "Every stage of Chandler: Pacifist Butler > Demon Mark > Original Demon.",
+  "steps": [
+    "sds:chandler/trial",
+    "sds:chandler/awaken",
+    "sds:chandler/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

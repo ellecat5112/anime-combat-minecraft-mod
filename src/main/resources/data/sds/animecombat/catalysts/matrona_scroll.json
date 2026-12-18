@@ -1,0 +1,24 @@
+{
+  "name": "Magic Scroll: Matrona",
+  "hint": "Holds all of Matrona. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:matrona"
+    ],
+    "abilities": [
+      "sds:matrona/creation",
+      "sds:matrona/giant_stomp",
+      "sds:matrona/drole_s_dance",
+      "sds:matrona/heavy_metal",
+      "sds:matrona/daichi_no_kiba",
+      "sds:matrona/saiha",
+      "sds:matrona/gokuaku",
+      "sds:matrona/ryugekisho"
+    ],
+    "modes": []
+  }
+}

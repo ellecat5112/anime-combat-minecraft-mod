@@ -1,0 +1,14 @@
+{
+  "name": "Path of Elizabeth (Savage Tribe)",
+  "description": "Every stage of Elizabeth (Savage Tribe): Goddess > Ark.",
+  "steps": [
+    "sds:elizabeth_savage_tribe/trial",
+    "sds:elizabeth_savage_tribe/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

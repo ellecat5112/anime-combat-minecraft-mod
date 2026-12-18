@@ -1,0 +1,143 @@
+{
+  "name": "Howzer",
+  "description": "A Holy Knight of Liones whose magic is Tempest.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/holy_knight",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:howzer/trial",
+      "hint": "Complete the quest 'Howzer — Holy Knight'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "quick_wind",
+      "name": "Quick Wind",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 18,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:howzer/quick_wind",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:howzer/trial",
+          "hint": "Complete the quest 'Howzer — Holy Knight'."
+        }
+      ]
+    },
+    {
+      "id": "rising_tornado",
+      "name": "Rising Tornado",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.7
+      },
+      "cooldown": 220,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 24,
+        "radius": 4,
+        "duration": 50,
+        "pull": 0.4,
+        "damage": 22,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:howzer/rising_tornado",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:howzer/trial",
+          "hint": "Complete the quest 'Howzer — Holy Knight'."
+        }
+      ]
+    },
+    {
+      "id": "double_tornado",
+      "name": "Double Tornado",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 19.9
+      },
+      "cooldown": 220,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 26,
+        "radius": 5,
+        "duration": 50,
+        "pull": 0.4,
+        "damage": 34,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:howzer/double_tornado",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:howzer/awaken",
+          "hint": "Complete the quest 'Howzer — Tempest'."
+        }
+      ]
+    },
+    {
+      "id": "super_cyclone",
+      "name": "Super Cyclone",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:repulse",
+      "params": {
+        "range": 20,
+        "radius": 6,
+        "knockback": 3.5,
+        "launch": 1.0,
+        "damage": 50,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:howzer/super_cyclone",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:howzer/awaken",
+          "hint": "Complete the quest 'Howzer — Tempest'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

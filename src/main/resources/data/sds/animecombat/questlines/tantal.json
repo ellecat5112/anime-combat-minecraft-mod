@@ -1,0 +1,14 @@
+{
+  "name": "Path of Tantal",
+  "description": "Every stage of Tantal: Trainee > Magic.",
+  "steps": [
+    "sds:tantal/trial",
+    "sds:tantal/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

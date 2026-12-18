@@ -1,0 +1,221 @@
+{
+  "name": "Sixtus",
+  "description": "Sixtus is King and Diane's secondborn child and a prince of the Fairy Realm.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/hybrid",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:sixtus/trial",
+      "hint": "Complete the quest 'Sixtus — Hybrid'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "levitation",
+      "name": "Levitation",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:sixtus/levitation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sixtus/trial",
+          "hint": "Complete the quest 'Sixtus — Hybrid'."
+        }
+      ]
+    },
+    {
+      "id": "creation",
+      "name": "Creation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:mossy_cobblestone",
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:sixtus/creation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sixtus/trial",
+          "hint": "Complete the quest 'Sixtus — Hybrid'."
+        }
+      ]
+    },
+    {
+      "id": "form_one_magliastira",
+      "name": "Form One \"Magliastira",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "sds:sixtus/form_one_magliastira",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sixtus/awaken",
+          "hint": "Complete the quest 'Sixtus — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "scorpion_stinger",
+      "name": "Scorpion Stinger",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.7
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 22.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:sixtus/scorpion_stinger",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sixtus/trial",
+          "hint": "Complete the quest 'Sixtus — Hybrid'."
+        }
+      ]
+    },
+    {
+      "id": "form_two_hummingbird",
+      "name": "Form Two \"Hummingbird",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "sds:sixtus/form_two_hummingbird",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sixtus/awaken",
+          "hint": "Complete the quest 'Sixtus — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "quiet_storm",
+      "name": "Quiet Storm",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.7
+      },
+      "cooldown": 220,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 24,
+        "radius": 5,
+        "duration": 50,
+        "pull": 0.4,
+        "damage": 22.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:sixtus/quiet_storm",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sixtus/trial",
+          "hint": "Complete the quest 'Sixtus — Hybrid'."
+        }
+      ]
+    },
+    {
+      "id": "form_three_hexagonal_wall",
+      "name": "Form Three \"Hexagonal Wall",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 120,
+        "radius": 3.5,
+        "absorption": 20
+      },
+      "vfx": "sds:sixtus/form_three_hexagonal_wall",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:sixtus/awaken",
+          "hint": "Complete the quest 'Sixtus — Awakening'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

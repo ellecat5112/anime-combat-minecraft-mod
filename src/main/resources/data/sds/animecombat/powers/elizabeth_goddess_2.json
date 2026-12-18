@@ -1,0 +1,310 @@
+{
+  "name": "Elizabeth (Goddess)",
+  "description": "Elizabeth_Anime_Infobox.png|Anime Elizabeth_Goddess.png|Manga |kanji = エリザベス |rōmaji = Erizabesu |alias = Accursed Goddess, Lady Elizabeth, Big Sis-Sis , Bloodstained Ellie |race = Goddess |gender = Female |status = Deceased |hair = Silver ",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/goddess",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:elizabeth_goddess_2/trial",
+      "hint": "Complete the quest 'Elizabeth (Goddess) — Goddess'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "ark",
+      "name": "Ark",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.9
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 25.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:elizabeth_goddess_2/ark",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elizabeth_goddess_2/trial",
+          "hint": "Complete the quest 'Elizabeth (Goddess) — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "healing",
+      "name": "Healing",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "sds:elizabeth_goddess_2/healing",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elizabeth_goddess_2/trial",
+          "hint": "Complete the quest 'Elizabeth (Goddess) — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "wings_of_light",
+      "name": "Wings of Light",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.9
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 25.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:elizabeth_goddess_2/wings_of_light",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elizabeth_goddess_2/trial",
+          "hint": "Complete the quest 'Elizabeth (Goddess) — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "let_there_be_light",
+      "name": "Let There Be Light",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 18.9
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 31.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:elizabeth_goddess_2/let_there_be_light",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elizabeth_goddess_2/trial",
+          "hint": "Complete the quest 'Elizabeth (Goddess) — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "time_regression_spell",
+      "name": "Time Regression Spell",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 18.9
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:freeze_frame",
+      "params": {
+        "range": 10,
+        "duration": 40,
+        "freeze_seconds": 4,
+        "damage": 31.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:elizabeth_goddess_2/time_regression_spell",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elizabeth_goddess_2/trial",
+          "hint": "Complete the quest 'Elizabeth (Goddess) — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "invigorate",
+      "name": "Invigorate",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 26.4
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:repulse",
+      "params": {
+        "range": 20,
+        "radius": 4.5,
+        "knockback": 2.4,
+        "launch": 0.6,
+        "damage": 52.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:elizabeth_goddess_2/invigorate",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elizabeth_goddess_2/awaken",
+          "hint": "Complete the quest 'Elizabeth (Goddess) — Ark'."
+        }
+      ]
+    },
+    {
+      "id": "jonah_no_junan",
+      "name": "Jonah no Junan",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 120,
+        "radius": 3.5,
+        "absorption": 20
+      },
+      "vfx": "sds:elizabeth_goddess_2/jonah_no_junan",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elizabeth_goddess_2/awaken",
+          "hint": "Complete the quest 'Elizabeth (Goddess) — Ark'."
+        }
+      ]
+    },
+    {
+      "id": "manipulate",
+      "name": "Manipulate",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 26.4
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "explode": 2,
+        "damage": 52.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:elizabeth_goddess_2/manipulate",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elizabeth_goddess_2/awaken",
+          "hint": "Complete the quest 'Elizabeth (Goddess) — Ark'."
+        }
+      ]
+    },
+    {
+      "id": "saint_coat",
+      "name": "Saint Coat",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 120,
+        "radius": 3.5,
+        "absorption": 20
+      },
+      "vfx": "sds:elizabeth_goddess_2/saint_coat",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elizabeth_goddess_2/final",
+          "hint": "Complete the quest 'Elizabeth (Goddess) — Grace'."
+        }
+      ]
+    },
+    {
+      "id": "empathy",
+      "name": "\"Empathy\"",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 26.4
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 52.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:elizabeth_goddess_2/empathy",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:elizabeth_goddess_2/awaken",
+          "hint": "Complete the quest 'Elizabeth (Goddess) — Ark'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

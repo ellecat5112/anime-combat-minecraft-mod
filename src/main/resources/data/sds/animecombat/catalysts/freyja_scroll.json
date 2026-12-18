@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Freyja",
+  "hint": "Holds all of Freyja. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:freyja"
+    ],
+    "abilities": [
+      "sds:freyja/divine_power",
+      "sds:freyja/divine_guard",
+      "sds:freyja/brisingamen",
+      "sds:freyja/divinity_strike"
+    ],
+    "modes": []
+  }
+}

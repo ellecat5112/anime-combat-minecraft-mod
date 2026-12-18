@@ -1,0 +1,107 @@
+{
+  "name": "Oslo",
+  "description": "The powers of Oslo.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:oslo/trial",
+      "hint": "Complete the quest 'Oslo — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "bite",
+      "name": "Bite",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.2
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 12,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:oslo/bite",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:oslo/trial",
+          "hint": "Complete the quest 'Oslo — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "shadow_warp",
+      "name": "Shadow Warp",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 24,
+        "radius": 0,
+        "damage": 0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:oslo/shadow_warp",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:oslo/trial",
+          "hint": "Complete the quest 'Oslo — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "giant_form",
+      "name": "Giant Form",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:20:2"
+      },
+      "vfx": "sds:oslo/giant_form",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:oslo/awaken",
+          "hint": "Complete the quest 'Oslo — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

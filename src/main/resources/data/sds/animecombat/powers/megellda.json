@@ -1,0 +1,189 @@
+{
+  "name": "Megellda",
+  "description": "Megellda is an original character made for The Seven Deadly Sins: Grand Cross mobile game.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/goddess",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:megellda/trial",
+      "hint": "Complete the quest 'Megellda — Goddess'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "ark",
+      "name": "Ark",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.2
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 20.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:megellda/ark",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:megellda/trial",
+          "hint": "Complete the quest 'Megellda — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "healing",
+      "name": "Healing",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "sds:megellda/healing",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:megellda/trial",
+          "hint": "Complete the quest 'Megellda — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "wings_of_light",
+      "name": "Wings of Light",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:megellda/wings_of_light",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:megellda/trial",
+          "hint": "Complete the quest 'Megellda — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "valkyrie_s_prayer",
+      "name": "Valkyrie's Prayer",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.8
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 25.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:megellda/valkyrie_s_prayer",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:megellda/trial",
+          "hint": "Complete the quest 'Megellda — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "requiescat",
+      "name": "Requiescat",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "sds:megellda/requiescat",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:megellda/trial",
+          "hint": "Complete the quest 'Megellda — Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "ark_strike",
+      "name": "Ark Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 45.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:megellda/ark_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:megellda/awaken",
+          "hint": "Complete the quest 'Megellda — Ark'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

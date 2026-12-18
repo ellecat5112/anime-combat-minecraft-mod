@@ -1,0 +1,22 @@
+{
+  "name": "Magic Scroll: Dahaaka",
+  "hint": "Holds all of Dahaaka. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:dahaaka"
+    ],
+    "abilities": [
+      "sds:dahaaka/darkness",
+      "sds:dahaaka/dark_claws",
+      "sds:dahaaka/demon_mark",
+      "sds:dahaaka/voltaic_whip",
+      "sds:dahaaka/thunder_carnival",
+      "sds:dahaaka/thunder_magic"
+    ],
+    "modes": []
+  }
+}

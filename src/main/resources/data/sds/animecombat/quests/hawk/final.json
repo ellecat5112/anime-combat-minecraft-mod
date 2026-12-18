@@ -1,0 +1,50 @@
+{
+  "name": "Hawk — Transpork",
+  "description": "Awaken Transpork. Unlocks: Atomic Chorizo.",
+  "requirements": {
+    "stamina": 70
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 70,
+      "description": "Reach 70 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "sds:hawk/super_pork_loin",
+      "count": 16,
+      "description": "Use Super Pork-Loin Illusion 16 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "sds:hawk/final_pork_stomping",
+      "count": 16,
+      "description": "Use Final Pork Stomping 16 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#sds:demons",
+      "count": 30,
+      "description": "Defeat 30 demons"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "sds:hawk/awaken"
+  ]
+}

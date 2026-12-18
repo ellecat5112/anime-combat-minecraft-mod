@@ -1,0 +1,14 @@
+{
+  "name": "Path of Waillo",
+  "description": "Every stage of Waillo: Trainee > Magic.",
+  "steps": [
+    "sds:waillo/trial",
+    "sds:waillo/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

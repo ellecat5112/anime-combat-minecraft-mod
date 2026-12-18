@@ -1,0 +1,293 @@
+{
+  "name": "Diane",
+  "description": "A giant girl and the Serpent's Sin of Envy, who shrinks to human size with Merlin's pills.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/sin",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:diane/trial",
+      "hint": "Complete the quest 'Diane — Human Size'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sand_whirl",
+      "name": "Sand Whirl",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 12.9
+      },
+      "cooldown": 220,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 24,
+        "radius": 4,
+        "duration": 50,
+        "pull": 0.4,
+        "damage": 14,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:diane/sand_whirl",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:diane/trial",
+          "hint": "Complete the quest 'Diane — Human Size'."
+        }
+      ]
+    },
+    {
+      "id": "gideon_smash",
+      "name": "Gideon Smash",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.4
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 1.6,
+        "damage": 24,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:diane/gideon_smash",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:diane/trial",
+          "hint": "Complete the quest 'Diane — Human Size'."
+        }
+      ]
+    },
+    {
+      "id": "heavy_metal",
+      "name": "Heavy Metal",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "resistance:12:2,slowness:12:0"
+      },
+      "vfx": "sds:diane/heavy_metal",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:diane/trial",
+          "hint": "Complete the quest 'Diane — Human Size'."
+        }
+      ]
+    },
+    {
+      "id": "ground_gladius",
+      "name": "Ground Gladius",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 19.9
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 20,
+        "height": 4,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:stone",
+        "damage": 34,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:diane/ground_gladius",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:diane/awaken",
+          "hint": "Complete the quest 'Diane — Giant'."
+        }
+      ]
+    },
+    {
+      "id": "double_hammer",
+      "name": "Double Hammer",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 21.3
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 6,
+        "radius": 5,
+        "damage": 38,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:diane/double_hammer",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:diane/awaken",
+          "hint": "Complete the quest 'Diane — Giant'."
+        }
+      ]
+    },
+    {
+      "id": "rising_meteor",
+      "name": "Rising Meteor",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 19.2
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 20,
+        "radius": 4,
+        "launch": 1.0,
+        "damage": 32,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:diane/rising_meteor",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:diane/awaken",
+          "hint": "Complete the quest 'Diane — Giant'."
+        }
+      ]
+    },
+    {
+      "id": "drole_dance",
+      "name": "Drole's Dance",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 13.6
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 7,
+        "duration": 120,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "slowness:4:2",
+        "damage": 16,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:diane/drole_dance",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:diane/final",
+          "hint": "Complete the quest 'Diane — Drole's Trial'."
+        }
+      ]
+    },
+    {
+      "id": "diamond_tower",
+      "name": "Diamond Tower",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 160,
+        "radius": 4,
+        "absorption": 40
+      },
+      "vfx": "sds:diane/diamond_tower",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:diane/final",
+          "hint": "Complete the quest 'Diane — Drole's Trial'."
+        }
+      ]
+    },
+    {
+      "id": "mother_catastrophe",
+      "name": "Mother Catastrophe",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 7,
+        "launch": 1.2,
+        "explode": 3,
+        "damage": 110,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:diane/mother_catastrophe",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:diane/final",
+          "hint": "Complete the quest 'Diane — Drole's Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,135 @@
+{
+  "name": "Asyl",
+  "description": "Asyl (Anime).png|Anime Asyl.png|Manga |kanji= アジール |rōmaji= Ajīru |race = Demon |gender = Male |status = Alive |hair = Blond |eye = Yellow |affiliation = Demon Clan, Six Knights of Darkness |occupation = Member of the Six Knights of Darknes",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/demon",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:asyl/trial",
+      "hint": "Complete the quest 'Asyl — Demon'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "darkness",
+      "name": "Darkness",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.2
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 20.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:asyl/darkness",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:asyl/trial",
+          "hint": "Complete the quest 'Asyl — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "dark_claws",
+      "name": "Dark Claws",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:asyl/dark_claws",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:asyl/trial",
+          "hint": "Complete the quest 'Asyl — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "demon_mark",
+      "name": "Demon Mark",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:2"
+      },
+      "vfx": "sds:asyl/demon_mark",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:asyl/trial",
+          "hint": "Complete the quest 'Asyl — Demon'."
+        }
+      ]
+    },
+    {
+      "id": "electricity_generation",
+      "name": "Electricity generation",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 135,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "effects": "slowness:3:1",
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:asyl/electricity_generation",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:asyl/awaken",
+          "hint": "Complete the quest 'Asyl — Demon Mark'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

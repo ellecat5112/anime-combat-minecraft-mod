@@ -1,0 +1,15 @@
+{
+  "name": "Path of Hawk",
+  "description": "Every stage of Hawk: Scrap Disposal > Captain > Transpork.",
+  "steps": [
+    "sds:hawk/trial",
+    "sds:hawk/awaken",
+    "sds:hawk/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

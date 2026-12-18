@@ -1,0 +1,116 @@
+{
+  "name": "Lady of the Lake",
+  "description": "Lady of the Lake (True Form).png|Manga Lady of the Lake (Anime).png|Anime |name = Lady of the Lake |kanji = 湖の姫 |rōmaji = Mizūmi no Hime |alias = Priestess of Chaos, \"Infinity Pool of Magic\" |gender = Female |status = Alive |manga = Chapter",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/chaos",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:lady_of_the_lake/trial",
+      "hint": "Complete the quest 'Lady of the Lake — Chaos Being'."
+    },
+    {
+      "boss": "sds:lady_of_the_lake",
+      "hint": "Defeat Lady of the Lake (/function sds:summon/lady_of_the_lake)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "chaos",
+      "name": "Chaos",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 19.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 33.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:lady_of_the_lake/chaos",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:lady_of_the_lake/trial",
+          "hint": "Complete the quest 'Lady of the Lake — Chaos Being'."
+        }
+      ]
+    },
+    {
+      "id": "chaos_creation",
+      "name": "Chaos Creation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "sds:empties",
+        "count": 1,
+        "duration": 400,
+        "health": 30
+      },
+      "vfx": "sds:lady_of_the_lake/chaos_creation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:lady_of_the_lake/trial",
+          "hint": "Complete the quest 'Lady of the Lake — Chaos Being'."
+        }
+      ]
+    },
+    {
+      "id": "chaos_strike",
+      "name": "Chaos Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 72.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:lady_of_the_lake/chaos_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:lady_of_the_lake/awaken",
+          "hint": "Complete the quest 'Lady of the Lake — Chaos'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

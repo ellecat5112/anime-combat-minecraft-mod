@@ -1,0 +1,84 @@
+{
+  "name": "Eikthyrnir",
+  "description": "The powers of Eikthyrnir.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:eikthyrnir/trial",
+      "hint": "Complete the quest 'Eikthyrnir — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "antler_charge",
+      "name": "Antler Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 18.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 30,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:eikthyrnir/antler_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:eikthyrnir/trial",
+          "hint": "Complete the quest 'Eikthyrnir — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "frost_bloom",
+      "name": "Frost Bloom",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:packed_ice",
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:eikthyrnir/frost_bloom",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:eikthyrnir/awaken",
+          "hint": "Complete the quest 'Eikthyrnir — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

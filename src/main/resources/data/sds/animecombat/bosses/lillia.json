@@ -1,0 +1,12 @@
+{
+  "name": "Lillia",
+  "description": "Lilia Grand Cross.png|Normal Awakened Lilia.png|Awakened |kanji = リリア |rōmaji = Riria |alias = Doombringer, Mastermind, Lillia of Desire |race = Human (Druid) |gender = Female |age = Unknown |status = Alive |birth = November 13 |height = 16",
+  "entity": "sds:lillia",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

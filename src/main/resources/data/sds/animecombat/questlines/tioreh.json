@@ -1,0 +1,15 @@
+{
+  "name": "Path of Tioreh",
+  "description": "Every stage of Tioreh: Hybrid > Awakening > Mastery.",
+  "steps": [
+    "sds:tioreh/trial",
+    "sds:tioreh/awaken",
+    "sds:tioreh/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

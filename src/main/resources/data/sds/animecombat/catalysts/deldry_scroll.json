@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Deldry",
+  "hint": "Holds all of Deldry. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:deldry"
+    ],
+    "abilities": [
+      "sds:deldry/sword_strike",
+      "sds:deldry/holy_knight_charge",
+      "sds:deldry/love_drive",
+      "sds:deldry/magic_strike"
+    ],
+    "modes": []
+  }
+}

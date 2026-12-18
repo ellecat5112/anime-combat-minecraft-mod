@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Friesia",
+  "hint": "Holds all of Friesia. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:friesia"
+    ],
+    "abilities": [
+      "sds:friesia/sword_strike",
+      "sds:friesia/holy_knight_charge",
+      "sds:friesia/insect_manipulation"
+    ],
+    "modes": []
+  }
+}

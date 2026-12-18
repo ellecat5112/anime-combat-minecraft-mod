@@ -1,0 +1,14 @@
+{
+  "name": "Path of Dale",
+  "description": "Every stage of Dale: Trainee > Magic.",
+  "steps": [
+    "sds:dale/trial",
+    "sds:dale/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

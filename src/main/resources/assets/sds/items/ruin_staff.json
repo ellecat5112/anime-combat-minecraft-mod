@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "staff",
+        "model": {
+          "type": "minecraft:model",
+          "model": "sds:item/weapon/ruin_staff_staff"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "sds:item/weapon/ruin_staff_staff"
+    }
+  }
+}

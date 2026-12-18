@@ -1,0 +1,15 @@
+{
+  "name": "Path of Merlin",
+  "description": "Every stage of Merlin: Mage > Infinity > Belialuin's Daughter.",
+  "steps": [
+    "sds:merlin/trial",
+    "sds:merlin/awaken",
+    "sds:merlin/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

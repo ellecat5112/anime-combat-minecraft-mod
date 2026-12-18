@@ -1,0 +1,82 @@
+{
+  "name": "Orange Demon",
+  "description": "The powers of Orange Demon.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:orange_demon/trial",
+      "hint": "Complete the quest 'Orange Demon — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "bear_hug",
+      "name": "Crushing Hug",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 18.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 30,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:orange_demon/bear_hug",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:orange_demon/trial",
+          "hint": "Complete the quest 'Orange Demon — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "slam",
+      "name": "Ground Slam",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 8,
+        "radius": 5,
+        "damage": 24,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:orange_demon/slam",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:orange_demon/awaken",
+          "hint": "Complete the quest 'Orange Demon — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

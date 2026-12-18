@@ -1,0 +1,15 @@
+{
+  "name": "Path of Sariel",
+  "description": "Every stage of Sariel: Ark > Tornado > Grace.",
+  "steps": [
+    "sds:sariel/trial",
+    "sds:sariel/awaken",
+    "sds:sariel/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

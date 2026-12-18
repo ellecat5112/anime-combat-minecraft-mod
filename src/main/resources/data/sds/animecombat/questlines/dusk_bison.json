@@ -1,0 +1,14 @@
+{
+  "name": "Path of Dusk Bison",
+  "description": "Every stage of Dusk Bison: Wild > Enraged.",
+  "steps": [
+    "sds:dusk_bison/trial",
+    "sds:dusk_bison/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

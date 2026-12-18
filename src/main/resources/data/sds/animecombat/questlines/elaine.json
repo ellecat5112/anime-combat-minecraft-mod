@@ -1,0 +1,15 @@
+{
+  "name": "Path of Elaine",
+  "description": "Every stage of Elaine: Fairy > Awakening > Fairy King's Blessing.",
+  "steps": [
+    "sds:elaine/trial",
+    "sds:elaine/awaken",
+    "sds:elaine/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

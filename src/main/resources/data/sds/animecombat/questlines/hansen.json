@@ -1,0 +1,14 @@
+{
+  "name": "Path of Hansen",
+  "description": "Every stage of Hansen: Trainee > Magic.",
+  "steps": [
+    "sds:hansen/trial",
+    "sds:hansen/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

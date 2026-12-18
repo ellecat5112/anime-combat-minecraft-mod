@@ -1,0 +1,112 @@
+{
+  "name": "Tamdhu",
+  "description": "Tamdhu (Anime).png|Anime Tamdhu.png|Manga |kanji = タムドゥ |rōmaji = Tamudu |alias = Tamdhu the Hound |age = 27 |status = Deceased |birth = October 3 |race = Human |height = 320cm (10'6\") |weight = 110kg (242 lbs) |gender = Male |bloodtype = A",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:tamdhu/trial",
+      "hint": "Complete the quest 'Tamdhu — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:tamdhu/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tamdhu/trial",
+          "hint": "Complete the quest 'Tamdhu — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:tamdhu/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tamdhu/trial",
+          "hint": "Complete the quest 'Tamdhu — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "homing",
+      "name": "Homing",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:tamdhu/homing",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tamdhu/awaken",
+          "hint": "Complete the quest 'Tamdhu — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

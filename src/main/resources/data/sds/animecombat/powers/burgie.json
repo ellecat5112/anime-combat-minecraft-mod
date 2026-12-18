@@ -1,0 +1,229 @@
+{
+  "name": "Burgie",
+  "description": "Burgie (Anime).png|Anime Burgie.png|Manga |kanji = バーギ |rōmaji = Bāgi |alias = Burgie the Bewitcher |age = 29 |status = Deceased |birth = May 17 |race = Human |height = 170cm (5'6\") |weight = 61kg (134 lbs) |gender = Female |hair = Light Gr",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:burgie/trial",
+      "hint": "Complete the quest 'Burgie — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:burgie/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:burgie/trial",
+          "hint": "Complete the quest 'Burgie — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:burgie/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:burgie/trial",
+          "hint": "Complete the quest 'Burgie — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "wind_sickle",
+      "name": "Wind Sickle",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.8
+      },
+      "cooldown": 220,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 24,
+        "radius": 5,
+        "duration": 50,
+        "pull": 0.4,
+        "damage": 25.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:burgie/wind_sickle",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:burgie/trial",
+          "hint": "Complete the quest 'Burgie — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "sand_wall",
+      "name": "Sand Wall",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 120,
+        "radius": 3.5,
+        "absorption": 20
+      },
+      "vfx": "sds:burgie/sand_wall",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:burgie/trial",
+          "hint": "Complete the quest 'Burgie — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "aqua_pillar",
+      "name": "Aqua Pillar",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 22.9
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 8,
+        "radius": 5,
+        "damage": 42.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:burgie/aqua_pillar",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:burgie/awaken",
+          "hint": "Complete the quest 'Burgie — Magic'."
+        }
+      ]
+    },
+    {
+      "id": "flame_sword",
+      "name": "Flame Sword",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 22.9
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:burgie/flame_sword",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:burgie/awaken",
+          "hint": "Complete the quest 'Burgie — Magic'."
+        }
+      ]
+    },
+    {
+      "id": "mirage",
+      "name": "Mirage",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 180,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 24,
+        "others": 1,
+        "effects": "nausea:5:0",
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:burgie/mirage",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:burgie/awaken",
+          "hint": "Complete the quest 'Burgie — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

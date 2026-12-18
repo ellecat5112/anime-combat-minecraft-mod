@@ -1,0 +1,15 @@
+{
+  "name": "Path of Gowther (Demon)",
+  "description": "Every stage of Gowther (Demon): Demon > Demon Mark > Full Power.",
+  "steps": [
+    "sds:gowther_demon/trial",
+    "sds:gowther_demon/awaken",
+    "sds:gowther_demon/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

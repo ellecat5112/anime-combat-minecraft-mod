@@ -1,0 +1,14 @@
+{
+  "name": "Path of Vivian",
+  "description": "Every stage of Vivian: Trainee > Magic.",
+  "steps": [
+    "sds:vivian/trial",
+    "sds:vivian/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

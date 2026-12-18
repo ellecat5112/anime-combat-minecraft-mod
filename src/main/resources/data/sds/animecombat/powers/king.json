@@ -1,0 +1,296 @@
+{
+  "name": "King",
+  "description": "Harlequin, the Fairy King, and the Grizzly's Sin of Sloth.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/sin",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:king/trial",
+      "hint": "Complete the quest 'King — Grizzly'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "bumblebee",
+      "name": "Form Three: Bumblebee",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 12,
+        "knockback": 1.2,
+        "damage": 18,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:king/bumblebee",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:king/trial",
+          "hint": "Complete the quest 'King — Grizzly'."
+        }
+      ]
+    },
+    {
+      "id": "guardian",
+      "name": "Form Two: Guardian",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 120,
+        "radius": 3,
+        "absorption": 30
+      },
+      "vfx": "sds:king/guardian",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:king/trial",
+          "hint": "Complete the quest 'King — Grizzly'."
+        }
+      ]
+    },
+    {
+      "id": "fossilization",
+      "name": "Form Three: Fossilization",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 11.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:freeze_frame",
+      "params": {
+        "range": 16,
+        "duration": 60,
+        "freeze_seconds": 4,
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:king/fossilization",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:king/trial",
+          "hint": "Complete the quest 'King — Grizzly'."
+        }
+      ]
+    },
+    {
+      "id": "sunflower",
+      "name": "Form Four: Sunflower",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 23.4
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 1.2,
+        "pierce": 1,
+        "damage": 44,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:king/sunflower",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:king/awaken",
+          "hint": "Complete the quest 'King — Disaster'."
+        }
+      ]
+    },
+    {
+      "id": "increase",
+      "name": "Form Five: Increase",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 12.9
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 12,
+        "spread": 30,
+        "range": 30,
+        "knockback": 0.6,
+        "damage": 14,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:king/increase",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:king/awaken",
+          "hint": "Complete the quest 'King — Disaster'."
+        }
+      ]
+    },
+    {
+      "id": "pollen_garden",
+      "name": "Form Eight: Pollen Garden",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 11.5
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 6,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 0,
+        "follow": 1,
+        "effects": "poison:4:1",
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:king/pollen_garden",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:king/awaken",
+          "hint": "Complete the quest 'King — Disaster'."
+        }
+      ]
+    },
+    {
+      "id": "fall_of_heaven",
+      "name": "Fall of Heaven",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 32.5
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 34,
+        "radius": 6,
+        "launch": 0.5,
+        "damage": 70,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:king/fall_of_heaven",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:king/final",
+          "hint": "Complete the quest 'King — Fairy King'."
+        }
+      ]
+    },
+    {
+      "id": "tyrant_tempest",
+      "name": "Tyrant Tempest",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 25.5
+      },
+      "cooldown": 220,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 30,
+        "radius": 6,
+        "duration": 50,
+        "pull": 0.4,
+        "damage": 50,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:king/tyrant_tempest",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:king/final",
+          "hint": "Complete the quest 'King — Fairy King'."
+        }
+      ]
+    },
+    {
+      "id": "disaster",
+      "name": "Disaster",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 3600,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 12,
+        "duration": 160,
+        "interval": 20,
+        "burnout": 400,
+        "barrier": 1,
+        "effects": "poison:6:2,slowness:6:1",
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:king/disaster",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:king/final",
+          "hint": "Complete the quest 'King — Fairy King'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

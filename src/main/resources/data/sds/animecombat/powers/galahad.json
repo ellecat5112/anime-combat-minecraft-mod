@@ -1,0 +1,111 @@
+{
+  "name": "Galahad",
+  "description": "Galahad is the son of Lancelot and Guinevere, and a Holy Knight serving the Kingdom of Camelot as one of the Knights of the Holy Grail.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/fairy",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:galahad/trial",
+      "hint": "Complete the quest 'Galahad — Fairy'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "levitation",
+      "name": "Levitation",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:galahad/levitation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:galahad/trial",
+          "hint": "Complete the quest 'Galahad — Fairy'."
+        }
+      ]
+    },
+    {
+      "id": "nature_manipulation",
+      "name": "Nature Manipulation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.2
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "pillar",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:oak_leaves",
+        "damage": 20.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:galahad/nature_manipulation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:galahad/trial",
+          "hint": "Complete the quest 'Galahad — Fairy'."
+        }
+      ]
+    },
+    {
+      "id": "blocking",
+      "name": "Blocking",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 120,
+        "radius": 3.5,
+        "absorption": 20
+      },
+      "vfx": "sds:galahad/blocking",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:galahad/awaken",
+          "hint": "Complete the quest 'Galahad — Awakening'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Cusack",
+  "description": "Zeldris' teacher, a demon vampire and the other half of the Original Demon.",
+  "entity": "sds:cusack",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

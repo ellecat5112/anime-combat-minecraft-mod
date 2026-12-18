@@ -1,0 +1,14 @@
+{
+  "name": "Path of Grayroad",
+  "description": "Every stage of Grayroad: Pacifism > Gray Demon.",
+  "steps": [
+    "sds:grayroad/trial",
+    "sds:grayroad/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

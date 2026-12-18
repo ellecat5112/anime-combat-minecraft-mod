@@ -1,0 +1,14 @@
+{
+  "name": "Path of Cardhu",
+  "description": "Every stage of Cardhu: Trainee > Magic.",
+  "steps": [
+    "sds:cardhu/trial",
+    "sds:cardhu/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

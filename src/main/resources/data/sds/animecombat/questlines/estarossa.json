@@ -1,0 +1,15 @@
+{
+  "name": "Path of Estarossa",
+  "description": "Every stage of Estarossa: Love > Demon Mark > Mael.",
+  "steps": [
+    "sds:estarossa/trial",
+    "sds:estarossa/awaken",
+    "sds:estarossa/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

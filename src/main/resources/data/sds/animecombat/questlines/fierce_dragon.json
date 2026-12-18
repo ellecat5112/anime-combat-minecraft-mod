@@ -1,0 +1,14 @@
+{
+  "name": "Path of Fierce Dragon",
+  "description": "Every stage of Fierce Dragon: Wild > Enraged.",
+  "steps": [
+    "sds:fierce_dragon/trial",
+    "sds:fierce_dragon/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

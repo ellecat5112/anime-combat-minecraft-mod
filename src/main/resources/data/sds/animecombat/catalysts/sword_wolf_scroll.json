@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Sword Wolf",
+  "hint": "Holds all of Sword Wolf. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:sword_wolf"
+    ],
+    "abilities": [
+      "sds:sword_wolf/bite",
+      "sds:sword_wolf/pounce",
+      "sds:sword_wolf/howl"
+    ],
+    "modes": []
+  }
+}

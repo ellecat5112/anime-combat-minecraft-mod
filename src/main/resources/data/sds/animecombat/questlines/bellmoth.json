@@ -1,0 +1,14 @@
+{
+  "name": "Path of Bellmoth",
+  "description": "Every stage of Bellmoth: Wild > Enraged.",
+  "steps": [
+    "sds:bellmoth/trial",
+    "sds:bellmoth/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

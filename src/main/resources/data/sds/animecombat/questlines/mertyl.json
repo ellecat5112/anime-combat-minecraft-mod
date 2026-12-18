@@ -1,0 +1,13 @@
+{
+  "name": "Path of Mertyl",
+  "description": "Every stage of Mertyl: Trainee.",
+  "steps": [
+    "sds:mertyl/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

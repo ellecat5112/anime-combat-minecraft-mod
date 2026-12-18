@@ -1,0 +1,13 @@
+{
+  "name": "Path of Ellen",
+  "description": "Every stage of Ellen: Trainee.",
+  "steps": [
+    "sds:ellen/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

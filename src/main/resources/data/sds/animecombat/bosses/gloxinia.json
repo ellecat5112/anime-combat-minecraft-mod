@@ -1,0 +1,12 @@
+{
+  "name": "Gloxinia",
+  "description": "The first Fairy King, who joined the demons after his sister's death.",
+  "entity": "sds:gloxinia",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

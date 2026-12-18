@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Chimera Indura",
+  "hint": "Holds all of Chimera Indura. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:chimera_indura"
+    ],
+    "abilities": [
+      "sds:chimera_indura/five_heads",
+      "sds:chimera_indura/breath",
+      "sds:chimera_indura/chimera_rampage"
+    ],
+    "modes": []
+  }
+}

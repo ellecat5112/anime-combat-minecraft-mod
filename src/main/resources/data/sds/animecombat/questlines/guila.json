@@ -1,0 +1,14 @@
+{
+  "name": "Path of Guila",
+  "description": "Every stage of Guila: Holy Knight > Explosion.",
+  "steps": [
+    "sds:guila/trial",
+    "sds:guila/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

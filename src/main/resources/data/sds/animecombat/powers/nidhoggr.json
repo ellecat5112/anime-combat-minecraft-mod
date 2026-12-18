@@ -1,0 +1,115 @@
+{
+  "name": "Nidhoggr",
+  "description": "The powers of Nidhoggr.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:nidhoggr/trial",
+      "hint": "Complete the quest 'Nidhoggr — Wild'."
+    },
+    {
+      "boss": "sds:nidhoggr",
+      "hint": "Defeat Nidhoggr (/function sds:summon/nidhoggr)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "bite",
+      "name": "Bite",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.2
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 12,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:nidhoggr/bite",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:nidhoggr/trial",
+          "hint": "Complete the quest 'Nidhoggr — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "third_eye",
+      "name": "Third Eye Ray",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 39.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 90,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:nidhoggr/third_eye",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:nidhoggr/trial",
+          "hint": "Complete the quest 'Nidhoggr — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "world_root",
+      "name": "World Root Coil",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50.0,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 12,
+        "pull": 1.2,
+        "damage": 120,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:nidhoggr/world_root",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:nidhoggr/awaken",
+          "hint": "Complete the quest 'Nidhoggr — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

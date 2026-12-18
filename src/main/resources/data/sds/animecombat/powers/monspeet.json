@@ -1,0 +1,148 @@
+{
+  "name": "Monspeet",
+  "description": "The Commandment of Reticence, a gentleman demon of fire.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/commandment",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:monspeet/trial",
+      "hint": "Complete the quest 'Monspeet — Reticence'."
+    },
+    {
+      "boss": "sds:monspeet",
+      "hint": "Defeat Monspeet (/function sds:summon/monspeet)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "trick_star",
+      "name": "Trick Star",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 10.8
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 24,
+        "others": 1,
+        "damage": 8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:monspeet/trick_star",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:monspeet/trial",
+          "hint": "Complete the quest 'Monspeet — Reticence'."
+        }
+      ]
+    },
+    {
+      "id": "gokuencho",
+      "name": "Gokuencho",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 26,
+        "knockback": 0.6,
+        "fire_seconds": 4,
+        "damage": 18,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:monspeet/gokuencho",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:monspeet/trial",
+          "hint": "Complete the quest 'Monspeet — Reticence'."
+        }
+      ]
+    },
+    {
+      "id": "hellblaze",
+      "name": "Hellblaze",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 19.9
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 24,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 6,
+        "damage": 34,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:monspeet/hellblaze",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:monspeet/awaken",
+          "hint": "Complete the quest 'Monspeet — Demon Mark'."
+        }
+      ]
+    },
+    {
+      "id": "kaijinryu",
+      "name": "Kaijinryu",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 36,
+        "width": 1.6,
+        "pierce": 1,
+        "fire_seconds": 8,
+        "damage": 70,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:monspeet/kaijinryu",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:monspeet/awaken",
+          "hint": "Complete the quest 'Monspeet — Demon Mark'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

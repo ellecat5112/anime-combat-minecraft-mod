@@ -1,0 +1,14 @@
+{
+  "name": "Path of Kaide",
+  "description": "Every stage of Kaide: Trainee > Magic.",
+  "steps": [
+    "sds:kaide/trial",
+    "sds:kaide/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

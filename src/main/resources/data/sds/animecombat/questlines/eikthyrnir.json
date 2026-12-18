@@ -1,0 +1,14 @@
+{
+  "name": "Path of Eikthyrnir",
+  "description": "Every stage of Eikthyrnir: Wild > Enraged.",
+  "steps": [
+    "sds:eikthyrnir/trial",
+    "sds:eikthyrnir/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

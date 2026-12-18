@@ -1,0 +1,12 @@
+{
+  "name": "Izraf",
+  "description": "Izraf Anime.png|Anime Izraf.png|Manga |kanji = イズラフ |rōmaji = Izurafu |race = Vampire |gender = Male |age = 1319 |status = Deceased |birth = January 13 |height = 313 cm (10'3\") |weight = 420 kg (926 lbs) |bloodtype = B |affiliation = Vampir",
+  "entity": "sds:izraf",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

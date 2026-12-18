@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Ruin",
+  "hint": "Holds all of Ruin. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:ruin"
+    ],
+    "abilities": [
+      "sds:ruin/sword_strike",
+      "sds:ruin/holy_knight_charge",
+      "sds:ruin/hypnotic_illusion",
+      "sds:ruin/hardening"
+    ],
+    "modes": []
+  }
+}

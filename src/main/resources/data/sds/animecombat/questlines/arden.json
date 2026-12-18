@@ -1,0 +1,14 @@
+{
+  "name": "Path of Arden",
+  "description": "Every stage of Arden: Trainee > Magic.",
+  "steps": [
+    "sds:arden/trial",
+    "sds:arden/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Sigurd",
+  "description": "Every stage of Sigurd: Demon > Demon Mark.",
+  "steps": [
+    "sds:sigurd/trial",
+    "sds:sigurd/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

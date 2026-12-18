@@ -1,0 +1,113 @@
+{
+  "name": "Cain Barzad",
+  "description": "Cain Anime.png|Anime Cain reveal his outfit.png|Manga |kanji = ケイン・バルザド |rōmaji = Kein Baruzado |alias = Sir Cain, Drunken Old Man, The Flame Barzad |age = n/a |status = Alive |birth = March 30 |race = Human |height = 155cm (5'1\" feet) |wei",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:cain_barzad/trial",
+      "hint": "Complete the quest 'Cain Barzad — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:cain_barzad/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:cain_barzad/trial",
+          "hint": "Complete the quest 'Cain Barzad — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.2
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 20.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:cain_barzad/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:cain_barzad/trial",
+          "hint": "Complete the quest 'Cain Barzad — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "blaze",
+      "name": "Blaze",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:cain_barzad/blaze",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:cain_barzad/awaken",
+          "hint": "Complete the quest 'Cain Barzad — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Isolde",
+  "description": "Every stage of Isolde: Trainee > Magic.",
+  "steps": [
+    "sds:isolde/trial",
+    "sds:isolde/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

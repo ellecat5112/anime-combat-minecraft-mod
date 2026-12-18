@@ -1,0 +1,173 @@
+{
+  "name": "Galand",
+  "description": "The Commandment of Truth: lie in front of him and you turn to stone.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/commandment",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:galand/trial",
+      "hint": "Complete the quest 'Galand — Truth'."
+    },
+    {
+      "boss": "sds:galand",
+      "hint": "Defeat Galand (/function sds:summon/galand)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shura_shushushu",
+      "name": "Shura Shushushu",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.1
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 26,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:galand/shura_shushushu",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:galand/trial",
+          "hint": "Complete the quest 'Galand — Truth'."
+        }
+      ]
+    },
+    {
+      "id": "furubokko",
+      "name": "Furubokko",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 18.5
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 6,
+        "radius": 4,
+        "damage": 30,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:galand/furubokko",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:galand/trial",
+          "hint": "Complete the quest 'Galand — Truth'."
+        }
+      ]
+    },
+    {
+      "id": "critical_over",
+      "name": "Critical Over",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:20:3,resistance:20:2"
+      },
+      "vfx": "sds:galand/critical_over",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:galand/awaken",
+          "hint": "Complete the quest 'Galand — Critical Over'."
+        }
+      ]
+    },
+    {
+      "id": "truth_commandment",
+      "name": "Commandment of Truth",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 11.5
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:mark",
+      "params": {
+        "range": 20,
+        "duration": 300,
+        "count": 1,
+        "spread": 10,
+        "effects": "slowness:10:4",
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:galand/truth_commandment",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:galand/awaken",
+          "hint": "Complete the quest 'Galand — Critical Over'."
+        }
+      ]
+    },
+    {
+      "id": "galand_cleave",
+      "name": "Halberd Cleave",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 7,
+        "angle": 120,
+        "knockback": 1.2,
+        "damage": 70,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:galand/galand_cleave",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:galand/final",
+          "hint": "Complete the quest 'Galand — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

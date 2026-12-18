@@ -1,0 +1,14 @@
+{
+  "name": "Path of Varghese",
+  "description": "Every stage of Varghese: Trainee > Magic.",
+  "steps": [
+    "sds:varghese/trial",
+    "sds:varghese/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

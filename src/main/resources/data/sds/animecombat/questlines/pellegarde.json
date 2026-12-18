@@ -1,0 +1,14 @@
+{
+  "name": "Path of Pellegarde",
+  "description": "Every stage of Pellegarde: Trainee > Magic.",
+  "steps": [
+    "sds:pellegarde/trial",
+    "sds:pellegarde/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

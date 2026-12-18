@@ -1,0 +1,14 @@
+{
+  "name": "Path of Orlondi",
+  "description": "Every stage of Orlondi: Vampire > Bloodlust.",
+  "steps": [
+    "sds:orlondi/trial",
+    "sds:orlondi/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

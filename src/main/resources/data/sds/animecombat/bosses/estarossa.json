@@ -1,0 +1,12 @@
+{
+  "name": "Estarossa",
+  "description": "Meliodas' \"brother\" and Commandment of Love, really the Archangel Mael under a spell.",
+  "entity": "sds:estarossa",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Elgin",
+  "description": "Every stage of Elgin: Trainee > Magic.",
+  "steps": [
+    "sds:elgin/trial",
+    "sds:elgin/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

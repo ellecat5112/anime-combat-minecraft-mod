@@ -1,0 +1,116 @@
+{
+  "name": "Ochre Demon",
+  "description": "The powers of Ochre Demon.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/creature",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:ochre_demon/trial",
+      "hint": "Complete the quest 'Ochre Demon — Wild'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "claw",
+      "name": "Claw Rend",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.9
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 14,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ochre_demon/claw",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ochre_demon/trial",
+          "hint": "Complete the quest 'Ochre Demon — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "sting",
+      "name": "Venom Sting",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.2
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "effects": "poison:5:1",
+        "damage": 12,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ochre_demon/sting",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ochre_demon/trial",
+          "hint": "Complete the quest 'Ochre Demon — Wild'."
+        }
+      ]
+    },
+    {
+      "id": "six_arm_rend",
+      "name": "Six-Arm Rend",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 30,
+        "range": 8,
+        "knockback": 0.6,
+        "damage": 14,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:ochre_demon/six_arm_rend",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ochre_demon/awaken",
+          "hint": "Complete the quest 'Ochre Demon — Enraged'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,118 @@
+{
+  "name": "Chaos",
+  "description": "Chaos_Anime.png|Anime Chaos.png|Manga |kanji = 混沌 |rōmaji = Konton |alias = Mother of Chaos , Great Oshiro |affiliation = Demon Clan, Goddess Clan, Fairy Clan, Giant Clan, Humans, Lady of the Lake, Cath Palug, Arthur Pendragon, Four Evils |",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:chaos/trial",
+      "hint": "Complete the quest 'Chaos — Trainee'."
+    },
+    {
+      "boss": "sds:chaos",
+      "hint": "Defeat Chaos (/function sds:summon/chaos)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 19.5
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 33.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:chaos/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:chaos/trial",
+          "hint": "Complete the quest 'Chaos — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 19.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 33.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:chaos/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:chaos/trial",
+          "hint": "Complete the quest 'Chaos — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "magic_strike",
+      "name": "Magic Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 72.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:chaos/magic_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:chaos/awaken",
+          "hint": "Complete the quest 'Chaos — Magic'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

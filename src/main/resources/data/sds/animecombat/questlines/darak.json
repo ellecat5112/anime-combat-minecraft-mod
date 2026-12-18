@@ -1,0 +1,14 @@
+{
+  "name": "Path of Darak",
+  "description": "Every stage of Darak: Wild > Enraged.",
+  "steps": [
+    "sds:darak/trial",
+    "sds:darak/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

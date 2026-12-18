@@ -1,0 +1,14 @@
+{
+  "name": "Path of Dogedo",
+  "description": "Every stage of Dogedo: Trainee > Magic.",
+  "steps": [
+    "sds:dogedo/trial",
+    "sds:dogedo/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

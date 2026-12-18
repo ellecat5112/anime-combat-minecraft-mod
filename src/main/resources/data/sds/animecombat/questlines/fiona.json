@@ -1,0 +1,13 @@
+{
+  "name": "Path of Fiona",
+  "description": "Every stage of Fiona: Trainee.",
+  "steps": [
+    "sds:fiona/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

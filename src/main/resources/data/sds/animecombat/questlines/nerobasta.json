@@ -1,0 +1,15 @@
+{
+  "name": "Path of Nerobasta",
+  "description": "Every stage of Nerobasta: Ark > Agitation > Mastery.",
+  "steps": [
+    "sds:nerobasta/trial",
+    "sds:nerobasta/awaken",
+    "sds:nerobasta/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

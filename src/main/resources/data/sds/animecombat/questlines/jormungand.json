@@ -1,0 +1,14 @@
+{
+  "name": "Path of Jormungand",
+  "description": "Every stage of Jormungand: Trainee > Magic.",
+  "steps": [
+    "sds:jormungand/trial",
+    "sds:jormungand/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

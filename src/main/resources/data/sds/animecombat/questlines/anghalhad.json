@@ -1,0 +1,14 @@
+{
+  "name": "Path of Anghalhad",
+  "description": "Every stage of Anghalhad: Trainee > Magic.",
+  "steps": [
+    "sds:anghalhad/trial",
+    "sds:anghalhad/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

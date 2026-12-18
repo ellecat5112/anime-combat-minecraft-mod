@@ -1,0 +1,169 @@
+{
+  "name": "Percival",
+  "description": "One of the Four Knights of the Apocalypse, who carries the power of Hope.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:percival/trial",
+      "hint": "Complete the quest 'Percival — Boy of the Sky'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "meteor_hand",
+      "name": "Meteor Hand",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 18,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:percival/meteor_hand",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:percival/trial",
+          "hint": "Complete the quest 'Percival — Boy of the Sky'."
+        }
+      ]
+    },
+    {
+      "id": "hope",
+      "name": "Hope",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 30,
+        "self_effects": "strength:12:1,regeneration:8:1"
+      },
+      "vfx": "sds:percival/hope",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:percival/trial",
+          "hint": "Complete the quest 'Percival — Boy of the Sky'."
+        }
+      ]
+    },
+    {
+      "id": "slash_squall",
+      "name": "Slash Squall",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 18.5
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 8,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 30,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:percival/slash_squall",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:percival/awaken",
+          "hint": "Complete the quest 'Percival — Hope'."
+        }
+      ]
+    },
+    {
+      "id": "magic_golem",
+      "name": "Magic Golem Creation",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:iron_golem",
+        "count": 1,
+        "duration": 400,
+        "health": 30
+      },
+      "vfx": "sds:percival/magic_golem",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:percival/awaken",
+          "hint": "Complete the quest 'Percival — Hope'."
+        }
+      ]
+    },
+    {
+      "id": "zarura_n_du",
+      "name": "Zarura N'Du",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 1.6,
+        "pierce": 1,
+        "damage": 90,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:percival/zarura_n_du",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:percival/final",
+          "hint": "Complete the quest 'Percival — Knight of Death'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

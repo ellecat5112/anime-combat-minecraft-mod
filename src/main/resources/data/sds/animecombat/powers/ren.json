@@ -1,0 +1,114 @@
+{
+  "name": "Ren",
+  "description": "Ren Anime.png|Anime Ren.png|Manga |race = Vampire |gender = Female |age = 322 |status = Deceased |height = 159cm (5'3\") |weight = 50kg (110Ibs) |bloodtype = B |birth = March 11 |eye = Red |hair = Black |occupation = Royal Member of the Vamp",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/vampire",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:ren/trial",
+      "hint": "Complete the quest 'Ren — Vampire'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "blood_draining",
+      "name": "Blood Draining",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "lifesteal": 0.8,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:ren/blood_draining",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ren/trial",
+          "hint": "Complete the quest 'Ren — Vampire'."
+        }
+      ]
+    },
+    {
+      "id": "bat_swarm",
+      "name": "Bat Swarm",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:ren/bat_swarm",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ren/trial",
+          "hint": "Complete the quest 'Ren — Vampire'."
+        }
+      ]
+    },
+    {
+      "id": "bloodlust_strike",
+      "name": "Bloodlust Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 39.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:ren/bloodlust_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:ren/awaken",
+          "hint": "Complete the quest 'Ren — Bloodlust'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

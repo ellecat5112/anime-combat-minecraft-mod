@@ -1,0 +1,172 @@
+{
+  "name": "Lancelot",
+  "description": "Son of Ban and Elaine and a Knight of the Apocalypse.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/holy_knight",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:lancelot/trial",
+      "hint": "Complete the quest 'Lancelot — Fox'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shining_road",
+      "name": "Shining Road",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 18.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 16,
+        "knockback": 1.2,
+        "damage": 30,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:lancelot/shining_road",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:lancelot/trial",
+          "hint": "Complete the quest 'Lancelot — Fox'."
+        }
+      ]
+    },
+    {
+      "id": "crushing_barrage",
+      "name": "Crushing Barrage",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.0
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 20,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 20,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:lancelot/crushing_barrage",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:lancelot/trial",
+          "hint": "Complete the quest 'Lancelot — Fox'."
+        }
+      ]
+    },
+    {
+      "id": "stomach_ray",
+      "name": "Stomach Ray",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 25.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 50,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:lancelot/stomach_ray",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:lancelot/awaken",
+          "hint": "Complete the quest 'Lancelot — Hazy Moon'."
+        }
+      ]
+    },
+    {
+      "id": "hazy_moon",
+      "name": "Hazy Moon",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15.0
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 24,
+        "others": 1,
+        "damage": 20,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:lancelot/hazy_moon",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:lancelot/awaken",
+          "hint": "Complete the quest 'Lancelot — Hazy Moon'."
+        }
+      ]
+    },
+    {
+      "id": "moon_of_eighteen",
+      "name": "The Moon of Eighteen",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "stamina": 50.0,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 10,
+        "count": 3,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 120,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:lancelot/moon_of_eighteen",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:lancelot/final",
+          "hint": "Complete the quest 'Lancelot — Knight of War'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Magic Scroll: Gawain",
+  "hint": "Holds all of Gawain. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:gawain"
+    ],
+    "abilities": [
+      "sds:gawain/sunshine_burst",
+      "sds:gawain/rising_impact",
+      "sds:gawain/passionate_sun",
+      "sds:gawain/tyrant_style"
+    ],
+    "modes": []
+  }
+}

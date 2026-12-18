@@ -1,0 +1,50 @@
+{
+  "name": "Lancelot — Knight of War",
+  "description": "Awaken Knight of War. Unlocks: The Moon of Eighteen.",
+  "requirements": {
+    "stamina": 70
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 70,
+      "description": "Reach 70 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "sds:lancelot/stomach_ray",
+      "count": 16,
+      "description": "Use Stomach Ray 16 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "sds:lancelot/hazy_moon",
+      "count": 16,
+      "description": "Use Hazy Moon 16 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#sds:demons",
+      "count": 30,
+      "description": "Defeat 30 demons"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "sds:lancelot/awaken"
+  ]
+}

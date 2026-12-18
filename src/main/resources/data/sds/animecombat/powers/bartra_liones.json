@@ -1,0 +1,113 @@
+{
+  "name": "Bartra Liones",
+  "description": "Bartra (4KOA Part 2).png|Manga (Part 2) Bartra (4KOA Anime).png|Anime (Part 1) Bartra Liones (4KOA).png|Manga (Part 1) |7DSimage = Bartra Anime Infobox.png|Anime King Liones.png|Manga |kanji = バルトラ・リオネス |rōmaji = Barutora Rionesu |race = Hu",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/human",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:bartra_liones/trial",
+      "hint": "Complete the quest 'Bartra Liones — Trainee'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_strike",
+      "name": "Sword Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:bartra_liones/sword_strike",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:bartra_liones/trial",
+          "hint": "Complete the quest 'Bartra Liones — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "holy_knight_charge",
+      "name": "Holy Knight Charge",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:bartra_liones/holy_knight_charge",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:bartra_liones/trial",
+          "hint": "Complete the quest 'Bartra Liones — Trainee'."
+        }
+      ]
+    },
+    {
+      "id": "vision",
+      "name": "Vision",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 16.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:bartra_liones/vision",
+      "tags": [
+        "category/base",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:bartra_liones/trial",
+          "hint": "Complete the quest 'Bartra Liones — Trainee'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

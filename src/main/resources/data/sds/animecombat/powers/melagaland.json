@@ -1,0 +1,231 @@
+{
+  "name": "Melagaland",
+  "description": "Melagaland (Anime).png|Anime Melagaland fight the Four Knights.png|Manga |kanji=メラガラン |rōmaji=Meragaran |race=Chaos Being |equipment=Chaos Halberd |gender=Unknown |status=Deceased |age=0 |birth=March 1 |height=500cm (16'4\") |weight=1000kg (",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/chaos",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:melagaland/trial",
+      "hint": "Complete the quest 'Melagaland — Chaos Being'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "chaos",
+      "name": "Chaos",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.2
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 20.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:melagaland/chaos",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:melagaland/trial",
+          "hint": "Complete the quest 'Melagaland — Chaos Being'."
+        }
+      ]
+    },
+    {
+      "id": "chaos_creation",
+      "name": "Chaos Creation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "sds:empties",
+        "count": 1,
+        "duration": 400,
+        "health": 30
+      },
+      "vfx": "sds:melagaland/chaos_creation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:melagaland/trial",
+          "hint": "Complete the quest 'Melagaland — Chaos Being'."
+        }
+      ]
+    },
+    {
+      "id": "venom_waltz",
+      "name": "Venom Waltz",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.8
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "poison:6:1",
+        "damage": 25.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:melagaland/venom_waltz",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:melagaland/trial",
+          "hint": "Complete the quest 'Melagaland — Chaos Being'."
+        }
+      ]
+    },
+    {
+      "id": "meifu_no_bansan",
+      "name": "Meifu no Bansan",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:wolf",
+        "count": 2,
+        "duration": 400,
+        "health": 30
+      },
+      "vfx": "sds:melagaland/meifu_no_bansan",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:melagaland/trial",
+          "hint": "Complete the quest 'Melagaland — Chaos Being'."
+        }
+      ]
+    },
+    {
+      "id": "meian_no_ori",
+      "name": "Meian no Ori",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 22.9
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:freeze_frame",
+      "params": {
+        "range": 10,
+        "duration": 40,
+        "freeze_seconds": 4,
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:melagaland/meian_no_ori",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:melagaland/awaken",
+          "hint": "Complete the quest 'Melagaland — Chaos'."
+        }
+      ]
+    },
+    {
+      "id": "deadly_poison",
+      "name": "Deadly Poison",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 22.9
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "poison:6:1",
+        "damage": 42.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:melagaland/deadly_poison",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:melagaland/awaken",
+          "hint": "Complete the quest 'Melagaland — Chaos'."
+        }
+      ]
+    },
+    {
+      "id": "critical_over",
+      "name": "Critical Over",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "sds:melagaland/critical_over",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:melagaland/awaken",
+          "hint": "Complete the quest 'Melagaland — Chaos'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

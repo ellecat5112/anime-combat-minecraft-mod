@@ -1,0 +1,14 @@
+{
+  "name": "Path of Gannon",
+  "description": "Every stage of Gannon: Trainee > Magic.",
+  "steps": [
+    "sds:gannon/trial",
+    "sds:gannon/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

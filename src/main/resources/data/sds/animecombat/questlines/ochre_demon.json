@@ -1,0 +1,14 @@
+{
+  "name": "Path of Ochre Demon",
+  "description": "Every stage of Ochre Demon: Wild > Enraged.",
+  "steps": [
+    "sds:ochre_demon/trial",
+    "sds:ochre_demon/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

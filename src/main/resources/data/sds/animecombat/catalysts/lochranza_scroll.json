@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Lochranza",
+  "hint": "Holds all of Lochranza. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:lochranza"
+    ],
+    "abilities": [
+      "sds:lochranza/sword_strike",
+      "sds:lochranza/holy_knight_charge",
+      "sds:lochranza/magic_strike"
+    ],
+    "modes": []
+  }
+}

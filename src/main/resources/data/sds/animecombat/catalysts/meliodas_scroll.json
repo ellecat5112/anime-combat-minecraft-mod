@@ -1,0 +1,26 @@
+{
+  "name": "Magic Scroll: Meliodas",
+  "hint": "Holds all of Meliodas. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:meliodas"
+    ],
+    "abilities": [
+      "sds:meliodas/full_counter",
+      "sds:meliodas/shiden_issen",
+      "sds:meliodas/counter_vanish",
+      "sds:meliodas/jitsuzo_bunshin",
+      "sds:meliodas/hellblaze",
+      "sds:meliodas/enchantment_hellblaze",
+      "sds:meliodas/kami_chigiri",
+      "sds:meliodas/trillion_dark",
+      "sds:meliodas/assault_mode",
+      "sds:meliodas/revenge_counter"
+    ],
+    "modes": []
+  }
+}

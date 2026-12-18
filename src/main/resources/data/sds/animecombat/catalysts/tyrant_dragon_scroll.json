@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Tyrant Dragon",
+  "hint": "Holds all of Tyrant Dragon. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:tyrant_dragon"
+    ],
+    "abilities": [
+      "sds:tyrant_dragon/bite",
+      "sds:tyrant_dragon/breath",
+      "sds:tyrant_dragon/tyrant_roar"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "name": "Theo",
+  "description": "Theo Anime.png|Anime Theo.png|Manga |kanji = テオ |rōmaji = Teo |alias = |age = 15 |status = Alive |birth = February 17 |race = Human (Druid) |gender = Male |height = 190cm (6'3\") |weight = 103kg (227 Ibs) |eye = |hair = Brown |family = |bloo",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/druid",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:theo/trial",
+      "hint": "Complete the quest 'Theo — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "purification",
+      "name": "Purification",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:theo/purification",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:theo/trial",
+          "hint": "Complete the quest 'Theo — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "druid_healing",
+      "name": "Druid Healing",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 30
+      },
+      "vfx": "sds:theo/druid_healing",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:theo/trial",
+          "hint": "Complete the quest 'Theo — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "gift",
+      "name": "Gift",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "sds:theo/gift",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:theo/trial",
+          "hint": "Complete the quest 'Theo — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "awakening_strike",
+      "name": "Awakening Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 39.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:theo/awakening_strike",
+      "tags": [
+        "category/awakened",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:theo/awaken",
+          "hint": "Complete the quest 'Theo — Awakening'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

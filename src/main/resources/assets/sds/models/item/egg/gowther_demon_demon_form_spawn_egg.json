@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "sds:item/egg/gowther_demon_demon_form_spawn_egg"
+  }
+}

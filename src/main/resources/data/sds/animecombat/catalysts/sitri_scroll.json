@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Sitri",
+  "hint": "Holds all of Sitri. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:sitri"
+    ],
+    "abilities": [
+      "sds:sitri/nightmare",
+      "sds:sitri/nightmare_claws",
+      "sds:sitri/awakening_strike"
+    ],
+    "modes": []
+  }
+}

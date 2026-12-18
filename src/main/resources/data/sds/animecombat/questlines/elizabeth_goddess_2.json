@@ -1,0 +1,15 @@
+{
+  "name": "Path of Elizabeth (Goddess)",
+  "description": "Every stage of Elizabeth (Goddess): Goddess > Ark > Grace.",
+  "steps": [
+    "sds:elizabeth_goddess_2/trial",
+    "sds:elizabeth_goddess_2/awaken",
+    "sds:elizabeth_goddess_2/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

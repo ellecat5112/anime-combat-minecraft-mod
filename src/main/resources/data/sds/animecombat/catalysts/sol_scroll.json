@@ -1,0 +1,18 @@
+{
+  "name": "Magic Scroll: Sol",
+  "hint": "Holds all of Sol. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:sol"
+    ],
+    "abilities": [
+      "sds:sol/sword_strike",
+      "sds:sol/holy_knight_charge"
+    ],
+    "modes": []
+  }
+}

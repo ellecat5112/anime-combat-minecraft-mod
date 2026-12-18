@@ -1,0 +1,13 @@
+{
+  "name": "Path of Screamer",
+  "description": "Every stage of Screamer: Wild.",
+  "steps": [
+    "sds:screamer/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Dana",
+  "description": "Every stage of Dana: Trainee.",
+  "steps": [
+    "sds:dana/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

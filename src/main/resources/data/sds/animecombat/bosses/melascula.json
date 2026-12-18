@@ -1,0 +1,12 @@
+{
+  "name": "Melascula",
+  "description": "The Commandment of Faith, a demon serpent who devours souls.",
+  "entity": "sds:melascula",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

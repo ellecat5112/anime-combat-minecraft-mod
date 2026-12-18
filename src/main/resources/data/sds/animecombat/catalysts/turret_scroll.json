@@ -1,0 +1,19 @@
+{
+  "name": "Magic Scroll: Turret",
+  "hint": "Holds all of Turret. Found in the Magic Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "sds:turret"
+    ],
+    "abilities": [
+      "sds:turret/sword_strike",
+      "sds:turret/holy_knight_charge",
+      "sds:turret/invocation"
+    ],
+    "modes": []
+  }
+}

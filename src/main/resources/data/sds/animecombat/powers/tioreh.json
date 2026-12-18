@@ -1,0 +1,348 @@
+{
+  "name": "Tioreh",
+  "description": "Tioreh is King and Diane's seventh child and a princess of the Fairy Realm.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "sds/hybrid",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "sds:tioreh/trial",
+      "hint": "Complete the quest 'Tioreh — Hybrid'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "levitation",
+      "name": "Levitation",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:tioreh/levitation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tioreh/trial",
+          "hint": "Complete the quest 'Tioreh — Hybrid'."
+        }
+      ]
+    },
+    {
+      "id": "creation",
+      "name": "Creation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:mossy_cobblestone",
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:tioreh/creation",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tioreh/trial",
+          "hint": "Complete the quest 'Tioreh — Hybrid'."
+        }
+      ]
+    },
+    {
+      "id": "boar_sin",
+      "name": "Boar Sin",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.7
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 22.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:tioreh/boar_sin",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tioreh/trial",
+          "hint": "Complete the quest 'Tioreh — Hybrid'."
+        }
+      ]
+    },
+    {
+      "id": "tonsuto",
+      "name": "Tonsuto",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.7
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 22.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "sds:tioreh/tonsuto",
+      "tags": [
+        "category/base"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tioreh/trial",
+          "hint": "Complete the quest 'Tioreh — Hybrid'."
+        }
+      ]
+    },
+    {
+      "id": "grizzly_sin",
+      "name": "Grizzly Sin",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 21.1
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 37.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:tioreh/grizzly_sin",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tioreh/awaken",
+          "hint": "Complete the quest 'Tioreh — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "fox_sin",
+      "name": "Fox Sin",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "sds:tioreh/fox_sin",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tioreh/awaken",
+          "hint": "Complete the quest 'Tioreh — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "foxy_heal",
+      "name": "Foxy Heal",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "sds:tioreh/foxy_heal",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tioreh/awaken",
+          "hint": "Complete the quest 'Tioreh — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "dragon_sin",
+      "name": "Dragon Sin",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 28.0
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 57.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:tioreh/dragon_sin",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tioreh/final",
+          "hint": "Complete the quest 'Tioreh — Mastery'."
+        }
+      ]
+    },
+    {
+      "id": "lion_sin",
+      "name": "Lion Sin",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 28.0
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 57.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:tioreh/lion_sin",
+      "tags": [
+        "category/full_power"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tioreh/final",
+          "hint": "Complete the quest 'Tioreh — Mastery'."
+        }
+      ]
+    },
+    {
+      "id": "lion_burn",
+      "name": "Lion Burn",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 57.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:tioreh/lion_burn",
+      "tags": [
+        "category/full_power",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tioreh/final",
+          "hint": "Complete the quest 'Tioreh — Mastery'."
+        }
+      ]
+    },
+    {
+      "id": "summon_sin",
+      "name": "Summon Sin",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 21.1
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 37.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "sds:tioreh/summon_sin",
+      "tags": [
+        "category/awakened"
+      ],
+      "unlock": [
+        {
+          "quest": "sds:tioreh/awaken",
+          "hint": "Complete the quest 'Tioreh — Awakening'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

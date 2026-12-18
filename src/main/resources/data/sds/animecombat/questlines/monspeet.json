@@ -1,0 +1,14 @@
+{
+  "name": "Path of Monspeet",
+  "description": "Every stage of Monspeet: Reticence > Demon Mark.",
+  "steps": [
+    "sds:monspeet/trial",
+    "sds:monspeet/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

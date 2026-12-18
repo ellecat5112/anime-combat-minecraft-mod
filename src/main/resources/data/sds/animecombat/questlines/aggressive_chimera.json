@@ -1,0 +1,14 @@
+{
+  "name": "Path of Aggressive Chimera",
+  "description": "Every stage of Aggressive Chimera: Wild > Enraged.",
+  "steps": [
+    "sds:aggressive_chimera/trial",
+    "sds:aggressive_chimera/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

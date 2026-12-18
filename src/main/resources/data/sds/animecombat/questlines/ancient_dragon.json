@@ -1,0 +1,14 @@
+{
+  "name": "Path of Ancient Dragon",
+  "description": "Every stage of Ancient Dragon: Wild > Enraged.",
+  "steps": [
+    "sds:ancient_dragon/trial",
+    "sds:ancient_dragon/awaken"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}
