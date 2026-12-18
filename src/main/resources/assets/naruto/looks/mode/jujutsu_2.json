@@ -1,0 +1,35 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/jujutsu_2_0.png",
+      "slim_texture": "naruto:textures/look/mode/jujutsu_2_0_slim.png",
+      "inflate": 0.015,
+      "render": "translucent"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/jujutsu_2_1.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/jujutsu_2_2.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/jujutsu_2_3.png",
+      "inflate": 0.04,
+      "render": "cutout"
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/jujutsu_2_4",
+      "texture": "naruto:textures/look/mode/jujutsu_2_4.png",
+      "render": "cutout"
+    }
+  ]
+}

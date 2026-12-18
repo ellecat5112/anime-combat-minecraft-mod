@@ -1,0 +1,307 @@
+{
+  "name": "Cursed Corpse: Mechamaru",
+  "description": "Mechamaru, the puppet Kokichi Muta pilots from afar. Unlocking it needs Muta's Puppet Manipulation. Its Mode climbs to Ultimate Mechamaru and Mode: Absolute.",
+  "icon": "minecraft:white_wool",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/corpse",
+    "tier/3",
+    "palette/puppet"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:mechamaru/trial",
+      "hint": "Complete the quest 'Cursed Corpse: Mechamaru — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "ultra_cannon",
+      "name": "Ultra Cannon",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 35.1
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "explode": 1,
+        "damage": 15.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:mechamaru/ultra_cannon",
+      "tags": [
+        "category/corpse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mechamaru/trial",
+          "hint": "Complete the quest 'Cursed Corpse: Mechamaru — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "rocket_fist",
+      "name": "Rocket Fist",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 23.4
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "knockback": 1.4,
+        "damage": 19.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:mechamaru/rocket_fist",
+      "tags": [
+        "category/corpse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mechamaru/trial",
+          "hint": "Complete the quest 'Cursed Corpse: Mechamaru — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "sword_arm",
+      "name": "Sword Arm",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 23.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:mechamaru/sword_arm",
+      "tags": [
+        "category/corpse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mechamaru/training",
+          "hint": "Complete the quest 'Cursed Corpse: Mechamaru — Training'."
+        }
+      ]
+    },
+    {
+      "id": "missile_volley",
+      "name": "Missile Volley",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "explode": 0.6,
+        "damage": 5.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:mechamaru/missile_volley",
+      "tags": [
+        "category/corpse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mechamaru/training",
+          "hint": "Complete the quest 'Cursed Corpse: Mechamaru — Training'."
+        }
+      ]
+    },
+    {
+      "id": "thruster_dash",
+      "name": "Thruster Dash",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 39,
+        "stamina": 12
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 20.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:mechamaru/thruster_dash",
+      "tags": [
+        "category/corpse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mechamaru/awakening",
+          "hint": "Complete the quest 'Cursed Corpse: Mechamaru — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "absolute_cannon",
+      "name": "Absolute Cannon",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 10.8
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "explode": 2,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:mechamaru/absolute_cannon",
+      "tags": [
+        "category/corpse",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mechamaru/awakening"
+        }
+      ]
+    },
+    {
+      "id": "mode_absolute_ultra_cannon_barrage",
+      "name": "Mode Absolute: Ultra Cannon Barrage",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 9.6
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 40,
+        "range": 32.6,
+        "explode": 1.2,
+        "damage": 14.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:mechamaru/mode_absolute_ultra_cannon_barrage",
+      "tags": [
+        "category/corpse",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mechamaru/stage_2"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "ultimate_mechamaru",
+      "name": "Ultimate Mechamaru",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 10.0
+        },
+        {
+          "stat": "defense",
+          "add": 8.0
+        },
+        {
+          "stat": "hp",
+          "add": 6.0
+        }
+      ],
+      "aura_vfx": "jjk:mechamaru/mode_1_aura",
+      "enter_vfx": "jjk:mechamaru/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "jjk:mechamaru/awakening"
+        }
+      ]
+    },
+    {
+      "id": "mode_absolute",
+      "name": "Mode: Absolute",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 16.0
+        },
+        {
+          "stat": "defense",
+          "add": 12.0
+        },
+        {
+          "stat": "hp",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "jjk:mechamaru/mode_2_aura",
+      "enter_vfx": "jjk:mechamaru/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "jjk:mechamaru/stage_2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Atom Release: Transmutation — Training",
+  "description": "Drill the basics of Atom Release: Transmutation.",
+  "prerequisites": [
+    "naruto:atom_release/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:atom_release/transmute",
+      "count": 10,
+      "description": "Use Transmute 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:atom_release/particle_shell",
+      "count": 6,
+      "description": "Use Particle Shell 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

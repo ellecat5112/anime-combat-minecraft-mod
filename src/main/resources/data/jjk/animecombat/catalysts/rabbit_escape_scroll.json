@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Rabbit Escape",
+  "hint": "Holds all of Rabbit Escape. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 10
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:rabbit_escape"
+    ],
+    "abilities": [
+      "jjk:rabbit_escape/swarm",
+      "jjk:rabbit_escape/hop_away",
+      "jjk:rabbit_escape/distract",
+      "jjk:rabbit_escape/nibble",
+      "jjk:rabbit_escape/scatter",
+      "jjk:rabbit_escape/rabbit_wall"
+    ],
+    "modes": []
+  }
+}

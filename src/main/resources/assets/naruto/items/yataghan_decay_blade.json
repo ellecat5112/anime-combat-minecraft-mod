@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "naruto:item/tool/fanon/yataghan_decay_blade",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -7706043
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -12961222
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -3562646
+      }
+    ]
+  }
+}

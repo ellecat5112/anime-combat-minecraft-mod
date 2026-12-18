@@ -1,0 +1,16 @@
+{
+  "name": "Path of Ratio Technique",
+  "description": "Every step of Ratio Technique: Student, from the trial to its mastery.",
+  "steps": [
+    "jjk:nanami_student/trial",
+    "jjk:nanami_student/training",
+    "jjk:nanami_student/awakening",
+    "jjk:nanami_student/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

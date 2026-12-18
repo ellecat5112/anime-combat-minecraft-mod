@@ -1,0 +1,30 @@
+{
+  "name": "Scroll: Tailed Beast: Saiken the Six-Tails",
+  "hint": "A sealed scroll holding all of Tailed Beast: Saiken the Six-Tails. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "hp": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:six_tails"
+    ],
+    "abilities": [
+      "naruto:six_tails/acid_bubbles",
+      "naruto:six_tails/corrosive_slime",
+      "naruto:six_tails/alkali_spit",
+      "naruto:six_tails/slime_shell",
+      "naruto:six_tails/slug_tackle",
+      "naruto:six_tails/bubble_barrage",
+      "naruto:six_tails/melting_flood",
+      "naruto:six_tails/slime_avalanche",
+      "naruto:six_tails/tailed_beast_ball_acid"
+    ],
+    "modes": [
+      "naruto:six_tails/jinchuriki_cloak",
+      "naruto:six_tails/version_1_slime_cloak",
+      "naruto:six_tails/version_2",
+      "naruto:six_tails/saiken_full_release"
+    ]
+  }
+}

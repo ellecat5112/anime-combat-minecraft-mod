@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Blue Flame Release: Azure Fire",
+  "hint": "A sealed scroll holding all of Blue Flame Release: Azure Fire. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:blue_flame_release"
+    ],
+    "abilities": [
+      "naruto:blue_flame_release/aodama",
+      "naruto:blue_flame_release/blue_dragon_claws",
+      "naruto:blue_flame_release/blue_flame_wall",
+      "naruto:blue_flame_release/blue_great_fireball",
+      "naruto:blue_flame_release/azure_ember_volley",
+      "naruto:blue_flame_release/blue_phoenix_storm",
+      "naruto:blue_flame_release/azure_hellfire",
+      "naruto:blue_flame_release/blue_sun"
+    ],
+    "modes": [
+      "naruto:blue_flame_release/blue_ember",
+      "naruto:blue_flame_release/azure_blaze",
+      "naruto:blue_flame_release/sapphire_inferno"
+    ]
+  }
+}

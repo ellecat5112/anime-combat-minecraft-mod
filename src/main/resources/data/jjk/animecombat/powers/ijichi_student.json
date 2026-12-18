@@ -1,0 +1,196 @@
+{
+  "name": "Veil Technique: Student",
+  "description": "A younger Ijichi, already the one who puts up the curtain before everyone else rushes in.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 10
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/1",
+    "palette/barrier"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:ijichi_student/trial",
+      "hint": "Complete the quest 'Veil Technique: Student — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "curtain",
+      "name": "Curtain",
+      "requirements": {
+        "spirit": 10
+      },
+      "costs": {
+        "spirit": 22
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 3,
+        "duration": 80,
+        "block": "minecraft:white_stained_glass"
+      },
+      "vfx": "jjk:ijichi_student/curtain",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ijichi_student/trial",
+          "hint": "Complete the quest 'Veil Technique: Student — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "little_wall",
+      "name": "Little Wall",
+      "requirements": {
+        "spirit": 12
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 3,
+        "height": 3,
+        "duration": 100,
+        "block": "minecraft:white_stained_glass",
+        "damage": 2.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:ijichi_student/little_wall",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ijichi_student/trial",
+          "hint": "Complete the quest 'Veil Technique: Student — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "name": "Run!",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 18,
+        "stamina": 8
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 4.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:ijichi_student/run",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ijichi_student/training",
+          "hint": "Complete the quest 'Veil Technique: Student — Training'."
+        }
+      ]
+    },
+    {
+      "id": "ward_tag",
+      "name": "Ward Tag",
+      "requirements": {
+        "spirit": 19,
+        "stamina": 17
+      },
+      "costs": {
+        "spirit": 12
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 23.8,
+        "damage": 6.5,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:0"
+      },
+      "vfx": "jjk:ijichi_student/ward_tag",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ijichi_student/training",
+          "hint": "Complete the quest 'Veil Technique: Student — Training'."
+        }
+      ]
+    },
+    {
+      "id": "cheer_on",
+      "name": "Cheer On",
+      "requirements": {
+        "spirit": 24,
+        "stamina": 21
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:8:0"
+      },
+      "vfx": "jjk:ijichi_student/cheer_on",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ijichi_student/awakening",
+          "hint": "Complete the quest 'Veil Technique: Student — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "first_veil",
+      "name": "First Veil",
+      "requirements": {
+        "spirit": 25,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 30
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 5,
+        "duration": 120,
+        "block": "minecraft:white_stained_glass"
+      },
+      "vfx": "jjk:ijichi_student/first_veil",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ijichi_student/mastery",
+          "hint": "Complete the quest 'Veil Technique: Student — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

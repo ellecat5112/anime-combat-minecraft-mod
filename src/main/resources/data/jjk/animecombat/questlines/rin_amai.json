@@ -1,0 +1,16 @@
+{
+  "name": "Path of Sweet Snare",
+  "description": "Every step of Sweet Snare, from the trial to its mastery.",
+  "steps": [
+    "jjk:rin_amai/trial",
+    "jjk:rin_amai/training",
+    "jjk:rin_amai/awakening",
+    "jjk:rin_amai/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

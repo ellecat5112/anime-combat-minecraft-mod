@@ -1,0 +1,16 @@
+{
+  "name": "Path of Cursed Spirit Manipulation",
+  "description": "Every step of Cursed Spirit Manipulation, from the trial to its mastery.",
+  "steps": [
+    "jjk:suguru_geto/trial",
+    "jjk:suguru_geto/training",
+    "jjk:suguru_geto/awakening",
+    "jjk:suguru_geto/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Ninpō: Ninja Arts",
+  "hint": "A sealed scroll holding all of Ninpō: Ninja Arts. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:ninja_art"
+    ],
+    "abilities": [
+      "naruto:ninja_art/hiding_in_mist",
+      "naruto:ninja_art/shadow_possession",
+      "naruto:ninja_art/mind_transfer",
+      "naruto:ninja_art/parasitic_insect_swarm",
+      "naruto:ninja_art/sexy_technique",
+      "naruto:ninja_art/shadow_neck_bind",
+      "naruto:ninja_art/insect_sphere",
+      "naruto:ninja_art/mind_body_switch_clan_formation"
+    ],
+    "modes": [
+      "naruto:ninja_art/secret_art_stance",
+      "naruto:ninja_art/shadow_weaving",
+      "naruto:ninja_art/clan_secret_mastery"
+    ]
+  }
+}

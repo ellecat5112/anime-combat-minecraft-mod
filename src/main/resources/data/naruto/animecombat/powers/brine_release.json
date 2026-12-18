@@ -1,0 +1,399 @@
+{
+  "name": "Brine Release: Salt Water",
+  "description": "A Sunagakure ability that raises salt from deep underground, wets it with water chakra and binds it together with Yin.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "defense": 22
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/2",
+    "palette/brine"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:brine_release/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "brine_coffin",
+      "name": "Brine Coffin",
+      "requirements": {
+        "defense": 22
+      },
+      "costs": {
+        "stamina": 27.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:white_concrete",
+        "damage": 4.3,
+        "scale_defense": 0.012,
+        "effects": "slowness:4:3"
+      },
+      "vfx": "naruto:brine_release/brine_coffin",
+      "tags": [
+        "palette/brine",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:brine_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "salt_shuriken",
+      "name": "Salt Shuriken",
+      "requirements": {
+        "defense": 24
+      },
+      "costs": {
+        "stamina": 22.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "damage": 3.4,
+        "scale_defense": 0.012
+      },
+      "vfx": "naruto:brine_release/salt_shuriken",
+      "tags": [
+        "palette/brine",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:brine_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "brine_shield",
+      "name": "Brine Shield",
+      "requirements": {
+        "defense": 27
+      },
+      "costs": {
+        "stamina": 32.5
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 3,
+        "duration": 80,
+        "block": "minecraft:white_concrete"
+      },
+      "vfx": "naruto:brine_release/brine_shield",
+      "tags": [
+        "palette/brine",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:brine_release/training",
+          "hint": "Complete the quest 'Brine Release: Salt Water — Training'."
+        }
+      ]
+    },
+    {
+      "id": "salt_burial",
+      "name": "Salt Burial",
+      "requirements": {
+        "defense": 31,
+        "spirit": 23
+      },
+      "costs": {
+        "stamina": 32.5
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 4,
+        "launch": 0.5,
+        "damage": 12.6,
+        "scale_defense": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "naruto:brine_release/salt_burial",
+      "tags": [
+        "palette/brine",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:brine_release/training",
+          "hint": "Complete the quest 'Brine Release: Salt Water — Training'."
+        }
+      ]
+    },
+    {
+      "id": "pickling_spray",
+      "name": "Pickling Spray",
+      "requirements": {
+        "defense": 36,
+        "spirit": 27
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 70,
+        "damage": 11.5,
+        "scale_defense": 0.012,
+        "effects": "weakness:4:0,slowness:3:1"
+      },
+      "vfx": "naruto:brine_release/pickling_spray",
+      "tags": [
+        "palette/brine",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:brine_release/awakening",
+          "hint": "Complete the quest 'Brine Release: Salt Water — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "salt_tsunami",
+      "name": "Salt Tsunami",
+      "mode_stage": 1,
+      "requirements": {
+        "defense": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "stamina": 8
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 12,
+        "angle": 70,
+        "knockback": 2,
+        "damage": 24.4,
+        "scale_defense": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "naruto:brine_release/salt_tsunami",
+      "tags": [
+        "palette/brine",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:brine_release/awakening"
+        }
+      ]
+    },
+    {
+      "id": "salt_pillar_forest",
+      "name": "Salt Pillar Forest",
+      "mode_stage": 2,
+      "requirements": {
+        "defense": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "stamina": 10
+      },
+      "cooldown": 158,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 21.8,
+        "radius": 5,
+        "height": 3,
+        "duration": 50,
+        "block": "minecraft:white_concrete",
+        "damage": 23.2,
+        "scale_defense": 0.012
+      },
+      "vfx": "naruto:brine_release/salt_pillar_forest",
+      "tags": [
+        "palette/brine",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:brine_release/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "brine_imperial_funeral",
+      "name": "Brine Imperial Funeral",
+      "mode_stage": 3,
+      "requirements": {
+        "defense": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "stamina": 12
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 8,
+        "duration": 120,
+        "interval": 20,
+        "damage": 7.8,
+        "scale_defense": 0.012,
+        "effects": "slowness:5:3,wither:3:0"
+      },
+      "vfx": "naruto:brine_release/brine_imperial_funeral",
+      "tags": [
+        "palette/brine",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:brine_release/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "salt_veins",
+      "name": "Salt Veins",
+      "requirements": {
+        "mode": 18,
+        "defense": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 8
+        },
+        {
+          "stat": "spirit",
+          "add": 4
+        },
+        {
+          "stat": "defense",
+          "add": 4
+        },
+        {
+          "stat": "hp",
+          "add": 4
+        }
+      ],
+      "aura_vfx": "naruto:brine_release/mode_1_aura",
+      "enter_vfx": "naruto:brine_release/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:brine_release/awakening",
+          "hint": "Complete the quest 'Brine Release: Salt Water — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "brine_armour",
+      "name": "Brine Armour",
+      "requirements": {
+        "mode": 26,
+        "defense": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 14
+        },
+        {
+          "stat": "spirit",
+          "add": 8
+        },
+        {
+          "stat": "defense",
+          "add": 8
+        },
+        {
+          "stat": "hp",
+          "add": 8
+        }
+      ],
+      "aura_vfx": "naruto:brine_release/mode_2_aura",
+      "enter_vfx": "naruto:brine_release/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:brine_release/stage_2",
+          "hint": "Complete the quest 'Brine Release: Salt Water — Brine Armour'."
+        }
+      ]
+    },
+    {
+      "id": "salt_flats",
+      "name": "Salt Flats",
+      "requirements": {
+        "mode": 34,
+        "defense": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 20
+        },
+        {
+          "stat": "spirit",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 12
+        },
+        {
+          "stat": "hp",
+          "add": 12
+        }
+      ],
+      "aura_vfx": "naruto:brine_release/mode_3_aura",
+      "enter_vfx": "naruto:brine_release/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:brine_release/stage_3",
+          "hint": "Complete the quest 'Brine Release: Salt Water — Salt Flats'."
+        }
+      ]
+    }
+  ]
+}

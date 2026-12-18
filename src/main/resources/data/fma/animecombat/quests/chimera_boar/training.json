@@ -1,0 +1,34 @@
+{
+  "name": "Boar Synthesis — Training",
+  "description": "Drill the basics of Boar Synthesis.",
+  "prerequisites": [
+    "fma:chimera_boar/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:chimera_boar/quill_spray",
+      "count": 10,
+      "description": "Use Quill Spray 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:chimera_boar/tusk_charge",
+      "count": 6,
+      "description": "Use Tusk Charge 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

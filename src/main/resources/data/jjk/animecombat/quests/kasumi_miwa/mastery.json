@@ -1,0 +1,36 @@
+{
+  "name": "New Shadow Style: Miwa — Mastery",
+  "description": "Master New Shadow Style: Miwa and unlock its ultimate technique: Simple Domain: Batto Sword Drawing.",
+  "prerequisites": [
+    "jjk:kasumi_miwa/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:kasumi_miwa/feint",
+      "count": 5,
+      "description": "Use Feint 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "jjk:spar",
+      "count": 3,
+      "description": "Spar with sorcerers until they yield (3)"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

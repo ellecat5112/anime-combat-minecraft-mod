@@ -1,0 +1,15 @@
+{
+  "name": "Path of Rasayana",
+  "description": "Every step of Rasayana, from the trial to its mastery.",
+  "steps": [
+    "fma:rasayana/trial",
+    "fma:rasayana/training",
+    "fma:rasayana/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

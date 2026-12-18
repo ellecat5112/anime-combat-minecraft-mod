@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Jinton: Swift Release",
+  "hint": "A sealed scroll holding all of Jinton: Swift Release. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:jinton_swift"
+    ],
+    "abilities": [
+      "naruto:jinton_swift/shadowless_flight",
+      "naruto:jinton_swift/thousand_cuts",
+      "naruto:jinton_swift/afterimage_rush",
+      "naruto:jinton_swift/sonic_step",
+      "naruto:jinton_swift/flash_kick",
+      "naruto:jinton_swift/flash_massacre",
+      "naruto:jinton_swift/hyper_rush",
+      "naruto:jinton_swift/timeless_strike"
+    ],
+    "modes": [
+      "naruto:jinton_swift/swift_chakra",
+      "naruto:jinton_swift/godspeed",
+      "naruto:jinton_swift/lightspeed_form"
+    ]
+  }
+}

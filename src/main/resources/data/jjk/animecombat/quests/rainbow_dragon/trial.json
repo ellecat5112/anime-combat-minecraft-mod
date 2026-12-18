@@ -1,0 +1,29 @@
+{
+  "name": "Unbreakable Coil — Trial",
+  "description": "Prove you can wield Unbreakable Coil.",
+  "requirements": {
+    "hp": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:hp",
+      "count": 40,
+      "description": "Reach 40 Hp"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "jjk:rainbow_dragon",
+      "count": 3,
+      "description": "Defeat Rainbow Dragon ×3"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

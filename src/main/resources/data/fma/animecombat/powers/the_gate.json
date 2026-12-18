@@ -1,0 +1,239 @@
+{
+  "name": "The Gate",
+  "description": "The Gate of Truth that every alchemist carries, and the white figure who sits before it: the world, the universe, God, one and all, and you. It shows all knowledge to those who attempt human transmutation, and takes its toll.",
+  "icon": "minecraft:nether_star",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "fma/deity",
+    "tier/4",
+    "palette/gate",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:the_gate/trial",
+      "hint": "Complete the quest 'The Gate — Trial'."
+    },
+    {
+      "structure": "fma:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    },
+    {
+      "boss": "fma:the_truth",
+      "hint": "Defeat Truth (/function fma:summon/the_truth)."
+    },
+    {
+      "craft": "fma:craft_end_crystal",
+      "hint": "Craft a end crystal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "toll",
+      "name": "Toll",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 31.9
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.1,
+        "magic": 1,
+        "damage": 21.1,
+        "scale_spirit": 0.012,
+        "effects": "wither:4:0"
+      },
+      "vfx": "fma:the_gate/toll",
+      "tags": [
+        "category/deity"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:the_gate/trial",
+          "hint": "Complete the quest 'The Gate — Trial'."
+        },
+        {
+          "structure": "fma:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        },
+        {
+          "boss": "fma:the_truth",
+          "hint": "Defeat Truth (/function fma:summon/the_truth)."
+        },
+        {
+          "craft": "fma:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "hands_of_the_gate",
+      "name": "Hands of the Gate",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 31.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 12,
+        "pull": 1.2,
+        "damage": 8.7,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "fma:the_gate/hands_of_the_gate",
+      "tags": [
+        "category/deity"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:the_gate/trial",
+          "hint": "Complete the quest 'The Gate — Trial'."
+        },
+        {
+          "structure": "fma:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        },
+        {
+          "boss": "fma:the_truth",
+          "hint": "Defeat Truth (/function fma:summon/the_truth)."
+        },
+        {
+          "craft": "fma:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "flood_of_knowledge",
+      "name": "Flood of Knowledge",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 50.1
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 24.4,
+        "scale_spirit": 0.012,
+        "effects": "nausea:5:0"
+      },
+      "vfx": "fma:the_gate/flood_of_knowledge",
+      "tags": [
+        "category/deity"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:the_gate/training",
+          "hint": "Complete the quest 'The Gate — Training'."
+        }
+      ]
+    },
+    {
+      "id": "equivalent_exchange",
+      "name": "Equivalent Exchange",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 54.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 24,
+        "self_effects": "resistance:8:2"
+      },
+      "vfx": "fma:the_gate/equivalent_exchange",
+      "tags": [
+        "category/deity"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:the_gate/training",
+          "hint": "Complete the quest 'The Gate — Training'."
+        }
+      ]
+    },
+    {
+      "id": "the_eye_opens",
+      "name": "The Eye Opens",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 56
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 7,
+        "duration": 100,
+        "interval": 20,
+        "damage": 5.3,
+        "scale_spirit": 0.012,
+        "effects": "darkness:5:0,weakness:4:0"
+      },
+      "vfx": "fma:the_gate/the_eye_opens",
+      "tags": [
+        "category/deity"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:the_gate/awakening",
+          "hint": "Complete the quest 'The Gate — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "open_the_gate",
+      "name": "Open the Gate",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 27.2,
+        "radius": 10,
+        "duration": 80,
+        "pull": 0.8,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:the_gate/open_the_gate",
+      "tags": [
+        "category/deity",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:the_gate/mastery",
+          "hint": "Complete the quest 'The Gate — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

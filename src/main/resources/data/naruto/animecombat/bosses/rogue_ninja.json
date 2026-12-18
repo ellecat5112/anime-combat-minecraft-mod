@@ -1,0 +1,13 @@
+{
+  "name": "Rogue Ninja",
+  "description": "A missing-nin who left his village.",
+  "entity": "minecraft:pillager",
+  "tag": "naruto_rogue_ninja",
+  "min_damage_share": 0.2,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

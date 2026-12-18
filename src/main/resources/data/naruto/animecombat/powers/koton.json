@@ -1,0 +1,383 @@
+{
+  "name": "Kōton: Steel Release",
+  "description": "Turns the body to living steel: unbreakable fists and blade arms.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "defense": 22
+  },
+  "tags": [
+    "naruto/kekkei",
+    "tier/2",
+    "palette/steel"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:koton/trial"
+    },
+    {
+      "structure": "naruto:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "steel_fist",
+      "name": "Steel Fist",
+      "requirements": {
+        "defense": 22
+      },
+      "costs": {
+        "stamina": 15
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 1.2,
+        "damage": 8.7,
+        "scale_defense": 0.012
+      },
+      "vfx": "naruto:koton/steel_fist",
+      "tags": [
+        "palette/steel",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:koton/trial"
+        },
+        {
+          "structure": "naruto:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "blade_arm",
+      "name": "Blade Arm",
+      "requirements": {
+        "defense": 24
+      },
+      "costs": {
+        "stamina": 22.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 90,
+        "damage": 9.4,
+        "scale_defense": 0.012
+      },
+      "vfx": "naruto:koton/blade_arm",
+      "tags": [
+        "palette/steel",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:koton/trial"
+        },
+        {
+          "structure": "naruto:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "steel_body",
+      "name": "Steel Body",
+      "requirements": {
+        "defense": 27
+      },
+      "costs": {
+        "stamina": 36.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 8,
+        "self_effects": "resistance:10:2"
+      },
+      "vfx": "naruto:koton/steel_body",
+      "tags": [
+        "palette/steel",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:koton/training",
+          "hint": "Complete the quest 'Kōton: Steel Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "steel_spikes",
+      "name": "Steel Spikes",
+      "requirements": {
+        "defense": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "stamina": 32.5
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 2,
+        "height": 2,
+        "duration": 50,
+        "block": "minecraft:iron_block",
+        "damage": 9,
+        "scale_defense": 0.012
+      },
+      "vfx": "naruto:koton/steel_spikes",
+      "tags": [
+        "palette/steel",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:koton/training",
+          "hint": "Complete the quest 'Kōton: Steel Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "iron_rain",
+      "name": "Iron Rain",
+      "requirements": {
+        "defense": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 7,
+        "spread": 24,
+        "range": 24,
+        "damage": 4.2,
+        "scale_defense": 0.012
+      },
+      "vfx": "naruto:koton/iron_rain",
+      "tags": [
+        "palette/steel",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:koton/awakening",
+          "hint": "Complete the quest 'Kōton: Steel Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "ironclad_charge",
+      "name": "Ironclad Charge",
+      "mode_stage": 1,
+      "requirements": {
+        "defense": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "stamina": 6
+      },
+      "cooldown": 57,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 2,
+        "damage": 24.4,
+        "scale_defense": 0.012
+      },
+      "vfx": "naruto:koton/ironclad_charge",
+      "tags": [
+        "palette/steel",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:koton/awakening"
+        }
+      ]
+    },
+    {
+      "id": "steel_fortress",
+      "name": "Steel Fortress",
+      "mode_stage": 2,
+      "requirements": {
+        "defense": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "stamina": 11
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 4,
+        "duration": 120,
+        "block": "minecraft:iron_block"
+      },
+      "vfx": "naruto:koton/steel_fortress",
+      "tags": [
+        "palette/steel",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:koton/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "colossus_crush",
+      "name": "Colossus Crush",
+      "mode_stage": 3,
+      "requirements": {
+        "defense": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "stamina": 10
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 6,
+        "launch": 1.4,
+        "damage": 36.5,
+        "scale_defense": 0.012
+      },
+      "vfx": "naruto:koton/colossus_crush",
+      "tags": [
+        "palette/steel",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:koton/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "steel_skin",
+      "name": "Steel Skin",
+      "requirements": {
+        "mode": 18,
+        "defense": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 8
+        },
+        {
+          "stat": "stamina",
+          "add": 4
+        },
+        {
+          "stat": "defense",
+          "add": 4
+        },
+        {
+          "stat": "hp",
+          "add": 4
+        }
+      ],
+      "aura_vfx": "naruto:koton/mode_1_aura",
+      "enter_vfx": "naruto:koton/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:koton/awakening",
+          "hint": "Complete the quest 'Kōton: Steel Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "iron_body",
+      "name": "Iron Body",
+      "requirements": {
+        "mode": 26,
+        "defense": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 24.0
+        },
+        {
+          "stat": "hp",
+          "add": 14.0
+        },
+        {
+          "stat": "stamina",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:koton/mode_2_aura",
+      "enter_vfx": "naruto:koton/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:koton/stage_2",
+          "hint": "Complete the quest 'Kōton: Steel Release — Iron Body'."
+        }
+      ]
+    },
+    {
+      "id": "adamant_colossus",
+      "name": "Adamant Colossus",
+      "requirements": {
+        "mode": 34,
+        "defense": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 20
+        },
+        {
+          "stat": "stamina",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 12
+        },
+        {
+          "stat": "hp",
+          "add": 12
+        }
+      ],
+      "aura_vfx": "naruto:koton/mode_3_aura",
+      "enter_vfx": "naruto:koton/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:koton/stage_3",
+          "hint": "Complete the quest 'Kōton: Steel Release — Adamant Colossus'."
+        }
+      ]
+    }
+  ]
+}

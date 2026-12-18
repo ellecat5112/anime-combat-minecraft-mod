@@ -1,0 +1,47 @@
+{
+  "name": "Onmyōton: Yin–Yang Release — Awakening",
+  "description": "Awaken the first stage of Onmyōton: Yin–Yang Release's Mode.",
+  "prerequisites": [
+    "naruto:yinyang/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:yinyang/creation_of_all_things",
+      "count": 5,
+      "description": "Use Creation of All Things 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:yinyang/black_white_wave",
+      "count": 5,
+      "description": "Use Black-White Wave 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:witch",
+      "count": 12,
+      "description": "Defeat 12 witchs"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

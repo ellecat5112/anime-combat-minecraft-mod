@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "jjk:item/tool/inverted_spear_of_heaven",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -3551786
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -11916774
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -7733232
+      }
+    ]
+  }
+}

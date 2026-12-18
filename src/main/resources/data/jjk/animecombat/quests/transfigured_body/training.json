@@ -1,0 +1,34 @@
+{
+  "name": "Transfigured Human — Training",
+  "description": "Drill the basics of Transfigured Human.",
+  "prerequisites": [
+    "jjk:transfigured_body/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:transfigured_body/release_transfigured",
+      "count": 10,
+      "description": "Use Release Transfigured 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:transfigured_body/soul_reshape",
+      "count": 6,
+      "description": "Use Soul Reshape 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

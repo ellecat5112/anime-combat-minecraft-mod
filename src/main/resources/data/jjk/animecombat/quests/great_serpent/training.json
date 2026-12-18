@@ -1,0 +1,34 @@
+{
+  "name": "Great Serpent — Training",
+  "description": "Drill the basics of Great Serpent.",
+  "prerequisites": [
+    "jjk:great_serpent/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:great_serpent/ambush",
+      "count": 10,
+      "description": "Use Ambush 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:great_serpent/constrict",
+      "count": 6,
+      "description": "Use Constrict 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

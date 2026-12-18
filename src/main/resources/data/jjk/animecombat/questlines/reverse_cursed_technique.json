@@ -1,0 +1,13 @@
+{
+  "name": "Path of Reverse Cursed Technique",
+  "description": "Every step of Reverse Cursed Technique, from the trial to its mastery.",
+  "steps": [
+    "jjk:reverse_cursed_technique/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Technique Scroll: Miracles",
+  "hint": "Holds all of Miracles. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:haruto_shigemo"
+    ],
+    "abilities": [
+      "jjk:haruto_shigemo/lucky_shot",
+      "jjk:haruto_shigemo/happy_accident",
+      "jjk:haruto_shigemo/fluke_dodge",
+      "jjk:haruto_shigemo/stolen_fortune",
+      "jjk:haruto_shigemo/lucky_charm",
+      "jjk:haruto_shigemo/stored_miracles",
+      "jjk:haruto_shigemo/miracle"
+    ],
+    "modes": []
+  }
+}

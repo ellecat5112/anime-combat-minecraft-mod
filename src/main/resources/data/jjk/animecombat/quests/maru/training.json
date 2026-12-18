@@ -1,0 +1,34 @@
+{
+  "name": "Simurian Arts: Maru — Training",
+  "description": "Drill the basics of Simurian Arts: Maru.",
+  "prerequisites": [
+    "jjk:maru/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:maru/star_pulse",
+      "count": 10,
+      "description": "Use Star Pulse 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:maru/alien_shell",
+      "count": 6,
+      "description": "Use Alien Shell 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

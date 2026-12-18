@@ -1,0 +1,16 @@
+{
+  "name": "Path of Shikigami Trail",
+  "description": "Every step of Shikigami Trail, from the trial to its mastery.",
+  "steps": [
+    "jjk:dhruv_lakdawalla/trial",
+    "jjk:dhruv_lakdawalla/training",
+    "jjk:dhruv_lakdawalla/awakening",
+    "jjk:dhruv_lakdawalla/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

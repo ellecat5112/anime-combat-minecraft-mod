@@ -1,0 +1,34 @@
+{
+  "name": "Pestilence — Training",
+  "description": "Drill the basics of Pestilence.",
+  "prerequisites": [
+    "jjk:smallpox_deity/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:smallpox_deity/pox_cloud",
+      "count": 10,
+      "description": "Use Pox Cloud 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:smallpox_deity/grave_marker",
+      "count": 6,
+      "description": "Use Grave Marker 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

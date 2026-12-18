@@ -1,0 +1,40 @@
+{
+  "name": "Blazing Courage — Awakening",
+  "description": "Draw out the rest of Blazing Courage.",
+  "prerequisites": [
+    "jjk:ogi_zenin/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:ogi_zenin/fire_arc",
+      "count": 5,
+      "description": "Use Fire Arc 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:ogi_zenin/heat_shimmer",
+      "count": 5,
+      "description": "Use Heat Shimmer 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

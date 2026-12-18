@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Veil Technique",
+  "hint": "Holds all of Veil Technique. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:kiyotaka_ijichi"
+    ],
+    "abilities": [
+      "jjk:kiyotaka_ijichi/curtain",
+      "jjk:kiyotaka_ijichi/barrier_wall",
+      "jjk:kiyotaka_ijichi/ward_seal",
+      "jjk:kiyotaka_ijichi/retreat",
+      "jjk:kiyotaka_ijichi/supervisor_s_order",
+      "jjk:kiyotaka_ijichi/veil_total_cover"
+    ],
+    "modes": []
+  }
+}

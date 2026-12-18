@@ -1,0 +1,363 @@
+{
+  "name": "Doton: Earth Release",
+  "description": "The earth nature. Heavy and defensive: walls, spikes, landslides and stone skin.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "tags": [
+    "naruto/nature",
+    "tier/1",
+    "palette/earth"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:doton/trial"
+    }
+  ],
+  "abilities": [
+    {
+      "id": "earth_style_wall",
+      "name": "Earth Style Wall",
+      "requirements": {
+        "spirit": 10
+      },
+      "costs": {
+        "spirit": 18
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 7,
+        "height": 4,
+        "duration": 100,
+        "block": "minecraft:stone",
+        "damage": 2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:doton/earth_style_wall",
+      "tags": [
+        "palette/earth",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:doton/trial"
+        }
+      ]
+    },
+    {
+      "id": "earth_spikes",
+      "name": "Earth Spikes",
+      "requirements": {
+        "spirit": 12
+      },
+      "costs": {
+        "spirit": 22
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 2,
+        "height": 2,
+        "duration": 50,
+        "block": "minecraft:stone",
+        "damage": 5.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:doton/earth_spikes",
+      "tags": [
+        "palette/earth",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:doton/trial"
+        }
+      ]
+    },
+    {
+      "id": "mud_river",
+      "name": "Mud River",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 28
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "damage": 1.7,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "naruto:doton/mud_river",
+      "tags": [
+        "palette/earth",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:doton/training",
+          "hint": "Complete the quest 'Doton: Earth Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "rock_shelter",
+      "name": "Rock Shelter",
+      "requirements": {
+        "spirit": 19,
+        "defense": 17
+      },
+      "costs": {
+        "spirit": 28
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 3,
+        "duration": 100,
+        "block": "minecraft:stone"
+      },
+      "vfx": "naruto:doton/rock_shelter",
+      "tags": [
+        "palette/earth",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:doton/training",
+          "hint": "Complete the quest 'Doton: Earth Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "earth_dragon_bullet",
+      "name": "Earth Dragon Bullet",
+      "requirements": {
+        "spirit": 24,
+        "defense": 21
+      },
+      "costs": {
+        "spirit": 23.4
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "launch": 0.4,
+        "damage": 12,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:doton/earth_dragon_bullet",
+      "tags": [
+        "palette/earth",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:doton/awakening",
+          "hint": "Complete the quest 'Doton: Earth Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "earth_flow_spear",
+      "name": "Earth Flow Spear",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 16,
+        "mode": 14
+      },
+      "costs": {
+        "mode": 20,
+        "spirit": 7.2
+      },
+      "cooldown": 108,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "pillar",
+        "range": 18,
+        "height": 4,
+        "duration": 60,
+        "launch": 0.9,
+        "block": "minecraft:stone",
+        "damage": 8.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:doton/earth_flow_spear",
+      "tags": [
+        "palette/earth",
+        "category/nature",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:doton/awakening"
+        }
+      ]
+    },
+    {
+      "id": "light_weight_rock",
+      "name": "Light Weight Rock",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 20,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 26,
+        "spirit": 10
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "resistance:10:1,strength:10:0"
+      },
+      "vfx": "naruto:doton/light_weight_rock",
+      "tags": [
+        "palette/earth",
+        "category/nature",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:doton/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "earth_splitting_fist",
+      "name": "Earth Splitting Fist",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 24,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 32,
+        "spirit": 8
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 6,
+        "launch": 1.2,
+        "damage": 25.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:doton/earth_splitting_fist",
+      "tags": [
+        "palette/earth",
+        "category/nature",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:doton/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "stone_skin",
+      "name": "Stone Skin",
+      "requirements": {
+        "mode": 14,
+        "spirit": 16
+      },
+      "entry_cost": 22,
+      "drain": 3.5,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 10.0
+        },
+        {
+          "stat": "hp",
+          "add": 6.0
+        }
+      ],
+      "aura_vfx": "naruto:doton/mode_1_aura",
+      "enter_vfx": "naruto:doton/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:doton/awakening",
+          "hint": "Complete the quest 'Doton: Earth Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "earth_golem_armour",
+      "name": "Earth Golem Armour",
+      "requirements": {
+        "mode": 22,
+        "spirit": 22
+      },
+      "entry_cost": 30,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 18.0
+        },
+        {
+          "stat": "hp",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:doton/mode_2_aura",
+      "enter_vfx": "naruto:doton/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:doton/stage_2",
+          "hint": "Complete the quest 'Doton: Earth Release — Earth Golem Armour'."
+        }
+      ]
+    },
+    {
+      "id": "mountain_form",
+      "name": "Mountain Form",
+      "requirements": {
+        "mode": 30,
+        "spirit": 28
+      },
+      "entry_cost": 38,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 26.0
+        },
+        {
+          "stat": "hp",
+          "add": 16.0
+        },
+        {
+          "stat": "spirit",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:doton/mode_3_aura",
+      "enter_vfx": "naruto:doton/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:doton/stage_3",
+          "hint": "Complete the quest 'Doton: Earth Release — Mountain Form'."
+        }
+      ]
+    }
+  ]
+}

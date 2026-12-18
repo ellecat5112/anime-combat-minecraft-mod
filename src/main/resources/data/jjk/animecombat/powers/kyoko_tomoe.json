@@ -1,0 +1,199 @@
+{
+  "name": "Twin Comma",
+  "description": "A sorcerer whose technique this pack invents: twin comma-shaped marks that pull and push whatever bears them. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/2",
+    "palette/space",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:kyoko_tomoe/trial",
+      "hint": "Complete the quest 'Twin Comma — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "mark",
+      "name": "Mark",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 12.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 10.2,
+        "scale_spirit": 0.012,
+        "effects": "glowing:6:0"
+      },
+      "vfx": "jjk:kyoko_tomoe/mark",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kyoko_tomoe/trial",
+          "hint": "Complete the quest 'Twin Comma — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "draw_in",
+      "name": "Draw In",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 9,
+        "pull": 1.2,
+        "damage": 4.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:kyoko_tomoe/draw_in",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kyoko_tomoe/trial",
+          "hint": "Complete the quest 'Twin Comma — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "cast_out",
+      "name": "Cast Out",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 25
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 70,
+        "knockback": 1.6,
+        "damage": 10.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:kyoko_tomoe/cast_out",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kyoko_tomoe/training",
+          "hint": "Complete the quest 'Twin Comma — Training'."
+        }
+      ]
+    },
+    {
+      "id": "spiral_step",
+      "name": "Spiral Step",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 25,
+        "stamina": 10
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 7.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:kyoko_tomoe/spiral_step",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kyoko_tomoe/training",
+          "hint": "Complete the quest 'Twin Comma — Training'."
+        }
+      ]
+    },
+    {
+      "id": "ward",
+      "name": "Ward",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 41.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 8
+      },
+      "vfx": "jjk:kyoko_tomoe/ward",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kyoko_tomoe/awakening",
+          "hint": "Complete the quest 'Twin Comma — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "tomoe_vortex",
+      "name": "Tomoe Vortex",
+      "requirements": {
+        "spirit": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "pull": 0.6,
+        "damage": 3.9,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "jjk:kyoko_tomoe/tomoe_vortex",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kyoko_tomoe/mastery",
+          "hint": "Complete the quest 'Twin Comma — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

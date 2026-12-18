@@ -1,0 +1,29 @@
+{
+  "name": "Mutated Soul — Trial",
+  "description": "Prove you can wield Mutated Soul.",
+  "requirements": {
+    "stamina": 6
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 10,
+      "description": "Reach 10 Stamina"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "jjk:transfigured_human",
+      "count": 7,
+      "description": "Defeat Transfigured Human ×7"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

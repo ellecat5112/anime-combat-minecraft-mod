@@ -1,0 +1,189 @@
+{
+  "name": "Wrath (2003): The Stolen Gate",
+  "description": "The homunculus of the first anime, born from a failed human transmutation. He carries a limb taken from Edward and, having seen the Gate, transmutes without a circle.",
+  "icon": "minecraft:redstone",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "fma/homunculus",
+    "tier/3",
+    "palette/ouroboros",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:wrath_2003/trial",
+      "hint": "Complete the quest 'Wrath (2003): The Stolen Gate — Trial'."
+    },
+    {
+      "structure": "fma:ancient_city",
+      "hint": "Discover a Ancient City."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "clapless_spikes",
+      "name": "Clapless Spikes",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 2,
+        "height": 3,
+        "duration": 50,
+        "block": "minecraft:cobblestone",
+        "damage": 10,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:wrath_2003/clapless_spikes",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:wrath_2003/trial",
+          "hint": "Complete the quest 'Wrath (2003): The Stolen Gate — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        }
+      ]
+    },
+    {
+      "id": "earthen_fist",
+      "name": "Earthen Fist",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 90,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "pillar",
+        "range": 18,
+        "height": 3,
+        "duration": 60,
+        "launch": 1.1,
+        "block": "minecraft:stone",
+        "damage": 10.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:wrath_2003/earthen_fist",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:wrath_2003/trial",
+          "hint": "Complete the quest 'Wrath (2003): The Stolen Gate — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        }
+      ]
+    },
+    {
+      "id": "stolen_arm",
+      "name": "Stolen Arm",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 24
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "knockback": 1.2,
+        "damage": 20.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:wrath_2003/stolen_arm",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:wrath_2003/training",
+          "hint": "Complete the quest 'Wrath (2003): The Stolen Gate — Training'."
+        }
+      ]
+    },
+    {
+      "id": "tantrum",
+      "name": "Tantrum",
+      "requirements": {
+        "stamina": 58,
+        "spirit": 32
+      },
+      "costs": {
+        "stamina": 39
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1.4,
+        "damage": 14.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:wrath_2003/tantrum",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:wrath_2003/training",
+          "hint": "Complete the quest 'Wrath (2003): The Stolen Gate — Training'."
+        }
+      ]
+    },
+    {
+      "id": "the_other_side_of_the_gate",
+      "name": "The Other Side of the Gate",
+      "requirements": {
+        "stamina": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 27.2,
+        "radius": 7,
+        "duration": 50,
+        "pull": 0.4,
+        "damage": 45.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:wrath_2003/the_other_side_of_the_gate",
+      "tags": [
+        "category/homunculus",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:wrath_2003/mastery",
+          "hint": "Complete the quest 'Wrath (2003): The Stolen Gate — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

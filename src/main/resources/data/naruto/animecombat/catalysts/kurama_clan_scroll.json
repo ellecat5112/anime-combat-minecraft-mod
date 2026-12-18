@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Kurama Clan: Illusions Made Real",
+  "hint": "A sealed scroll holding all of Kurama Clan: Illusions Made Real. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:kurama_clan"
+    ],
+    "abilities": [
+      "naruto:kurama_clan/painted_tiger",
+      "naruto:kurama_clan/ink_lightning",
+      "naruto:kurama_clan/living_canvas",
+      "naruto:kurama_clan/illusory_blades",
+      "naruto:kurama_clan/brushstroke_bind",
+      "naruto:kurama_clan/painted_inferno",
+      "naruto:kurama_clan/illusion_beasts_unleashed",
+      "naruto:kurama_clan/reality_breaking_illusion"
+    ],
+    "modes": [
+      "naruto:kurama_clan/kurama_sight",
+      "naruto:kurama_clan/unrestrained_imagination",
+      "naruto:kurama_clan/yakumo_s_fury"
+    ]
+  }
+}

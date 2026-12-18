@@ -1,0 +1,16 @@
+{
+  "name": "Path of Divergent Fist",
+  "description": "Every step of Divergent Fist, from the trial to its mastery.",
+  "steps": [
+    "jjk:yuji_itadori/trial",
+    "jjk:yuji_itadori/training",
+    "jjk:yuji_itadori/awakening",
+    "jjk:yuji_itadori/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

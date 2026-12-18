@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Cursed Spirit Manipulation: Student",
+  "hint": "Holds all of Cursed Spirit Manipulation: Student. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:geto_student"
+    ],
+    "abilities": [
+      "jjk:geto_student/release_grade_2_curse",
+      "jjk:geto_student/release_wormy_curse",
+      "jjk:geto_student/curse_volley",
+      "jjk:geto_student/cursed_shield",
+      "jjk:geto_student/martial_arts",
+      "jjk:geto_student/maximum_cursed_spirit_swarm"
+    ],
+    "modes": []
+  }
+}

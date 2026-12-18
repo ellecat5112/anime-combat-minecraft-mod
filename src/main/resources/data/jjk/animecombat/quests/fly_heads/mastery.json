@@ -1,0 +1,36 @@
+{
+  "name": "Buzzing Swarm — Mastery",
+  "description": "Master Buzzing Swarm and unlock its ultimate technique: Plague of Flies.",
+  "prerequisites": [
+    "jjk:fly_heads/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:fly_heads/scatter",
+      "count": 5,
+      "description": "Use Scatter 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "again",
+      "type": "kill_entity",
+      "target": "#jjk:curses",
+      "count": 13,
+      "description": "Exorcise 13 cursed spirits"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

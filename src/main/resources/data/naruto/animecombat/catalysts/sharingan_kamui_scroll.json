@@ -1,0 +1,29 @@
+{
+  "name": "Scroll: Sharingan (Obito & Kakashi's Lineage): Kamui",
+  "hint": "A sealed scroll holding all of Sharingan (Obito & Kakashi's Lineage): Kamui. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:sharingan_kamui"
+    ],
+    "abilities": [
+      "naruto:sharingan_kamui/lightning_blade",
+      "naruto:sharingan_kamui/sharingan_copy",
+      "naruto:sharingan_kamui/water_release_water_dragon",
+      "naruto:sharingan_kamui/kamui_shuriken",
+      "naruto:sharingan_kamui/kamui_intangibility",
+      "naruto:sharingan_kamui/kamui_warp",
+      "naruto:sharingan_kamui/kamui_vortex",
+      "naruto:sharingan_kamui/kamui_raikiri",
+      "naruto:sharingan_kamui/susanoo_kamui_shuriken"
+    ],
+    "modes": [
+      "naruto:sharingan_kamui/sharingan",
+      "naruto:sharingan_kamui/mangekyo_sharingan",
+      "naruto:sharingan_kamui/eternal_mangekyo_sharingan"
+    ]
+  }
+}

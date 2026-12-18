@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Moon Dregs",
+  "hint": "Holds all of Moon Dregs. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:moon_dregs"
+    ],
+    "abilities": [
+      "jjk:moon_dregs/sting",
+      "jjk:moon_dregs/tentacle_wrap",
+      "jjk:moon_dregs/drift",
+      "jjk:moon_dregs/venom_mist",
+      "jjk:moon_dregs/jelly_shield",
+      "jjk:moon_dregs/venom_bloom"
+    ],
+    "modes": []
+  }
+}

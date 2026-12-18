@@ -1,0 +1,211 @@
+{
+  "name": "Explosive Teeth",
+  "description": "Iori Hazenoki of the Culling Game spits his own teeth — and they explode.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/flame"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:iori_hazenoki/trial",
+      "hint": "Complete the quest 'Explosive Teeth — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "tooth_bomb",
+      "name": "Tooth Bomb",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "explode": 1,
+        "damage": 14,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:iori_hazenoki/tooth_bomb",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:iori_hazenoki/trial",
+          "hint": "Complete the quest 'Explosive Teeth — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "bite_blast",
+      "name": "Bite Blast",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 27
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "explode": 1.2,
+        "damage": 13,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:iori_hazenoki/bite_blast",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:iori_hazenoki/trial",
+          "hint": "Complete the quest 'Explosive Teeth — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "scatter_shot",
+      "name": "Scatter Shot",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 5,
+        "spread": 24,
+        "range": 24,
+        "explode": 0.6,
+        "damage": 5.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:iori_hazenoki/scatter_shot",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:iori_hazenoki/training",
+          "hint": "Complete the quest 'Explosive Teeth — Training'."
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "name": "Mine",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 39
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 3.5,
+        "launch": 0.5,
+        "explode": 1.5,
+        "damage": 17.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:iori_hazenoki/mine",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:iori_hazenoki/training",
+          "hint": "Complete the quest 'Explosive Teeth — Training'."
+        }
+      ]
+    },
+    {
+      "id": "regrow",
+      "name": "Regrow",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 49.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 10
+      },
+      "vfx": "jjk:iori_hazenoki/regrow",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:iori_hazenoki/awakening",
+          "hint": "Complete the quest 'Explosive Teeth — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "dental_barrage",
+      "name": "Dental Barrage",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 40,
+        "range": 32.6,
+        "explode": 1,
+        "damage": 12.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:iori_hazenoki/dental_barrage",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:iori_hazenoki/mastery",
+          "hint": "Complete the quest 'Explosive Teeth — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

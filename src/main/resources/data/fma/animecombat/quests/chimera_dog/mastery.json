@@ -1,0 +1,29 @@
+{
+  "name": "Hound Synthesis — Mastery",
+  "description": "Master Hound Synthesis and unlock its ultimate technique: Pack Howl.",
+  "prerequisites": [
+    "fma:chimera_dog/training"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:chimera_dog/pounce",
+      "count": 5,
+      "description": "Use Pounce 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

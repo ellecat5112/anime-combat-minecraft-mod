@@ -1,0 +1,52 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:block.anvil.land",
+      "volume": 0.5,
+      "pitch": 1.8,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.4,
+        0
+      ],
+      "speed": 2.6,
+      "lifetime": 11,
+      "head_particle": "minecraft:crit",
+      "trail_particle": "minecraft:damage_indicator",
+      "trail_density": 2,
+      "size": 0.2,
+      "color": "#8A001A"
+    },
+    {
+      "type": "sound",
+      "anchor": "target",
+      "delay": 3,
+      "sound": "minecraft:entity.arrow.hit",
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "burst",
+      "anchor": "target",
+      "delay": 3,
+      "offset": [
+        0,
+        1.2,
+        0
+      ],
+      "particle": "minecraft:crimson_spore",
+      "count": 10,
+      "spread": 0.2,
+      "speed": 0.1,
+      "color": "#E01030"
+    }
+  ]
+}

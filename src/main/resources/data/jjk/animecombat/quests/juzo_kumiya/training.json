@@ -1,0 +1,34 @@
+{
+  "name": "Cursed Brawl — Training",
+  "description": "Drill the basics of Cursed Brawl.",
+  "prerequisites": [
+    "jjk:juzo_kumiya/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:juzo_kumiya/brass_strike",
+      "count": 10,
+      "description": "Use Brass Strike 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:juzo_kumiya/gut_punch",
+      "count": 6,
+      "description": "Use Gut Punch 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

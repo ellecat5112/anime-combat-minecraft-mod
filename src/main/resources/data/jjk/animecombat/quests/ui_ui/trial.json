@@ -1,0 +1,29 @@
+{
+  "name": "Sudden Transition — Trial",
+  "description": "Prove you can wield Sudden Transition.",
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "jjk:spar/ui_ui",
+      "count": 1,
+      "description": "Spar with Ui Ui until they yield"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "name": "Moon Dregs",
+  "description": "Junpei Yoshino's jellyfish shikigami, which drifts through the air trailing poisoned tentacles.",
+  "icon": "minecraft:black_dye",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "jjk/shikigami",
+    "tier/2",
+    "palette/tide"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:moon_dregs/trial",
+      "hint": "Complete the quest 'Moon Dregs — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sting",
+      "name": "Sting",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 12.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 10.2,
+        "scale_spirit": 0.012,
+        "effects": "poison:4:0"
+      },
+      "vfx": "jjk:moon_dregs/sting",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:moon_dregs/trial",
+          "hint": "Complete the quest 'Moon Dregs — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "tentacle_wrap",
+      "name": "Tentacle Wrap",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 6,
+        "pull": 1.2,
+        "damage": 4.7,
+        "scale_spirit": 0.012,
+        "effects": "poison:2:0"
+      },
+      "vfx": "jjk:moon_dregs/tentacle_wrap",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:moon_dregs/trial",
+          "hint": "Complete the quest 'Moon Dregs — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "drift",
+      "name": "Drift",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 22.5,
+        "stamina": 10
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 6.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:moon_dregs/drift",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:moon_dregs/training",
+          "hint": "Complete the quest 'Moon Dregs — Training'."
+        }
+      ]
+    },
+    {
+      "id": "venom_mist",
+      "name": "Venom Mist",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 37.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "damage": 2.7,
+        "scale_spirit": 0.012,
+        "effects": "poison:2:0"
+      },
+      "vfx": "jjk:moon_dregs/venom_mist",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:moon_dregs/training",
+          "hint": "Complete the quest 'Moon Dregs — Training'."
+        }
+      ]
+    },
+    {
+      "id": "jelly_shield",
+      "name": "Jelly Shield",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 41.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 8
+      },
+      "vfx": "jjk:moon_dregs/jelly_shield",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:moon_dregs/awakening",
+          "hint": "Complete the quest 'Moon Dregs — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "venom_bloom",
+      "name": "Venom Bloom",
+      "requirements": {
+        "spirit": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5.3,
+        "knockback": 0.6,
+        "damage": 20.1,
+        "scale_spirit": 0.012,
+        "effects": "poison:5:0"
+      },
+      "vfx": "jjk:moon_dregs/venom_bloom",
+      "tags": [
+        "category/shikigami",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:moon_dregs/mastery",
+          "hint": "Complete the quest 'Moon Dregs — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

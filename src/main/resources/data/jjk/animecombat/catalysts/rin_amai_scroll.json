@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Sweet Snare",
+  "hint": "Holds all of Sweet Snare. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:rin_amai"
+    ],
+    "abilities": [
+      "jjk:rin_amai/caramel_shot",
+      "jjk:rin_amai/sugar_rush",
+      "jjk:rin_amai/taffy_pull",
+      "jjk:rin_amai/candy_shell",
+      "jjk:rin_amai/sticky_floor",
+      "jjk:rin_amai/sugar_crash"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Idle Transfiguration",
+  "hint": "Holds all of Idle Transfiguration. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:mahito"
+    ],
+    "abilities": [
+      "jjk:mahito/soul_touch",
+      "jjk:mahito/polymorphic_soul_isomer",
+      "jjk:mahito/body_repel",
+      "jjk:mahito/transfigured_blade",
+      "jjk:mahito/spiked_limb",
+      "jjk:mahito/domain_expansion_self_embodiment_of_perfection"
+    ],
+    "modes": []
+  }
+}

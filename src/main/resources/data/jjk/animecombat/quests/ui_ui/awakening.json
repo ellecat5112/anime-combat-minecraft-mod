@@ -1,0 +1,40 @@
+{
+  "name": "Sudden Transition — Awakening",
+  "description": "Draw out the rest of Sudden Transition.",
+  "prerequisites": [
+    "jjk:ui_ui/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:ui_ui/space_slip",
+      "count": 5,
+      "description": "Use Space Slip 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:ui_ui/pocket",
+      "count": 5,
+      "description": "Use Pocket 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

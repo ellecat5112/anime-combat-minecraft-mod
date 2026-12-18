@@ -1,0 +1,211 @@
+{
+  "name": "Tiger Funeral",
+  "description": "A tiger shikigami of the Ten Shadows, all claws and shadow.",
+  "icon": "minecraft:black_dye",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "jjk/shikigami",
+    "tier/3",
+    "palette/shadow"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:tiger_funeral/trial",
+      "hint": "Complete the quest 'Tiger Funeral — Trial'."
+    },
+    {
+      "structure": "jjk:stronghold",
+      "hint": "Discover a Stronghold."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "claw_swipe",
+      "name": "Claw Swipe",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 24
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 20,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:tiger_funeral/claw_swipe",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:tiger_funeral/trial",
+          "hint": "Complete the quest 'Tiger Funeral — Trial'."
+        },
+        {
+          "structure": "jjk:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "pounce",
+      "name": "Pounce",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 27.3
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 16.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:tiger_funeral/pounce",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:tiger_funeral/trial",
+          "hint": "Complete the quest 'Tiger Funeral — Trial'."
+        },
+        {
+          "structure": "jjk:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "roar",
+      "name": "Roar",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 7,
+        "angle": 70,
+        "damage": 13.9,
+        "scale_stamina": 0.012,
+        "effects": "weakness:3:0"
+      },
+      "vfx": "jjk:tiger_funeral/roar",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:tiger_funeral/training",
+          "hint": "Complete the quest 'Tiger Funeral — Training'."
+        }
+      ]
+    },
+    {
+      "id": "shadow_prowl",
+      "name": "Shadow Prowl",
+      "requirements": {
+        "stamina": 58,
+        "spirit": 32
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 9.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:tiger_funeral/shadow_prowl",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:tiger_funeral/training",
+          "hint": "Complete the quest 'Tiger Funeral — Training'."
+        }
+      ]
+    },
+    {
+      "id": "maul",
+      "name": "Maul",
+      "requirements": {
+        "stamina": 68,
+        "spirit": 36
+      },
+      "costs": {
+        "stamina": 36
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 3,
+        "angle": 70,
+        "damage": 15.8,
+        "scale_stamina": 0.012,
+        "effects": "wither:2:0"
+      },
+      "vfx": "jjk:tiger_funeral/maul",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:tiger_funeral/awakening",
+          "hint": "Complete the quest 'Tiger Funeral — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "funeral_rites",
+      "name": "Funeral Rites",
+      "requirements": {
+        "stamina": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.8,
+        "damage": 7.8,
+        "scale_stamina": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "jjk:tiger_funeral/funeral_rites",
+      "tags": [
+        "category/shikigami",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:tiger_funeral/mastery",
+          "hint": "Complete the quest 'Tiger Funeral — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

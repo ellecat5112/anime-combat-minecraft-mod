@@ -1,0 +1,17 @@
+{
+  "name": "Path of Jūgo Clan",
+  "description": "Every step of Jūgo Clan: Natural Energy Body, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:jugo/trial",
+    "naruto:jugo/training",
+    "naruto:jugo/awakening",
+    "naruto:jugo/stage_2",
+    "naruto:jugo/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

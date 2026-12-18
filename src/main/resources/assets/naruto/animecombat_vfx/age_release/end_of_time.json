@@ -1,0 +1,81 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.evoker.cast_spell",
+      "volume": 1.0,
+      "pitch": 0.6,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "burst",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.4,
+        0
+      ],
+      "particle": "minecraft:wax_off",
+      "count": 18,
+      "spread": 0.2,
+      "speed": 0.05
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.4,
+        0
+      ],
+      "speed": 1.8,
+      "lifetime": 22,
+      "head_particle": "minecraft:wax_off",
+      "trail_particle": "minecraft:snowflake",
+      "trail_density": 3,
+      "size": 0.81,
+      "color": "#C9F3FF"
+    },
+    {
+      "type": "burst",
+      "anchor": "target",
+      "delay": 4,
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:snowflake",
+      "count": 27,
+      "spread": 0.4,
+      "speed": 0.2,
+      "color": "#FFFFFF"
+    },
+    {
+      "type": "ring",
+      "anchor": "target",
+      "delay": 4,
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "start_radius": 0.3,
+      "end_radius": 4.18,
+      "duration": 6,
+      "segments": 18,
+      "color": "#FFFFFF",
+      "tilt": 90
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.35,
+      "shake_ticks": 10,
+      "fov_punch": 0.065,
+      "hitstop": 1,
+      "radius": 12
+    }
+  ]
+}

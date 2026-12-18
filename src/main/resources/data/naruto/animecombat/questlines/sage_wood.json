@@ -1,0 +1,17 @@
+{
+  "name": "Path of Senjutsu",
+  "description": "Every step of Senjutsu: Wood Sage Mode, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:sage_wood/trial",
+    "naruto:sage_wood/training",
+    "naruto:sage_wood/awakening",
+    "naruto:sage_wood/stage_2",
+    "naruto:sage_wood/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

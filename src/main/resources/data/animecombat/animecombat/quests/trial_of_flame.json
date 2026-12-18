@@ -1,0 +1,35 @@
+{
+  "name": "Trial of Flame",
+  "prerequisites": [
+    "first_steps"
+  ],
+  "requirements": {
+    "spirit": 12
+  },
+  "objectives": [
+    {
+      "id": "cast_fireballs",
+      "type": "use_ability",
+      "target": "animecombat:flame_release/fireball",
+      "count": 10,
+      "description": "Cast Fireball 10 times"
+    },
+    {
+      "id": "mode_15",
+      "type": "reach_stat",
+      "target": "mode",
+      "count": 15,
+      "description": "Reach Mode 15"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "buff",
+      "buff": "focus"
+    }
+  ]
+}

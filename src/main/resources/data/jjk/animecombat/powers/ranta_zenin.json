@@ -1,0 +1,202 @@
+{
+  "name": "Gaze Binding",
+  "description": "Ranta Zen'in's eyes freeze whoever they look at, as long as he keeps looking.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/2",
+    "palette/judge"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:ranta_zenin/trial",
+      "hint": "Complete the quest 'Gaze Binding — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "paralysing_gaze",
+      "name": "Paralysing Gaze",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 90,
+      "behavior": "animecombat:command",
+      "params": {
+        "range": 16,
+        "angle": 30,
+        "duration": 50,
+        "recoil": 0,
+        "word": "stop",
+        "damage": 2.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:ranta_zenin/paralysing_gaze",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ranta_zenin/trial",
+          "hint": "Complete the quest 'Gaze Binding — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "stare_down",
+      "name": "Stare Down",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 10,
+        "angle": 70,
+        "damage": 9.4,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "jjk:ranta_zenin/stare_down",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ranta_zenin/trial",
+          "hint": "Complete the quest 'Gaze Binding — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "third_eye",
+      "name": "Third Eye",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 36.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "night_vision:20:0"
+      },
+      "vfx": "jjk:ranta_zenin/third_eye",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ranta_zenin/training",
+          "hint": "Complete the quest 'Gaze Binding — Training'."
+        }
+      ]
+    },
+    {
+      "id": "blink",
+      "name": "Blink",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 25,
+        "stamina": 10
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 7.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:ranta_zenin/blink",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ranta_zenin/training",
+          "hint": "Complete the quest 'Gaze Binding — Training'."
+        }
+      ]
+    },
+    {
+      "id": "glare",
+      "name": "Glare",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 70,
+        "damage": 11.5,
+        "scale_spirit": 0.012,
+        "effects": "weakness:3:0"
+      },
+      "vfx": "jjk:ranta_zenin/glare",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ranta_zenin/awakening",
+          "hint": "Complete the quest 'Gaze Binding — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "eyes_of_the_zen_in",
+      "name": "Eyes of the Zen'in",
+      "requirements": {
+        "spirit": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:command",
+      "params": {
+        "range": 16,
+        "angle": 60,
+        "duration": 80,
+        "recoil": 0,
+        "word": "stop",
+        "damage": 10.4,
+        "scale_spirit": 0.012,
+        "effects": "weakness:4:0"
+      },
+      "vfx": "jjk:ranta_zenin/eyes_of_the_zen_in",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ranta_zenin/mastery",
+          "hint": "Complete the quest 'Gaze Binding — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

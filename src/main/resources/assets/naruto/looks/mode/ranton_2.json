@@ -1,0 +1,36 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/ranton_2_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/ranton_2_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/ranton_2_2.png",
+      "inflate": 0.5,
+      "render": "glow",
+      "pulse": 0.5
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/ranton_2_3",
+      "texture": "naruto:textures/look/mode/ranton_2_3.png",
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/ranton_2_4.png",
+      "inflate": 0.9,
+      "render": "glow",
+      "pulse": 0.6
+    }
+  ]
+}

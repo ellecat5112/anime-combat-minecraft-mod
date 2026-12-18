@@ -1,0 +1,202 @@
+{
+  "name": "Nationwide Transmutation Circle",
+  "description": "Amestris itself is a circle: every Blood Crest along its border was a massacre arranged to mark a point. Close it and the whole country becomes a philosopher's stone.",
+  "icon": "minecraft:brewing_stand",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "fma/alchemy",
+    "tier/4",
+    "palette/redstone",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:nationwide_transmutation_circle/trial",
+      "hint": "Complete the quest 'Nationwide Transmutation Circle — Trial'."
+    },
+    {
+      "structure": "fma:stronghold",
+      "hint": "Discover a Stronghold."
+    },
+    {
+      "craft": "fma:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "blood_crest",
+      "name": "Blood Crest",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 17.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:mark",
+      "params": {
+        "range": 28,
+        "duration": 600,
+        "count": 5,
+        "spread": 40,
+        "damage": 13.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:nationwide_transmutation_circle/blood_crest",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:nationwide_transmutation_circle/trial",
+          "hint": "Complete the quest 'Nationwide Transmutation Circle — Trial'."
+        },
+        {
+          "structure": "fma:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "close_the_circle",
+      "name": "Close the Circle",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 56
+      },
+      "cooldown": 96,
+      "behavior": "animecombat:resonance",
+      "params": {
+        "range": 87,
+        "radius": 4,
+        "consume": 1,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:nationwide_transmutation_circle/close_the_circle",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:nationwide_transmutation_circle/trial",
+          "hint": "Complete the quest 'Nationwide Transmutation Circle — Trial'."
+        },
+        {
+          "structure": "fma:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "tectonic_stillness",
+      "name": "Tectonic Stillness",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 49
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 8,
+        "duration": 100,
+        "interval": 20,
+        "damage": 4.7,
+        "scale_spirit": 0.012,
+        "effects": "weakness:4:0,mining_fatigue:4:0"
+      },
+      "vfx": "fma:nationwide_transmutation_circle/tectonic_stillness",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:nationwide_transmutation_circle/training",
+          "hint": "Complete the quest 'Nationwide Transmutation Circle — Training'."
+        }
+      ]
+    },
+    {
+      "id": "kingdom_underfoot",
+      "name": "Kingdom Underfoot",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 45.5
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 2,
+        "height": 3,
+        "duration": 50,
+        "block": "minecraft:red_concrete",
+        "damage": 16.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:nationwide_transmutation_circle/kingdom_underfoot",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:nationwide_transmutation_circle/training",
+          "hint": "Complete the quest 'Nationwide Transmutation Circle — Training'."
+        }
+      ]
+    },
+    {
+      "id": "nationwide_transmutation",
+      "name": "Nationwide Transmutation",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 12,
+        "knockback": 0.6,
+        "damage": 46.2,
+        "scale_spirit": 0.012,
+        "effects": "wither:4:0"
+      },
+      "vfx": "fma:nationwide_transmutation_circle/nationwide_transmutation",
+      "tags": [
+        "category/alchemy",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:nationwide_transmutation_circle/mastery",
+          "hint": "Complete the quest 'Nationwide Transmutation Circle — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

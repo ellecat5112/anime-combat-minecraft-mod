@@ -1,0 +1,211 @@
+{
+  "name": "Hei Command",
+  "description": "An elder of the Zen'in clan and commander of the Hei. His technique is not shown; this one is the pack's own. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/shadow",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:chojuro_zenin/trial",
+      "hint": "Complete the quest 'Hei Command — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shadow_spear",
+      "name": "Shadow Spear",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "pierce": 1,
+        "damage": 14,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:chojuro_zenin/shadow_spear",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:chojuro_zenin/trial",
+          "hint": "Complete the quest 'Hei Command — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "command",
+      "name": "Command",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 40.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:10:1"
+      },
+      "vfx": "jjk:chojuro_zenin/command",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:chojuro_zenin/trial",
+          "hint": "Complete the quest 'Hei Command — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "hei_formation",
+      "name": "Hei Formation",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 5,
+        "height": 3,
+        "duration": 100,
+        "block": "minecraft:black_concrete",
+        "damage": 4.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:chojuro_zenin/hei_formation",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:chojuro_zenin/training",
+          "hint": "Complete the quest 'Hei Command — Training'."
+        }
+      ]
+    },
+    {
+      "id": "bind",
+      "name": "Bind",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 7,
+        "pull": 1.2,
+        "damage": 7.4,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:0"
+      },
+      "vfx": "jjk:chojuro_zenin/bind",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:chojuro_zenin/training",
+          "hint": "Complete the quest 'Hei Command — Training'."
+        }
+      ]
+    },
+    {
+      "id": "elder_s_strike",
+      "name": "Elder's Strike",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 15.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:chojuro_zenin/elder_s_strike",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:chojuro_zenin/awakening",
+          "hint": "Complete the quest 'Hei Command — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "hei_charge",
+      "name": "Hei Charge",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.8,
+        "damage": 7.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:chojuro_zenin/hei_charge",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:chojuro_zenin/mastery",
+          "hint": "Complete the quest 'Hei Command — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

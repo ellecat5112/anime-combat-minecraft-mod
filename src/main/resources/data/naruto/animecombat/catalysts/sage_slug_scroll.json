@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Senjutsu: Shikkotsu Forest Slug Sage",
+  "hint": "A sealed scroll holding all of Senjutsu: Shikkotsu Forest Slug Sage. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:sage_slug"
+    ],
+    "abilities": [
+      "naruto:sage_slug/tongue_slash",
+      "naruto:sage_slug/acid_spray",
+      "naruto:sage_slug/slug_split_healing",
+      "naruto:sage_slug/corrosive_puddle",
+      "naruto:sage_slug/sage_art_slug_slam",
+      "naruto:sage_slug/sage_art_acid_torrent",
+      "naruto:sage_slug/mass_healing_network",
+      "naruto:sage_slug/sage_art_great_corrosion"
+    ],
+    "modes": [
+      "naruto:sage_slug/slug_sage_mode",
+      "naruto:sage_slug/katsuyu_s_blessing",
+      "naruto:sage_slug/great_slug_sage"
+    ]
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "name": "Okkotsu Swordsmanship",
+  "description": "A descendant of Yuta Okkotsu. His technique is the pack's own: a sword style that cuts curses down where they stand. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/steel",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:tsurugi_okkotsu/trial",
+      "hint": "Complete the quest 'Okkotsu Swordsmanship — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "severing_cut",
+      "name": "Severing Cut",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 24
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "damage": 22,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:tsurugi_okkotsu/severing_cut",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:tsurugi_okkotsu/trial",
+          "hint": "Complete the quest 'Okkotsu Swordsmanship — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "lunge",
+      "name": "Lunge",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 27.3
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 16.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:tsurugi_okkotsu/lunge",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:tsurugi_okkotsu/trial",
+          "hint": "Complete the quest 'Okkotsu Swordsmanship — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "flying_edge",
+      "name": "Flying Edge",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 21
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "pierce": 1,
+        "damage": 16.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:tsurugi_okkotsu/flying_edge",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:tsurugi_okkotsu/training",
+          "hint": "Complete the quest 'Okkotsu Swordsmanship — Training'."
+        }
+      ]
+    },
+    {
+      "id": "parry",
+      "name": "Parry",
+      "requirements": {
+        "stamina": 58,
+        "spirit": 32
+      },
+      "costs": {
+        "stamina": 46.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 10
+      },
+      "vfx": "jjk:tsurugi_okkotsu/parry",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:tsurugi_okkotsu/training",
+          "hint": "Complete the quest 'Okkotsu Swordsmanship — Training'."
+        }
+      ]
+    },
+    {
+      "id": "cross_cut",
+      "name": "Cross Cut",
+      "requirements": {
+        "stamina": 68,
+        "spirit": 36
+      },
+      "costs": {
+        "stamina": 36
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 4,
+        "spread": 24,
+        "range": 24,
+        "damage": 5.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:tsurugi_okkotsu/cross_cut",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:tsurugi_okkotsu/awakening",
+          "hint": "Complete the quest 'Okkotsu Swordsmanship — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "sword_of_the_okkotsu",
+      "name": "Sword of the Okkotsu",
+      "requirements": {
+        "stamina": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 70,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:tsurugi_okkotsu/sword_of_the_okkotsu",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:tsurugi_okkotsu/mastery",
+          "hint": "Complete the quest 'Okkotsu Swordsmanship — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

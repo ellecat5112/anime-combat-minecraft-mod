@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Reverse Cursed Technique: Healer",
+  "hint": "Holds all of Reverse Cursed Technique: Healer. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:shoko_ieiri"
+    ],
+    "abilities": [
+      "jjk:shoko_ieiri/restore",
+      "jjk:shoko_ieiri/mending_field",
+      "jjk:shoko_ieiri/scalpel",
+      "jjk:shoko_ieiri/triage",
+      "jjk:shoko_ieiri/sedate",
+      "jjk:shoko_ieiri/reverse_cursed_technique_full_restoration"
+    ],
+    "modes": []
+  }
+}

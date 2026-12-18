@@ -1,0 +1,40 @@
+{
+  "name": "Sweet Snare — Awakening",
+  "description": "Draw out the rest of Sweet Snare.",
+  "prerequisites": [
+    "jjk:rin_amai/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:rin_amai/taffy_pull",
+      "count": 5,
+      "description": "Use Taffy Pull 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:rin_amai/candy_shell",
+      "count": 5,
+      "description": "Use Candy Shell 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

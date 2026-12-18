@@ -1,0 +1,29 @@
+{
+  "name": "Tailed Beast: Saiken the Six-Tails — Trial",
+  "description": "Prove you can wield Tailed Beast: Saiken the Six-Tails.",
+  "requirements": {
+    "hp": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:hp",
+      "count": 40,
+      "description": "Reach 40 Hp"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:slime",
+      "count": 13,
+      "description": "Defeat 13 slimes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

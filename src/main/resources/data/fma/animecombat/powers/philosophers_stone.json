@@ -1,0 +1,199 @@
+{
+  "name": "Philosopher's Stone",
+  "description": "The red stone made of human souls, the amplifier that lets an alchemist ignore equivalent exchange. With one, alchemy needs no circle and almost no limits. Carry a stone item to make every alchemy cast free.",
+  "icon": "minecraft:brewing_stand",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "fma/alchemy",
+    "tier/4",
+    "palette/redstone",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:philosophers_stone/trial",
+      "hint": "Complete the quest 'Philosopher's Stone — Trial'."
+    },
+    {
+      "structure": "fma:stronghold",
+      "hint": "Discover a Stronghold."
+    },
+    {
+      "craft": "fma:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "circleless_transmutation",
+      "name": "Circleless Transmutation",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 2,
+        "height": 3,
+        "duration": 50,
+        "block": "minecraft:red_nether_bricks",
+        "damage": 13.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:philosophers_stone/circleless_transmutation",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:philosophers_stone/trial",
+          "hint": "Complete the quest 'Philosopher's Stone — Trial'."
+        },
+        {
+          "structure": "fma:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "red_lightning",
+      "name": "Red Lightning",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 45.5
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 22.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:philosophers_stone/red_lightning",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:philosophers_stone/trial",
+          "hint": "Complete the quest 'Philosopher's Stone — Trial'."
+        },
+        {
+          "structure": "fma:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "soul_fuel",
+      "name": "Soul Fuel",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 50.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 20,
+        "self_effects": "regeneration:6:2"
+      },
+      "vfx": "fma:philosophers_stone/soul_fuel",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:philosophers_stone/training",
+          "hint": "Complete the quest 'Philosopher's Stone — Training'."
+        }
+      ]
+    },
+    {
+      "id": "red_water",
+      "name": "Red Water",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 52.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "damage": 5,
+        "scale_spirit": 0.012,
+        "effects": "poison:3:0,wither:2:0"
+      },
+      "vfx": "fma:philosophers_stone/red_water",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:philosophers_stone/training",
+          "hint": "Complete the quest 'Philosopher's Stone — Training'."
+        }
+      ]
+    },
+    {
+      "id": "unlimited_transmutation",
+      "name": "Unlimited Transmutation",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 8,
+        "launch": 0.5,
+        "explode": 2,
+        "damage": 53.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:philosophers_stone/unlimited_transmutation",
+      "tags": [
+        "category/alchemy",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:philosophers_stone/mastery",
+          "hint": "Complete the quest 'Philosopher's Stone — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

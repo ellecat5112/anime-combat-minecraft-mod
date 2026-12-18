@@ -1,0 +1,30 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/three_tails_1_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/three_tails_1_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/three_tails_1_2.png",
+      "inflate": 0.7,
+      "render": "emissive",
+      "pulse": 0.3
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/three_tails_1_3",
+      "texture": "naruto:textures/look/mode/three_tails_1_3.png",
+      "render": "emissive",
+      "pulse": 0.25
+    }
+  ]
+}

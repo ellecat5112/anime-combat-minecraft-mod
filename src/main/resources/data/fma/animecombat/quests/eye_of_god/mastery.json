@@ -1,0 +1,36 @@
+{
+  "name": "Eye of God — Mastery",
+  "description": "Master Eye of God and unlock its ultimate technique: Total Eclipse.",
+  "prerequisites": [
+    "fma:eye_of_god/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:eye_of_god/seen_by_god",
+      "count": 5,
+      "description": "Use Seen by God 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "again",
+      "type": "kill_entity",
+      "target": "#fma:enemies",
+      "count": 22,
+      "description": "Defeat 22 homunculi or monsters"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

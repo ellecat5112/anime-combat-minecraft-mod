@@ -1,0 +1,32 @@
+{
+  "name": "Scroll: Taijutsu: Body Techniques & the Eight Gates",
+  "hint": "A sealed scroll holding all of Taijutsu: Body Techniques & the Eight Gates. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 10
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:taijutsu"
+    ],
+    "abilities": [
+      "naruto:taijutsu/leaf_hurricane",
+      "naruto:taijutsu/dynamic_entry",
+      "naruto:taijutsu/leaf_rising_wind",
+      "naruto:taijutsu/primary_lotus",
+      "naruto:taijutsu/strong_fist_combo",
+      "naruto:taijutsu/reverse_lotus",
+      "naruto:taijutsu/front_lotus",
+      "naruto:taijutsu/morning_peacock",
+      "naruto:taijutsu/daytime_tiger",
+      "naruto:taijutsu/night_guy"
+    ],
+    "modes": [
+      "naruto:taijutsu/first_gate_opening",
+      "naruto:taijutsu/third_gate_life",
+      "naruto:taijutsu/sixth_gate_view",
+      "naruto:taijutsu/seventh_gate_wonder",
+      "naruto:taijutsu/eighth_gate_death"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Jūgo Clan: Natural Energy Body — Cursed Seal Origin",
+  "description": "Push Jūgo Clan: Natural Energy Body's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:jugo/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:jugo/partial_transformation",
+      "count": 3,
+      "description": "Enter Partial Transformation 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:jugo/hammer_arm",
+      "count": 5,
+      "description": "Use Hammer Arm 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 34,
+      "description": "Reach 34 Stamina"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    }
+  ]
+}

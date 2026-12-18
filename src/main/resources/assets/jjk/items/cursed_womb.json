@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "jjk:item/object/cursed_womb",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -9819590
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -12969440
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -6272422
+      }
+    ]
+  }
+}

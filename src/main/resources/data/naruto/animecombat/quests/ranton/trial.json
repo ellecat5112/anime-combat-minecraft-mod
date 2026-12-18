@@ -1,0 +1,47 @@
+{
+  "name": "Ranton: Storm Release — Trial",
+  "description": "Prove you can wield Ranton: Storm Release.",
+  "prerequisites": [
+    "naruto:raiton/trial",
+    "naruto:suiton/trial"
+  ],
+  "requirements": {
+    "spirit": 18
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 22,
+      "description": "Reach 22 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:drowned",
+      "count": 10,
+      "description": "Defeat 10 drowneds"
+    },
+    {
+      "id": "use_raiton",
+      "type": "use_ability",
+      "target": "naruto:raiton/chidori_stream",
+      "count": 5,
+      "description": "Use Chidori Stream 5 times"
+    },
+    {
+      "id": "use_suiton",
+      "type": "use_ability",
+      "target": "naruto:suiton/water_dragon_bullet",
+      "count": 5,
+      "description": "Use Water Dragon Bullet 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Ryūzetsu Clan: Dragon Life Reincarnation — Training",
+  "description": "Drill the basics of Ryūzetsu Clan: Dragon Life Reincarnation.",
+  "prerequisites": [
+    "naruto:ryuzetsu/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:ryuzetsu/water_release_water_dragon_bullet",
+      "count": 10,
+      "description": "Use Water Release: Water Dragon Bullet 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:ryuzetsu/life_transfer",
+      "count": 6,
+      "description": "Use Life Transfer 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "hp",
+      "amount": 1
+    }
+  ]
+}

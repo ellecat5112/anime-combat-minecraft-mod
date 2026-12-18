@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Ratio Technique",
+  "hint": "Holds all of Ratio Technique. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:kento_nanami"
+    ],
+    "abilities": [
+      "jjk:kento_nanami/7_3_ratio",
+      "jjk:kento_nanami/collapse",
+      "jjk:kento_nanami/bandaged_blade",
+      "jjk:kento_nanami/overtime",
+      "jjk:kento_nanami/measured_guard",
+      "jjk:kento_nanami/overtime_collapse"
+    ],
+    "modes": []
+  }
+}

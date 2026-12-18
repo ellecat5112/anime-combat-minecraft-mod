@@ -1,0 +1,34 @@
+{
+  "name": "Star Plasma Vessel — Training",
+  "description": "Drill the basics of Star Plasma Vessel.",
+  "prerequisites": [
+    "jjk:riko_amanai/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:riko_amanai/bright_spark",
+      "count": 10,
+      "description": "Use Bright Spark 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:riko_amanai/run_away",
+      "count": 6,
+      "description": "Use Run Away 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

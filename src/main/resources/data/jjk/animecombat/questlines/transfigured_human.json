@@ -1,0 +1,16 @@
+{
+  "name": "Path of Mutated Soul",
+  "description": "Every step of Mutated Soul, from the trial to its mastery.",
+  "steps": [
+    "jjk:transfigured_human/trial",
+    "jjk:transfigured_human/training",
+    "jjk:transfigured_human/awakening",
+    "jjk:transfigured_human/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

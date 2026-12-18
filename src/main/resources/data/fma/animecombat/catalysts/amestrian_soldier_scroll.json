@@ -1,0 +1,20 @@
+{
+  "name": "Technique Scroll: State Military Drill",
+  "hint": "Holds all of State Military Drill. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 10
+  },
+  "unlocks": {
+    "powers": [
+      "fma:amestrian_soldier"
+    ],
+    "abilities": [
+      "fma:amestrian_soldier/rifle_shot",
+      "fma:amestrian_soldier/bayonet",
+      "fma:amestrian_soldier/grenade",
+      "fma:amestrian_soldier/volley"
+    ],
+    "modes": []
+  }
+}

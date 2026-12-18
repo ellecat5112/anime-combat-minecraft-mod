@@ -1,0 +1,34 @@
+{
+  "name": "Puppet Body — Training",
+  "description": "Drill the basics of Puppet Body.",
+  "prerequisites": [
+    "fma:mannequin_soldier/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:mannequin_soldier/gnash",
+      "count": 10,
+      "description": "Use Gnash 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:mannequin_soldier/lurch",
+      "count": 6,
+      "description": "Use Lurch 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

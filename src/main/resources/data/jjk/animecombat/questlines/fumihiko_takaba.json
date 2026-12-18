@@ -1,0 +1,16 @@
+{
+  "name": "Path of Comedian",
+  "description": "Every step of Comedian, from the trial to its mastery.",
+  "steps": [
+    "jjk:fumihiko_takaba/trial",
+    "jjk:fumihiko_takaba/training",
+    "jjk:fumihiko_takaba/awakening",
+    "jjk:fumihiko_takaba/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

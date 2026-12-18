@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Feather Edge",
+  "hint": "Holds all of Feather Edge. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:hanyu"
+    ],
+    "abilities": [
+      "jjk:hanyu/feather_darts",
+      "jjk:hanyu/updraft",
+      "jjk:hanyu/glide",
+      "jjk:hanyu/wing_cut",
+      "jjk:hanyu/molt",
+      "jjk:hanyu/feather_storm"
+    ],
+    "modes": []
+  }
+}

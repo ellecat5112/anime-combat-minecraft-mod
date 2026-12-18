@@ -1,0 +1,29 @@
+{
+  "name": "Genjutsu: Illusions — Trial",
+  "description": "Prove you can wield Genjutsu: Illusions.",
+  "requirements": {
+    "spirit": 6
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 10,
+      "description": "Reach 10 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:witch",
+      "count": 7,
+      "description": "Defeat 7 witchs"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

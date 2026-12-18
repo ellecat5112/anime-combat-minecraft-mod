@@ -1,0 +1,30 @@
+{
+  "name": "Scroll: Tailed Beast: Matatabi the Two-Tails",
+  "hint": "A sealed scroll holding all of Tailed Beast: Matatabi the Two-Tails. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:two_tails"
+    ],
+    "abilities": [
+      "naruto:two_tails/blue_flame_claws",
+      "naruto:two_tails/cat_fireballs",
+      "naruto:two_tails/pounce",
+      "naruto:two_tails/mouse_hairball",
+      "naruto:two_tails/phantom_flames",
+      "naruto:two_tails/blue_fire_hurricane",
+      "naruto:two_tails/flame_cat_rush",
+      "naruto:two_tails/ghostfire_field",
+      "naruto:two_tails/tailed_beast_ball_blue_flame"
+    ],
+    "modes": [
+      "naruto:two_tails/jinchuriki_cloak",
+      "naruto:two_tails/version_1_blue_flame_cloak",
+      "naruto:two_tails/version_2",
+      "naruto:two_tails/matatabi_full_release"
+    ]
+  }
+}

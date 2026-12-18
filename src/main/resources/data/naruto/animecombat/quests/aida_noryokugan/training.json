@@ -1,0 +1,34 @@
+{
+  "name": "Aida Noryokugan: Span Ability Eye — Training",
+  "description": "Drill the basics of Aida Noryokugan: Span Ability Eye.",
+  "prerequisites": [
+    "naruto:aida_noryokugan/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:aida_noryokugan/span_strike",
+      "count": 10,
+      "description": "Use Span Strike 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:aida_noryokugan/gap_lance",
+      "count": 6,
+      "description": "Use Gap Lance 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

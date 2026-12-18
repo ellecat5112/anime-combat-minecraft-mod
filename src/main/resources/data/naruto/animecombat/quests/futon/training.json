@@ -1,0 +1,34 @@
+{
+  "name": "Fūton: Wind Release — Training",
+  "description": "Drill the basics of Fūton: Wind Release.",
+  "prerequisites": [
+    "naruto:futon/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:futon/vacuum_wave",
+      "count": 10,
+      "description": "Use Vacuum Wave 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:futon/vacuum_bullets",
+      "count": 6,
+      "description": "Use Vacuum Bullets 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

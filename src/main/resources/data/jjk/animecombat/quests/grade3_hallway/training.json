@@ -1,0 +1,34 @@
+{
+  "name": "School Ghost — Training",
+  "description": "Drill the basics of School Ghost.",
+  "prerequisites": [
+    "jjk:grade3_hallway/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:grade3_hallway/long_reach",
+      "count": 10,
+      "description": "Use Long Reach 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:grade3_hallway/lurch",
+      "count": 6,
+      "description": "Use Lurch 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

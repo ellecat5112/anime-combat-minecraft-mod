@@ -1,0 +1,40 @@
+{
+  "name": "Fullmetal: Hand-Clap Alchemy — Awakening",
+  "description": "Draw out the rest of Fullmetal: Hand-Clap Alchemy.",
+  "prerequisites": [
+    "fma:edward/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "fma:edward/stone_fist",
+      "count": 5,
+      "description": "Use Stone Fist 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "fma:edward/transmuted_cannon",
+      "count": 5,
+      "description": "Use Transmuted Cannon 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

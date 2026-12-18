@@ -1,0 +1,40 @@
+{
+  "name": "Sky Manipulation — Awakening",
+  "description": "Draw out the rest of Sky Manipulation.",
+  "prerequisites": [
+    "jjk:takako_uro/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:takako_uro/flipped_sky",
+      "count": 5,
+      "description": "Use Flipped Sky 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:takako_uro/sky_step",
+      "count": 5,
+      "description": "Use Sky Step 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

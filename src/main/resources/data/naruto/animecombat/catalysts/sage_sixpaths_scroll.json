@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Senjutsu: Six Paths Sage Mode",
+  "hint": "A sealed scroll holding all of Senjutsu: Six Paths Sage Mode. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:sage_sixpaths"
+    ],
+    "abilities": [
+      "naruto:sage_sixpaths/truth_seeking_ball",
+      "naruto:sage_sixpaths/six_paths_flight",
+      "naruto:sage_sixpaths/truth_seeking_shield",
+      "naruto:sage_sixpaths/yinyang_staff",
+      "naruto:sage_sixpaths/six_paths_rasengan",
+      "naruto:sage_sixpaths/truth_seeking_barrage",
+      "naruto:sage_sixpaths/six_paths_ultra_big_ball_rasenshuriken",
+      "naruto:sage_sixpaths/six_paths_chibaku_tensei"
+    ],
+    "modes": [
+      "naruto:sage_sixpaths/six_paths_sage_mode",
+      "naruto:sage_sixpaths/six_paths_chakra_mode",
+      "naruto:sage_sixpaths/sage_of_six_paths"
+    ]
+  }
+}

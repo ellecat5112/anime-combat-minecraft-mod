@@ -1,0 +1,192 @@
+{
+  "name": "Iron Palm",
+  "description": "A sorcerer whose technique the series has not shown; this iron-palm martial art is the pack's own. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/2",
+    "palette/fist",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:araru_li/trial",
+      "hint": "Complete the quest 'Iron Palm — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "iron_palm",
+      "name": "Iron Palm",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 20
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 3,
+        "angle": 70,
+        "damage": 13,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:araru_li/iron_palm",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:araru_li/trial",
+          "hint": "Complete the quest 'Iron Palm — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "step_in",
+      "name": "Step-In",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 17.5
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 9.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:araru_li/step_in",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:araru_li/trial",
+          "hint": "Complete the quest 'Iron Palm — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "palm_wave",
+      "name": "Palm Wave",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 17.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 11.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:araru_li/palm_wave",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:araru_li/training",
+          "hint": "Complete the quest 'Iron Palm — Training'."
+        }
+      ]
+    },
+    {
+      "id": "stance",
+      "name": "Stance",
+      "requirements": {
+        "stamina": 31,
+        "spirit": 23
+      },
+      "costs": {
+        "stamina": 38.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "resistance:6:1"
+      },
+      "vfx": "jjk:araru_li/stance",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:araru_li/training",
+          "hint": "Complete the quest 'Iron Palm — Training'."
+        }
+      ]
+    },
+    {
+      "id": "sweep",
+      "name": "Sweep",
+      "requirements": {
+        "stamina": 36,
+        "spirit": 27
+      },
+      "costs": {
+        "stamina": 26.2
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 3.8,
+        "knockback": 0.8,
+        "damage": 8.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:araru_li/sweep",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:araru_li/awakening",
+          "hint": "Complete the quest 'Iron Palm — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "hundred_palms",
+      "name": "Hundred Palms",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 25,
+        "range": 24,
+        "damage": 5.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:araru_li/hundred_palms",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:araru_li/mastery",
+          "hint": "Complete the quest 'Iron Palm — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

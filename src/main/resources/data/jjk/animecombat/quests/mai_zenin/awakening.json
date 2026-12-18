@@ -1,0 +1,40 @@
+{
+  "name": "Construction — Awakening",
+  "description": "Draw out the rest of Construction.",
+  "prerequisites": [
+    "jjk:mai_zenin/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:mai_zenin/constructed_bullet",
+      "count": 5,
+      "description": "Use Constructed Bullet 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:mai_zenin/pistol_whip",
+      "count": 5,
+      "description": "Use Pistol Whip 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "parts": [
+    {
+      "type": "slash",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.1,
+        0
+      ],
+      "radius": 2.8,
+      "arc": 170,
+      "roll": 35,
+      "duration": 5,
+      "segments": 36,
+      "thickness": 0.22,
+      "color": "#FFF4D6",
+      "glow_color": "#FFB347",
+      "edge_color": "#3A1A00"
+    },
+    {
+      "type": "burst",
+      "anchor": "target",
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:crit",
+      "count": 14,
+      "spread": 0.3,
+      "speed": 0.35
+    },
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.player.attack.strong",
+      "pitch": 0.9
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.2,
+      "shake_ticks": 4,
+      "hitstop": 2,
+      "radius": 0
+    }
+  ]
+}

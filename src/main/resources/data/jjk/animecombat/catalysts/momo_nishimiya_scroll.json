@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Broom Flight",
+  "hint": "Holds all of Broom Flight. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:momo_nishimiya"
+    ],
+    "abilities": [
+      "jjk:momo_nishimiya/wind_blade",
+      "jjk:momo_nishimiya/gust",
+      "jjk:momo_nishimiya/air_dash",
+      "jjk:momo_nishimiya/broom_sweep",
+      "jjk:momo_nishimiya/sky_lookout",
+      "jjk:momo_nishimiya/broom_storm"
+    ],
+    "modes": []
+  }
+}

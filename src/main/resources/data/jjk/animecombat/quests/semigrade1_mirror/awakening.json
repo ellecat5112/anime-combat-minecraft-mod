@@ -1,0 +1,40 @@
+{
+  "name": "Reflection — Awakening",
+  "description": "Draw out the rest of Reflection.",
+  "prerequisites": [
+    "jjk:semigrade1_mirror/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:semigrade1_mirror/reflect",
+      "count": 5,
+      "description": "Use Reflect 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:semigrade1_mirror/glass_spike",
+      "count": 5,
+      "description": "Use Glass Spike 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

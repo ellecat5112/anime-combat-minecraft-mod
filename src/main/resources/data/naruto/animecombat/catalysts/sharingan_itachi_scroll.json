@@ -1,0 +1,30 @@
+{
+  "name": "Scroll: Sharingan (Itachi's Lineage): Tsukuyomi & Amaterasu",
+  "hint": "A sealed scroll holding all of Sharingan (Itachi's Lineage): Tsukuyomi & Amaterasu. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:sharingan_itachi"
+    ],
+    "abilities": [
+      "naruto:sharingan_itachi/fire_release_great_fireball",
+      "naruto:sharingan_itachi/sharingan_genjutsu",
+      "naruto:sharingan_itachi/crow_clone_scatter",
+      "naruto:sharingan_itachi/fire_release_phoenix_flowers",
+      "naruto:sharingan_itachi/copy_wheel_counter",
+      "naruto:sharingan_itachi/tomoe_genjutsu_trap",
+      "naruto:sharingan_itachi/tsukuyomi",
+      "naruto:sharingan_itachi/amaterasu",
+      "naruto:sharingan_itachi/susanoo_totsuka_blade",
+      "naruto:sharingan_itachi/susanoo_yata_mirror"
+    ],
+    "modes": [
+      "naruto:sharingan_itachi/sharingan",
+      "naruto:sharingan_itachi/mangekyo_sharingan",
+      "naruto:sharingan_itachi/eternal_mangekyo_sharingan"
+    ]
+  }
+}

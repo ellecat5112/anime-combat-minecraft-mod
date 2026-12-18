@@ -1,0 +1,13 @@
+{
+  "name": "Zero-Tails",
+  "description": "A spirit of darkness born from despair.",
+  "entity": "minecraft:phantom",
+  "tag": "naruto_zero_tails",
+  "min_damage_share": 0.2,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

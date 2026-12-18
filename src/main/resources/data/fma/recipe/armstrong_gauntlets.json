@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "I I",
+    "IAI",
+    "DID"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "A": "minecraft:pink_dye",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "fma:armstrong_gauntlets",
+    "count": 1
+  }
+}

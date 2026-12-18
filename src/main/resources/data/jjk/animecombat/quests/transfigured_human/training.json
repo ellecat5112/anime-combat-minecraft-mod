@@ -1,0 +1,34 @@
+{
+  "name": "Mutated Soul — Training",
+  "description": "Drill the basics of Mutated Soul.",
+  "prerequisites": [
+    "jjk:transfigured_human/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:transfigured_human/lurching_grab",
+      "count": 10,
+      "description": "Use Lurching Grab 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:transfigured_human/mutated_swipe",
+      "count": 6,
+      "description": "Use Mutated Swipe 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Kogane",
+  "hint": "Holds all of Kogane. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:kogane"
+    ],
+    "abilities": [
+      "jjk:kogane/announcement",
+      "jjk:kogane/rule_addition",
+      "jjk:kogane/points_check",
+      "jjk:kogane/golden_glimmer",
+      "jjk:kogane/flutter",
+      "jjk:kogane/new_rule"
+    ],
+    "modes": []
+  }
+}

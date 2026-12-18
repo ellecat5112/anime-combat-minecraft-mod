@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Kinjutsu: Forbidden Techniques",
+  "hint": "A sealed scroll holding all of Kinjutsu: Forbidden Techniques. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:kinjutsu"
+    ],
+    "abilities": [
+      "naruto:kinjutsu/reanimation_summon",
+      "naruto:kinjutsu/earth_grudge_fear",
+      "naruto:kinjutsu/lightning_cutter_kamui_variant",
+      "naruto:kinjutsu/flying_thunder_god_slash",
+      "naruto:kinjutsu/mind_destruction",
+      "naruto:kinjutsu/eight_gates_release_hirudora",
+      "naruto:kinjutsu/reaper_s_toll",
+      "naruto:kinjutsu/impure_world_reincarnation_army"
+    ],
+    "modes": [
+      "naruto:kinjutsu/forbidden_chakra",
+      "naruto:kinjutsu/reanimated_body",
+      "naruto:kinjutsu/forbidden_apotheosis"
+    ]
+  }
+}

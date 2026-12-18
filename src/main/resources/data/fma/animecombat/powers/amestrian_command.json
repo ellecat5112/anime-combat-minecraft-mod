@@ -1,0 +1,168 @@
+{
+  "name": "Amestrian High Command",
+  "description": "Generals of the Amestrian State Military. None of them is an alchemist; their weapons are rank, sidearms and the soldiers who obey them. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:iron_sword",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "fma/military",
+    "tier/2",
+    "palette/military",
+    "fma/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:amestrian_command/trial",
+      "hint": "Complete the quest 'Amestrian High Command — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "officer_s_pistol",
+      "name": "Officer's Pistol",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 9.4
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 23.8,
+        "damage": 7.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:amestrian_command/officer_s_pistol",
+      "tags": [
+        "category/military"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:amestrian_command/trial",
+          "hint": "Complete the quest 'Amestrian High Command — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "call_the_guard",
+      "name": "Call the Guard",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 40
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "fma:amestrian_soldier",
+        "count": 2,
+        "duration": 400
+      },
+      "vfx": "fma:amestrian_command/call_the_guard",
+      "tags": [
+        "category/military"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:amestrian_command/trial",
+          "hint": "Complete the quest 'Amestrian High Command — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "bayonet_order",
+      "name": "Bayonet Order",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 20
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 10.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:amestrian_command/bayonet_order",
+      "tags": [
+        "category/military"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:amestrian_command/training",
+          "hint": "Complete the quest 'Amestrian High Command — Training'."
+        }
+      ]
+    },
+    {
+      "id": "flash_grenade",
+      "name": "Flash Grenade",
+      "requirements": {
+        "stamina": 31,
+        "hp": 23
+      },
+      "costs": {
+        "stamina": 32.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 0.6,
+        "damage": 10.8,
+        "scale_stamina": 0.012,
+        "effects": "blindness:3:0"
+      },
+      "vfx": "fma:amestrian_command/flash_grenade",
+      "tags": [
+        "category/military"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:amestrian_command/training",
+          "hint": "Complete the quest 'Amestrian High Command — Training'."
+        }
+      ]
+    },
+    {
+      "id": "martial_law",
+      "name": "Martial Law",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 8,
+        "duration": 100,
+        "interval": 20,
+        "damage": 3.9,
+        "scale_stamina": 0.012,
+        "effects": "slowness:3:1,weakness:3:0"
+      },
+      "vfx": "fma:amestrian_command/martial_law",
+      "tags": [
+        "category/military",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:amestrian_command/mastery",
+          "hint": "Complete the quest 'Amestrian High Command — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

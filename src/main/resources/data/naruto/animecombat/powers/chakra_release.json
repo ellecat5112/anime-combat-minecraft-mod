@@ -1,0 +1,393 @@
+{
+  "name": "Chakra Release: Particle Absorption",
+  "description": "Only those born with the Rinnegan can reach it: they break their surroundings into particles and absorb the chakra inside.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/4",
+    "palette/chakra"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:chakra_release/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    },
+    {
+      "craft": "naruto:craft_end_crystal",
+      "hint": "Craft a end crystal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "particle_break",
+      "name": "Particle Break",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 17.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "lifesteal": 0.3,
+        "damage": 18.9,
+        "scale_spirit": 0.012,
+        "effects": "weakness:3:0"
+      },
+      "vfx": "naruto:chakra_release/particle_break",
+      "tags": [
+        "palette/chakra",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:chakra_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        },
+        {
+          "craft": "naruto:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "absorb_surroundings",
+      "name": "Absorb Surroundings",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 31.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 10,
+        "pull": 1.2,
+        "lifesteal": 0.25,
+        "damage": 8.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:chakra_release/absorb_surroundings",
+      "tags": [
+        "palette/chakra",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:chakra_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        },
+        {
+          "craft": "naruto:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "chakra_overflow",
+      "name": "Chakra Overflow",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 1.6,
+        "damage": 18.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:chakra_release/chakra_overflow",
+      "tags": [
+        "palette/chakra",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:chakra_release/training",
+          "hint": "Complete the quest 'Chakra Release: Particle Absorption — Training'."
+        }
+      ]
+    },
+    {
+      "id": "particle_shield",
+      "name": "Particle Shield",
+      "requirements": {
+        "spirit": 83,
+        "mode": 44
+      },
+      "costs": {
+        "spirit": 54.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 14,
+        "self_effects": "resistance:6:1"
+      },
+      "vfx": "naruto:chakra_release/particle_shield",
+      "tags": [
+        "palette/chakra",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:chakra_release/training",
+          "hint": "Complete the quest 'Chakra Release: Particle Absorption — Training'."
+        }
+      ]
+    },
+    {
+      "id": "disintegration_ray",
+      "name": "Disintegration Ray",
+      "requirements": {
+        "spirit": 93,
+        "mode": 48
+      },
+      "costs": {
+        "spirit": 45.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 32,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 21.4,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "naruto:chakra_release/disintegration_ray",
+      "tags": [
+        "palette/chakra",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:chakra_release/awakening",
+          "hint": "Complete the quest 'Chakra Release: Particle Absorption — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "total_absorption",
+      "name": "Total Absorption",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 77,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 26,
+        "spirit": 16.8
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 9,
+        "duration": 120,
+        "interval": 20,
+        "lifesteal": 0.4,
+        "damage": 11.3,
+        "scale_spirit": 0.012,
+        "effects": "weakness:6:0"
+      },
+      "vfx": "naruto:chakra_release/total_absorption",
+      "tags": [
+        "palette/chakra",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:chakra_release/awakening"
+        }
+      ]
+    },
+    {
+      "id": "overflow_nova",
+      "name": "Overflow Nova",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 81,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 32,
+        "spirit": 14
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 10,
+        "knockback": 3,
+        "explode": 3,
+        "damage": 51.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:chakra_release/overflow_nova",
+      "tags": [
+        "palette/chakra",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:chakra_release/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "disintegration_storm",
+      "name": "Disintegration Storm",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 85,
+        "mode": 42
+      },
+      "costs": {
+        "mode": 38,
+        "spirit": 11.2
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 24,
+        "range": 32.6,
+        "pierce": 1,
+        "damage": 21.4,
+        "scale_spirit": 0.012,
+        "effects": "wither:4:1"
+      },
+      "vfx": "naruto:chakra_release/disintegration_storm",
+      "tags": [
+        "palette/chakra",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:chakra_release/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "chakra_release",
+      "name": "Chakra Release",
+      "requirements": {
+        "mode": 26,
+        "spirit": 71
+      },
+      "entry_cost": 28,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 14
+        },
+        {
+          "stat": "mode",
+          "add": 8
+        },
+        {
+          "stat": "defense",
+          "add": 4
+        }
+      ],
+      "aura_vfx": "naruto:chakra_release/mode_1_aura",
+      "enter_vfx": "naruto:chakra_release/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:chakra_release/awakening",
+          "hint": "Complete the quest 'Chakra Release: Particle Absorption — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "endless_reservoir",
+      "name": "Endless Reservoir",
+      "requirements": {
+        "mode": 34,
+        "spirit": 77
+      },
+      "entry_cost": 36,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 26
+        },
+        {
+          "stat": "mode",
+          "add": 16
+        },
+        {
+          "stat": "defense",
+          "add": 8
+        }
+      ],
+      "aura_vfx": "naruto:chakra_release/mode_2_aura",
+      "enter_vfx": "naruto:chakra_release/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:chakra_release/stage_2",
+          "hint": "Complete the quest 'Chakra Release: Particle Absorption — Endless Reservoir'."
+        }
+      ]
+    },
+    {
+      "id": "particle_god",
+      "name": "Particle God",
+      "requirements": {
+        "mode": 42,
+        "spirit": 83
+      },
+      "entry_cost": 44,
+      "drain": 7,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 38
+        },
+        {
+          "stat": "mode",
+          "add": 24
+        },
+        {
+          "stat": "defense",
+          "add": 12
+        }
+      ],
+      "aura_vfx": "naruto:chakra_release/mode_3_aura",
+      "enter_vfx": "naruto:chakra_release/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:chakra_release/stage_3",
+          "hint": "Complete the quest 'Chakra Release: Particle Absorption — Particle God'."
+        }
+      ]
+    }
+  ]
+}

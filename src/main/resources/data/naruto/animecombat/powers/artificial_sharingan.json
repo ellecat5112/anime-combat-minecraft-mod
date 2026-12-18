@@ -1,0 +1,371 @@
+{
+  "name": "Artificial Sharingan > Artificial Rinnegan",
+  "description": "A man-made copy of the Sharingan built by a genius of science, later perfected into a copy of the Rinnegan.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/3",
+    "palette/sharingan"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:artificial_sharingan/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "copy_scan",
+      "name": "Copy Scan",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 37.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:6:1,resistance:4:0"
+      },
+      "vfx": "naruto:artificial_sharingan/copy_scan",
+      "tags": [
+        "palette/sharingan",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:artificial_sharingan/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "replicated_fireball",
+      "name": "Replicated Fireball",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 23.4
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "fire_seconds": 5,
+        "damage": 19.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:artificial_sharingan/replicated_fireball",
+      "tags": [
+        "palette/sharingan",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:artificial_sharingan/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "synthetic_genjutsu",
+      "name": "Synthetic Genjutsu",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 10,
+        "angle": 70,
+        "damage": 13.9,
+        "scale_spirit": 0.012,
+        "effects": "nausea:5:0"
+      },
+      "vfx": "naruto:artificial_sharingan/synthetic_genjutsu",
+      "tags": [
+        "palette/sharingan",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:artificial_sharingan/training",
+          "hint": "Complete the quest 'Artificial Sharingan > Artificial Rinnegan — Training'."
+        }
+      ]
+    },
+    {
+      "id": "predictive_strike",
+      "name": "Predictive Strike",
+      "requirements": {
+        "spirit": 58,
+        "mode": 32
+      },
+      "costs": {
+        "spirit": 27,
+        "stamina": 12
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 1,
+        "damage": 14.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:artificial_sharingan/predictive_strike",
+      "tags": [
+        "palette/sharingan",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:artificial_sharingan/training",
+          "hint": "Complete the quest 'Artificial Sharingan > Artificial Rinnegan — Training'."
+        }
+      ]
+    },
+    {
+      "id": "shinobi_ware_pulse",
+      "name": "Shinobi-Ware Pulse",
+      "requirements": {
+        "spirit": 68,
+        "mode": 36
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.6,
+        "damage": 15.8,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "naruto:artificial_sharingan/shinobi_ware_pulse",
+      "tags": [
+        "palette/sharingan",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:artificial_sharingan/awakening",
+          "hint": "Complete the quest 'Artificial Sharingan > Artificial Rinnegan — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "mass_produced_genjutsu",
+      "name": "Mass-Produced Genjutsu",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 14.4
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 18.9,
+        "radius": 7,
+        "duration": 100,
+        "interval": 20,
+        "damage": 6.8,
+        "scale_spirit": 0.012,
+        "effects": "nausea:6:0,slowness:3:2"
+      },
+      "vfx": "naruto:artificial_sharingan/mass_produced_genjutsu",
+      "tags": [
+        "palette/sharingan",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:artificial_sharingan/awakening"
+        }
+      ]
+    },
+    {
+      "id": "copied_chidori_stream",
+      "name": "Copied Chidori Stream",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 12
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 6,
+        "knockback": 0.6,
+        "damage": 38.4,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:3"
+      },
+      "vfx": "naruto:artificial_sharingan/copied_chidori_stream",
+      "tags": [
+        "palette/sharingan",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:artificial_sharingan/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "synthetic_almighty_push",
+      "name": "Synthetic Almighty Push",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 12
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 9,
+        "knockback": 3,
+        "damage": 43.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:artificial_sharingan/synthetic_almighty_push",
+      "tags": [
+        "palette/sharingan",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:artificial_sharingan/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "artificial_sharingan",
+      "name": "Artificial Sharingan",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 16.0
+        },
+        {
+          "stat": "mode",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:artificial_sharingan/mode_1_aura",
+      "enter_vfx": "naruto:artificial_sharingan/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:artificial_sharingan/awakening",
+          "hint": "Complete the quest 'Artificial Sharingan > Artificial Rinnegan — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "upgraded_optics",
+      "name": "Upgraded Optics",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 24.0
+        },
+        {
+          "stat": "mode",
+          "add": 16.0
+        },
+        {
+          "stat": "defense",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:artificial_sharingan/mode_2_aura",
+      "enter_vfx": "naruto:artificial_sharingan/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:artificial_sharingan/stage_2",
+          "hint": "Complete the quest 'Artificial Sharingan > Artificial Rinnegan — Upgraded Optics'."
+        }
+      ]
+    },
+    {
+      "id": "artificial_rinnegan",
+      "name": "Artificial Rinnegan",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 36.0
+        },
+        {
+          "stat": "mode",
+          "add": 24.0
+        },
+        {
+          "stat": "defense",
+          "add": 14.0
+        }
+      ],
+      "aura_vfx": "naruto:artificial_sharingan/mode_3_aura",
+      "enter_vfx": "naruto:artificial_sharingan/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:artificial_sharingan/stage_3",
+          "hint": "Complete the quest 'Artificial Sharingan > Artificial Rinnegan — Artificial Rinnegan'."
+        }
+      ]
+    }
+  ]
+}

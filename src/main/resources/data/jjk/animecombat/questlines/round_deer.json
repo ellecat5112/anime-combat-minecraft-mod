@@ -1,0 +1,16 @@
+{
+  "name": "Path of Round Deer",
+  "description": "Every step of Round Deer, from the trial to its mastery.",
+  "steps": [
+    "jjk:round_deer/trial",
+    "jjk:round_deer/training",
+    "jjk:round_deer/awakening",
+    "jjk:round_deer/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

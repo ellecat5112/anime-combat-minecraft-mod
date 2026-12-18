@@ -1,0 +1,34 @@
+{
+  "name": "Iron Palm — Training",
+  "description": "Drill the basics of Iron Palm.",
+  "prerequisites": [
+    "jjk:araru_li/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:araru_li/iron_palm",
+      "count": 10,
+      "description": "Use Iron Palm 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:araru_li/step_in",
+      "count": 6,
+      "description": "Use Step-In 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

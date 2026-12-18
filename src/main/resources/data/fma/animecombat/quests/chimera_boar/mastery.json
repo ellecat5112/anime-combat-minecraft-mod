@@ -1,0 +1,29 @@
+{
+  "name": "Boar Synthesis — Mastery",
+  "description": "Master Boar Synthesis and unlock its ultimate technique: Quill Storm.",
+  "prerequisites": [
+    "fma:chimera_boar/training"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:chimera_boar/rooting",
+      "count": 5,
+      "description": "Use Rooting 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

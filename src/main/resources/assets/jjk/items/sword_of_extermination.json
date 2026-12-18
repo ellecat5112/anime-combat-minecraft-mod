@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "jjk:item/tool/sword_of_extermination",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -3617582
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -15066598
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -2838729
+      }
+    ]
+  }
+}

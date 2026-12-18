@@ -1,0 +1,5 @@
+{
+  "name": "Thunder Core",
+  "hint": "Found in stormy ruins.",
+  "unlocks": { "powers": ["thunder_god"], "abilities": ["thunder_god/lightning_step", "thunder_god/thunder_clap"] }
+}

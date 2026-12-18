@@ -1,0 +1,47 @@
+{
+  "name": "Tailed Beast: Isobu the Three-Tails — Awakening",
+  "description": "Awaken the first stage of Tailed Beast: Isobu the Three-Tails's Mode.",
+  "prerequisites": [
+    "naruto:three_tails/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:three_tails/water_release_mist",
+      "count": 5,
+      "description": "Use Water Release: Mist 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:three_tails/coral_prison",
+      "count": 5,
+      "description": "Use Coral Prison 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:guardian",
+      "count": 14,
+      "description": "Defeat 14 guardians"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "name": "Alphonse: Soul-Bound Armour",
+  "description": "Al's soul is bound by a blood seal to a suit of armour: no pain, no sleep, no hunger. He clap-transmutes like his brother, and in Xing's art he learned to strike from afar through marked knives.",
+  "icon": "minecraft:blaze_powder",
+  "requirements": {
+    "stamina": 65
+  },
+  "tags": [
+    "fma/alchemist",
+    "tier/4",
+    "palette/alchemy",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:alphonse/trial",
+      "hint": "Complete the quest 'Alphonse: Soul-Bound Armour — Trial'."
+    },
+    {
+      "structure": "fma:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "craft": "fma:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "armour_charge",
+      "name": "Armour Charge",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {
+        "stamina": 27.3
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 1.6,
+        "damage": 21.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:alphonse/armour_charge",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:alphonse/trial",
+          "hint": "Complete the quest 'Alphonse: Soul-Bound Armour — Trial'."
+        },
+        {
+          "structure": "fma:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "earth_cage",
+      "name": "Earth Cage",
+      "requirements": {
+        "stamina": 69
+      },
+      "costs": {
+        "stamina": 42
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:cobblestone",
+        "damage": 8.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:alphonse/earth_cage",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:alphonse/trial",
+          "hint": "Complete the quest 'Alphonse: Soul-Bound Armour — Trial'."
+        },
+        {
+          "structure": "fma:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "alkahestry_knives",
+      "name": "Alkahestry Knives",
+      "requirements": {
+        "stamina": 75
+      },
+      "costs": {
+        "stamina": 24.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:mark",
+      "params": {
+        "range": 28,
+        "duration": 400,
+        "count": 3,
+        "spread": 16,
+        "damage": 15.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:alphonse/alkahestry_knives",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:alphonse/training",
+          "hint": "Complete the quest 'Alphonse: Soul-Bound Armour — Training'."
+        }
+      ]
+    },
+    {
+      "id": "remote_transmutation",
+      "name": "Remote Transmutation",
+      "requirements": {
+        "stamina": 83,
+        "spirit": 44
+      },
+      "costs": {
+        "stamina": 42
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:resonance",
+      "params": {
+        "range": 64,
+        "radius": 3,
+        "consume": 1,
+        "damage": 30.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:alphonse/remote_transmutation",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:alphonse/training",
+          "hint": "Complete the quest 'Alphonse: Soul-Bound Armour — Training'."
+        }
+      ]
+    },
+    {
+      "id": "stone_golem_fist",
+      "name": "Stone Golem Fist",
+      "requirements": {
+        "stamina": 93,
+        "spirit": 48
+      },
+      "costs": {
+        "stamina": 45.5
+      },
+      "cooldown": 90,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "pillar",
+        "range": 18,
+        "height": 3,
+        "duration": 60,
+        "launch": 1.2,
+        "block": "minecraft:stone",
+        "damage": 17.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:alphonse/stone_golem_fist",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:alphonse/awakening",
+          "hint": "Complete the quest 'Alphonse: Soul-Bound Armour — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "hollow_armour",
+      "name": "Hollow Armour",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {},
+      "cooldown": 0,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "resistance:10:0"
+      },
+      "tags": [
+        "category/alchemist",
+        "animecombat:passive"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:alphonse/trial",
+          "hint": "Complete the quest 'Alphonse: Soul-Bound Armour — Trial'."
+        },
+        {
+          "structure": "fma:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "blood_seal_overdrive",
+      "name": "Blood Seal Overdrive",
+      "requirements": {
+        "stamina": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 7,
+        "knockback": 2,
+        "damage": 46.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:alphonse/blood_seal_overdrive",
+      "tags": [
+        "category/alchemist",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:alphonse/mastery",
+          "hint": "Complete the quest 'Alphonse: Soul-Bound Armour — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,200 @@
+{
+  "name": "Nue",
+  "description": "A great owl-like bird of the Ten Shadows, crackling with electricity.",
+  "icon": "minecraft:black_dye",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "jjk/shikigami",
+    "tier/2",
+    "palette/volt"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:nue/trial",
+      "hint": "Complete the quest 'Nue — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "thunder_dive",
+      "name": "Thunder Dive",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 15,
+        "stamina": 10
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 8.7,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:1"
+      },
+      "vfx": "jjk:nue/thunder_dive",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nue/trial",
+          "hint": "Complete the quest 'Nue — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "static_wing",
+      "name": "Static Wing",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 70,
+        "damage": 9.4,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:0"
+      },
+      "vfx": "jjk:nue/static_wing",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nue/trial",
+          "hint": "Complete the quest 'Nue — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "lift",
+      "name": "Lift",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 3.5,
+        "launch": 1,
+        "damage": 11.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:nue/lift",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nue/training",
+          "hint": "Complete the quest 'Nue — Training'."
+        }
+      ]
+    },
+    {
+      "id": "spark_feather",
+      "name": "Spark Feather",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 27.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 4,
+        "spread": 24,
+        "range": 24,
+        "damage": 4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:nue/spark_feather",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nue/training",
+          "hint": "Complete the quest 'Nue — Training'."
+        }
+      ]
+    },
+    {
+      "id": "wing_gust",
+      "name": "Wing Gust",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1,
+        "damage": 11.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:nue/wing_gust",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nue/awakening",
+          "hint": "Complete the quest 'Nue — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "storm_wing",
+      "name": "Storm Wing",
+      "requirements": {
+        "spirit": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "damage": 20.1,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:2"
+      },
+      "vfx": "jjk:nue/storm_wing",
+      "tags": [
+        "category/shikigami",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nue/mastery",
+          "hint": "Complete the quest 'Nue — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

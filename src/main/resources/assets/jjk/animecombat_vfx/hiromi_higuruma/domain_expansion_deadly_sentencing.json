@@ -1,0 +1,107 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:block.beacon.activate",
+      "volume": 1.6,
+      "pitch": 0.5
+    },
+    {
+      "type": "sound",
+      "anchor": "source",
+      "delay": 4,
+      "sound": "minecraft:entity.illusioner.cast_spell",
+      "volume": 1.4,
+      "pitch": 0.6
+    },
+    {
+      "type": "sound",
+      "anchor": "source",
+      "delay": 10,
+      "sound": "minecraft:entity.warden.sonic_boom",
+      "volume": 0.8,
+      "pitch": 0.7
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "offset": [
+        0,
+        0.1,
+        0
+      ],
+      "start_radius": 0.5,
+      "end_radius": 9,
+      "duration": 14,
+      "segments": 64,
+      "color": "#2B2B33"
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "delay": 4,
+      "offset": [
+        0,
+        1.2,
+        0
+      ],
+      "start_radius": 0.5,
+      "end_radius": 7.2,
+      "duration": 14,
+      "segments": 56,
+      "color": "#F2E6C8",
+      "tilt": 90
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "delay": 8,
+      "offset": [
+        0,
+        2.4,
+        0
+      ],
+      "start_radius": 0.5,
+      "end_radius": 5.4,
+      "duration": 14,
+      "segments": 48,
+      "color": "#000000"
+    },
+    {
+      "type": "aura",
+      "anchor": "source",
+      "radius": 1.4,
+      "height": 3.2,
+      "duration": 40,
+      "particle": "minecraft:enchant",
+      "density": 10,
+      "follow": true,
+      "color": "#2B2B33"
+    },
+    {
+      "type": "burst",
+      "anchor": "source",
+      "delay": 10,
+      "offset": [
+        0,
+        1.5,
+        0
+      ],
+      "particle": "minecraft:ash",
+      "count": 120,
+      "spread": 3.6,
+      "speed": 0.2,
+      "color": "#F2E6C8"
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.6,
+      "shake_ticks": 14,
+      "fov_punch": 0.12,
+      "hitstop": 3,
+      "radius": 24
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "New Shadow Style: Miwa — Training",
+  "description": "Drill the basics of New Shadow Style: Miwa.",
+  "prerequisites": [
+    "jjk:kasumi_miwa/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:kasumi_miwa/simple_domain",
+      "count": 10,
+      "description": "Use Simple Domain 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:kasumi_miwa/batto",
+      "count": 6,
+      "description": "Use Batto 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Path of Living Shade",
+  "description": "Every step of Living Shade, from the trial to its mastery.",
+  "steps": [
+    "jjk:semigrade1_shadow/trial",
+    "jjk:semigrade1_shadow/training",
+    "jjk:semigrade1_shadow/awakening",
+    "jjk:semigrade1_shadow/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

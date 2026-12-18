@@ -1,0 +1,34 @@
+{
+  "name": "Katon: Fire Release — Training",
+  "description": "Drill the basics of Katon: Fire Release.",
+  "prerequisites": [
+    "naruto:katon/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:katon/great_fireball_technique",
+      "count": 10,
+      "description": "Use Great Fireball Technique 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:katon/phoenix_sage_fire_technique",
+      "count": 6,
+      "description": "Use Phoenix Sage Fire Technique 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

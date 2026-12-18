@@ -1,0 +1,215 @@
+{
+  "name": "Deep Coil",
+  "description": "A grade 1 curse of sailors' fears, a serpent that drags ships under.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "hp": 40
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/3",
+    "palette/tide"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:grade1_serpent/trial",
+      "hint": "Complete the quest 'Deep Coil — Trial'."
+    },
+    {
+      "structure": "jjk:ruined_portal",
+      "hint": "Discover a Ruined Portal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "crushing_coil",
+      "name": "Crushing Coil",
+      "requirements": {
+        "hp": 40
+      },
+      "costs": {
+        "stamina": 33
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:prismarine",
+        "damage": 6,
+        "scale_hp": 0.012
+      },
+      "vfx": "jjk:grade1_serpent/crushing_coil",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade1_serpent/trial",
+          "hint": "Complete the quest 'Deep Coil — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        }
+      ]
+    },
+    {
+      "id": "water_jet",
+      "name": "Water Jet",
+      "requirements": {
+        "hp": 44
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 32,
+        "width": 0.8,
+        "damage": 13,
+        "scale_hp": 0.012
+      },
+      "vfx": "jjk:grade1_serpent/water_jet",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade1_serpent/trial",
+          "hint": "Complete the quest 'Deep Coil — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        }
+      ]
+    },
+    {
+      "id": "tail_whip",
+      "name": "Tail Whip",
+      "requirements": {
+        "hp": 50
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 70,
+        "knockback": 1.4,
+        "damage": 13.9,
+        "scale_hp": 0.012
+      },
+      "vfx": "jjk:grade1_serpent/tail_whip",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade1_serpent/training",
+          "hint": "Complete the quest 'Deep Coil — Training'."
+        }
+      ]
+    },
+    {
+      "id": "fang_strike",
+      "name": "Fang Strike",
+      "requirements": {
+        "hp": 58,
+        "spirit": 32
+      },
+      "costs": {
+        "stamina": 27
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 14.9,
+        "scale_hp": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "jjk:grade1_serpent/fang_strike",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade1_serpent/training",
+          "hint": "Complete the quest 'Deep Coil — Training'."
+        }
+      ]
+    },
+    {
+      "id": "whirlpool",
+      "name": "Whirlpool",
+      "requirements": {
+        "hp": 68,
+        "spirit": 36
+      },
+      "costs": {
+        "stamina": 48
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "pull": 0.4,
+        "damage": 4,
+        "scale_hp": 0.012,
+        "effects": "slowness:2:1"
+      },
+      "vfx": "jjk:grade1_serpent/whirlpool",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade1_serpent/awakening",
+          "hint": "Complete the quest 'Deep Coil — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "leviathan",
+      "name": "Leviathan",
+      "requirements": {
+        "hp": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 4.8,
+        "launch": 1,
+        "damage": 40,
+        "scale_hp": 0.012
+      },
+      "vfx": "jjk:grade1_serpent/leviathan",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade1_serpent/mastery",
+          "hint": "Complete the quest 'Deep Coil — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,380 @@
+{
+  "name": "Clay Release: Living Clay",
+  "description": "A versatile clan release: chakra-infused clay shaped into walls, golems, bindings and bombs.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/2",
+    "palette/clay"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:clay_release/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "clay_bullet",
+      "name": "Clay Bullet",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 16.2
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "damage": 13.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:clay_release/clay_bullet",
+      "tags": [
+        "palette/clay",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:clay_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "clay_bind",
+      "name": "Clay Bind",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:clay",
+        "damage": 4.7,
+        "scale_spirit": 0.012,
+        "effects": "slowness:4:3"
+      },
+      "vfx": "naruto:clay_release/clay_bind",
+      "tags": [
+        "palette/clay",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:clay_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "clay_wall",
+      "name": "Clay Wall",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 27.5
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 5,
+        "height": 3,
+        "duration": 100,
+        "block": "minecraft:terracotta",
+        "damage": 3.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:clay_release/clay_wall",
+      "tags": [
+        "palette/clay",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:clay_release/training",
+          "hint": "Complete the quest 'Clay Release: Living Clay — Training'."
+        }
+      ]
+    },
+    {
+      "id": "clay_spider_swarm",
+      "name": "Clay Spider Swarm",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 27.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "explode": 0.8,
+        "damage": 4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:clay_release/clay_spider_swarm",
+      "tags": [
+        "palette/clay",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:clay_release/training",
+          "hint": "Complete the quest 'Clay Release: Living Clay — Training'."
+        }
+      ]
+    },
+    {
+      "id": "clay_golem",
+      "name": "Clay Golem",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 47.5
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:iron_golem",
+        "count": 1,
+        "duration": 400
+      },
+      "vfx": "naruto:clay_release/clay_golem",
+      "tags": [
+        "palette/clay",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:clay_release/awakening",
+          "hint": "Complete the quest 'Clay Release: Living Clay — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "clay_dragon_bomb",
+      "name": "Clay Dragon Bomb",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 5
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 3,
+        "damage": 28.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:clay_release/clay_dragon_bomb",
+      "tags": [
+        "palette/clay",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:clay_release/awakening"
+        }
+      ]
+    },
+    {
+      "id": "terracotta_army",
+      "name": "Terracotta Army",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 15
+      },
+      "cooldown": 720,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:iron_golem",
+        "count": 3,
+        "duration": 500,
+        "health": 60
+      },
+      "vfx": "naruto:clay_release/terracotta_army",
+      "tags": [
+        "palette/clay",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:clay_release/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "kiln_burst",
+      "name": "Kiln Burst",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 10
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 7,
+        "launch": 0.5,
+        "explode": 2,
+        "fire_seconds": 6,
+        "damage": 36.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:clay_release/kiln_burst",
+      "tags": [
+        "palette/clay",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:clay_release/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "potter_s_chakra",
+      "name": "Potter's Chakra",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 8
+        },
+        {
+          "stat": "stamina",
+          "add": 4
+        },
+        {
+          "stat": "defense",
+          "add": 2
+        }
+      ],
+      "aura_vfx": "naruto:clay_release/mode_1_aura",
+      "enter_vfx": "naruto:clay_release/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:clay_release/awakening",
+          "hint": "Complete the quest 'Clay Release: Living Clay — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "kiln_body",
+      "name": "Kiln Body",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 14
+        },
+        {
+          "stat": "stamina",
+          "add": 8
+        },
+        {
+          "stat": "defense",
+          "add": 4
+        }
+      ],
+      "aura_vfx": "naruto:clay_release/mode_2_aura",
+      "enter_vfx": "naruto:clay_release/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:clay_release/stage_2",
+          "hint": "Complete the quest 'Clay Release: Living Clay — Kiln Body'."
+        }
+      ]
+    },
+    {
+      "id": "master_sculptor",
+      "name": "Master Sculptor",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "stamina",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:clay_release/mode_3_aura",
+      "enter_vfx": "naruto:clay_release/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:clay_release/stage_3",
+          "hint": "Complete the quest 'Clay Release: Living Clay — Master Sculptor'."
+        }
+      ]
+    }
+  ]
+}

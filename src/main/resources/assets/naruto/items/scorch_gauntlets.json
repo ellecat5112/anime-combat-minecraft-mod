@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "naruto:item/tool/fanon/scorch_gauntlets",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -42465
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -11915491
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -16051
+      }
+    ]
+  }
+}

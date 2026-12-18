@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Hei Drill",
+  "hint": "Holds all of Hei Drill. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:nobuaki_zenin"
+    ],
+    "abilities": [
+      "jjk:nobuaki_zenin/spear_thrust",
+      "jjk:nobuaki_zenin/drill_step",
+      "jjk:nobuaki_zenin/sweep",
+      "jjk:nobuaki_zenin/formation_guard",
+      "jjk:nobuaki_zenin/volley",
+      "jjk:nobuaki_zenin/hei_discipline"
+    ],
+    "modes": []
+  }
+}

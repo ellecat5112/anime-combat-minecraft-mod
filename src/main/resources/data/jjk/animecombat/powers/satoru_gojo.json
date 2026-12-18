@@ -1,0 +1,263 @@
+{
+  "name": "Limitless",
+  "description": "Satoru Gojo, the strongest sorcerer of his age. With the Six Eyes, his Limitless technique gives him Infinity, Blue, Red and Hollow Purple.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/4",
+    "palette/blue"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:satoru_gojo/trial",
+      "hint": "Complete the quest 'Limitless — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "craft": "jjk:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "cursed_technique_lapse_blue",
+      "name": "Cursed Technique Lapse: Blue",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 50.1
+      },
+      "cooldown": 144,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 23.6,
+        "radius": 6,
+        "duration": 50,
+        "pull": 0.4,
+        "damage": 21.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:satoru_gojo/cursed_technique_lapse_blue",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:satoru_gojo/trial",
+          "hint": "Complete the quest 'Limitless — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "cursed_technique_reversal_red",
+      "name": "Cursed Technique Reversal: Red",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 61.6
+      },
+      "cooldown": 96,
+      "behavior": "animecombat:repulse",
+      "params": {
+        "range": 35.4,
+        "radius": 4.8,
+        "knockback": 3,
+        "launch": 0.6,
+        "explode": 1.5,
+        "damage": 32.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:satoru_gojo/cursed_technique_reversal_red",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:satoru_gojo/trial",
+          "hint": "Complete the quest 'Limitless — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "hollow_technique_purple",
+      "name": "Hollow Technique: Purple",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 61.6
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 48,
+        "width": 2.5,
+        "pierce": 1,
+        "explode": 2,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:satoru_gojo/hollow_technique_purple",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:satoru_gojo/training",
+          "hint": "Complete the quest 'Limitless — Training'."
+        }
+      ]
+    },
+    {
+      "id": "infinity",
+      "name": "Infinity",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 52.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 160,
+        "radius": 3.5,
+        "absorption": 30
+      },
+      "vfx": "jjk:satoru_gojo/infinity",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:satoru_gojo/training",
+          "hint": "Complete the quest 'Limitless — Training'."
+        }
+      ]
+    },
+    {
+      "id": "blink",
+      "name": "Blink",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 38.5,
+        "stamina": 14
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 20,
+        "radius": 2.5,
+        "damage": 14.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:satoru_gojo/blink",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:satoru_gojo/awakening",
+          "hint": "Complete the quest 'Limitless — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "six_eyes",
+      "name": "Six Eyes",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {},
+      "cooldown": 0,
+      "behavior": "animecombat:self",
+      "params": {
+        "restore_spirit": 6,
+        "self_effects": "night_vision:12:0"
+      },
+      "tags": [
+        "category/sorcerer",
+        "animecombat:passive"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:satoru_gojo/trial",
+          "hint": "Complete the quest 'Limitless — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "domain_expansion_unlimited_void",
+      "name": "Domain Expansion: Unlimited Void",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 11,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 400,
+        "block": "minecraft:black_concrete",
+        "damage": 8.9,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:4,nausea:3:0",
+        "scatter": "minecraft:white_concrete"
+      },
+      "vfx": "jjk:satoru_gojo/domain_expansion_unlimited_void",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:satoru_gojo/mastery",
+          "hint": "Complete the quest 'Limitless — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

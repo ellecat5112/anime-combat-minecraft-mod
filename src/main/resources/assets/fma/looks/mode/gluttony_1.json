@@ -1,0 +1,22 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "fma:textures/look/mode/gluttony_1_0.png",
+      "inflate": 0.06,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "fma:textures/look/mode/gluttony_1_1.png",
+      "inflate": 0.04,
+      "render": "cutout"
+    },
+    {
+      "kind": "rig",
+      "rig": "fma:rigs/mode/gluttony_1_2",
+      "texture": "fma:textures/look/mode/gluttony_1_2.png",
+      "render": "cutout"
+    }
+  ]
+}

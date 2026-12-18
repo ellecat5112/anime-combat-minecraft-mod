@@ -1,0 +1,379 @@
+{
+  "name": "Electromagnetism Release: Lodestone Storm",
+  "description": "Magnet Release joined with Lightning draws on the earth's own magnetism for limitless chakra; magnetised objects detonate on command.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/3",
+    "palette/emag"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:electromagnetism_release/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "magnetic_railshot",
+      "name": "Magnetic Railshot",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 27
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 12,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:electromagnetism_release/magnetic_railshot",
+      "tags": [
+        "palette/emag",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:electromagnetism_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "polarity_pull",
+      "name": "Polarity Pull",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 27
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 10,
+        "pull": 1.2,
+        "damage": 6.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:electromagnetism_release/polarity_pull",
+      "tags": [
+        "palette/emag",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:electromagnetism_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "charged_shrapnel",
+      "name": "Charged Shrapnel",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 7,
+        "spread": 24,
+        "range": 24,
+        "damage": 5.1,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "naruto:electromagnetism_release/charged_shrapnel",
+      "tags": [
+        "palette/emag",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:electromagnetism_release/training",
+          "hint": "Complete the quest 'Electromagnetism Release: Lodestone Storm — Training'."
+        }
+      ]
+    },
+    {
+      "id": "repulsion_burst",
+      "name": "Repulsion Burst",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 39
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 2.2,
+        "damage": 14.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:electromagnetism_release/repulsion_burst",
+      "tags": [
+        "palette/emag",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:electromagnetism_release/training",
+          "hint": "Complete the quest 'Electromagnetism Release: Lodestone Storm — Training'."
+        }
+      ]
+    },
+    {
+      "id": "magnetised_detonation",
+      "name": "Magnetised Detonation",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 35.1
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "explode": 1.5,
+        "damage": 24,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:electromagnetism_release/magnetised_detonation",
+      "tags": [
+        "palette/emag",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:electromagnetism_release/awakening",
+          "hint": "Complete the quest 'Electromagnetism Release: Lodestone Storm — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "railgun",
+      "name": "Railgun",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 10.8
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 48,
+        "width": 1.2,
+        "explode": 2,
+        "damage": 33.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:electromagnetism_release/railgun",
+      "tags": [
+        "palette/emag",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:electromagnetism_release/awakening"
+        }
+      ]
+    },
+    {
+      "id": "magnetic_storm",
+      "name": "Magnetic Storm",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 14.4
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 9,
+        "duration": 120,
+        "interval": 20,
+        "damage": 9.6,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2,levitation:2:0"
+      },
+      "vfx": "naruto:electromagnetism_release/magnetic_storm",
+      "tags": [
+        "palette/emag",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:electromagnetism_release/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "polarity_reversal",
+      "name": "Polarity Reversal",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 12
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 10,
+        "knockback": 3,
+        "damage": 43.2,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:3"
+      },
+      "vfx": "naruto:electromagnetism_release/polarity_reversal",
+      "tags": [
+        "palette/emag",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:electromagnetism_release/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "polarised_body",
+      "name": "Polarised Body",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 11
+        },
+        {
+          "stat": "stamina",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 3
+        }
+      ],
+      "aura_vfx": "naruto:electromagnetism_release/mode_1_aura",
+      "enter_vfx": "naruto:electromagnetism_release/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:electromagnetism_release/awakening",
+          "hint": "Complete the quest 'Electromagnetism Release: Lodestone Storm — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "earth_s_magnetism",
+      "name": "Earth's Magnetism",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "stamina",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:electromagnetism_release/mode_2_aura",
+      "enter_vfx": "naruto:electromagnetism_release/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:electromagnetism_release/stage_2",
+          "hint": "Complete the quest 'Electromagnetism Release: Lodestone Storm — Earth's Magnetism'."
+        }
+      ]
+    },
+    {
+      "id": "electromagnetic_overlord",
+      "name": "Electromagnetic Overlord",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 29
+        },
+        {
+          "stat": "stamina",
+          "add": 18
+        },
+        {
+          "stat": "defense",
+          "add": 9
+        }
+      ],
+      "aura_vfx": "naruto:electromagnetism_release/mode_3_aura",
+      "enter_vfx": "naruto:electromagnetism_release/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:electromagnetism_release/stage_3",
+          "hint": "Complete the quest 'Electromagnetism Release: Lodestone Storm — Electromagnetic Overlord'."
+        }
+      ]
+    }
+  ]
+}

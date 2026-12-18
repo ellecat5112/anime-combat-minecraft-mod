@@ -1,0 +1,16 @@
+{
+  "name": "Path of Flame Alchemy",
+  "description": "Every step of Flame Alchemy, from the trial to its mastery.",
+  "steps": [
+    "fma:flame_alchemy/trial",
+    "fma:flame_alchemy/training",
+    "fma:flame_alchemy/awakening",
+    "fma:flame_alchemy/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Path of Homunculus",
+  "description": "Every step of Homunculus: Puppet Making, from the trial to its mastery.",
+  "steps": [
+    "fma:homunculus/trial",
+    "fma:homunculus/training",
+    "fma:homunculus/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

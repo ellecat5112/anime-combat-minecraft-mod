@@ -1,0 +1,372 @@
+{
+  "name": "Ranmaru's Clan: Penetrating Sight",
+  "description": "A sensory kekkei genkai like the Byakugan: it sees through walls, reads chakra and guides allies' strikes.",
+  "icon": "minecraft:name_tag",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/clan",
+    "tier/2",
+    "palette/eye"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:ranmaru/trial"
+    },
+    {
+      "structure": "naruto:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "guided_strike",
+      "name": "Guided Strike",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 12.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "pierce": 1,
+        "damage": 10.2,
+        "scale_spirit": 0.012,
+        "effects": "glowing:6:0"
+      },
+      "vfx": "naruto:ranmaru/guided_strike",
+      "tags": [
+        "palette/eye",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ranmaru/trial"
+        },
+        {
+          "structure": "naruto:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "sensory_pulse",
+      "name": "Sensory Pulse",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 27.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 8,
+        "knockback": 0.6,
+        "damage": 1.6,
+        "scale_spirit": 0.012,
+        "effects": "glowing:8:0"
+      },
+      "vfx": "naruto:ranmaru/sensory_pulse",
+      "tags": [
+        "palette/eye",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ranmaru/trial"
+        },
+        {
+          "structure": "naruto:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "weak_point_sight",
+      "name": "Weak Point Sight",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 25
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 12,
+        "angle": 70,
+        "damage": 10.1,
+        "scale_spirit": 0.012,
+        "effects": "weakness:5:0,glowing:6:0"
+      },
+      "vfx": "naruto:ranmaru/weak_point_sight",
+      "tags": [
+        "palette/eye",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ranmaru/training",
+          "hint": "Complete the quest 'Ranmaru's Clan: Penetrating Sight — Training'."
+        }
+      ]
+    },
+    {
+      "id": "mist_pathfinding",
+      "name": "Mist Pathfinding",
+      "requirements": {
+        "spirit": 31,
+        "mode": 23
+      },
+      "costs": {
+        "spirit": 38.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:8:1,night_vision:20:0"
+      },
+      "vfx": "naruto:ranmaru/mist_pathfinding",
+      "tags": [
+        "palette/eye",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ranmaru/training",
+          "hint": "Complete the quest 'Ranmaru's Clan: Penetrating Sight — Training'."
+        }
+      ]
+    },
+    {
+      "id": "chakra_thread_mark",
+      "name": "Chakra Thread Mark",
+      "requirements": {
+        "spirit": 36,
+        "mode": 27
+      },
+      "costs": {
+        "spirit": 32.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 36,
+        "width": 0.8,
+        "damage": 11.5,
+        "scale_spirit": 0.012,
+        "effects": "glowing:10:0"
+      },
+      "vfx": "naruto:ranmaru/chakra_thread_mark",
+      "tags": [
+        "palette/eye",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ranmaru/awakening",
+          "hint": "Complete the quest 'Ranmaru's Clan: Penetrating Sight — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "weak_point_volley",
+      "name": "Weak Point Volley",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 8
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 7,
+        "spread": 24,
+        "range": 28.3,
+        "pierce": 1,
+        "damage": 7.3,
+        "scale_spirit": 0.012,
+        "effects": "weakness:6:0"
+      },
+      "vfx": "naruto:ranmaru/weak_point_volley",
+      "tags": [
+        "palette/eye",
+        "category/clan",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ranmaru/awakening"
+        }
+      ]
+    },
+    {
+      "id": "hunting_sense",
+      "name": "Hunting Sense",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 12
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 12,
+        "duration": 160,
+        "interval": 20,
+        "damage": 2.3,
+        "scale_spirit": 0.012,
+        "effects": "glowing:12:0,weakness:4:0"
+      },
+      "vfx": "naruto:ranmaru/hunting_sense",
+      "tags": [
+        "palette/eye",
+        "category/clan",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ranmaru/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "perfect_guidance",
+      "name": "Perfect Guidance",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 9
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 31.3,
+        "scale_spirit": 0.012,
+        "effects": "weakness:8:0"
+      },
+      "vfx": "naruto:ranmaru/perfect_guidance",
+      "tags": [
+        "palette/eye",
+        "category/clan",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ranmaru/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "sensory_sight",
+      "name": "Sensory Sight",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 12.0
+        },
+        {
+          "stat": "mode",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:ranmaru/mode_1_aura",
+      "enter_vfx": "naruto:ranmaru/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ranmaru/awakening",
+          "hint": "Complete the quest 'Ranmaru's Clan: Penetrating Sight — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "chakra_map",
+      "name": "Chakra Map",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20.0
+        },
+        {
+          "stat": "mode",
+          "add": 12.0
+        }
+      ],
+      "aura_vfx": "naruto:ranmaru/mode_2_aura",
+      "enter_vfx": "naruto:ranmaru/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ranmaru/stage_2",
+          "hint": "Complete the quest 'Ranmaru's Clan: Penetrating Sight — Chakra Map'."
+        }
+      ]
+    },
+    {
+      "id": "total_perception",
+      "name": "Total Perception",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 30.0
+        },
+        {
+          "stat": "mode",
+          "add": 18.0
+        },
+        {
+          "stat": "defense",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:ranmaru/mode_3_aura",
+      "enter_vfx": "naruto:ranmaru/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ranmaru/stage_3",
+          "hint": "Complete the quest 'Ranmaru's Clan: Penetrating Sight — Total Perception'."
+        }
+      ]
+    }
+  ]
+}

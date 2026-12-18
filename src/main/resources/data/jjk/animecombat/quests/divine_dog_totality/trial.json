@@ -1,0 +1,29 @@
+{
+  "name": "Divine Dog: Totality — Trial",
+  "description": "Prove you can wield Divine Dog: Totality.",
+  "requirements": {
+    "stamina": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 40,
+      "description": "Reach 40 Stamina"
+    },
+    {
+      "id": "contract",
+      "type": "trigger",
+      "target": "jjk:contract/divine_dog_totality",
+      "count": 1,
+      "description": "Bind Divine Dog: Totality with a shikigami contract"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

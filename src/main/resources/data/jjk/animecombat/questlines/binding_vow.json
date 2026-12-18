@@ -1,0 +1,14 @@
+{
+  "name": "Path of Binding Vow",
+  "description": "Every step of Binding Vow, from the trial to its mastery.",
+  "steps": [
+    "jjk:binding_vow/trial",
+    "jjk:binding_vow/training"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

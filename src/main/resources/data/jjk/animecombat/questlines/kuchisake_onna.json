@@ -1,0 +1,16 @@
+{
+  "name": "Path of Am I Pretty?",
+  "description": "Every step of Am I Pretty?, from the trial to its mastery.",
+  "steps": [
+    "jjk:kuchisake_onna/trial",
+    "jjk:kuchisake_onna/training",
+    "jjk:kuchisake_onna/awakening",
+    "jjk:kuchisake_onna/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

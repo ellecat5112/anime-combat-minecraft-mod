@@ -1,0 +1,19 @@
+{
+  "name": "Technique Scroll: Simple Domain",
+  "hint": "Holds all of Simple Domain. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 5
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:simple_domain"
+    ],
+    "abilities": [
+      "jjk:simple_domain/simple_domain",
+      "jjk:simple_domain/simple_domain_counter",
+      "jjk:simple_domain/batto_draw"
+    ],
+    "modes": []
+  }
+}

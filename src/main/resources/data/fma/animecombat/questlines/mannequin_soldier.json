@@ -1,0 +1,15 @@
+{
+  "name": "Path of Puppet Body",
+  "description": "Every step of Puppet Body, from the trial to its mastery.",
+  "steps": [
+    "fma:mannequin_soldier/trial",
+    "fma:mannequin_soldier/training",
+    "fma:mannequin_soldier/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

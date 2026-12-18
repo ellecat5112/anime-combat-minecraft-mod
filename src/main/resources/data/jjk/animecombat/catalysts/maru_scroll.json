@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Simurian Arts: Maru",
+  "hint": "Holds all of Simurian Arts: Maru. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:maru"
+    ],
+    "abilities": [
+      "jjk:maru/star_pulse",
+      "jjk:maru/alien_shell",
+      "jjk:maru/gravity_lift",
+      "jjk:maru/phase_step",
+      "jjk:maru/pulse_wave",
+      "jjk:maru/simurian_overdrive"
+    ],
+    "modes": []
+  }
+}

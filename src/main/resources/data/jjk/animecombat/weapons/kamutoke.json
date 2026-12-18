@@ -1,0 +1,32 @@
+{
+  "name": "Kamutoke",
+  "description": "A special grade cursed tool that calls lightning down from the sky.",
+  "icon": "jjk:kamutoke",
+  "requirements": {
+    "stamina": 45
+  },
+  "items": [
+    "jjk:kamutoke"
+  ],
+  "damage_bonus": 3.0,
+  "synergies": [
+    {
+      "power": "jjk:hajime_kashimo",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:tools/kamutoke",
+      "hint": "Complete the quest 'Cursed Tool: Kamutoke'."
+    },
+    {
+      "structure": "jjk:ancient_city",
+      "hint": "Discover an Ancient City."
+    },
+    {
+      "craft": "jjk:craft_kamutoke",
+      "hint": "Craft Kamutoke."
+    }
+  ]
+}

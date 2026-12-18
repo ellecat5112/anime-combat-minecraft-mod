@@ -1,0 +1,29 @@
+{
+  "name": "Flamel — Mastery",
+  "description": "Master Flamel and unlock its ultimate technique: The Great Sign.",
+  "prerequisites": [
+    "fma:flamel/training"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:flamel/winged_crown",
+      "count": 5,
+      "description": "Use Winged Crown 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

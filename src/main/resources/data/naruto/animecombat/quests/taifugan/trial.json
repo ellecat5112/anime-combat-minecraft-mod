@@ -1,0 +1,29 @@
+{
+  "name": "\"Original\" Taifugan: Eye of the Typhoon — Trial",
+  "description": "Prove you can wield \"Original\" Taifugan: Eye of the Typhoon.",
+  "requirements": {
+    "spirit": 61
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 65,
+      "description": "Reach 65 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:phantom",
+      "count": 16,
+      "description": "Defeat 16 phantoms"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

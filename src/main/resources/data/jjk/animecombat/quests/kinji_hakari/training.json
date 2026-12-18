@@ -1,0 +1,34 @@
+{
+  "name": "Private Pure Love Train — Training",
+  "description": "Drill the basics of Private Pure Love Train.",
+  "prerequisites": [
+    "jjk:kinji_hakari/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:kinji_hakari/rough_energy",
+      "count": 10,
+      "description": "Use Rough Energy 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:kinji_hakari/shutter_doors",
+      "count": 6,
+      "description": "Use Shutter Doors 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

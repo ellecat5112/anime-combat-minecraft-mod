@@ -1,0 +1,12 @@
+{
+  "name": "Kurourushi",
+  "description": "Special Grade — Cockroach Brood.",
+  "entity": "jjk:kurourushi",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Acid Release: Corrosion — Awakening",
+  "description": "Awaken the first stage of Acid Release: Corrosion's Mode.",
+  "prerequisites": [
+    "naruto:acid_release/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:acid_release/acid_rain",
+      "count": 5,
+      "description": "Use Acid Rain 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:acid_release/melting_pool",
+      "count": 5,
+      "description": "Use Melting Pool 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:slime",
+      "count": 12,
+      "description": "Defeat 12 slimes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

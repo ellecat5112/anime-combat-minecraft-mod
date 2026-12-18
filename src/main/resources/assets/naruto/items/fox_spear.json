@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "naruto:item/tool/fanon/fox_spear",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -5708033
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -12961222
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -1
+      }
+    ]
+  }
+}

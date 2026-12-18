@@ -1,0 +1,32 @@
+{
+  "name": "Heavy Weapons (Common)",
+  "description": "Ninja tools of the heavy weapons family, tier 1.",
+  "icon": "naruto:axe",
+  "requirements": {
+    "stamina": 10
+  },
+  "items": [
+    "#naruto:weapons/heavy_t1"
+  ],
+  "damage_bonus": 0.5,
+  "synergies": [
+    {
+      "power": "naruto:bukijutsu",
+      "damage_multiplier": 1.12
+    },
+    {
+      "power": "naruto:doton",
+      "damage_multiplier": 1.12
+    },
+    {
+      "power": "naruto:koton",
+      "damage_multiplier": 1.12
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:academy/heavy",
+      "hint": "Complete the Academy lesson: Heavy Weapons."
+    }
+  ]
+}

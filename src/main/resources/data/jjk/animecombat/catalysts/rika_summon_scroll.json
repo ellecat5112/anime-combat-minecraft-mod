@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Rika: Yuta's Partner",
+  "hint": "Holds all of Rika: Yuta's Partner. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:rika_summon"
+    ],
+    "abilities": [
+      "jjk:rika_summon/rika_s_fist",
+      "jjk:rika_summon/cursed_beam",
+      "jjk:rika_summon/shield_yuta",
+      "jjk:rika_summon/fury",
+      "jjk:rika_summon/grab",
+      "jjk:rika_summon/rika_unleashed"
+    ],
+    "modes": []
+  }
+}

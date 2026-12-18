@@ -1,0 +1,21 @@
+{
+  "name": "Technique Scroll: Ouroboros",
+  "hint": "Holds all of Ouroboros. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "fma:ouroboros"
+    ],
+    "abilities": [
+      "fma:ouroboros/ouroboros_mark",
+      "fma:ouroboros/coil_strike",
+      "fma:ouroboros/endless_cycle",
+      "fma:ouroboros/serpent_s_bite",
+      "fma:ouroboros/shed_the_skin"
+    ],
+    "modes": []
+  }
+}

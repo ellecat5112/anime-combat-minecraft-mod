@@ -1,0 +1,15 @@
+{
+  "name": "Path of Wrath (2003)",
+  "description": "Every step of Wrath (2003): The Stolen Gate, from the trial to its mastery.",
+  "steps": [
+    "fma:wrath_2003/trial",
+    "fma:wrath_2003/training",
+    "fma:wrath_2003/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

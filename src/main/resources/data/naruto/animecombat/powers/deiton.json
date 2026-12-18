@@ -1,0 +1,384 @@
+{
+  "name": "Deiton: Mud Release",
+  "description": "Earth and water joined into thick, clinging mud.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/kekkei",
+    "tier/2",
+    "palette/mud"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:deiton/trial"
+    },
+    {
+      "structure": "naruto:swamp_hut",
+      "hint": "Discover a Swamp Hut."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "mud_wall",
+      "name": "Mud Wall",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 5,
+        "height": 3,
+        "duration": 100,
+        "block": "minecraft:mud",
+        "damage": 2.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:deiton/mud_wall",
+      "tags": [
+        "palette/mud",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:deiton/trial"
+        },
+        {
+          "structure": "naruto:swamp_hut",
+          "hint": "Discover a Swamp Hut."
+        }
+      ]
+    },
+    {
+      "id": "swamp_of_the_underworld",
+      "name": "Swamp of the Underworld",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 32.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "damage": 2.3,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:3"
+      },
+      "vfx": "naruto:deiton/swamp_of_the_underworld",
+      "tags": [
+        "palette/mud",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:deiton/trial"
+        },
+        {
+          "structure": "naruto:swamp_hut",
+          "hint": "Discover a Swamp Hut."
+        }
+      ]
+    },
+    {
+      "id": "mud_bullet",
+      "name": "Mud Bullet",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 22.8
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "damage": 15.3,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "naruto:deiton/mud_bullet",
+      "tags": [
+        "palette/mud",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:deiton/training",
+          "hint": "Complete the quest 'Deiton: Mud Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "mud_golem",
+      "name": "Mud Golem",
+      "requirements": {
+        "spirit": 31,
+        "defense": 23
+      },
+      "costs": {
+        "spirit": 45
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:iron_golem",
+        "count": 1,
+        "duration": 300
+      },
+      "vfx": "naruto:deiton/mud_golem",
+      "tags": [
+        "palette/mud",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:deiton/training",
+          "hint": "Complete the quest 'Deiton: Mud Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "mudslide",
+      "name": "Mudslide",
+      "requirements": {
+        "spirit": 36,
+        "defense": 27
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 9,
+        "angle": 70,
+        "knockback": 1,
+        "damage": 11.5,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "naruto:deiton/mudslide",
+      "tags": [
+        "palette/mud",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:deiton/awakening",
+          "hint": "Complete the quest 'Deiton: Mud Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "mud_dragon",
+      "name": "Mud Dragon",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 9
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "damage": 24.4,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "naruto:deiton/mud_dragon",
+      "tags": [
+        "palette/mud",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:deiton/awakening"
+        }
+      ]
+    },
+    {
+      "id": "endless_swamp",
+      "name": "Endless Swamp",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 12
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 8,
+        "duration": 160,
+        "interval": 20,
+        "damage": 7,
+        "scale_spirit": 0.012,
+        "effects": "slowness:4:3"
+      },
+      "vfx": "naruto:deiton/endless_swamp",
+      "tags": [
+        "palette/mud",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:deiton/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "mud_tsunami",
+      "name": "Mud Tsunami",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 8
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 12,
+        "angle": 70,
+        "knockback": 2,
+        "damage": 31.3,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:3"
+      },
+      "vfx": "naruto:deiton/mud_tsunami",
+      "tags": [
+        "palette/mud",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:deiton/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "mud_chakra",
+      "name": "Mud Chakra",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 8
+        },
+        {
+          "stat": "defense",
+          "add": 4
+        },
+        {
+          "stat": "defense",
+          "add": 2
+        }
+      ],
+      "aura_vfx": "naruto:deiton/mode_1_aura",
+      "enter_vfx": "naruto:deiton/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:deiton/awakening",
+          "hint": "Complete the quest 'Deiton: Mud Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "bog_shroud",
+      "name": "Bog Shroud",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 16.0
+        },
+        {
+          "stat": "hp",
+          "add": 10.0
+        },
+        {
+          "stat": "spirit",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:deiton/mode_2_aura",
+      "enter_vfx": "naruto:deiton/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:deiton/stage_2",
+          "hint": "Complete the quest 'Deiton: Mud Release — Bog Shroud'."
+        }
+      ]
+    },
+    {
+      "id": "quagmire_titan",
+      "name": "Quagmire Titan",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "defense",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:deiton/mode_3_aura",
+      "enter_vfx": "naruto:deiton/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:deiton/stage_3",
+          "hint": "Complete the quest 'Deiton: Mud Release — Quagmire Titan'."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Craft Sculk Catalyst",
+  "item": "minecraft:sculk_catalyst",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 1
+    }
+  ]
+}

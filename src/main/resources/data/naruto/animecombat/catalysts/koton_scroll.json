@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Kōton: Steel Release",
+  "hint": "A sealed scroll holding all of Kōton: Steel Release. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "defense": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:koton"
+    ],
+    "abilities": [
+      "naruto:koton/steel_fist",
+      "naruto:koton/blade_arm",
+      "naruto:koton/steel_body",
+      "naruto:koton/steel_spikes",
+      "naruto:koton/iron_rain",
+      "naruto:koton/ironclad_charge",
+      "naruto:koton/steel_fortress",
+      "naruto:koton/colossus_crush"
+    ],
+    "modes": [
+      "naruto:koton/steel_skin",
+      "naruto:koton/iron_body",
+      "naruto:koton/adamant_colossus"
+    ]
+  }
+}

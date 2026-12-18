@@ -1,0 +1,30 @@
+{
+  "name": "Scroll: Tailed Beast: Isobu the Three-Tails",
+  "hint": "A sealed scroll holding all of Tailed Beast: Isobu the Three-Tails. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "defense": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:three_tails"
+    ],
+    "abilities": [
+      "naruto:three_tails/coral_palm",
+      "naruto:three_tails/shell_spin",
+      "naruto:three_tails/water_release_mist",
+      "naruto:three_tails/coral_prison",
+      "naruto:three_tails/tidal_wave",
+      "naruto:three_tails/coral_forest",
+      "naruto:three_tails/rolling_fortress",
+      "naruto:three_tails/great_mist_hunt",
+      "naruto:three_tails/tailed_beast_ball_tide"
+    ],
+    "modes": [
+      "naruto:three_tails/jinchuriki_cloak",
+      "naruto:three_tails/version_1_shell_armour",
+      "naruto:three_tails/version_2",
+      "naruto:three_tails/isobu_full_release"
+    ]
+  }
+}

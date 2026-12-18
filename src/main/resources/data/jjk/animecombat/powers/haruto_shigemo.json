@@ -1,0 +1,233 @@
+{
+  "name": "Miracles",
+  "description": "Haruto Shigemo stores up the small miracles of his life and spends them all to survive certain death.",
+  "icon": "minecraft:ender_eye",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/curse_user",
+    "tier/3",
+    "palette/jackpot"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:haruto_shigemo/trial",
+      "hint": "Complete the quest 'Miracles — Trial'."
+    },
+    {
+      "structure": "jjk:pillager_outpost",
+      "hint": "Discover a Pillager Outpost."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "lucky_shot",
+      "name": "Lucky Shot",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 14,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:haruto_shigemo/lucky_shot",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:haruto_shigemo/trial",
+          "hint": "Complete the quest 'Miracles — Trial'."
+        },
+        {
+          "structure": "jjk:pillager_outpost",
+          "hint": "Discover a Pillager Outpost."
+        }
+      ]
+    },
+    {
+      "id": "happy_accident",
+      "name": "Happy Accident",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 3.5,
+        "launch": 0.6,
+        "damage": 15.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:haruto_shigemo/happy_accident",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:haruto_shigemo/trial",
+          "hint": "Complete the quest 'Miracles — Trial'."
+        },
+        {
+          "structure": "jjk:pillager_outpost",
+          "hint": "Discover a Pillager Outpost."
+        }
+      ]
+    },
+    {
+      "id": "fluke_dodge",
+      "name": "Fluke Dodge",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 27,
+        "stamina": 12
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 9.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:haruto_shigemo/fluke_dodge",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:haruto_shigemo/training",
+          "hint": "Complete the quest 'Miracles — Training'."
+        }
+      ]
+    },
+    {
+      "id": "stolen_fortune",
+      "name": "Stolen Fortune",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "lifesteal": 0.3,
+        "damage": 14.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:haruto_shigemo/stolen_fortune",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:haruto_shigemo/training",
+          "hint": "Complete the quest 'Miracles — Training'."
+        }
+      ]
+    },
+    {
+      "id": "lucky_charm",
+      "name": "Lucky Charm",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 49.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 8,
+        "self_effects": "luck:30:0"
+      },
+      "vfx": "jjk:haruto_shigemo/lucky_charm",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:haruto_shigemo/awakening",
+          "hint": "Complete the quest 'Miracles — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "stored_miracles",
+      "name": "Stored Miracles",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {},
+      "cooldown": 0,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "regeneration:6:0"
+      },
+      "tags": [
+        "category/curse_user",
+        "animecombat:passive"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:haruto_shigemo/trial",
+          "hint": "Complete the quest 'Miracles — Trial'."
+        },
+        {
+          "structure": "jjk:pillager_outpost",
+          "hint": "Discover a Pillager Outpost."
+        }
+      ]
+    },
+    {
+      "id": "miracle",
+      "name": "Miracle",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40,
+        "absorption": 20,
+        "self_effects": "resistance:8:3"
+      },
+      "vfx": "jjk:haruto_shigemo/miracle",
+      "tags": [
+        "category/curse_user",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:haruto_shigemo/mastery",
+          "hint": "Complete the quest 'Miracles — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

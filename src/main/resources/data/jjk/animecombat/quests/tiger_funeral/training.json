@@ -1,0 +1,34 @@
+{
+  "name": "Tiger Funeral — Training",
+  "description": "Drill the basics of Tiger Funeral.",
+  "prerequisites": [
+    "jjk:tiger_funeral/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:tiger_funeral/claw_swipe",
+      "count": 10,
+      "description": "Use Claw Swipe 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:tiger_funeral/pounce",
+      "count": 6,
+      "description": "Use Pounce 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

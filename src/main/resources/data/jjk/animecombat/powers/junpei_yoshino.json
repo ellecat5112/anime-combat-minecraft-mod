@@ -1,0 +1,197 @@
+{
+  "name": "Moon Dregs",
+  "description": "Junpei Yoshino's technique: Moon Dregs, a jellyfish shikigami with a poisoned sting.",
+  "icon": "minecraft:ender_eye",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "jjk/curse_user",
+    "tier/2",
+    "palette/tide"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:junpei_yoshino/trial",
+      "hint": "Complete the quest 'Moon Dregs — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "moon_dregs",
+      "name": "Moon Dregs",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 37.5
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:moon_dregs",
+        "count": 1,
+        "duration": 400
+      },
+      "vfx": "jjk:junpei_yoshino/moon_dregs",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:junpei_yoshino/trial",
+          "hint": "Complete the quest 'Moon Dregs — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "poison_sting",
+      "name": "Poison Sting",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 11,
+        "scale_spirit": 0.012,
+        "effects": "poison:4:0"
+      },
+      "vfx": "jjk:junpei_yoshino/poison_sting",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:junpei_yoshino/trial",
+          "hint": "Complete the quest 'Moon Dregs — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "tentacle_lash",
+      "name": "Tentacle Lash",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 25
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "damage": 10.1,
+        "scale_spirit": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "jjk:junpei_yoshino/tentacle_lash",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:junpei_yoshino/training",
+          "hint": "Complete the quest 'Moon Dregs — Training'."
+        }
+      ]
+    },
+    {
+      "id": "jellyfish_shield",
+      "name": "Jellyfish Shield",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 38.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 8
+      },
+      "vfx": "jjk:junpei_yoshino/jellyfish_shield",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:junpei_yoshino/training",
+          "hint": "Complete the quest 'Moon Dregs — Training'."
+        }
+      ]
+    },
+    {
+      "id": "toxic_cloud",
+      "name": "Toxic Cloud",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 40
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "damage": 2.9,
+        "scale_spirit": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "jjk:junpei_yoshino/toxic_cloud",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:junpei_yoshino/awakening",
+          "hint": "Complete the quest 'Moon Dregs — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "moon_dregs_full_venom",
+      "name": "Moon Dregs: Full Venom",
+      "requirements": {
+        "spirit": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 40,
+        "range": 24,
+        "damage": 5.7,
+        "scale_spirit": 0.012,
+        "effects": "poison:6:0,slowness:3:0"
+      },
+      "vfx": "jjk:junpei_yoshino/moon_dregs_full_venom",
+      "tags": [
+        "category/curse_user",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:junpei_yoshino/mastery",
+          "hint": "Complete the quest 'Moon Dregs — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

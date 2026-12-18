@@ -1,0 +1,29 @@
+{
+  "name": "Rabbit Escape — Mastery",
+  "description": "Master Rabbit Escape and unlock its ultimate technique: Rabbit Wall.",
+  "prerequisites": [
+    "jjk:rabbit_escape/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:rabbit_escape/scatter",
+      "count": 5,
+      "description": "Use Scatter 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

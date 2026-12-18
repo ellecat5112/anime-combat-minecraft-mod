@@ -1,0 +1,16 @@
+{
+  "name": "Path of Field Support",
+  "description": "Every step of Field Support, from the trial to its mastery.",
+  "steps": [
+    "jjk:akari_nitta/trial",
+    "jjk:akari_nitta/training",
+    "jjk:akari_nitta/awakening",
+    "jjk:akari_nitta/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

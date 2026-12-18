@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "naruto:item/tool/fanon/the_five_great_and_legendary_edges_of_tenshu_meishou",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -9448449
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -11915491
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -1
+      }
+    ]
+  }
+}

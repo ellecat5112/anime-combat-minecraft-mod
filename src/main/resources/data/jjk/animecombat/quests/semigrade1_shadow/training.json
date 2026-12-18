@@ -1,0 +1,34 @@
+{
+  "name": "Living Shade — Training",
+  "description": "Drill the basics of Living Shade.",
+  "prerequisites": [
+    "jjk:semigrade1_shadow/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:semigrade1_shadow/shade_bolt",
+      "count": 10,
+      "description": "Use Shade Bolt 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:semigrade1_shadow/darkness",
+      "count": 6,
+      "description": "Use Darkness 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

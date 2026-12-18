@@ -1,0 +1,34 @@
+{
+  "name": "Womb Domain — Training",
+  "description": "Drill the basics of Womb Domain.",
+  "prerequisites": [
+    "jjk:cursed_womb/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:cursed_womb/severing_claw",
+      "count": 10,
+      "description": "Use Severing Claw 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:cursed_womb/cursed_bloom",
+      "count": 6,
+      "description": "Use Cursed Bloom 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

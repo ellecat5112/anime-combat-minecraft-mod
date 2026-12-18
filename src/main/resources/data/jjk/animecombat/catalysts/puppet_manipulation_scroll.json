@@ -1,0 +1,23 @@
+{
+  "name": "Technique Scroll: Puppet Manipulation",
+  "hint": "Holds all of Puppet Manipulation. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:puppet_manipulation"
+    ],
+    "abilities": [
+      "jjk:puppet_manipulation/mechamaru",
+      "jjk:puppet_manipulation/puppet_strings",
+      "jjk:puppet_manipulation/remote_cannon",
+      "jjk:puppet_manipulation/drone_volley",
+      "jjk:puppet_manipulation/self_repair",
+      "jjk:puppet_manipulation/heavenly_restriction_range",
+      "jjk:puppet_manipulation/ultimate_mechamaru"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Path of Hundred Legs",
+  "description": "Every step of Hundred Legs, from the trial to its mastery.",
+  "steps": [
+    "jjk:semigrade1_centipede/trial",
+    "jjk:semigrade1_centipede/training",
+    "jjk:semigrade1_centipede/awakening",
+    "jjk:semigrade1_centipede/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

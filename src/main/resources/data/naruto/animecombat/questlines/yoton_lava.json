@@ -1,0 +1,17 @@
+{
+  "name": "Path of Yōton",
+  "description": "Every step of Yōton: Lava Release, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:yoton_lava/trial",
+    "naruto:yoton_lava/training",
+    "naruto:yoton_lava/awakening",
+    "naruto:yoton_lava/stage_2",
+    "naruto:yoton_lava/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

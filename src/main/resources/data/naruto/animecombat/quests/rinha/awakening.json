@@ -1,0 +1,47 @@
+{
+  "name": "Rinha Clan: Chakra Leech — Awakening",
+  "description": "Awaken the first stage of Rinha Clan: Chakra Leech's Mode.",
+  "prerequisites": [
+    "naruto:rinha/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:rinha/stolen_face",
+      "count": 5,
+      "description": "Use Stolen Face 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:rinha/drain_lash",
+      "count": 5,
+      "description": "Use Drain Lash 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:witch",
+      "count": 12,
+      "description": "Defeat 12 witchs"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

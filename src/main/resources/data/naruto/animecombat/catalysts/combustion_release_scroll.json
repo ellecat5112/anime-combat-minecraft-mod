@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Combustion Release: Plasma",
+  "hint": "A sealed scroll holding all of Combustion Release: Plasma. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:combustion_release"
+    ],
+    "abilities": [
+      "naruto:combustion_release/plasma_sphere",
+      "naruto:combustion_release/combustion_lance",
+      "naruto:combustion_release/ignition_wave",
+      "naruto:combustion_release/plasma_mine_field",
+      "naruto:combustion_release/heat_shield",
+      "naruto:combustion_release/plasma_barrage",
+      "naruto:combustion_release/plasma_sun",
+      "naruto:combustion_release/total_combustion"
+    ],
+    "modes": [
+      "naruto:combustion_release/combustion",
+      "naruto:combustion_release/plasma_body",
+      "naruto:combustion_release/neton_overdrive"
+    ]
+  }
+}

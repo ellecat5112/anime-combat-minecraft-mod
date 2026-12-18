@@ -1,0 +1,34 @@
+{
+  "name": "Okkotsu Bloodline — Training",
+  "description": "Drill the basics of Okkotsu Bloodline.",
+  "prerequisites": [
+    "jjk:yuka_okkotsu/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:yuka_okkotsu/blade_draw",
+      "count": 10,
+      "description": "Use Blade Draw 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:yuka_okkotsu/cursed_wave",
+      "count": 6,
+      "description": "Use Cursed Wave 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "name": "Construction",
+  "description": "Mai Zen'in creates matter from nothing — one bullet at a time, and at a heavy cost.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/2",
+    "palette/steel"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:mai_zenin/trial",
+      "hint": "Complete the quest 'Construction — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "revolver_shot",
+      "name": "Revolver Shot",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 12.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 10.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:mai_zenin/revolver_shot",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mai_zenin/trial",
+          "hint": "Complete the quest 'Construction — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "fan_the_hammer",
+      "name": "Fan the Hammer",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 4,
+        "spread": 12,
+        "range": 24,
+        "damage": 3.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:mai_zenin/fan_the_hammer",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mai_zenin/trial",
+          "hint": "Complete the quest 'Construction — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "constructed_bullet",
+      "name": "Constructed Bullet",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 22.8
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "pierce": 1,
+        "damage": 15.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:mai_zenin/constructed_bullet",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mai_zenin/training",
+          "hint": "Complete the quest 'Construction — Training'."
+        }
+      ]
+    },
+    {
+      "id": "pistol_whip",
+      "name": "Pistol Whip",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 27.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 3,
+        "angle": 70,
+        "damage": 10.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:mai_zenin/pistol_whip",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mai_zenin/training",
+          "hint": "Complete the quest 'Construction — Training'."
+        }
+      ]
+    },
+    {
+      "id": "cover_fire",
+      "name": "Cover Fire",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 30,
+        "range": 24,
+        "damage": 4.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:mai_zenin/cover_fire",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mai_zenin/awakening",
+          "hint": "Complete the quest 'Construction — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "construction_final_creation",
+      "name": "Construction: Final Creation",
+      "requirements": {
+        "spirit": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:mai_zenin/construction_final_creation",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mai_zenin/mastery",
+          "hint": "Complete the quest 'Construction — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

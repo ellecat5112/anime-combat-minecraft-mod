@@ -1,0 +1,40 @@
+{
+  "name": "Daido Swordsmanship — Awakening",
+  "description": "Draw out the rest of Daido Swordsmanship.",
+  "prerequisites": [
+    "jjk:hagane_daido/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:hagane_daido/wind_slash",
+      "count": 5,
+      "description": "Use Wind Slash 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:hagane_daido/steady_stance",
+      "count": 5,
+      "description": "Use Steady Stance 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

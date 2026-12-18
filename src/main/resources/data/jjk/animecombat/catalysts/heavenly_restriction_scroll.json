@@ -1,0 +1,20 @@
+{
+  "name": "Technique Scroll: Heavenly Restriction",
+  "hint": "Holds all of Heavenly Restriction. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 5
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:heavenly_restriction"
+    ],
+    "abilities": [
+      "jjk:heavenly_restriction/gifted_leap",
+      "jjk:heavenly_restriction/raw_strength",
+      "jjk:heavenly_restriction/unseen_step",
+      "jjk:heavenly_restriction/heavenly_body"
+    ],
+    "modes": []
+  }
+}

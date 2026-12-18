@@ -1,0 +1,139 @@
+{
+  "name": "Boar Synthesis",
+  "description": "A man fused with a boar, or rather a porcupine-boar: tusks for charging and quills he can fire.",
+  "icon": "minecraft:lead",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "fma/chimera",
+    "tier/2",
+    "palette/chimera"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:chimera_boar/trial",
+      "hint": "Complete the quest 'Boar Synthesis — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "quill_spray",
+      "name": "Quill Spray",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 20
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 40,
+        "range": 24,
+        "damage": 3.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:chimera_boar/quill_spray",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_boar/trial",
+          "hint": "Complete the quest 'Boar Synthesis — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "tusk_charge",
+      "name": "Tusk Charge",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 22.8
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 12.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:chimera_boar/tusk_charge",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_boar/trial",
+          "hint": "Complete the quest 'Boar Synthesis — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "rooting",
+      "name": "Rooting",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 3.5,
+        "launch": 0.8,
+        "damage": 11.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:chimera_boar/rooting",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_boar/training",
+          "hint": "Complete the quest 'Boar Synthesis — Training'."
+        }
+      ]
+    },
+    {
+      "id": "quill_storm",
+      "name": "Quill Storm",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 14,
+        "spread": 60,
+        "range": 32.6,
+        "damage": 9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:chimera_boar/quill_storm",
+      "tags": [
+        "category/chimera",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_boar/mastery",
+          "hint": "Complete the quest 'Boar Synthesis — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

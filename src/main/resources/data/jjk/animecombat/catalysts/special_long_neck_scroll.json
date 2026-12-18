@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Rokurokubi",
+  "hint": "Holds all of Rokurokubi. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:special_long_neck"
+    ],
+    "abilities": [
+      "jjk:special_long_neck/neck_lash",
+      "jjk:special_long_neck/head_butt",
+      "jjk:special_long_neck/coil",
+      "jjk:special_long_neck/bite",
+      "jjk:special_long_neck/shriek",
+      "jjk:special_long_neck/domain_expansion_endless_corridor"
+    ],
+    "modes": []
+  }
+}

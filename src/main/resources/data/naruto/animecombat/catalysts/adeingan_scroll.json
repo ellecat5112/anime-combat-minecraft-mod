@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Adeingan: Sparkling Illusion Eye",
+  "hint": "A sealed scroll holding all of Adeingan: Sparkling Illusion Eye. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:adeingan"
+    ],
+    "abilities": [
+      "naruto:adeingan/sparkle_gaze",
+      "naruto:adeingan/copied_illusion",
+      "naruto:adeingan/glitter_veil",
+      "naruto:adeingan/dazzle_burst",
+      "naruto:adeingan/pink_lotus_bind",
+      "naruto:adeingan/thousand_glimmers",
+      "naruto:adeingan/illusion_reversal",
+      "naruto:adeingan/starfall_genjutsu"
+    ],
+    "modes": [
+      "naruto:adeingan/adeingan",
+      "naruto:adeingan/mirror_sight",
+      "naruto:adeingan/starlit_eye"
+    ]
+  }
+}

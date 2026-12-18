@@ -1,0 +1,216 @@
+{
+  "name": "Love Rendezvous",
+  "description": "Kirara Hoshi's technique draws constellations between the people it marks: what is marked as one star is pulled to the next, and cannot come near the stars it isn't bound to.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/star"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:kirara_hoshi/trial",
+      "hint": "Complete the quest 'Love Rendezvous — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "star_mark",
+      "name": "Star Mark",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:mark",
+      "params": {
+        "range": 28,
+        "duration": 300,
+        "damage": 10,
+        "scale_spirit": 0.012,
+        "effects": "glowing:10:0,slowness:2:0"
+      },
+      "vfx": "jjk:kirara_hoshi/star_mark",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kirara_hoshi/trial",
+          "hint": "Complete the quest 'Love Rendezvous — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "spica",
+      "name": "Spica",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:resonance",
+      "params": {
+        "range": 64,
+        "radius": 2.5,
+        "consume": 1,
+        "damage": 13,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:kirara_hoshi/spica",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kirara_hoshi/trial",
+          "hint": "Complete the quest 'Love Rendezvous — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "southern_cross",
+      "name": "Southern Cross",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1.8,
+        "damage": 13.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:kirara_hoshi/southern_cross",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kirara_hoshi/training",
+          "hint": "Complete the quest 'Love Rendezvous — Training'."
+        }
+      ]
+    },
+    {
+      "id": "constellation_shift",
+      "name": "Constellation Shift",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 30,
+        "stamina": 12
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 14,
+        "radius": 2.5,
+        "damage": 9.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:kirara_hoshi/constellation_shift",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kirara_hoshi/training",
+          "hint": "Complete the quest 'Love Rendezvous — Training'."
+        }
+      ]
+    },
+    {
+      "id": "orbit",
+      "name": "Orbit",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 48
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "damage": 4,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:2,levitation:1:0"
+      },
+      "vfx": "jjk:kirara_hoshi/orbit",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kirara_hoshi/awakening",
+          "hint": "Complete the quest 'Love Rendezvous — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "constellation_love_rendezvous",
+      "name": "Constellation: Love Rendezvous",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 18.9,
+        "radius": 6,
+        "duration": 160,
+        "interval": 20,
+        "damage": 6.9,
+        "scale_spirit": 0.012,
+        "effects": "levitation:2:0,slowness:3:1,glowing:8:0"
+      },
+      "vfx": "jjk:kirara_hoshi/constellation_love_rendezvous",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kirara_hoshi/mastery",
+          "hint": "Complete the quest 'Love Rendezvous — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

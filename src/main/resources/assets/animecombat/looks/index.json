@@ -1,0 +1,8 @@
+{
+  "modes": {
+    "animecombat:flame_release#1": "mode/flame_release_1",
+    "animecombat:flame_release#2": "mode/flame_release_2",
+    "animecombat:thunder_god#1": "mode/thunder_god_1"
+  },
+  "armor": {}
+}

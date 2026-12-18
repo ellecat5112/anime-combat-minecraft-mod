@@ -1,0 +1,40 @@
+{
+  "name": "Reverse Cursed Technique: Healer — Awakening",
+  "description": "Draw out the rest of Reverse Cursed Technique: Healer.",
+  "prerequisites": [
+    "jjk:shoko_ieiri/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:shoko_ieiri/scalpel",
+      "count": 5,
+      "description": "Use Scalpel 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:shoko_ieiri/triage",
+      "count": 5,
+      "description": "Use Triage 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

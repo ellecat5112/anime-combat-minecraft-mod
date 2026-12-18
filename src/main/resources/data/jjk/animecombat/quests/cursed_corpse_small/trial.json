@@ -1,0 +1,29 @@
+{
+  "name": "Cursed Corpse: Plushie — Trial",
+  "description": "Prove you can wield Cursed Corpse: Plushie.",
+  "requirements": {
+    "stamina": 6
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 10,
+      "description": "Reach 10 Stamina"
+    },
+    {
+      "id": "summon",
+      "type": "use_ability",
+      "target": "jjk:masamichi_yaga/cursed_corpse_swarm",
+      "count": 5,
+      "description": "Call Cursed Corpse: Plushie into battle 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

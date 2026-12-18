@@ -1,0 +1,16 @@
+{
+  "name": "Path of Ponderous Palms",
+  "description": "Every step of Ponderous Palms, from the trial to its mastery.",
+  "steps": [
+    "jjk:jinichi_zenin/trial",
+    "jjk:jinichi_zenin/training",
+    "jjk:jinichi_zenin/awakening",
+    "jjk:jinichi_zenin/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Byakugan: All-Seeing White Eye",
+  "hint": "A sealed scroll holding all of Byakugan: All-Seeing White Eye. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:byakugan"
+    ],
+    "abilities": [
+      "naruto:byakugan/gentle_fist",
+      "naruto:byakugan/eight_trigrams_palm_rotation",
+      "naruto:byakugan/air_palm",
+      "naruto:byakugan/sixty_four_palms",
+      "naruto:byakugan/eight_trigrams_vacuum_wall_palm",
+      "naruto:byakugan/eight_trigrams_128_palms",
+      "naruto:byakugan/twin_lion_fists",
+      "naruto:byakugan/hundred_mile_gaze_strike"
+    ],
+    "modes": [
+      "naruto:byakugan/byakugan",
+      "naruto:byakugan/tenketsu_sight",
+      "naruto:byakugan/byakugan_perfected"
+    ]
+  }
+}

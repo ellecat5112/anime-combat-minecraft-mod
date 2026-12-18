@@ -1,0 +1,43 @@
+{
+  "name": "Kurama Clan: Illusions Made Real — Yakumo's Fury",
+  "description": "Push Kurama Clan: Illusions Made Real's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:kurama_clan/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:kurama_clan/unrestrained_imagination",
+      "count": 3,
+      "description": "Enter Unrestrained Imagination 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:kurama_clan/illusion_beasts_unleashed",
+      "count": 5,
+      "description": "Use Illusion Beasts Unleashed 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 58,
+      "description": "Reach 58 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 38,
+      "description": "Reach 38 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 9
+    }
+  ]
+}

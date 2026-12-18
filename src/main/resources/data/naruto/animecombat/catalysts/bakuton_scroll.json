@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Bakuton: Explosion Release",
+  "hint": "A sealed scroll holding all of Bakuton: Explosion Release. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:bakuton"
+    ],
+    "abilities": [
+      "naruto:bakuton/explosive_clay_birds",
+      "naruto:bakuton/landmine_fist",
+      "naruto:bakuton/c2_dragon",
+      "naruto:bakuton/explosive_spider_swarm",
+      "naruto:bakuton/explosive_kunai",
+      "naruto:bakuton/c3_bomb",
+      "naruto:bakuton/c4_karura",
+      "naruto:bakuton/c0"
+    ],
+    "modes": [
+      "naruto:bakuton/blast_chakra",
+      "naruto:bakuton/c3_readiness",
+      "naruto:bakuton/c0_self_destruct_stance"
+    ]
+  }
+}

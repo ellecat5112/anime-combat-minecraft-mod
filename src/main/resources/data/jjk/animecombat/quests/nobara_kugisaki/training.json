@@ -1,0 +1,34 @@
+{
+  "name": "Straw Doll Technique — Training",
+  "description": "Drill the basics of Straw Doll Technique.",
+  "prerequisites": [
+    "jjk:nobara_kugisaki/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:nobara_kugisaki/hairpin",
+      "count": 10,
+      "description": "Use Hairpin 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:nobara_kugisaki/nail_shot",
+      "count": 6,
+      "description": "Use Nail Shot 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "name": "Alchemy: Understanding, Deconstruction, Reconstruction",
+  "description": "The science of Amestris. Draw a circle, understand the matter, break it down and build it again as something else of equal value: nothing is created, only exchanged.",
+  "icon": "minecraft:brewing_stand",
+  "requirements": {
+    "spirit": 10
+  },
+  "tags": [
+    "fma/alchemy",
+    "tier/1",
+    "palette/alchemy",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:alchemy/trial",
+      "hint": "Complete the quest 'Alchemy: Understanding, Deconstruction, Reconstruction — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "earth_spike",
+      "name": "Earth Spike",
+      "requirements": {
+        "spirit": 10
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 2,
+        "height": 2,
+        "duration": 50,
+        "block": "minecraft:stone",
+        "damage": 5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:alchemy/earth_spike",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:alchemy/trial",
+          "hint": "Complete the quest 'Alchemy: Understanding, Deconstruction, Reconstruction — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "stone_wall",
+      "name": "Stone Wall",
+      "requirements": {
+        "spirit": 12
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 5,
+        "height": 3,
+        "duration": 100,
+        "block": "minecraft:stone_bricks",
+        "damage": 2.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:alchemy/stone_wall",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:alchemy/trial",
+          "hint": "Complete the quest 'Alchemy: Understanding, Deconstruction, Reconstruction — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "transmuted_spear",
+      "name": "Transmuted Spear",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "pierce": 1,
+        "damage": 8.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:alchemy/transmuted_spear",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:alchemy/training",
+          "hint": "Complete the quest 'Alchemy: Understanding, Deconstruction, Reconstruction — Training'."
+        }
+      ]
+    },
+    {
+      "id": "pit",
+      "name": "Pit",
+      "requirements": {
+        "spirit": 19,
+        "stamina": 17
+      },
+      "costs": {
+        "spirit": 26
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 3.5,
+        "launch": -0.6,
+        "damage": 8.7,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:1"
+      },
+      "vfx": "fma:alchemy/pit",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:alchemy/training",
+          "hint": "Complete the quest 'Alchemy: Understanding, Deconstruction, Reconstruction — Training'."
+        }
+      ]
+    },
+    {
+      "id": "grand_transmutation",
+      "name": "Grand Transmutation",
+      "requirements": {
+        "spirit": 25,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 30
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 6,
+        "launch": 1.2,
+        "damage": 20,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:alchemy/grand_transmutation",
+      "tags": [
+        "category/alchemy",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:alchemy/mastery",
+          "hint": "Complete the quest 'Alchemy: Understanding, Deconstruction, Reconstruction — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

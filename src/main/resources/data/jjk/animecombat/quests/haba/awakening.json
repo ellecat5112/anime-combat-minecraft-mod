@@ -1,0 +1,40 @@
+{
+  "name": "Mudslide — Awakening",
+  "description": "Draw out the rest of Mudslide.",
+  "prerequisites": [
+    "jjk:haba/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:haba/quagmire",
+      "count": 5,
+      "description": "Use Quagmire 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:haba/stone_skin",
+      "count": 5,
+      "description": "Use Stone Skin 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

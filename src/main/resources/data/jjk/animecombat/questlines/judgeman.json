@@ -1,0 +1,16 @@
+{
+  "name": "Path of Judgeman",
+  "description": "Every step of Judgeman, from the trial to its mastery.",
+  "steps": [
+    "jjk:judgeman/trial",
+    "jjk:judgeman/training",
+    "jjk:judgeman/awakening",
+    "jjk:judgeman/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

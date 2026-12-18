@@ -1,0 +1,34 @@
+{
+  "name": "Limitless — Training",
+  "description": "Drill the basics of Limitless.",
+  "prerequisites": [
+    "jjk:satoru_gojo/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:satoru_gojo/cursed_technique_lapse_blue",
+      "count": 10,
+      "description": "Use Cursed Technique Lapse: Blue 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:satoru_gojo/cursed_technique_reversal_red",
+      "count": 6,
+      "description": "Use Cursed Technique Reversal: Red 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

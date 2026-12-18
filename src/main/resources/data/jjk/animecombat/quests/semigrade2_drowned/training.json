@@ -1,0 +1,34 @@
+{
+  "name": "Waterlogged — Training",
+  "description": "Drill the basics of Waterlogged.",
+  "prerequisites": [
+    "jjk:semigrade2_drowned/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:semigrade2_drowned/waterlogged_grip",
+      "count": 10,
+      "description": "Use Waterlogged Grip 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:semigrade2_drowned/brine_spit",
+      "count": 6,
+      "description": "Use Brine Spit 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "hp",
+      "amount": 1
+    }
+  ]
+}

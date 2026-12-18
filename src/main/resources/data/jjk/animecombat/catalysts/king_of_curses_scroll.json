@@ -1,0 +1,43 @@
+{
+  "name": "Technique Scroll: Shrine: King of Curses",
+  "hint": "Holds all of Shrine: King of Curses. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:king_of_curses"
+    ],
+    "abilities": [
+      "jjk:king_of_curses/dismantle",
+      "jjk:king_of_curses/cleave",
+      "jjk:king_of_curses/spiderweb",
+      "jjk:king_of_curses/dismantle_barrage",
+      "jjk:king_of_curses/fuga_open",
+      "jjk:king_of_curses/world_cutting_slash",
+      "jjk:king_of_curses/domain_expansion_malevolent_shrine",
+      "jjk:king_of_curses/finger_1",
+      "jjk:king_of_curses/finger_2",
+      "jjk:king_of_curses/finger_3",
+      "jjk:king_of_curses/finger_4",
+      "jjk:king_of_curses/finger_5",
+      "jjk:king_of_curses/finger_6",
+      "jjk:king_of_curses/finger_7",
+      "jjk:king_of_curses/finger_8",
+      "jjk:king_of_curses/finger_9",
+      "jjk:king_of_curses/finger_10",
+      "jjk:king_of_curses/finger_11",
+      "jjk:king_of_curses/finger_12",
+      "jjk:king_of_curses/finger_13",
+      "jjk:king_of_curses/finger_14",
+      "jjk:king_of_curses/finger_15",
+      "jjk:king_of_curses/finger_16",
+      "jjk:king_of_curses/finger_17",
+      "jjk:king_of_curses/finger_18",
+      "jjk:king_of_curses/finger_19",
+      "jjk:king_of_curses/finger_20"
+    ],
+    "modes": []
+  }
+}

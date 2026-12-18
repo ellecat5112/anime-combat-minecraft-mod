@@ -1,0 +1,29 @@
+{
+  "name": "Gestation — Trial",
+  "description": "Prove you can wield Gestation.",
+  "requirements": {
+    "spirit": 18
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 22,
+      "description": "Reach 22 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "jjk:cursed_womb_egg",
+      "count": 4,
+      "description": "Defeat Cursed Womb ×4"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

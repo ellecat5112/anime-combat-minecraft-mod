@@ -1,0 +1,16 @@
+{
+  "name": "Path of Godhood",
+  "description": "Every step of Godhood, from the trial to its mastery.",
+  "steps": [
+    "fma:godhood/trial",
+    "fma:godhood/training",
+    "fma:godhood/awakening",
+    "fma:godhood/stage_2"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

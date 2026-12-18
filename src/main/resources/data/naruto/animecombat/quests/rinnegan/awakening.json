@@ -1,0 +1,47 @@
+{
+  "name": "Rinnegan: Six Paths Eye — Awakening",
+  "description": "Awaken the first stage of Rinnegan: Six Paths Eye's Mode.",
+  "prerequisites": [
+    "naruto:rinnegan/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:rinnegan/asura_path_missile_barrage",
+      "count": 5,
+      "description": "Use Asura Path: Missile Barrage 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:rinnegan/human_path_soul_rip",
+      "count": 5,
+      "description": "Use Human Path: Soul Rip 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:enderman",
+      "count": 16,
+      "description": "Defeat 16 endermans"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

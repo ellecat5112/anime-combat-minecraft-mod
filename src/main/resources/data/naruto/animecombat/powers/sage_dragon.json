@@ -1,0 +1,404 @@
+{
+  "name": "Senjutsu: Dragon Sage Mode",
+  "description": "Ryūchi Cave's dragon art as wielded by its rogue students: sound, light and reflecting barriers.",
+  "icon": "minecraft:verdant_froglight",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/sage",
+    "tier/3",
+    "palette/dragon"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:sage_dragon/trial"
+    },
+    {
+      "structure": "naruto:ancient_city",
+      "hint": "Discover a Ancient City."
+    },
+    {
+      "boss": "naruto:rogue_sage",
+      "hint": "Defeat Rogue Sage (/function naruto:summon/rogue_sage)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sage_art_sound_wave_blast",
+      "name": "Sage Art: Sound Wave Blast",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 10,
+        "angle": 70,
+        "knockback": 1.2,
+        "damage": 12,
+        "scale_spirit": 0.012,
+        "effects": "nausea:4:0"
+      },
+      "vfx": "naruto:sage_dragon/sage_art_sound_wave_blast",
+      "tags": [
+        "palette/dragon",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_dragon/trial"
+        },
+        {
+          "structure": "naruto:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "naruto:rogue_sage",
+          "hint": "Defeat Rogue Sage (/function naruto:summon/rogue_sage)."
+        }
+      ]
+    },
+    {
+      "id": "sage_art_mirror_barrier",
+      "name": "Sage Art: Mirror Barrier",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 3,
+        "duration": 80,
+        "block": "minecraft:white_stained_glass"
+      },
+      "vfx": "naruto:sage_dragon/sage_art_mirror_barrier",
+      "tags": [
+        "palette/dragon",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_dragon/trial"
+        },
+        {
+          "structure": "naruto:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "naruto:rogue_sage",
+          "hint": "Defeat Rogue Sage (/function naruto:summon/rogue_sage)."
+        }
+      ]
+    },
+    {
+      "id": "sage_art_white_rage_pulse",
+      "name": "Sage Art: White Rage Pulse",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 7,
+        "knockback": 0.6,
+        "damage": 13.9,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:3"
+      },
+      "vfx": "naruto:sage_dragon/sage_art_white_rage_pulse",
+      "tags": [
+        "palette/dragon",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_dragon/training",
+          "hint": "Complete the quest 'Senjutsu: Dragon Sage Mode — Training'."
+        }
+      ]
+    },
+    {
+      "id": "dragon_scale_volley",
+      "name": "Dragon Scale Volley",
+      "requirements": {
+        "spirit": 58,
+        "mode": 32
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "pierce": 1,
+        "damage": 5.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sage_dragon/dragon_scale_volley",
+      "tags": [
+        "palette/dragon",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_dragon/training",
+          "hint": "Complete the quest 'Senjutsu: Dragon Sage Mode — Training'."
+        }
+      ]
+    },
+    {
+      "id": "sage_art_inorganic_spikes",
+      "name": "Sage Art: Inorganic Spikes",
+      "requirements": {
+        "spirit": 68,
+        "mode": 36
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 3,
+        "height": 2,
+        "duration": 50,
+        "block": "minecraft:bone_block",
+        "damage": 13.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sage_dragon/sage_art_inorganic_spikes",
+      "tags": [
+        "palette/dragon",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_dragon/awakening",
+          "hint": "Complete the quest 'Senjutsu: Dragon Sage Mode — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "sage_art_izanami_loop",
+      "name": "Sage Art: Izanami Loop",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 14.4
+      },
+      "cooldown": 192,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 7,
+        "duration": 120,
+        "interval": 20,
+        "damage": 5.2,
+        "scale_spirit": 0.012,
+        "effects": "nausea:6:0,slowness:4:3"
+      },
+      "vfx": "naruto:sage_dragon/sage_art_izanami_loop",
+      "tags": [
+        "palette/dragon",
+        "category/sage",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_dragon/awakening"
+        }
+      ]
+    },
+    {
+      "id": "sage_art_dragon_roar",
+      "name": "Sage Art: Dragon Roar",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 9.6
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 14,
+        "angle": 70,
+        "knockback": 2.4,
+        "damage": 38.4,
+        "scale_spirit": 0.012,
+        "effects": "nausea:5:0"
+      },
+      "vfx": "naruto:sage_dragon/sage_art_dragon_roar",
+      "tags": [
+        "palette/dragon",
+        "category/sage",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_dragon/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "sage_dragon_descent",
+      "name": "Sage Dragon Descent",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 12
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 8,
+        "launch": 0.5,
+        "explode": 3,
+        "damage": 50.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sage_dragon/sage_dragon_descent",
+      "tags": [
+        "palette/dragon",
+        "category/sage",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_dragon/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "dragon_sage_mode",
+      "name": "Dragon Sage Mode",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 24.0
+        },
+        {
+          "stat": "mode",
+          "add": 14.0
+        },
+        {
+          "stat": "defense",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:sage_dragon/mode_1_aura",
+      "enter_vfx": "naruto:sage_dragon/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sage_dragon/awakening",
+          "hint": "Complete the quest 'Senjutsu: Dragon Sage Mode — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "horned_sage_form",
+      "name": "Horned Sage Form",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 34.0
+        },
+        {
+          "stat": "mode",
+          "add": 20.0
+        },
+        {
+          "stat": "defense",
+          "add": 16.0
+        }
+      ],
+      "aura_vfx": "naruto:sage_dragon/mode_2_aura",
+      "enter_vfx": "naruto:sage_dragon/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sage_dragon/stage_2",
+          "hint": "Complete the quest 'Senjutsu: Dragon Sage Mode — Horned Sage Form'."
+        }
+      ]
+    },
+    {
+      "id": "sage_dragon_ascension",
+      "name": "Sage Dragon Ascension",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 46.0
+        },
+        {
+          "stat": "mode",
+          "add": 28.0
+        },
+        {
+          "stat": "defense",
+          "add": 22.0
+        }
+      ],
+      "aura_vfx": "naruto:sage_dragon/mode_3_aura",
+      "enter_vfx": "naruto:sage_dragon/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sage_dragon/stage_3",
+          "hint": "Complete the quest 'Senjutsu: Dragon Sage Mode — Sage Dragon Ascension'."
+        },
+        {
+          "boss": "naruto:rogue_sage",
+          "count": 2,
+          "hint": "Defeat Rogue Sage twice."
+        }
+      ]
+    }
+  ]
+}

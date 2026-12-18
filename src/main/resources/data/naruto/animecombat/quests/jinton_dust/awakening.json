@@ -1,0 +1,47 @@
+{
+  "name": "Jinton: Dust Release — Awakening",
+  "description": "Awaken the first stage of Jinton: Dust Release's Mode.",
+  "prerequisites": [
+    "naruto:jinton_dust/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:jinton_dust/dust_cone",
+      "count": 5,
+      "description": "Use Dust Cone 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:jinton_dust/atomic_dismantling",
+      "count": 5,
+      "description": "Use Atomic Dismantling 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:husk",
+      "count": 14,
+      "description": "Defeat 14 husks"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

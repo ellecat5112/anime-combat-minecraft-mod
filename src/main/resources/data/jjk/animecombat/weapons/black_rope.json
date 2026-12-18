@@ -1,0 +1,28 @@
+{
+  "name": "Black Rope",
+  "description": "Woven over years in Miguel's homeland; it unravels any technique it touches.",
+  "icon": "jjk:black_rope",
+  "requirements": {
+    "stamina": 35
+  },
+  "items": [
+    "jjk:black_rope"
+  ],
+  "damage_bonus": 2.0,
+  "synergies": [
+    {
+      "power": "jjk:miguel",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:tools/black_rope",
+      "hint": "Complete the quest 'Cursed Tool: Black Rope'."
+    },
+    {
+      "structure": "jjk:trial_chambers",
+      "hint": "Discover Trial Chambers."
+    }
+  ]
+}

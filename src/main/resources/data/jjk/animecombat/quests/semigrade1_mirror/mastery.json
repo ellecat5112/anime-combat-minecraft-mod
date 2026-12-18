@@ -1,0 +1,36 @@
+{
+  "name": "Reflection — Mastery",
+  "description": "Master Reflection and unlock its ultimate technique: Hall of Mirrors.",
+  "prerequisites": [
+    "jjk:semigrade1_mirror/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:semigrade1_mirror/mimic",
+      "count": 5,
+      "description": "Use Mimic 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "again",
+      "type": "kill_entity",
+      "target": "#jjk:curses",
+      "count": 19,
+      "description": "Exorcise 19 cursed spirits"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

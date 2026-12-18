@@ -1,0 +1,36 @@
+{
+  "name": "Hiten",
+  "description": "A long-bladed cursed glaive; its swing sends a cut flying.",
+  "icon": "jjk:hiten",
+  "requirements": {
+    "stamina": 45
+  },
+  "items": [
+    "jjk:hiten"
+  ],
+  "damage_bonus": 3.0,
+  "synergies": [
+    {
+      "power": "jjk:maki_zenin",
+      "damage_multiplier": 1.2
+    },
+    {
+      "power": "jjk:heavenly_restriction",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:tools/hiten",
+      "hint": "Complete the quest 'Cursed Tool: Hiten'."
+    },
+    {
+      "structure": "jjk:ancient_city",
+      "hint": "Discover an Ancient City."
+    },
+    {
+      "craft": "jjk:craft_hiten",
+      "hint": "Craft Hiten."
+    }
+  ]
+}

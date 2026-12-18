@@ -1,0 +1,39 @@
+{
+  "name": "Grand Arcanum: The Great Work — Trial",
+  "description": "Prove you can wield Grand Arcanum: The Great Work.",
+  "prerequisites": [
+    "fma:alchemy/trial"
+  ],
+  "requirements": {
+    "spirit": 61
+  },
+  "objectives": [
+    {
+      "id": "o0",
+      "type": "kill_entity",
+      "target": "#fma:enemies",
+      "count": 10,
+      "description": "Defeat 10 homunculi and monsters"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 65,
+      "description": "Reach 65 Spirit"
+    },
+    {
+      "id": "use_alchemy",
+      "type": "use_ability",
+      "target": "fma:alchemy/earth_spike",
+      "count": 5,
+      "description": "Use Earth Spike 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

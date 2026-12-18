@@ -1,0 +1,15 @@
+{
+  "name": "Path of The Promised Day",
+  "description": "Every step of The Promised Day, from the trial to its mastery.",
+  "steps": [
+    "fma:the_promised_day/trial",
+    "fma:the_promised_day/training",
+    "fma:the_promised_day/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

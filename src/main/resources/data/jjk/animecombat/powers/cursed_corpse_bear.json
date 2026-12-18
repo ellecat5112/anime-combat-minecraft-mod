@@ -1,0 +1,196 @@
+{
+  "name": "Cursed Corpse: Bear",
+  "description": "One of Principal Yaga's bear-shaped cursed corpses.",
+  "icon": "minecraft:white_wool",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "jjk/corpse",
+    "tier/2",
+    "palette/puppet"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:cursed_corpse_bear/trial",
+      "hint": "Complete the quest 'Cursed Corpse: Bear — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "plush_punch",
+      "name": "Plush Punch",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 20
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "knockback": 1.2,
+        "damage": 8.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:cursed_corpse_bear/plush_punch",
+      "tags": [
+        "category/corpse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:cursed_corpse_bear/trial",
+          "hint": "Complete the quest 'Cursed Corpse: Bear — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "hug",
+      "name": "Hug",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 40,
+        "block": "minecraft:brown_wool",
+        "damage": 4.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:cursed_corpse_bear/hug",
+      "tags": [
+        "category/corpse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:cursed_corpse_bear/trial",
+          "hint": "Complete the quest 'Cursed Corpse: Bear — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "tumble",
+      "name": "Tumble",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 20
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 10.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:cursed_corpse_bear/tumble",
+      "tags": [
+        "category/corpse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:cursed_corpse_bear/training",
+          "hint": "Complete the quest 'Cursed Corpse: Bear — Training'."
+        }
+      ]
+    },
+    {
+      "id": "stuffing_burst",
+      "name": "Stuffing Burst",
+      "requirements": {
+        "stamina": 31,
+        "hp": 23
+      },
+      "costs": {
+        "stamina": 32.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1,
+        "damage": 10.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:cursed_corpse_bear/stuffing_burst",
+      "tags": [
+        "category/corpse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:cursed_corpse_bear/training",
+          "hint": "Complete the quest 'Cursed Corpse: Bear — Training'."
+        }
+      ]
+    },
+    {
+      "id": "patch",
+      "name": "Patch",
+      "requirements": {
+        "stamina": 36,
+        "hp": 27
+      },
+      "costs": {
+        "stamina": 41.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 8
+      },
+      "vfx": "jjk:cursed_corpse_bear/patch",
+      "tags": [
+        "category/corpse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:cursed_corpse_bear/awakening",
+          "hint": "Complete the quest 'Cursed Corpse: Bear — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "berserk_stitching",
+      "name": "Berserk Stitching",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.8,
+        "damage": 5.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:cursed_corpse_bear/berserk_stitching",
+      "tags": [
+        "category/corpse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:cursed_corpse_bear/mastery",
+          "hint": "Complete the quest 'Cursed Corpse: Bear — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

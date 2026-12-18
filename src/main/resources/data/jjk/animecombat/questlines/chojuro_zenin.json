@@ -1,0 +1,16 @@
+{
+  "name": "Path of Hei Command",
+  "description": "Every step of Hei Command, from the trial to its mastery.",
+  "steps": [
+    "jjk:chojuro_zenin/trial",
+    "jjk:chojuro_zenin/training",
+    "jjk:chojuro_zenin/awakening",
+    "jjk:chojuro_zenin/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

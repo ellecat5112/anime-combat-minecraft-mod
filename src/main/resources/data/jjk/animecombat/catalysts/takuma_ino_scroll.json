@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Auspicious Beasts",
+  "hint": "Holds all of Auspicious Beasts. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:takuma_ino"
+    ],
+    "abilities": [
+      "jjk:takuma_ino/kaichi",
+      "jjk:takuma_ino/reiki",
+      "jjk:takuma_ino/kirin",
+      "jjk:takuma_ino/ryu",
+      "jjk:takuma_ino/mask_on",
+      "jjk:takuma_ino/auspicious_beasts_all_four"
+    ],
+    "modes": []
+  }
+}

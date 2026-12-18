@@ -1,0 +1,459 @@
+{
+  "name": "Sharingan (Itachi's Lineage): Tsukuyomi & Amaterasu",
+  "description": "The tomoe eye that copies, reads and casts genjutsu. Itachi's lineage awakens Tsukuyomi, Amaterasu and the Susanoo of Yata and Totsuka.",
+  "icon": "minecraft:ender_eye",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/dojutsu",
+    "tier/3",
+    "palette/sharingan"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:sharingan_itachi/trial"
+    },
+    {
+      "structure": "naruto:stronghold",
+      "hint": "Discover a Stronghold."
+    },
+    {
+      "boss": "naruto:akatsuki_agent",
+      "hint": "Defeat Akatsuki Agent (/function naruto:summon/akatsuki_agent)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "fire_release_great_fireball",
+      "name": "Fire Release: Great Fireball",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 19.5
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "fire_seconds": 5,
+        "damage": 18.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sharingan_itachi/fire_release_great_fireball",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_itachi/trial"
+        },
+        {
+          "structure": "naruto:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "boss": "naruto:akatsuki_agent",
+          "hint": "Defeat Akatsuki Agent (/function naruto:summon/akatsuki_agent)."
+        }
+      ]
+    },
+    {
+      "id": "sharingan_genjutsu",
+      "name": "Sharingan Genjutsu",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 27
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 10,
+        "angle": 70,
+        "damage": 13,
+        "scale_spirit": 0.012,
+        "effects": "nausea:5:0,slowness:3:1"
+      },
+      "vfx": "naruto:sharingan_itachi/sharingan_genjutsu",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_itachi/trial"
+        },
+        {
+          "structure": "naruto:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "boss": "naruto:akatsuki_agent",
+          "hint": "Defeat Akatsuki Agent (/function naruto:summon/akatsuki_agent)."
+        }
+      ]
+    },
+    {
+      "id": "crow_clone_scatter",
+      "name": "Crow Clone Scatter",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 27,
+        "stamina": 12
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 3,
+        "damage": 9.3,
+        "scale_spirit": 0.012,
+        "effects": "blindness:3:0"
+      },
+      "vfx": "naruto:sharingan_itachi/crow_clone_scatter",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_itachi/training",
+          "hint": "Complete the quest 'Sharingan (Itachi's Lineage): Tsukuyomi & Amaterasu — Training'."
+        }
+      ]
+    },
+    {
+      "id": "fire_release_phoenix_flowers",
+      "name": "Fire Release: Phoenix Flowers",
+      "requirements": {
+        "spirit": 58,
+        "mode": 32
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "fire_seconds": 4,
+        "damage": 5.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sharingan_itachi/fire_release_phoenix_flowers",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_itachi/training",
+          "hint": "Complete the quest 'Sharingan (Itachi's Lineage): Tsukuyomi & Amaterasu — Training'."
+        }
+      ]
+    },
+    {
+      "id": "copy_wheel_counter",
+      "name": "Copy Wheel Counter",
+      "requirements": {
+        "spirit": 68,
+        "mode": 36
+      },
+      "costs": {
+        "spirit": 49.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "resistance:6:1,speed:6:1"
+      },
+      "vfx": "naruto:sharingan_itachi/copy_wheel_counter",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_itachi/awakening",
+          "hint": "Complete the quest 'Sharingan (Itachi's Lineage): Tsukuyomi & Amaterasu — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "tomoe_genjutsu_trap",
+      "name": "Tomoe Genjutsu Trap",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 14.4
+      },
+      "cooldown": 192,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 6,
+        "duration": 100,
+        "interval": 20,
+        "damage": 5.2,
+        "scale_spirit": 0.012,
+        "effects": "nausea:6:0,slowness:3:2"
+      },
+      "vfx": "naruto:sharingan_itachi/tomoe_genjutsu_trap",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_itachi/awakening"
+        }
+      ]
+    },
+    {
+      "id": "tsukuyomi",
+      "name": "Tsukuyomi",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 6
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "damage": 44.8,
+        "scale_spirit": 0.012,
+        "effects": "nausea:10:0,wither:5:1,slowness:5:3"
+      },
+      "vfx": "naruto:sharingan_itachi/tsukuyomi",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_itachi/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "amaterasu",
+      "name": "Amaterasu",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 6
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "fire_seconds": 15,
+        "damage": 44.8,
+        "scale_spirit": 0.012,
+        "effects": "wither:4:0"
+      },
+      "vfx": "naruto:sharingan_itachi/amaterasu",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_itachi/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "susanoo_totsuka_blade",
+      "name": "Susanoo: Totsuka Blade",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 13.2
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 21.8,
+        "duration": 60,
+        "block": "minecraft:red_stained_glass",
+        "damage": 21.6,
+        "scale_spirit": 0.012,
+        "effects": "wither:6:1,slowness:6:3"
+      },
+      "vfx": "naruto:sharingan_itachi/susanoo_totsuka_blade",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_itachi/stage_3"
+        }
+      ]
+    },
+    {
+      "id": "susanoo_yata_mirror",
+      "name": "Susanoo: Yata Mirror",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 15
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 20,
+        "self_effects": "resistance:10:2"
+      },
+      "vfx": "naruto:sharingan_itachi/susanoo_yata_mirror",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_itachi/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "sharingan",
+      "name": "Sharingan",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 14.0
+        },
+        {
+          "stat": "mode",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:sharingan_itachi/mode_1_aura",
+      "enter_vfx": "naruto:sharingan_itachi/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_itachi/awakening",
+          "hint": "Complete the quest 'Sharingan (Itachi's Lineage): Tsukuyomi & Amaterasu — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "mangekyo_sharingan",
+      "name": "Mangekyō Sharingan",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 24.0
+        },
+        {
+          "stat": "mode",
+          "add": 16.0
+        },
+        {
+          "stat": "defense",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:sharingan_itachi/mode_2_aura",
+      "enter_vfx": "naruto:sharingan_itachi/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_itachi/stage_2",
+          "hint": "Complete the quest 'Sharingan (Itachi's Lineage): Tsukuyomi & Amaterasu — Mangekyō Sharingan'."
+        }
+      ]
+    },
+    {
+      "id": "eternal_mangekyo_sharingan",
+      "name": "Eternal Mangekyō Sharingan",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 36.0
+        },
+        {
+          "stat": "mode",
+          "add": 24.0
+        },
+        {
+          "stat": "defense",
+          "add": 14.0
+        },
+        {
+          "stat": "hp",
+          "add": 12.0
+        }
+      ],
+      "aura_vfx": "naruto:sharingan_itachi/mode_3_aura",
+      "enter_vfx": "naruto:sharingan_itachi/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_itachi/stage_3",
+          "hint": "Complete the quest 'Sharingan (Itachi's Lineage): Tsukuyomi & Amaterasu — Eternal Mangekyō Sharingan'."
+        },
+        {
+          "boss": "naruto:akatsuki_agent",
+          "count": 2,
+          "hint": "Defeat Akatsuki Agent twice."
+        }
+      ]
+    }
+  ]
+}

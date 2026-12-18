@@ -1,0 +1,34 @@
+{
+  "name": "Am I Pretty? — Training",
+  "description": "Drill the basics of Am I Pretty?.",
+  "prerequisites": [
+    "jjk:kuchisake_onna/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:kuchisake_onna/scissor_snip",
+      "count": 10,
+      "description": "Use Scissor Snip 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:kuchisake_onna/mouth_splitter",
+      "count": 6,
+      "description": "Use Mouth-Splitter 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

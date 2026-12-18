@@ -1,0 +1,47 @@
+{
+  "name": "Tailed Beast: Shukaku the One-Tail — Awakening",
+  "description": "Awaken the first stage of Tailed Beast: Shukaku the One-Tail's Mode.",
+  "prerequisites": [
+    "naruto:one_tail/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:one_tail/ultimate_sand_shield",
+      "count": 5,
+      "description": "Use Ultimate Sand Shield 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:one_tail/sand_burial",
+      "count": 5,
+      "description": "Use Sand Burial 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:husk",
+      "count": 14,
+      "description": "Defeat 14 husks"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

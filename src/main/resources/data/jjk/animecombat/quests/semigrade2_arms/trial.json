@@ -1,0 +1,29 @@
+{
+  "name": "Grasping Crowd — Trial",
+  "description": "Prove you can wield Grasping Crowd.",
+  "requirements": {
+    "stamina": 18
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 22,
+      "description": "Reach 22 Stamina"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "jjk:semigrade2_arms",
+      "count": 6,
+      "description": "Defeat Semi-Grade 2 Curse: Many Arms ×6"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

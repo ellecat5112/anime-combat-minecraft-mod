@@ -1,0 +1,17 @@
+{
+  "name": "Path of Sharingan (Itachi's Lineage)",
+  "description": "Every step of Sharingan (Itachi's Lineage): Tsukuyomi & Amaterasu, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:sharingan_itachi/trial",
+    "naruto:sharingan_itachi/training",
+    "naruto:sharingan_itachi/awakening",
+    "naruto:sharingan_itachi/stage_2",
+    "naruto:sharingan_itachi/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Sky Manipulation — Training",
+  "description": "Drill the basics of Sky Manipulation.",
+  "prerequisites": [
+    "jjk:takako_uro/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:takako_uro/thin_ice_breaker",
+      "count": 10,
+      "description": "Use Thin Ice Breaker 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:takako_uro/sky_fold",
+      "count": 6,
+      "description": "Use Sky Fold 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

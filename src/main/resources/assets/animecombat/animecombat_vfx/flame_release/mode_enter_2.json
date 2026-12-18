@@ -1,0 +1,62 @@
+{
+  "parts": [
+    {
+      "type": "ring",
+      "anchor": "source",
+      "offset": [
+        0,
+        0.1,
+        0
+      ],
+      "start_radius": 0.4,
+      "end_radius": 4.5,
+      "duration": 10,
+      "segments": 40,
+      "color": "#FFD166"
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "delay": 3,
+      "offset": [
+        0,
+        1.0,
+        0
+      ],
+      "start_radius": 0.4,
+      "end_radius": 3.5,
+      "duration": 10,
+      "segments": 32,
+      "color": "#FF3D00",
+      "tilt": 90
+    },
+    {
+      "type": "burst",
+      "anchor": "source",
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:lava",
+      "count": 20,
+      "spread": 1.0,
+      "speed": 0.3
+    },
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.blaze.death",
+      "pitch": 0.5
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.6,
+      "shake_ticks": 12,
+      "hitstop": 3,
+      "fov_punch": 0.18,
+      "radius": 12
+    }
+  ]
+}

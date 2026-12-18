@@ -1,0 +1,21 @@
+{
+  "name": "Technique Scroll: Nationwide Transmutation Circle",
+  "hint": "Holds all of Nationwide Transmutation Circle. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "fma:nationwide_transmutation_circle"
+    ],
+    "abilities": [
+      "fma:nationwide_transmutation_circle/blood_crest",
+      "fma:nationwide_transmutation_circle/close_the_circle",
+      "fma:nationwide_transmutation_circle/tectonic_stillness",
+      "fma:nationwide_transmutation_circle/kingdom_underfoot",
+      "fma:nationwide_transmutation_circle/nationwide_transmutation"
+    ],
+    "modes": []
+  }
+}

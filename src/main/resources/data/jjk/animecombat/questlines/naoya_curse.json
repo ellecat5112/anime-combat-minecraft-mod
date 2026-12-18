@@ -1,0 +1,16 @@
+{
+  "name": "Path of Projection Sorcery",
+  "description": "Every step of Projection Sorcery: Cursed Spirit, from the trial to its mastery.",
+  "steps": [
+    "jjk:naoya_curse/trial",
+    "jjk:naoya_curse/training",
+    "jjk:naoya_curse/awakening",
+    "jjk:naoya_curse/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

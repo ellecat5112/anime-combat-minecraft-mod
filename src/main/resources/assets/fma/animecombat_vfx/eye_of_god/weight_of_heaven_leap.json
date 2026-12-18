@@ -1,0 +1,25 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.breeze.wind_burst",
+      "volume": 1.0,
+      "pitch": 1.2,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "burst",
+      "anchor": "source",
+      "offset": [
+        0,
+        0.2,
+        0
+      ],
+      "particle": "minecraft:cloud",
+      "count": 20,
+      "spread": 0.6,
+      "speed": 0.1
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "name": "Heavenly Restriction: Sorcerer Killer",
+  "description": "Toji Fushiguro has no cursed energy at all; in exchange his body is beyond any sorcerer's. He fights with cursed tools from the curse he keeps in his stomach.",
+  "icon": "minecraft:iron_sword",
+  "requirements": {
+    "stamina": 65
+  },
+  "tags": [
+    "jjk/heavenly",
+    "tier/4",
+    "palette/steel"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:toji_fushiguro/trial",
+      "hint": "Complete the quest 'Heavenly Restriction: Sorcerer Killer — Trial'."
+    },
+    {
+      "structure": "jjk:trial_chambers",
+      "hint": "Discover a Trial Chambers."
+    },
+    {
+      "boss": "jjk:toji_fushiguro",
+      "hint": "Exorcise Toji Fushiguro (/function jjk:summon/toji_fushiguro)."
+    },
+    {
+      "craft": "jjk:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "inverted_spear_of_heaven",
+      "name": "Inverted Spear of Heaven",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {
+        "stamina": 21
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 5.5,
+        "magic": 1,
+        "damage": 32.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:toji_fushiguro/inverted_spear_of_heaven",
+      "tags": [
+        "category/heavenly"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:toji_fushiguro/trial",
+          "hint": "Complete the quest 'Heavenly Restriction: Sorcerer Killer — Trial'."
+        },
+        {
+          "structure": "jjk:trial_chambers",
+          "hint": "Discover a Trial Chambers."
+        },
+        {
+          "boss": "jjk:toji_fushiguro",
+          "hint": "Exorcise Toji Fushiguro (/function jjk:summon/toji_fushiguro)."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "playful_cloud",
+      "name": "Playful Cloud",
+      "requirements": {
+        "stamina": 69
+      },
+      "costs": {
+        "stamina": 31.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "knockback": 1.8,
+        "damage": 35,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:toji_fushiguro/playful_cloud",
+      "tags": [
+        "category/heavenly"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:toji_fushiguro/trial",
+          "hint": "Complete the quest 'Heavenly Restriction: Sorcerer Killer — Trial'."
+        },
+        {
+          "structure": "jjk:trial_chambers",
+          "hint": "Discover a Trial Chambers."
+        },
+        {
+          "boss": "jjk:toji_fushiguro",
+          "hint": "Exorcise Toji Fushiguro (/function jjk:summon/toji_fushiguro)."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "split_soul_katana",
+      "name": "Split Soul Katana",
+      "requirements": {
+        "stamina": 75
+      },
+      "costs": {
+        "stamina": 24.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "pierce": 1,
+        "damage": 21.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:toji_fushiguro/split_soul_katana",
+      "tags": [
+        "category/heavenly"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:toji_fushiguro/training",
+          "hint": "Complete the quest 'Heavenly Restriction: Sorcerer Killer — Training'."
+        }
+      ]
+    },
+    {
+      "id": "chain_of_a_thousand_miles",
+      "name": "Chain of a Thousand Miles",
+      "requirements": {
+        "stamina": 83,
+        "hp": 44
+      },
+      "costs": {
+        "stamina": 38.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 12,
+        "pull": 1.2,
+        "damage": 10,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:toji_fushiguro/chain_of_a_thousand_miles",
+      "tags": [
+        "category/heavenly"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:toji_fushiguro/training",
+          "hint": "Complete the quest 'Heavenly Restriction: Sorcerer Killer — Training'."
+        }
+      ]
+    },
+    {
+      "id": "sorcerer_killer_s_step",
+      "name": "Sorcerer Killer's Step",
+      "requirements": {
+        "stamina": 93,
+        "hp": 48
+      },
+      "costs": {
+        "stamina": 38.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 16,
+        "behind": 1,
+        "radius": 0,
+        "damage": 21.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:toji_fushiguro/sorcerer_killer_s_step",
+      "tags": [
+        "category/heavenly"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:toji_fushiguro/awakening",
+          "hint": "Complete the quest 'Heavenly Restriction: Sorcerer Killer — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "heavenly_body",
+      "name": "Heavenly Body",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {},
+      "cooldown": 0,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:6:1,strength:6:1,resistance:6:0"
+      },
+      "tags": [
+        "category/heavenly",
+        "animecombat:passive"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:toji_fushiguro/trial",
+          "hint": "Complete the quest 'Heavenly Restriction: Sorcerer Killer — Trial'."
+        },
+        {
+          "structure": "jjk:trial_chambers",
+          "hint": "Discover a Trial Chambers."
+        },
+        {
+          "boss": "jjk:toji_fushiguro",
+          "hint": "Exorcise Toji Fushiguro (/function jjk:summon/toji_fushiguro)."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "sorcerer_killer",
+      "name": "Sorcerer Killer",
+      "requirements": {
+        "stamina": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:toji_fushiguro/sorcerer_killer",
+      "tags": [
+        "category/heavenly",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:toji_fushiguro/mastery",
+          "hint": "Complete the quest 'Heavenly Restriction: Sorcerer Killer — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

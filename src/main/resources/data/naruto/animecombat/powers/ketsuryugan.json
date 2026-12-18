@@ -1,0 +1,388 @@
+{
+  "name": "Ketsuryūgan: Blood Dragon Eye",
+  "description": "The red eye of the Chinoike clan: genjutsu through eye contact and control over blood.",
+  "icon": "minecraft:ender_eye",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/dojutsu",
+    "tier/2",
+    "palette/blood"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:ketsuryugan/trial"
+    },
+    {
+      "structure": "naruto:stronghold",
+      "hint": "Discover a Stronghold."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "blood_gaze",
+      "name": "Blood Gaze",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 10,
+        "angle": 70,
+        "damage": 8.7,
+        "scale_spirit": 0.012,
+        "effects": "nausea:5:0,slowness:3:1"
+      },
+      "vfx": "naruto:ketsuryugan/blood_gaze",
+      "tags": [
+        "palette/blood",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ketsuryugan/trial"
+        },
+        {
+          "structure": "naruto:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "blood_needles",
+      "name": "Blood Needles",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "lifesteal": 0.15,
+        "damage": 3.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:ketsuryugan/blood_needles",
+      "tags": [
+        "palette/blood",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ketsuryugan/trial"
+        },
+        {
+          "structure": "naruto:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "blood_mist",
+      "name": "Blood Mist",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "damage": 2.5,
+        "scale_spirit": 0.012,
+        "effects": "wither:2:0,darkness:3:0"
+      },
+      "vfx": "naruto:ketsuryugan/blood_mist",
+      "tags": [
+        "palette/blood",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ketsuryugan/training",
+          "hint": "Complete the quest 'Ketsuryūgan: Blood Dragon Eye — Training'."
+        }
+      ]
+    },
+    {
+      "id": "crimson_bind",
+      "name": "Crimson Bind",
+      "requirements": {
+        "spirit": 31,
+        "mode": 23
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:red_stained_glass",
+        "damage": 5.4,
+        "scale_spirit": 0.012,
+        "effects": "slowness:4:3"
+      },
+      "vfx": "naruto:ketsuryugan/crimson_bind",
+      "tags": [
+        "palette/blood",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ketsuryugan/training",
+          "hint": "Complete the quest 'Ketsuryūgan: Blood Dragon Eye — Training'."
+        }
+      ]
+    },
+    {
+      "id": "haemorrhage",
+      "name": "Haemorrhage",
+      "requirements": {
+        "spirit": 36,
+        "mode": 27
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4,
+        "knockback": 0.6,
+        "lifesteal": 0.2,
+        "damage": 11.5,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "naruto:ketsuryugan/haemorrhage",
+      "tags": [
+        "palette/blood",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ketsuryugan/awakening",
+          "hint": "Complete the quest 'Ketsuryūgan: Blood Dragon Eye — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "blood_dragon_explosion",
+      "name": "Blood Dragon Explosion",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 5
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 2,
+        "damage": 28.4,
+        "scale_spirit": 0.012,
+        "effects": "wither:4:0"
+      },
+      "vfx": "naruto:ketsuryugan/blood_dragon_explosion",
+      "tags": [
+        "palette/blood",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ketsuryugan/awakening"
+        }
+      ]
+    },
+    {
+      "id": "crimson_nightmare",
+      "name": "Crimson Nightmare",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 12
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 8,
+        "duration": 120,
+        "interval": 20,
+        "damage": 7,
+        "scale_spirit": 0.012,
+        "effects": "nausea:6:0,wither:3:1"
+      },
+      "vfx": "naruto:ketsuryugan/crimson_nightmare",
+      "tags": [
+        "palette/blood",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ketsuryugan/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "blood_tide",
+      "name": "Blood Tide",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 8
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 12,
+        "angle": 70,
+        "lifesteal": 0.4,
+        "damage": 31.3,
+        "scale_spirit": 0.012,
+        "effects": "wither:4:0"
+      },
+      "vfx": "naruto:ketsuryugan/blood_tide",
+      "tags": [
+        "palette/blood",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ketsuryugan/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "ketsuryugan",
+      "name": "Ketsuryūgan",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 12.0
+        },
+        {
+          "stat": "mode",
+          "add": 6.0
+        }
+      ],
+      "aura_vfx": "naruto:ketsuryugan/mode_1_aura",
+      "enter_vfx": "naruto:ketsuryugan/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ketsuryugan/awakening",
+          "hint": "Complete the quest 'Ketsuryūgan: Blood Dragon Eye — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "chinoike_awakening",
+      "name": "Chinoike Awakening",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20.0
+        },
+        {
+          "stat": "mode",
+          "add": 12.0
+        },
+        {
+          "stat": "defense",
+          "add": 6.0
+        }
+      ],
+      "aura_vfx": "naruto:ketsuryugan/mode_2_aura",
+      "enter_vfx": "naruto:ketsuryugan/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ketsuryugan/stage_2",
+          "hint": "Complete the quest 'Ketsuryūgan: Blood Dragon Eye — Chinoike Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "blood_dragon",
+      "name": "Blood Dragon",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 30.0
+        },
+        {
+          "stat": "mode",
+          "add": 18.0
+        },
+        {
+          "stat": "defense",
+          "add": 10.0
+        },
+        {
+          "stat": "hp",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:ketsuryugan/mode_3_aura",
+      "enter_vfx": "naruto:ketsuryugan/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ketsuryugan/stage_3",
+          "hint": "Complete the quest 'Ketsuryūgan: Blood Dragon Eye — Blood Dragon'."
+        }
+      ]
+    }
+  ]
+}

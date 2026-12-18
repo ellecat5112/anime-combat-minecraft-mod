@@ -1,0 +1,40 @@
+{
+  "name": "Veil Technique — Awakening",
+  "description": "Draw out the rest of Veil Technique.",
+  "prerequisites": [
+    "jjk:kiyotaka_ijichi/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:kiyotaka_ijichi/ward_seal",
+      "count": 5,
+      "description": "Use Ward Seal 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:kiyotaka_ijichi/retreat",
+      "count": 5,
+      "description": "Use Retreat 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

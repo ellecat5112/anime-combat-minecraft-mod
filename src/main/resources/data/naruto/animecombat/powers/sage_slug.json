@@ -1,0 +1,397 @@
+{
+  "name": "Senjutsu: Shikkotsu Forest Slug Sage",
+  "description": "Natural energy from the slugs of Shikkotsu Forest: corrosive acid and boundless healing.",
+  "icon": "minecraft:verdant_froglight",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/sage",
+    "tier/3",
+    "palette/slug"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:sage_slug/trial"
+    },
+    {
+      "structure": "naruto:swamp_hut",
+      "hint": "Discover a Swamp Hut."
+    },
+    {
+      "boss": "naruto:rogue_sage",
+      "hint": "Defeat Rogue Sage (/function naruto:summon/rogue_sage)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "tongue_slash",
+      "name": "Tongue Slash",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 70,
+        "damage": 12,
+        "scale_spirit": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "naruto:sage_slug/tongue_slash",
+      "tags": [
+        "palette/slug",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_slug/trial"
+        },
+        {
+          "structure": "naruto:swamp_hut",
+          "hint": "Discover a Swamp Hut."
+        },
+        {
+          "boss": "naruto:rogue_sage",
+          "hint": "Defeat Rogue Sage (/function naruto:summon/rogue_sage)."
+        }
+      ]
+    },
+    {
+      "id": "acid_spray",
+      "name": "Acid Spray",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 27
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "damage": 4.8,
+        "scale_spirit": 0.012,
+        "effects": "poison:3:0,weakness:3:0"
+      },
+      "vfx": "naruto:sage_slug/acid_spray",
+      "tags": [
+        "palette/slug",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_slug/trial"
+        },
+        {
+          "structure": "naruto:swamp_hut",
+          "hint": "Discover a Swamp Hut."
+        },
+        {
+          "boss": "naruto:rogue_sage",
+          "hint": "Defeat Rogue Sage (/function naruto:summon/rogue_sage)."
+        }
+      ]
+    },
+    {
+      "id": "slug_split_healing",
+      "name": "Slug Split Healing",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 43.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 12,
+        "absorption": 8,
+        "self_effects": "regeneration:8:1"
+      },
+      "vfx": "naruto:sage_slug/slug_split_healing",
+      "tags": [
+        "palette/slug",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_slug/training",
+          "hint": "Complete the quest 'Senjutsu: Shikkotsu Forest Slug Sage — Training'."
+        }
+      ]
+    },
+    {
+      "id": "corrosive_puddle",
+      "name": "Corrosive Puddle",
+      "requirements": {
+        "spirit": 58,
+        "hp": 32
+      },
+      "costs": {
+        "spirit": 45
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "damage": 3.7,
+        "scale_spirit": 0.012,
+        "effects": "poison:4:0,slowness:3:0"
+      },
+      "vfx": "naruto:sage_slug/corrosive_puddle",
+      "tags": [
+        "palette/slug",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_slug/training",
+          "hint": "Complete the quest 'Senjutsu: Shikkotsu Forest Slug Sage — Training'."
+        }
+      ]
+    },
+    {
+      "id": "sage_art_slug_slam",
+      "name": "Sage Art: Slug Slam",
+      "requirements": {
+        "spirit": 68,
+        "hp": 36
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 4,
+        "launch": 0.8,
+        "damage": 18.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sage_slug/sage_art_slug_slam",
+      "tags": [
+        "palette/slug",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_slug/awakening",
+          "hint": "Complete the quest 'Senjutsu: Shikkotsu Forest Slug Sage — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "sage_art_acid_torrent",
+      "name": "Sage Art: Acid Torrent",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 10.8
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "damage": 33.6,
+        "scale_spirit": 0.012,
+        "effects": "poison:5:1,weakness:5:0"
+      },
+      "vfx": "naruto:sage_slug/sage_art_acid_torrent",
+      "tags": [
+        "palette/slug",
+        "category/sage",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_slug/awakening"
+        }
+      ]
+    },
+    {
+      "id": "mass_healing_network",
+      "name": "Mass Healing Network",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 15
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 20,
+        "absorption": 16,
+        "self_effects": "regeneration:10:2"
+      },
+      "vfx": "naruto:sage_slug/mass_healing_network",
+      "tags": [
+        "palette/slug",
+        "category/sage",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_slug/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "sage_art_great_corrosion",
+      "name": "Sage Art: Great Corrosion",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 14.4
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 8,
+        "duration": 140,
+        "interval": 20,
+        "damage": 10.8,
+        "scale_spirit": 0.012,
+        "effects": "poison:6:1,wither:3:0"
+      },
+      "vfx": "naruto:sage_slug/sage_art_great_corrosion",
+      "tags": [
+        "palette/slug",
+        "category/sage",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_slug/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "slug_sage_mode",
+      "name": "Slug Sage Mode",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20.0
+        },
+        {
+          "stat": "hp",
+          "add": 18.0
+        },
+        {
+          "stat": "defense",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:sage_slug/mode_1_aura",
+      "enter_vfx": "naruto:sage_slug/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sage_slug/awakening",
+          "hint": "Complete the quest 'Senjutsu: Shikkotsu Forest Slug Sage — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "katsuyu_s_blessing",
+      "name": "Katsuyu's Blessing",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 28.0
+        },
+        {
+          "stat": "hp",
+          "add": 26.0
+        },
+        {
+          "stat": "defense",
+          "add": 12.0
+        }
+      ],
+      "aura_vfx": "naruto:sage_slug/mode_2_aura",
+      "enter_vfx": "naruto:sage_slug/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sage_slug/stage_2",
+          "hint": "Complete the quest 'Senjutsu: Shikkotsu Forest Slug Sage — Katsuyu's Blessing'."
+        }
+      ]
+    },
+    {
+      "id": "great_slug_sage",
+      "name": "Great Slug Sage",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 38.0
+        },
+        {
+          "stat": "hp",
+          "add": 36.0
+        },
+        {
+          "stat": "defense",
+          "add": 18.0
+        }
+      ],
+      "aura_vfx": "naruto:sage_slug/mode_3_aura",
+      "enter_vfx": "naruto:sage_slug/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sage_slug/stage_3",
+          "hint": "Complete the quest 'Senjutsu: Shikkotsu Forest Slug Sage — Great Slug Sage'."
+        },
+        {
+          "boss": "naruto:rogue_sage",
+          "count": 2,
+          "hint": "Defeat Rogue Sage twice."
+        }
+      ]
+    }
+  ]
+}

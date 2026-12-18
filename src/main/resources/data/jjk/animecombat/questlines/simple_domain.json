@@ -1,0 +1,14 @@
+{
+  "name": "Path of Simple Domain",
+  "description": "Every step of Simple Domain, from the trial to its mastery.",
+  "steps": [
+    "jjk:simple_domain/trial",
+    "jjk:simple_domain/training"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

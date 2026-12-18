@@ -1,0 +1,34 @@
+{
+  "name": "Homunculus: Puppet Making — Training",
+  "description": "Drill the basics of Homunculus: Puppet Making.",
+  "prerequisites": [
+    "fma:homunculus/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:homunculus/raise_mannequins",
+      "count": 10,
+      "description": "Use Raise Mannequins 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:homunculus/puppet_strings",
+      "count": 6,
+      "description": "Use Puppet Strings 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "name": "Ninpō: Ninja Arts",
+  "description": "Secret ninja arts: hidden mist, shadow possession, mind transfer and insect swarms.",
+  "icon": "minecraft:book",
+  "requirements": {
+    "spirit": 10
+  },
+  "tags": [
+    "naruto/jutsu",
+    "tier/1",
+    "palette/ninja_art"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:ninja_art/trial"
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hiding_in_mist",
+      "name": "Hiding in Mist",
+      "requirements": {
+        "spirit": 10
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 6,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "blindness:3:0",
+        "self_effects": "invisibility:6:0"
+      },
+      "vfx": "naruto:ninja_art/hiding_in_mist",
+      "tags": [
+        "palette/ninja_art",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ninja_art/trial"
+        }
+      ]
+    },
+    {
+      "id": "shadow_possession",
+      "name": "Shadow Possession",
+      "requirements": {
+        "spirit": 12
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 90,
+      "behavior": "animecombat:command",
+      "params": {
+        "range": 14,
+        "angle": 50,
+        "duration": 100,
+        "recoil": 0,
+        "word": "stop",
+        "damage": 4.3,
+        "scale_spirit": 0.012,
+        "effects": "slowness:5:3"
+      },
+      "vfx": "naruto:ninja_art/shadow_possession",
+      "tags": [
+        "palette/ninja_art",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ninja_art/trial"
+        }
+      ]
+    },
+    {
+      "id": "mind_transfer",
+      "name": "Mind Transfer",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 8.1,
+        "scale_spirit": 0.012,
+        "effects": "nausea:6:0,slowness:3:2"
+      },
+      "vfx": "naruto:ninja_art/mind_transfer",
+      "tags": [
+        "palette/ninja_art",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ninja_art/training",
+          "hint": "Complete the quest 'Ninpō: Ninja Arts — Training'."
+        }
+      ]
+    },
+    {
+      "id": "parasitic_insect_swarm",
+      "name": "Parasitic Insect Swarm",
+      "requirements": {
+        "spirit": 19,
+        "stamina": 17
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "damage": 1.9,
+        "scale_spirit": 0.012,
+        "effects": "poison:3:0,hunger:3:0"
+      },
+      "vfx": "naruto:ninja_art/parasitic_insect_swarm",
+      "tags": [
+        "palette/ninja_art",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ninja_art/training",
+          "hint": "Complete the quest 'Ninpō: Ninja Arts — Training'."
+        }
+      ]
+    },
+    {
+      "id": "sexy_technique",
+      "name": "Sexy Technique",
+      "requirements": {
+        "spirit": 24,
+        "stamina": 21
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 70,
+        "damage": 7.9,
+        "scale_spirit": 0.012,
+        "effects": "nausea:3:0,weakness:3:0"
+      },
+      "vfx": "naruto:ninja_art/sexy_technique",
+      "tags": [
+        "palette/ninja_art",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ninja_art/awakening",
+          "hint": "Complete the quest 'Ninpō: Ninja Arts — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "shadow_neck_bind",
+      "name": "Shadow Neck Bind",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 16,
+        "mode": 14
+      },
+      "costs": {
+        "mode": 20,
+        "spirit": 7.2
+      },
+      "cooldown": 108,
+      "behavior": "animecombat:command",
+      "params": {
+        "range": 12,
+        "angle": 50,
+        "duration": 50,
+        "recoil": 0,
+        "word": "crush",
+        "damage": 7,
+        "scale_spirit": 0.012,
+        "effects": "wither:2:0"
+      },
+      "vfx": "naruto:ninja_art/shadow_neck_bind",
+      "tags": [
+        "palette/ninja_art",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ninja_art/awakening"
+        }
+      ]
+    },
+    {
+      "id": "insect_sphere",
+      "name": "Insect Sphere",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 20,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 26,
+        "spirit": 8.8
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 4,
+        "duration": 80,
+        "block": "minecraft:black_concrete",
+        "effects": "poison:4:0"
+      },
+      "vfx": "naruto:ninja_art/insect_sphere",
+      "tags": [
+        "palette/ninja_art",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ninja_art/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "mind_body_switch_clan_formation",
+      "name": "Mind Body Switch: Clan Formation",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 24,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 32,
+        "spirit": 8
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 7,
+        "knockback": 0.6,
+        "damage": 21.6,
+        "scale_spirit": 0.012,
+        "effects": "nausea:6:0,slowness:4:3"
+      },
+      "vfx": "naruto:ninja_art/mind_body_switch_clan_formation",
+      "tags": [
+        "palette/ninja_art",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ninja_art/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "secret_art_stance",
+      "name": "Secret Art Stance",
+      "requirements": {
+        "mode": 14,
+        "spirit": 16
+      },
+      "entry_cost": 22,
+      "drain": 3.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 5
+        },
+        {
+          "stat": "stamina",
+          "add": 2
+        },
+        {
+          "stat": "defense",
+          "add": 1
+        }
+      ],
+      "aura_vfx": "naruto:ninja_art/mode_1_aura",
+      "enter_vfx": "naruto:ninja_art/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ninja_art/awakening",
+          "hint": "Complete the quest 'Ninpō: Ninja Arts — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "shadow_weaving",
+      "name": "Shadow Weaving",
+      "requirements": {
+        "mode": 22,
+        "spirit": 22
+      },
+      "entry_cost": 30,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 12.0
+        },
+        {
+          "stat": "stamina",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:ninja_art/mode_2_aura",
+      "enter_vfx": "naruto:ninja_art/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ninja_art/stage_2",
+          "hint": "Complete the quest 'Ninpō: Ninja Arts — Shadow Weaving'."
+        }
+      ]
+    },
+    {
+      "id": "clan_secret_mastery",
+      "name": "Clan Secret Mastery",
+      "requirements": {
+        "mode": 30,
+        "spirit": 28
+      },
+      "entry_cost": 38,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 11
+        },
+        {
+          "stat": "stamina",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 3
+        }
+      ],
+      "aura_vfx": "naruto:ninja_art/mode_3_aura",
+      "enter_vfx": "naruto:ninja_art/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ninja_art/stage_3",
+          "hint": "Complete the quest 'Ninpō: Ninja Arts — Clan Secret Mastery'."
+        }
+      ]
+    }
+  ]
+}

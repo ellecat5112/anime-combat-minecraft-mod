@@ -1,0 +1,14 @@
+{
+  "name": "Path of Transfigured Human",
+  "description": "Every step of Transfigured Human, from the trial to its mastery.",
+  "steps": [
+    "jjk:transfigured_body/trial",
+    "jjk:transfigured_body/training"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

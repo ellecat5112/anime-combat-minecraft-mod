@@ -1,0 +1,47 @@
+{
+  "name": "Ranmaru's Clan: Penetrating Sight — Awakening",
+  "description": "Awaken the first stage of Ranmaru's Clan: Penetrating Sight's Mode.",
+  "prerequisites": [
+    "naruto:ranmaru/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:ranmaru/weak_point_sight",
+      "count": 5,
+      "description": "Use Weak Point Sight 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:ranmaru/mist_pathfinding",
+      "count": 5,
+      "description": "Use Mist Pathfinding 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:phantom",
+      "count": 12,
+      "description": "Defeat 12 phantoms"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "name": "G Warstaff",
+  "description": "Charles Bernard, aspiring manga artist, sees the future as panels after his G Warstaff cuts someone.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/comedy"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:charles_bernard/trial",
+      "hint": "Complete the quest 'G Warstaff — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "warstaff_slash",
+      "name": "Warstaff Slash",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 24
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 18,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:charles_bernard/warstaff_slash",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:charles_bernard/trial",
+          "hint": "Complete the quest 'G Warstaff — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "next_panel",
+      "name": "Next Panel",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 24
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 8.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:charles_bernard/next_panel",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:charles_bernard/trial",
+          "hint": "Complete the quest 'G Warstaff — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "foresight",
+      "name": "Foresight",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 43.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 10,
+        "self_effects": "speed:10:1"
+      },
+      "vfx": "jjk:charles_bernard/foresight",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:charles_bernard/training",
+          "hint": "Complete the quest 'G Warstaff — Training'."
+        }
+      ]
+    },
+    {
+      "id": "splash_page",
+      "name": "Splash Page",
+      "requirements": {
+        "stamina": 58,
+        "spirit": 32
+      },
+      "costs": {
+        "stamina": 39
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1.2,
+        "damage": 14.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:charles_bernard/splash_page",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:charles_bernard/training",
+          "hint": "Complete the quest 'G Warstaff — Training'."
+        }
+      ]
+    },
+    {
+      "id": "ink_strike",
+      "name": "Ink Strike",
+      "requirements": {
+        "stamina": 68,
+        "spirit": 36
+      },
+      "costs": {
+        "stamina": 27
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 18.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:charles_bernard/ink_strike",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:charles_bernard/awakening",
+          "hint": "Complete the quest 'G Warstaff — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "climax_panel",
+      "name": "Climax Panel",
+      "requirements": {
+        "stamina": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:charles_bernard/climax_panel",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:charles_bernard/mastery",
+          "hint": "Complete the quest 'G Warstaff — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Path of Boar Synthesis",
+  "description": "Every step of Boar Synthesis, from the trial to its mastery.",
+  "steps": [
+    "fma:chimera_boar/trial",
+    "fma:chimera_boar/training",
+    "fma:chimera_boar/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

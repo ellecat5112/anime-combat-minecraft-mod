@@ -1,0 +1,17 @@
+{
+  "name": "Path of Ōtsutsuki Clan",
+  "description": "Every step of Ōtsutsuki Clan: Kekkei Mōra, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:otsutsuki/trial",
+    "naruto:otsutsuki/training",
+    "naruto:otsutsuki/awakening",
+    "naruto:otsutsuki/stage_2",
+    "naruto:otsutsuki/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

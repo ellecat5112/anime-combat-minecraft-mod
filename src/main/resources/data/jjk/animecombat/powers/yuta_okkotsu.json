@@ -1,0 +1,223 @@
+{
+  "name": "Copy",
+  "description": "Yuta Okkotsu, special grade sorcerer. With Rika's help he copies other sorcerers' techniques, and his cursed energy is nearly endless.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/4",
+    "palette/cursed"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:yuta_okkotsu/trial",
+      "hint": "Complete the quest 'Copy — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "craft": "jjk:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "rika",
+      "name": "Rika",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 52.5
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:rika_summon",
+        "count": 1,
+        "duration": 400
+      },
+      "vfx": "jjk:yuta_okkotsu/rika",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuta_okkotsu/trial",
+          "hint": "Complete the quest 'Copy — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "cursed_speech_die",
+      "name": "Cursed Speech: \"Die\"",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 90,
+      "behavior": "animecombat:command",
+      "params": {
+        "range": 10,
+        "angle": 80,
+        "duration": 50,
+        "recoil": 1,
+        "word": "die",
+        "damage": 35,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:yuta_okkotsu/cursed_speech_die",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuta_okkotsu/trial",
+          "hint": "Complete the quest 'Copy — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "katana_draw",
+      "name": "Katana Draw",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 36.4,
+        "stamina": 14
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 24.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:yuta_okkotsu/katana_draw",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuta_okkotsu/training",
+          "hint": "Complete the quest 'Copy — Training'."
+        }
+      ]
+    },
+    {
+      "id": "pure_love_beam",
+      "name": "Pure Love Beam",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 67.2
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "explode": 1.5,
+        "damage": 32.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:yuta_okkotsu/pure_love_beam",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuta_okkotsu/training",
+          "hint": "Complete the quest 'Copy — Training'."
+        }
+      ]
+    },
+    {
+      "id": "reverse_cursed_technique",
+      "name": "Reverse Cursed Technique",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 57.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 20
+      },
+      "vfx": "jjk:yuta_okkotsu/reverse_cursed_technique",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuta_okkotsu/awakening",
+          "hint": "Complete the quest 'Copy — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "domain_expansion_authentic_mutual_love",
+      "name": "Domain Expansion: Authentic Mutual Love",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 11,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 400,
+        "block": "minecraft:gray_concrete",
+        "damage": 8.9,
+        "scale_spirit": 0.012,
+        "scatter": "minecraft:iron_block"
+      },
+      "vfx": "jjk:yuta_okkotsu/domain_expansion_authentic_mutual_love",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuta_okkotsu/mastery",
+          "hint": "Complete the quest 'Copy — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

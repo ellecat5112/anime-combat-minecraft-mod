@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Divine General Mahoraga",
+  "hint": "Holds all of Divine General Mahoraga. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:mahoraga"
+    ],
+    "abilities": [
+      "jjk:mahoraga/sword_of_extermination",
+      "jjk:mahoraga/adaptation",
+      "jjk:mahoraga/wheel_turn",
+      "jjk:mahoraga/divine_fist",
+      "jjk:mahoraga/positive_energy_strike",
+      "jjk:mahoraga/exorcism_ritual"
+    ],
+    "modes": []
+  }
+}

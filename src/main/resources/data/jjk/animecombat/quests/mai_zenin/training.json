@@ -1,0 +1,34 @@
+{
+  "name": "Construction — Training",
+  "description": "Drill the basics of Construction.",
+  "prerequisites": [
+    "jjk:mai_zenin/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:mai_zenin/revolver_shot",
+      "count": 10,
+      "description": "Use Revolver Shot 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:mai_zenin/fan_the_hammer",
+      "count": 6,
+      "description": "Use Fan the Hammer 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

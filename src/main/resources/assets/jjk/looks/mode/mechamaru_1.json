@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "jjk:rigs/mode/mechamaru_1_0",
+      "texture": "jjk:textures/look/mode/mechamaru_1_0.png",
+      "render": "cutout"
+    }
+  ]
+}

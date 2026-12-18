@@ -1,0 +1,24 @@
+{
+  "name": "Technique Scroll: Private Pure Love Train",
+  "hint": "Holds all of Private Pure Love Train. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:kinji_hakari"
+    ],
+    "abilities": [
+      "jjk:kinji_hakari/rough_energy",
+      "jjk:kinji_hakari/shutter_doors",
+      "jjk:kinji_hakari/pachinko_ball_volley",
+      "jjk:kinji_hakari/jab_rush",
+      "jjk:kinji_hakari/pierced_soul_strike",
+      "jjk:kinji_hakari/jackpot_roll",
+      "jjk:kinji_hakari/gambler_s_body",
+      "jjk:kinji_hakari/domain_expansion_idle_death_gamble"
+    ],
+    "modes": []
+  }
+}

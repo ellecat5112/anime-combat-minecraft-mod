@@ -1,0 +1,13 @@
+{
+  "name": "Son Gokū the Four-Tails",
+  "description": "The lava ape.",
+  "entity": "minecraft:magma_cube",
+  "tag": "naruto_son_goku",
+  "min_damage_share": 0.2,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

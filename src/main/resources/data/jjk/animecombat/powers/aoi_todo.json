@@ -1,0 +1,220 @@
+{
+  "name": "Boogie Woogie",
+  "description": "Aoi Todo swaps the places of anything with cursed energy at the clap of his hands — and he is a Black Flash veteran besides.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 65
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/4",
+    "palette/boogie"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:aoi_todo/trial",
+      "hint": "Complete the quest 'Boogie Woogie — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "craft": "jjk:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "boogie_woogie",
+      "name": "Boogie Woogie",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {
+        "stamina": 17.5
+      },
+      "cooldown": 24,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 28,
+        "damage": 8.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:aoi_todo/boogie_woogie",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:aoi_todo/trial",
+          "hint": "Complete the quest 'Boogie Woogie — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "clap_swap",
+      "name": "Clap Swap",
+      "requirements": {
+        "stamina": 69
+      },
+      "costs": {
+        "stamina": 28
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 24,
+        "others": 1,
+        "damage": 8.7,
+        "scale_stamina": 0.012,
+        "effects": "nausea:2:0"
+      },
+      "vfx": "jjk:aoi_todo/clap_swap",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:aoi_todo/trial",
+          "hint": "Complete the quest 'Boogie Woogie — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "black_flash",
+      "name": "Black Flash",
+      "requirements": {
+        "stamina": 75
+      },
+      "costs": {
+        "stamina": 31.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.35,
+        "crit": 2.5,
+        "knockback": 0.8,
+        "damage": 50.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:aoi_todo/black_flash",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:aoi_todo/training",
+          "hint": "Complete the quest 'Boogie Woogie — Training'."
+        }
+      ]
+    },
+    {
+      "id": "takada_chan_fanboy_rush",
+      "name": "Takada-chan Fanboy Rush",
+      "requirements": {
+        "stamina": 83,
+        "spirit": 44
+      },
+      "costs": {
+        "stamina": 45.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 16,
+        "behind": 1,
+        "radius": 0,
+        "damage": 26.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:aoi_todo/takada_chan_fanboy_rush",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:aoi_todo/training",
+          "hint": "Complete the quest 'Boogie Woogie — Training'."
+        }
+      ]
+    },
+    {
+      "id": "brother_s_guard",
+      "name": "Brother's Guard",
+      "requirements": {
+        "stamina": 93,
+        "spirit": 48
+      },
+      "costs": {
+        "stamina": 57.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 12
+      },
+      "vfx": "jjk:aoi_todo/brother_s_guard",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:aoi_todo/awakening",
+          "hint": "Complete the quest 'Boogie Woogie — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "brotherly_bond",
+      "name": "Brotherly Bond",
+      "requirements": {
+        "stamina": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 32,
+        "feint": 1,
+        "damage": 60,
+        "scale_stamina": 0.012,
+        "effects": "nausea:3:0,slowness:2:2"
+      },
+      "vfx": "jjk:aoi_todo/brotherly_bond",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:aoi_todo/mastery",
+          "hint": "Complete the quest 'Boogie Woogie — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

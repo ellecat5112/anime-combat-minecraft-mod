@@ -1,0 +1,36 @@
+{
+  "name": "The Gate — Mastery",
+  "description": "Master The Gate and unlock its ultimate technique: Open the Gate.",
+  "prerequisites": [
+    "fma:the_gate/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:the_gate/the_eye_opens",
+      "count": 5,
+      "description": "Use The Eye Opens 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "again",
+      "type": "kill_entity",
+      "target": "#fma:enemies",
+      "count": 22,
+      "description": "Defeat 22 homunculi or monsters"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

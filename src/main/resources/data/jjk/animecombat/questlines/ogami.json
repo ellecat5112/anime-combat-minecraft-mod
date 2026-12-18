@@ -1,0 +1,16 @@
+{
+  "name": "Path of Séance",
+  "description": "Every step of Séance, from the trial to its mastery.",
+  "steps": [
+    "jjk:ogami/trial",
+    "jjk:ogami/training",
+    "jjk:ogami/awakening",
+    "jjk:ogami/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

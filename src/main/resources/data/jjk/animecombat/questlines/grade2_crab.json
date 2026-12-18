@@ -1,0 +1,16 @@
+{
+  "name": "Path of Pincer Grip",
+  "description": "Every step of Pincer Grip, from the trial to its mastery.",
+  "steps": [
+    "jjk:grade2_crab/trial",
+    "jjk:grade2_crab/training",
+    "jjk:grade2_crab/awakening",
+    "jjk:grade2_crab/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

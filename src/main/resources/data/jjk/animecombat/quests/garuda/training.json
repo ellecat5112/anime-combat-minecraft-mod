@@ -1,0 +1,34 @@
+{
+  "name": "Garuda — Training",
+  "description": "Drill the basics of Garuda.",
+  "prerequisites": [
+    "jjk:garuda/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:garuda/mass_slam",
+      "count": 10,
+      "description": "Use Mass Slam 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:garuda/tail_whip",
+      "count": 6,
+      "description": "Use Tail Whip 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

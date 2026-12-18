@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Yanaru Clan: Shared Consciousness",
+  "hint": "A sealed scroll holding all of Yanaru Clan: Shared Consciousness. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:yanaru"
+    ],
+    "abilities": [
+      "naruto:yanaru/linked_clones",
+      "naruto:yanaru/clone_ambush",
+      "naruto:yanaru/memory_flash",
+      "naruto:yanaru/pooled_senses",
+      "naruto:yanaru/coordinated_strike",
+      "naruto:yanaru/mirror_formation",
+      "naruto:yanaru/clone_swarm",
+      "naruto:yanaru/collective_assault"
+    ],
+    "modes": [
+      "naruto:yanaru/shared_mind",
+      "naruto:yanaru/hive_link",
+      "naruto:yanaru/one_thousand_minds"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Path of Construction",
+  "description": "Every step of Construction, from the trial to its mastery.",
+  "steps": [
+    "jjk:mai_zenin/trial",
+    "jjk:mai_zenin/training",
+    "jjk:mai_zenin/awakening",
+    "jjk:mai_zenin/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

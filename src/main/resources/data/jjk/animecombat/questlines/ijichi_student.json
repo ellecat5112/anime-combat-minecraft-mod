@@ -1,0 +1,16 @@
+{
+  "name": "Path of Veil Technique",
+  "description": "Every step of Veil Technique: Student, from the trial to its mastery.",
+  "steps": [
+    "jjk:ijichi_student/trial",
+    "jjk:ijichi_student/training",
+    "jjk:ijichi_student/awakening",
+    "jjk:ijichi_student/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Rabbit's Foot",
+  "hint": "Holds all of Rabbit's Foot. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:kou_usami"
+    ],
+    "abilities": [
+      "jjk:kou_usami/hop_kick",
+      "jjk:kou_usami/lucky_charm",
+      "jjk:kou_usami/bounce",
+      "jjk:kou_usami/rabbit_punch",
+      "jjk:kou_usami/hare_rush",
+      "jjk:kou_usami/moon_rabbit"
+    ],
+    "modes": []
+  }
+}

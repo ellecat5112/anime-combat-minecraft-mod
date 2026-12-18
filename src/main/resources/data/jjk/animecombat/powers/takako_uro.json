@@ -1,0 +1,228 @@
+{
+  "name": "Sky Manipulation",
+  "description": "Takako Uro, once captain of the Fujiwara assassins, handles the sky itself like a sheet of cloth.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/4",
+    "palette/sky"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:takako_uro/trial",
+      "hint": "Complete the quest 'Sky Manipulation — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "craft": "jjk:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "thin_ice_breaker",
+      "name": "Thin Ice Breaker",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 41
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "knockback": 1.6,
+        "damage": 21.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:takako_uro/thin_ice_breaker",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:takako_uro/trial",
+          "hint": "Complete the quest 'Sky Manipulation — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "sky_fold",
+      "name": "Sky Fold",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 5,
+        "height": 3,
+        "duration": 100,
+        "block": "minecraft:light_blue_stained_glass",
+        "damage": 5.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:takako_uro/sky_fold",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:takako_uro/trial",
+          "hint": "Complete the quest 'Sky Manipulation — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "flipped_sky",
+      "name": "Flipped Sky",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 3.5,
+        "launch": 1.2,
+        "damage": 21.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:takako_uro/flipped_sky",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:takako_uro/training",
+          "hint": "Complete the quest 'Sky Manipulation — Training'."
+        }
+      ]
+    },
+    {
+      "id": "sky_step",
+      "name": "Sky Step",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 35,
+        "stamina": 14
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 13.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:takako_uro/sky_step",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:takako_uro/training",
+          "hint": "Complete the quest 'Sky Manipulation — Training'."
+        }
+      ]
+    },
+    {
+      "id": "wrapping_sky",
+      "name": "Wrapping Sky",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 52.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:light_blue_stained_glass",
+        "damage": 10.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:takako_uro/wrapping_sky",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:takako_uro/awakening",
+          "hint": "Complete the quest 'Sky Manipulation — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "sky_manipulation_collapse",
+      "name": "Sky Manipulation: Collapse",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 4.8,
+        "launch": -1.2,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:takako_uro/sky_manipulation_collapse",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:takako_uro/mastery",
+          "hint": "Complete the quest 'Sky Manipulation — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

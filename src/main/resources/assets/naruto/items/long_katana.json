@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "naruto:item/tool/fanon/long_katana",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -2564637
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -11915491
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -13935218
+      }
+    ]
+  }
+}

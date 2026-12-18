@@ -1,0 +1,43 @@
+{
+  "name": "Jiton: Magnet Release — Iron Sand Armour",
+  "description": "Push Jiton: Magnet Release's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:jiton/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:jiton/magnetic_field",
+      "count": 3,
+      "description": "Enter Magnetic Field 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:jiton/iron_sand_world_method",
+      "count": 5,
+      "description": "Use Iron Sand World Method 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 34,
+      "description": "Reach 34 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    }
+  ]
+}

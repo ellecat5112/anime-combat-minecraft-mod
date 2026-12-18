@@ -1,0 +1,217 @@
+{
+  "name": "Divergent Fist",
+  "description": "Yuji Itadori: superhuman strength, a delayed second impact of cursed energy, Black Flash after Black Flash, and in the end Sukuna's own Shrine.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/fist"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:yuji_itadori/trial",
+      "hint": "Complete the quest 'Divergent Fist — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "divergent_fist",
+      "name": "Divergent Fist",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 23.4
+      },
+      "cooldown": 54,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.7,
+        "echo": 0.6,
+        "damage": 16.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:yuji_itadori/divergent_fist",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuji_itadori/trial",
+          "hint": "Complete the quest 'Divergent Fist — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "black_flash",
+      "name": "Black Flash",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 24
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.5,
+        "knockback": 0.8,
+        "damage": 34.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:yuji_itadori/black_flash",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuji_itadori/trial",
+          "hint": "Complete the quest 'Divergent Fist — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "manji_kick",
+      "name": "Manji Kick",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "launch": 0.8,
+        "damage": 13.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:yuji_itadori/manji_kick",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuji_itadori/training",
+          "hint": "Complete the quest 'Divergent Fist — Training'."
+        }
+      ]
+    },
+    {
+      "id": "piercing_blood",
+      "name": "Piercing Blood",
+      "requirements": {
+        "stamina": 58,
+        "spirit": 32
+      },
+      "costs": {
+        "stamina": 36
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 32,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 14.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:yuji_itadori/piercing_blood",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuji_itadori/training",
+          "hint": "Complete the quest 'Divergent Fist — Training'."
+        }
+      ]
+    },
+    {
+      "id": "shrine_dismantle",
+      "name": "Shrine: Dismantle",
+      "requirements": {
+        "stamina": 68,
+        "spirit": 36
+      },
+      "costs": {
+        "stamina": 33
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 22,
+        "count": 2,
+        "width": 0.6,
+        "damage": 15.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:yuji_itadori/shrine_dismantle",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuji_itadori/awakening",
+          "hint": "Complete the quest 'Divergent Fist — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "domain_expansion_itadori_s_domain",
+      "name": "Domain Expansion: Itadori's Domain",
+      "requirements": {
+        "stamina": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 45
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 9,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 400,
+        "block": "minecraft:gray_concrete",
+        "damage": 5.5,
+        "scale_stamina": 0.012,
+        "effects": "weakness:3:0",
+        "scatter": "minecraft:polished_andesite"
+      },
+      "vfx": "jjk:yuji_itadori/domain_expansion_itadori_s_domain",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuji_itadori/mastery",
+          "hint": "Complete the quest 'Divergent Fist — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

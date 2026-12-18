@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Cursed Corpse: Takeru",
+  "hint": "Holds all of Cursed Corpse: Takeru. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:takeru"
+    ],
+    "abilities": [
+      "jjk:takeru/stitched_fist",
+      "jjk:takeru/lunge",
+      "jjk:takeru/core_pulse",
+      "jjk:takeru/guard",
+      "jjk:takeru/throw",
+      "jjk:takeru/core_overload"
+    ],
+    "modes": []
+  }
+}

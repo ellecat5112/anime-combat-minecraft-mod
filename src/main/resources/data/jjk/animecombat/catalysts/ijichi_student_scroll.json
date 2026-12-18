@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Veil Technique: Student",
+  "hint": "Holds all of Veil Technique: Student. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:ijichi_student"
+    ],
+    "abilities": [
+      "jjk:ijichi_student/curtain",
+      "jjk:ijichi_student/little_wall",
+      "jjk:ijichi_student/run",
+      "jjk:ijichi_student/ward_tag",
+      "jjk:ijichi_student/cheer_on",
+      "jjk:ijichi_student/first_veil"
+    ],
+    "modes": []
+  }
+}

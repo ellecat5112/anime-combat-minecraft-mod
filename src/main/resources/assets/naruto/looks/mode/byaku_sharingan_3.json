@@ -1,0 +1,28 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/byaku_sharingan_3_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/byaku_sharingan_3_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/byaku_sharingan_3_2.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/byaku_sharingan_3_3.png",
+      "inflate": 0.035,
+      "render": "cutout"
+    }
+  ]
+}

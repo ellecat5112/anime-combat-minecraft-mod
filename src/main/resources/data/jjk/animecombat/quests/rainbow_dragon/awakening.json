@@ -1,0 +1,40 @@
+{
+  "name": "Unbreakable Coil — Awakening",
+  "description": "Draw out the rest of Unbreakable Coil.",
+  "prerequisites": [
+    "jjk:rainbow_dragon/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:rainbow_dragon/tail_lash",
+      "count": 5,
+      "description": "Use Tail Lash 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:rainbow_dragon/scale_barrage",
+      "count": 5,
+      "description": "Use Scale Barrage 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

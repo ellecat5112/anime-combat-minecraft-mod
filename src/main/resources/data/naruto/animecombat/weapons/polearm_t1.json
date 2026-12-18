@@ -1,0 +1,28 @@
+{
+  "name": "Polearms (Common)",
+  "description": "Ninja tools of the polearms family, tier 1.",
+  "icon": "naruto:bo_staff",
+  "requirements": {
+    "stamina": 10
+  },
+  "items": [
+    "#naruto:weapons/polearm_t1"
+  ],
+  "damage_bonus": 0.5,
+  "synergies": [
+    {
+      "power": "naruto:bukijutsu",
+      "damage_multiplier": 1.12
+    },
+    {
+      "power": "naruto:taijutsu",
+      "damage_multiplier": 1.12
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:academy/polearm",
+      "hint": "Complete the Academy lesson: Polearms."
+    }
+  ]
+}

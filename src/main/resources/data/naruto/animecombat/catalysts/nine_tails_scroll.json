@@ -1,0 +1,32 @@
+{
+  "name": "Scroll: Tailed Beast: Kurama the Nine-Tails",
+  "hint": "A sealed scroll holding all of Tailed Beast: Kurama the Nine-Tails. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:nine_tails"
+    ],
+    "abilities": [
+      "naruto:nine_tails/chakra_arm_swipe",
+      "naruto:nine_tails/fox_fire_claws",
+      "naruto:nine_tails/chakra_shroud_roar",
+      "naruto:nine_tails/tailed_beast_bullet",
+      "naruto:nine_tails/nine_tailed_grasp",
+      "naruto:nine_tails/rasengan_chakra_arms",
+      "naruto:nine_tails/mini_tailed_beast_ball",
+      "naruto:nine_tails/tailed_beast_rasengan",
+      "naruto:nine_tails/super_tailed_beast_rasenshuriken",
+      "naruto:nine_tails/kurama_link_baryon_strike"
+    ],
+    "modes": [
+      "naruto:nine_tails/jinchuriki_cloak",
+      "naruto:nine_tails/version_1_one_tail",
+      "naruto:nine_tails/version_2_four_tails",
+      "naruto:nine_tails/nine_tails_chakra_mode",
+      "naruto:nine_tails/kurama_link_mode"
+    ]
+  }
+}

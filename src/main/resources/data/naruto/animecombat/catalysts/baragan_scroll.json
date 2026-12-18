@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Baragan > Shiroikiba Baragan: Rose Eye",
+  "hint": "A sealed scroll holding all of Baragan > Shiroikiba Baragan: Rose Eye. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:baragan"
+    ],
+    "abilities": [
+      "naruto:baragan/thorn_gaze",
+      "naruto:baragan/petal_storm",
+      "naruto:baragan/briar_prison",
+      "naruto:baragan/rose_bloom_burst",
+      "naruto:baragan/rose_thorn_volley",
+      "naruto:baragan/garden_of_thorns",
+      "naruto:baragan/crimson_petal_tempest",
+      "naruto:baragan/white_fang_rose"
+    ],
+    "modes": [
+      "naruto:baragan/baragan",
+      "naruto:baragan/blooming_rose",
+      "naruto:baragan/shiroikiba_baragan"
+    ]
+  }
+}

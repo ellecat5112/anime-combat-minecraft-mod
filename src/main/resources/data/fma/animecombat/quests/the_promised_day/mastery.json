@@ -1,0 +1,29 @@
+{
+  "name": "The Promised Day — Mastery",
+  "description": "Master The Promised Day and unlock its ultimate technique: The Day of the Eclipse.",
+  "prerequisites": [
+    "fma:the_promised_day/training"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:the_promised_day/tectonic_stillness",
+      "count": 5,
+      "description": "Use Tectonic Stillness 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

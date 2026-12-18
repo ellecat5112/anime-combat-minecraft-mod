@@ -1,0 +1,15 @@
+{
+  "name": "Path of Blood Rune",
+  "description": "Every step of Blood Rune, from the trial to its mastery.",
+  "steps": [
+    "fma:blood_rune/trial",
+    "fma:blood_rune/training",
+    "fma:blood_rune/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "fma:rush_valley_automail"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "fma:rush_valley_automail"
+      }
+    ]
+  }
+}

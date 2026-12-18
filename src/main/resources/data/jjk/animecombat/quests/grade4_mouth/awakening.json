@@ -1,0 +1,40 @@
+{
+  "name": "Gnawing Hunger — Awakening",
+  "description": "Draw out the rest of Gnawing Hunger.",
+  "prerequisites": [
+    "jjk:grade4_mouth/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:grade4_mouth/chatter",
+      "count": 5,
+      "description": "Use Chatter 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:grade4_mouth/gulp",
+      "count": 5,
+      "description": "Use Gulp 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 14,
+      "description": "Reach 14 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

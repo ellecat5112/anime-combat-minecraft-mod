@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Okkotsu Bloodline",
+  "hint": "Holds all of Okkotsu Bloodline. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:yuka_okkotsu"
+    ],
+    "abilities": [
+      "jjk:yuka_okkotsu/blade_draw",
+      "jjk:yuka_okkotsu/cursed_wave",
+      "jjk:yuka_okkotsu/heirloom_cut",
+      "jjk:yuka_okkotsu/inherited_guard",
+      "jjk:yuka_okkotsu/rush",
+      "jjk:yuka_okkotsu/okkotsu_legacy"
+    ],
+    "modes": []
+  }
+}

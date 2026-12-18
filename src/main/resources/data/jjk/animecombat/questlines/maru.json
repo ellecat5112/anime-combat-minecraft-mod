@@ -1,0 +1,16 @@
+{
+  "name": "Path of Simurian Arts",
+  "description": "Every step of Simurian Arts: Maru, from the trial to its mastery.",
+  "steps": [
+    "jjk:maru/trial",
+    "jjk:maru/training",
+    "jjk:maru/awakening",
+    "jjk:maru/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

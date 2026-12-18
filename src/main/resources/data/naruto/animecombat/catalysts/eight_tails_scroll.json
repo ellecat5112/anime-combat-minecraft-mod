@@ -1,0 +1,30 @@
+{
+  "name": "Scroll: Tailed Beast: Gyūki the Eight-Tails",
+  "hint": "A sealed scroll holding all of Tailed Beast: Gyūki the Eight-Tails. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:eight_tails"
+    ],
+    "abilities": [
+      "naruto:eight_tails/lariat",
+      "naruto:eight_tails/ink_creation",
+      "naruto:eight_tails/tentacle_grab",
+      "naruto:eight_tails/octopus_hold",
+      "naruto:eight_tails/ink_cannon",
+      "naruto:eight_tails/octopus_hold_lariat",
+      "naruto:eight_tails/eight_tentacle_barrage",
+      "naruto:eight_tails/ink_storm",
+      "naruto:eight_tails/tailed_beast_ball_barrage"
+    ],
+    "modes": [
+      "naruto:eight_tails/jinchuriki_cloak",
+      "naruto:eight_tails/version_1_tentacle_cloak",
+      "naruto:eight_tails/version_2",
+      "naruto:eight_tails/gyuki_full_release"
+    ]
+  }
+}

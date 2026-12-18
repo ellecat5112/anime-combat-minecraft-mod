@@ -1,0 +1,203 @@
+{
+  "name": "Drain Haunt",
+  "description": "A grade 3 curse of the school washroom legend: wet hands that drag you down.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "spirit": 10
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/1",
+    "palette/tide"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:grade3_toilet/trial",
+      "hint": "Complete the quest 'Drain Haunt — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "grabbing_hand",
+      "name": "Grabbing Hand",
+      "requirements": {
+        "spirit": 10
+      },
+      "costs": {
+        "spirit": 16
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 5,
+        "pull": 1.2,
+        "damage": 3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:grade3_toilet/grabbing_hand",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade3_toilet/trial",
+          "hint": "Complete the quest 'Drain Haunt — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "splash",
+      "name": "Splash",
+      "requirements": {
+        "spirit": 12
+      },
+      "costs": {
+        "spirit": 18
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 6.5,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:0"
+      },
+      "vfx": "jjk:grade3_toilet/splash",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade3_toilet/trial",
+          "hint": "Complete the quest 'Drain Haunt — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "drain",
+      "name": "Drain",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 21
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 13.6,
+        "radius": 3.4,
+        "duration": 100,
+        "interval": 20,
+        "damage": 1.3,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:0"
+      },
+      "vfx": "jjk:grade3_toilet/drain",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade3_toilet/training",
+          "hint": "Complete the quest 'Drain Haunt — Training'."
+        }
+      ]
+    },
+    {
+      "id": "gurgle",
+      "name": "Gurgle",
+      "requirements": {
+        "spirit": 19,
+        "stamina": 17
+      },
+      "costs": {
+        "spirit": 12
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 23.8,
+        "damage": 6.5,
+        "scale_spirit": 0.012,
+        "effects": "nausea:2:0"
+      },
+      "vfx": "jjk:grade3_toilet/gurgle",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade3_toilet/training",
+          "hint": "Complete the quest 'Drain Haunt — Training'."
+        }
+      ]
+    },
+    {
+      "id": "flush",
+      "name": "Flush",
+      "requirements": {
+        "spirit": 24,
+        "stamina": 21
+      },
+      "costs": {
+        "spirit": 21
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 3.8,
+        "knockback": 1,
+        "damage": 5.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:grade3_toilet/flush",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade3_toilet/awakening",
+          "hint": "Complete the quest 'Drain Haunt — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "bottomless_drain",
+      "name": "Bottomless Drain",
+      "requirements": {
+        "spirit": 25,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 30
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "pull": 0.4,
+        "damage": 2.7,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:1"
+      },
+      "vfx": "jjk:grade3_toilet/bottomless_drain",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade3_toilet/mastery",
+          "hint": "Complete the quest 'Drain Haunt — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

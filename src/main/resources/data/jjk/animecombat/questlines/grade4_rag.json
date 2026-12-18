@@ -1,0 +1,16 @@
+{
+  "name": "Path of Fluttering Grudge",
+  "description": "Every step of Fluttering Grudge, from the trial to its mastery.",
+  "steps": [
+    "jjk:grade4_rag/trial",
+    "jjk:grade4_rag/training",
+    "jjk:grade4_rag/awakening",
+    "jjk:grade4_rag/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

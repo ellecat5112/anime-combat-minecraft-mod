@@ -1,0 +1,197 @@
+{
+  "name": "Lure Song",
+  "description": "A Culling Game player. Her technique is not shown; this luring song is the pack's own. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/2",
+    "palette/sound",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:remi/trial",
+      "hint": "Complete the quest 'Lure Song — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "siren_note",
+      "name": "Siren Note",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "damage": 4.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:remi/siren_note",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:remi/trial",
+          "hint": "Complete the quest 'Lure Song — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "off_key",
+      "name": "Off-Key",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 70,
+        "damage": 9.4,
+        "scale_spirit": 0.012,
+        "effects": "nausea:3:0"
+      },
+      "vfx": "jjk:remi/off_key",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:remi/trial",
+          "hint": "Complete the quest 'Lure Song — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "lullaby",
+      "name": "Lullaby",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 25
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 7,
+        "angle": 70,
+        "damage": 10.1,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:2"
+      },
+      "vfx": "jjk:remi/lullaby",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:remi/training",
+          "hint": "Complete the quest 'Lure Song — Training'."
+        }
+      ]
+    },
+    {
+      "id": "vanishing_act",
+      "name": "Vanishing Act",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 25,
+        "stamina": 10
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 7.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:remi/vanishing_act",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:remi/training",
+          "hint": "Complete the quest 'Lure Song — Training'."
+        }
+      ]
+    },
+    {
+      "id": "encore",
+      "name": "Encore",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 41.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "regeneration:4:1"
+      },
+      "vfx": "jjk:remi/encore",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:remi/awakening",
+          "hint": "Complete the quest 'Lure Song — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "siren_s_call",
+      "name": "Siren's Call",
+      "requirements": {
+        "spirit": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 14,
+        "pull": 1.2,
+        "damage": 7.7,
+        "scale_spirit": 0.012,
+        "effects": "nausea:4:0"
+      },
+      "vfx": "jjk:remi/siren_s_call",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:remi/mastery",
+          "hint": "Complete the quest 'Lure Song — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

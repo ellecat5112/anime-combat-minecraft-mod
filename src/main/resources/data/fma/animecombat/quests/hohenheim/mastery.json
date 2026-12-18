@@ -1,0 +1,36 @@
+{
+  "name": "Hohenheim: Living Philosopher's Stone — Mastery",
+  "description": "Master Hohenheim: Living Philosopher's Stone and unlock its ultimate technique: Counter-Transmutation of Amestris.",
+  "prerequisites": [
+    "fma:hohenheim/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:hohenheim/countercircle",
+      "count": 5,
+      "description": "Use Countercircle 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "fma:spar",
+      "count": 3,
+      "description": "Spar with alchemists or soldiers until they yield (3)"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

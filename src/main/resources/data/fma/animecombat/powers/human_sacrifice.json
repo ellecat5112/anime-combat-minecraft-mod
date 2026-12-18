@@ -1,0 +1,197 @@
+{
+  "name": "Human Sacrifice",
+  "description": "The price of every philosopher's stone: living people, fed to a circle. This power spends life, yours and theirs, for strength. Its techniques are the pack's own design.",
+  "icon": "minecraft:brewing_stand",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "fma/alchemy",
+    "tier/4",
+    "palette/ouroboros",
+    "fma/invented",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:human_sacrifice/trial",
+      "hint": "Complete the quest 'Human Sacrifice — Trial'."
+    },
+    {
+      "structure": "fma:stronghold",
+      "hint": "Discover a Stronghold."
+    },
+    {
+      "craft": "fma:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "blood_tribute",
+      "name": "Blood Tribute",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 43.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:2,wither:4:0"
+      },
+      "vfx": "fma:human_sacrifice/blood_tribute",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:human_sacrifice/trial",
+          "hint": "Complete the quest 'Human Sacrifice — Trial'."
+        },
+        {
+          "structure": "fma:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "soul_harvest",
+      "name": "Soul Harvest",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 36.4
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.1,
+        "magic": 1,
+        "lifesteal": 0.5,
+        "damage": 22.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:human_sacrifice/soul_harvest",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:human_sacrifice/trial",
+          "hint": "Complete the quest 'Human Sacrifice — Trial'."
+        },
+        {
+          "structure": "fma:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "red_circle",
+      "name": "Red Circle",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 49
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 6,
+        "duration": 100,
+        "interval": 20,
+        "damage": 4.7,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "fma:human_sacrifice/red_circle",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:human_sacrifice/training",
+          "hint": "Complete the quest 'Human Sacrifice — Training'."
+        }
+      ]
+    },
+    {
+      "id": "offering",
+      "name": "Offering",
+      "requirements": {
+        "spirit": 83,
+        "hp": 44
+      },
+      "costs": {
+        "spirit": 28
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:mark",
+      "params": {
+        "range": 28,
+        "duration": 300,
+        "count": 3,
+        "spread": 30,
+        "damage": 16.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:human_sacrifice/offering",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:human_sacrifice/training",
+          "hint": "Complete the quest 'Human Sacrifice — Training'."
+        }
+      ]
+    },
+    {
+      "id": "sacrificial_array",
+      "name": "Sacrificial Array",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:resonance",
+      "params": {
+        "range": 87,
+        "radius": 4,
+        "consume": 1,
+        "damage": 60,
+        "scale_spirit": 0.012,
+        "effects": "wither:5:0"
+      },
+      "vfx": "fma:human_sacrifice/sacrificial_array",
+      "tags": [
+        "category/alchemy",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:human_sacrifice/mastery",
+          "hint": "Complete the quest 'Human Sacrifice — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

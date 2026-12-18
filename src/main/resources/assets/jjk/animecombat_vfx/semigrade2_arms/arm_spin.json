@@ -1,0 +1,62 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.warden.sonic_charge",
+      "volume": 1.0,
+      "pitch": 1.1,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "offset": [
+        0,
+        0.2,
+        0
+      ],
+      "start_radius": 0.5,
+      "end_radius": 5,
+      "duration": 8,
+      "segments": 40,
+      "color": "#2A1F5C"
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "delay": 2,
+      "offset": [
+        0,
+        1.0,
+        0
+      ],
+      "start_radius": 0.3,
+      "end_radius": 4.5,
+      "duration": 8,
+      "segments": 32,
+      "color": "#7A5CFF"
+    },
+    {
+      "type": "burst",
+      "anchor": "source",
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:squid_ink",
+      "count": 30,
+      "spread": 1.0,
+      "speed": 0.4
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.12,
+      "shake_ticks": 4,
+      "fov_punch": 0.02,
+      "radius": 0
+    }
+  ]
+}

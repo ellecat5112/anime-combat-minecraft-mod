@@ -1,0 +1,203 @@
+{
+  "name": "Ratio Technique",
+  "description": "Kento Nanami draws a line through any target at a 7:3 ratio and forces a critical hit there. After hours, he binds a vow to grow stronger.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/boogie"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:kento_nanami/trial",
+      "hint": "Complete the quest 'Ratio Technique — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "7_3_ratio",
+      "name": "7:3 Ratio",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 21
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "weakpoint": 1,
+        "crit": 1.6,
+        "damage": 28,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:kento_nanami/7_3_ratio",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kento_nanami/trial",
+          "hint": "Complete the quest 'Ratio Technique — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "collapse",
+      "name": "Collapse",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 42.9
+      },
+      "cooldown": 84,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 26,
+        "radius": 4.1,
+        "launch": 0.6,
+        "damage": 19.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:kento_nanami/collapse",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kento_nanami/trial",
+          "hint": "Complete the quest 'Ratio Technique — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "bandaged_blade",
+      "name": "Bandaged Blade",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 24
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 13.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:kento_nanami/bandaged_blade",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kento_nanami/training",
+          "hint": "Complete the quest 'Ratio Technique — Training'."
+        }
+      ]
+    },
+    {
+      "id": "overtime",
+      "name": "Overtime",
+      "requirements": {
+        "stamina": 58,
+        "spirit": 32
+      },
+      "costs": {
+        "stamina": 46.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:20:1,speed:20:0"
+      },
+      "vfx": "jjk:kento_nanami/overtime",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kento_nanami/training",
+          "hint": "Complete the quest 'Ratio Technique — Training'."
+        }
+      ]
+    },
+    {
+      "id": "measured_guard",
+      "name": "Measured Guard",
+      "requirements": {
+        "stamina": 68,
+        "spirit": 36
+      },
+      "costs": {
+        "stamina": 49.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 12
+      },
+      "vfx": "jjk:kento_nanami/measured_guard",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kento_nanami/awakening",
+          "hint": "Complete the quest 'Ratio Technique — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "overtime_collapse",
+      "name": "Overtime: Collapse",
+      "requirements": {
+        "stamina": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 4.8,
+        "launch": 1,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:kento_nanami/overtime_collapse",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kento_nanami/mastery",
+          "hint": "Complete the quest 'Ratio Technique — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

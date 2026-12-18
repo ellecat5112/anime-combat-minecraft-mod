@@ -1,0 +1,400 @@
+{
+  "name": "Senjutsu: Wood Sage Mode",
+  "description": "The First Hokage's sage art: wood made from natural energy at an impossible scale.",
+  "icon": "minecraft:verdant_froglight",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/sage",
+    "tier/3",
+    "palette/woodsage"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:sage_wood/trial"
+    },
+    {
+      "structure": "naruto:mansion",
+      "hint": "Discover a Mansion."
+    },
+    {
+      "boss": "naruto:rogue_sage",
+      "hint": "Defeat Rogue Sage (/function naruto:summon/rogue_sage)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sage_art_wood_dragon",
+      "name": "Sage Art: Wood Dragon",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 35.1
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "pull": 0.8,
+        "damage": 15.6,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "naruto:sage_wood/sage_art_wood_dragon",
+      "tags": [
+        "palette/woodsage",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_wood/trial"
+        },
+        {
+          "structure": "naruto:mansion",
+          "hint": "Discover a Mansion."
+        },
+        {
+          "boss": "naruto:rogue_sage",
+          "hint": "Defeat Rogue Sage (/function naruto:summon/rogue_sage)."
+        }
+      ]
+    },
+    {
+      "id": "sage_art_gate_of_the_great_god",
+      "name": "Sage Art: Gate of the Great God",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:red_concrete",
+        "damage": 6.5,
+        "scale_spirit": 0.012,
+        "effects": "slowness:5:3"
+      },
+      "vfx": "naruto:sage_wood/sage_art_gate_of_the_great_god",
+      "tags": [
+        "palette/woodsage",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_wood/trial"
+        },
+        {
+          "structure": "naruto:mansion",
+          "hint": "Discover a Mansion."
+        },
+        {
+          "boss": "naruto:rogue_sage",
+          "hint": "Defeat Rogue Sage (/function naruto:summon/rogue_sage)."
+        }
+      ]
+    },
+    {
+      "id": "sage_art_hand_spikes",
+      "name": "Sage Art: Hand Spikes",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 3,
+        "height": 3,
+        "duration": 50,
+        "block": "minecraft:oak_log",
+        "damage": 11.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sage_wood/sage_art_hand_spikes",
+      "tags": [
+        "palette/woodsage",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_wood/training",
+          "hint": "Complete the quest 'Senjutsu: Wood Sage Mode — Training'."
+        }
+      ]
+    },
+    {
+      "id": "sage_art_wood_golem_strike",
+      "name": "Sage Art: Wood Golem Strike",
+      "requirements": {
+        "spirit": 58,
+        "hp": 32
+      },
+      "costs": {
+        "spirit": 50.7
+      },
+      "cooldown": 84,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 26,
+        "radius": 5,
+        "launch": 1.2,
+        "damage": 22.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sage_wood/sage_art_wood_golem_strike",
+      "tags": [
+        "palette/woodsage",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_wood/training",
+          "hint": "Complete the quest 'Senjutsu: Wood Sage Mode — Training'."
+        }
+      ]
+    },
+    {
+      "id": "sage_healing",
+      "name": "Sage Healing",
+      "requirements": {
+        "spirit": 68,
+        "hp": 36
+      },
+      "costs": {
+        "spirit": 49.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 12,
+        "self_effects": "regeneration:8:1"
+      },
+      "vfx": "naruto:sage_wood/sage_healing",
+      "tags": [
+        "palette/woodsage",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_wood/awakening",
+          "hint": "Complete the quest 'Senjutsu: Wood Sage Mode — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "wood_golem_technique",
+      "name": "Wood Golem Technique",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 18
+      },
+      "cooldown": 720,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:iron_golem",
+        "count": 2,
+        "duration": 500,
+        "health": 120
+      },
+      "vfx": "naruto:sage_wood/wood_golem_technique",
+      "tags": [
+        "palette/woodsage",
+        "category/sage",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_wood/awakening"
+        }
+      ]
+    },
+    {
+      "id": "top_transformation_buddha",
+      "name": "Top Transformation Buddha",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 9.6
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 12,
+        "spread": 60,
+        "range": 32.6,
+        "knockback": 1.4,
+        "damage": 14.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sage_wood/top_transformation_buddha",
+      "tags": [
+        "palette/woodsage",
+        "category/sage",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_wood/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "true_several_thousand_hands",
+      "name": "True Several Thousand Hands",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 12
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 9,
+        "launch": 1.8,
+        "damage": 50.4,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:3"
+      },
+      "vfx": "naruto:sage_wood/true_several_thousand_hands",
+      "tags": [
+        "palette/woodsage",
+        "category/sage",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_wood/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "wood_sage_mode",
+      "name": "Wood Sage Mode",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 24.0
+        },
+        {
+          "stat": "hp",
+          "add": 20.0
+        },
+        {
+          "stat": "defense",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:sage_wood/mode_1_aura",
+      "enter_vfx": "naruto:sage_wood/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sage_wood/awakening",
+          "hint": "Complete the quest 'Senjutsu: Wood Sage Mode — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "myriad_wood_sage",
+      "name": "Myriad Wood Sage",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 34.0
+        },
+        {
+          "stat": "hp",
+          "add": 28.0
+        },
+        {
+          "stat": "defense",
+          "add": 16.0
+        }
+      ],
+      "aura_vfx": "naruto:sage_wood/mode_2_aura",
+      "enter_vfx": "naruto:sage_wood/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sage_wood/stage_2",
+          "hint": "Complete the quest 'Senjutsu: Wood Sage Mode — Myriad Wood Sage'."
+        }
+      ]
+    },
+    {
+      "id": "true_several_thousand_hands_form",
+      "name": "True Several Thousand Hands Form",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 46.0
+        },
+        {
+          "stat": "hp",
+          "add": 38.0
+        },
+        {
+          "stat": "defense",
+          "add": 24.0
+        }
+      ],
+      "aura_vfx": "naruto:sage_wood/mode_3_aura",
+      "enter_vfx": "naruto:sage_wood/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sage_wood/stage_3",
+          "hint": "Complete the quest 'Senjutsu: Wood Sage Mode — True Several Thousand Hands Form'."
+        },
+        {
+          "boss": "naruto:rogue_sage",
+          "count": 2,
+          "hint": "Defeat Rogue Sage twice."
+        }
+      ]
+    }
+  ]
+}

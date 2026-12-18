@@ -1,0 +1,198 @@
+{
+  "name": "Needlework",
+  "description": "A Culling Game player. Their technique is not shown; this needle-and-thread kit is the pack's own. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/2",
+    "palette/steel",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:chizuru_hari/trial",
+      "hint": "Complete the quest 'Needlework — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "needle_volley",
+      "name": "Needle Volley",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 5,
+        "spread": 24,
+        "range": 24,
+        "damage": 3.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:chizuru_hari/needle_volley",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:chizuru_hari/trial",
+          "hint": "Complete the quest 'Needlework — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "stitch_up",
+      "name": "Stitch Up",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:white_wool",
+        "damage": 4.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:chizuru_hari/stitch_up",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:chizuru_hari/trial",
+          "hint": "Complete the quest 'Needlework — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "thread_pull",
+      "name": "Thread Pull",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 25
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "damage": 5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:chizuru_hari/thread_pull",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:chizuru_hari/training",
+          "hint": "Complete the quest 'Needlework — Training'."
+        }
+      ]
+    },
+    {
+      "id": "pin_down",
+      "name": "Pin Down",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 12.6,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "jjk:chizuru_hari/pin_down",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:chizuru_hari/training",
+          "hint": "Complete the quest 'Needlework — Training'."
+        }
+      ]
+    },
+    {
+      "id": "mend",
+      "name": "Mend",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 41.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 10
+      },
+      "vfx": "jjk:chizuru_hari/mend",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:chizuru_hari/awakening",
+          "hint": "Complete the quest 'Needlework — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "tailor_s_finale",
+      "name": "Tailor's Finale",
+      "requirements": {
+        "spirit": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 30,
+        "range": 32.6,
+        "pierce": 1,
+        "damage": 9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:chizuru_hari/tailor_s_finale",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:chizuru_hari/mastery",
+          "hint": "Complete the quest 'Needlework — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

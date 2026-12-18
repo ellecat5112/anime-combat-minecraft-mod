@@ -1,0 +1,43 @@
+{
+  "name": "Katon: Fire Release — Flame Mantle",
+  "description": "Push Katon: Fire Release's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:katon/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:katon/burning_chakra",
+      "count": 3,
+      "description": "Enter Burning Chakra 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:katon/flaming_fist_barrage",
+      "count": 5,
+      "description": "Use Flaming Fist Barrage 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 22,
+      "description": "Reach 22 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

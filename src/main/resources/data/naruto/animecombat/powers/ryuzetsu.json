@@ -1,0 +1,394 @@
+{
+  "name": "Ryūzetsu Clan: Dragon Life Reincarnation",
+  "description": "A clan technique that pours the user's life force into another. Ryūzetsu's own clan learned water arts beside it.",
+  "icon": "minecraft:name_tag",
+  "requirements": {
+    "hp": 40
+  },
+  "tags": [
+    "naruto/clan",
+    "tier/3",
+    "palette/water"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:ryuzetsu/trial"
+    },
+    {
+      "structure": "naruto:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "boss": "naruto:rogue_ninja",
+      "hint": "Defeat Rogue Ninja (/function naruto:summon/rogue_ninja)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "water_release_water_dragon_bullet",
+      "name": "Water Release: Water Dragon Bullet",
+      "requirements": {
+        "hp": 40
+      },
+      "costs": {
+        "stamina": 27
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 32,
+        "width": 0.8,
+        "knockback": 1.4,
+        "damage": 12,
+        "scale_hp": 0.012
+      },
+      "vfx": "naruto:ryuzetsu/water_release_water_dragon_bullet",
+      "tags": [
+        "palette/water",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ryuzetsu/trial"
+        },
+        {
+          "structure": "naruto:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "boss": "naruto:rogue_ninja",
+          "hint": "Defeat Rogue Ninja (/function naruto:summon/rogue_ninja)."
+        }
+      ]
+    },
+    {
+      "id": "life_transfer",
+      "name": "Life Transfer",
+      "requirements": {
+        "hp": 44
+      },
+      "costs": {
+        "stamina": 40.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 16,
+        "self_effects": "regeneration:8:1"
+      },
+      "vfx": "naruto:ryuzetsu/life_transfer",
+      "tags": [
+        "palette/water",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ryuzetsu/trial"
+        },
+        {
+          "structure": "naruto:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "boss": "naruto:rogue_ninja",
+          "hint": "Defeat Rogue Ninja (/function naruto:summon/rogue_ninja)."
+        }
+      ]
+    },
+    {
+      "id": "water_release_dragon_tail",
+      "name": "Water Release: Dragon Tail",
+      "requirements": {
+        "hp": 50
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 70,
+        "knockback": 1.6,
+        "damage": 13.9,
+        "scale_hp": 0.012
+      },
+      "vfx": "naruto:ryuzetsu/water_release_dragon_tail",
+      "tags": [
+        "palette/water",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ryuzetsu/training",
+          "hint": "Complete the quest 'Ryūzetsu Clan: Dragon Life Reincarnation — Training'."
+        }
+      ]
+    },
+    {
+      "id": "tidal_bind",
+      "name": "Tidal Bind",
+      "requirements": {
+        "hp": 58,
+        "spirit": 32
+      },
+      "costs": {
+        "stamina": 42
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:light_blue_stained_glass",
+        "damage": 7.4,
+        "scale_hp": 0.012,
+        "effects": "slowness:4:3"
+      },
+      "vfx": "naruto:ryuzetsu/tidal_bind",
+      "tags": [
+        "palette/water",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ryuzetsu/training",
+          "hint": "Complete the quest 'Ryūzetsu Clan: Dragon Life Reincarnation — Training'."
+        }
+      ]
+    },
+    {
+      "id": "water_shield",
+      "name": "Water Shield",
+      "requirements": {
+        "hp": 68,
+        "spirit": 36
+      },
+      "costs": {
+        "stamina": 45
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 3,
+        "duration": 80,
+        "block": "minecraft:blue_stained_glass"
+      },
+      "vfx": "naruto:ryuzetsu/water_shield",
+      "tags": [
+        "palette/water",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ryuzetsu/awakening",
+          "hint": "Complete the quest 'Ryūzetsu Clan: Dragon Life Reincarnation — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "dragon_torrent",
+      "name": "Dragon Torrent",
+      "mode_stage": 1,
+      "requirements": {
+        "hp": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "stamina": 10.8
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "knockback": 2,
+        "damage": 33.6,
+        "scale_hp": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "naruto:ryuzetsu/dragon_torrent",
+      "tags": [
+        "palette/water",
+        "category/clan",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ryuzetsu/awakening"
+        }
+      ]
+    },
+    {
+      "id": "rebirth_bloom",
+      "name": "Rebirth Bloom",
+      "mode_stage": 2,
+      "requirements": {
+        "hp": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "stamina": 15
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 30,
+        "absorption": 16,
+        "self_effects": "regeneration:12:2"
+      },
+      "vfx": "naruto:ryuzetsu/rebirth_bloom",
+      "tags": [
+        "palette/water",
+        "category/clan",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ryuzetsu/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "ryuzetsu_final_gift",
+      "name": "Ryūzetsu Final Gift",
+      "mode_stage": 3,
+      "requirements": {
+        "hp": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "stamina": 12
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 8,
+        "knockback": 2,
+        "heal": 20,
+        "damage": 43.2,
+        "scale_hp": 0.012,
+        "self_effects": "regeneration:10:2"
+      },
+      "vfx": "naruto:ryuzetsu/ryuzetsu_final_gift",
+      "tags": [
+        "palette/water",
+        "category/clan",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ryuzetsu/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "life_flow",
+      "name": "Life Flow",
+      "requirements": {
+        "mode": 22,
+        "hp": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "hp",
+          "add": 16.0
+        },
+        {
+          "stat": "spirit",
+          "add": 10.0
+        },
+        {
+          "stat": "defense",
+          "add": 6.0
+        }
+      ],
+      "aura_vfx": "naruto:ryuzetsu/mode_1_aura",
+      "enter_vfx": "naruto:ryuzetsu/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ryuzetsu/awakening",
+          "hint": "Complete the quest 'Ryūzetsu Clan: Dragon Life Reincarnation — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "dragon_vein",
+      "name": "Dragon Vein",
+      "requirements": {
+        "mode": 30,
+        "hp": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "hp",
+          "add": 24.0
+        },
+        {
+          "stat": "spirit",
+          "add": 16.0
+        },
+        {
+          "stat": "defense",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:ryuzetsu/mode_2_aura",
+      "enter_vfx": "naruto:ryuzetsu/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ryuzetsu/stage_2",
+          "hint": "Complete the quest 'Ryūzetsu Clan: Dragon Life Reincarnation — Dragon Vein'."
+        }
+      ]
+    },
+    {
+      "id": "dragon_life_reincarnation",
+      "name": "Dragon Life Reincarnation",
+      "requirements": {
+        "mode": 38,
+        "hp": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "hp",
+          "add": 34.0
+        },
+        {
+          "stat": "spirit",
+          "add": 24.0
+        },
+        {
+          "stat": "defense",
+          "add": 14.0
+        }
+      ],
+      "aura_vfx": "naruto:ryuzetsu/mode_3_aura",
+      "enter_vfx": "naruto:ryuzetsu/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ryuzetsu/stage_3",
+          "hint": "Complete the quest 'Ryūzetsu Clan: Dragon Life Reincarnation — Dragon Life Reincarnation'."
+        },
+        {
+          "boss": "naruto:rogue_ninja",
+          "count": 2,
+          "hint": "Defeat Rogue Ninja twice."
+        }
+      ]
+    }
+  ]
+}

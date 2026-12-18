@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Eye of God",
+  "hint": "Holds all of Eye of God. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "fma:eye_of_god"
+    ],
+    "abilities": [
+      "fma:eye_of_god/gaze_of_the_sun",
+      "fma:eye_of_god/solar_flare",
+      "fma:eye_of_god/judgement",
+      "fma:eye_of_god/weight_of_heaven",
+      "fma:eye_of_god/seen_by_god",
+      "fma:eye_of_god/total_eclipse"
+    ],
+    "modes": []
+  }
+}

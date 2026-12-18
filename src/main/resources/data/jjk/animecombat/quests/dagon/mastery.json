@@ -1,0 +1,36 @@
+{
+  "name": "Disaster Tides — Mastery",
+  "description": "Master Disaster Tides and unlock its Domain Expansion: Domain Expansion: Horizon of the Captivating Skandha.",
+  "prerequisites": [
+    "jjk:dagon/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:dagon/shikigami_torrent",
+      "count": 5,
+      "description": "Use Shikigami Torrent 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "again",
+      "type": "kill_entity",
+      "target": "#jjk:curses",
+      "count": 22,
+      "description": "Exorcise 22 cursed spirits"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

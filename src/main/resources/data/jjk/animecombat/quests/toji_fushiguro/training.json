@@ -1,0 +1,34 @@
+{
+  "name": "Heavenly Restriction: Sorcerer Killer — Training",
+  "description": "Drill the basics of Heavenly Restriction: Sorcerer Killer.",
+  "prerequisites": [
+    "jjk:toji_fushiguro/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:toji_fushiguro/inverted_spear_of_heaven",
+      "count": 10,
+      "description": "Use Inverted Spear of Heaven 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:toji_fushiguro/playful_cloud",
+      "count": 6,
+      "description": "Use Playful Cloud 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

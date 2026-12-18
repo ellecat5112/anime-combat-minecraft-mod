@@ -1,0 +1,16 @@
+{
+  "name": "Path of Strong Arm Alchemy",
+  "description": "Every step of Strong Arm Alchemy, from the trial to its mastery.",
+  "steps": [
+    "fma:armstrong/trial",
+    "fma:armstrong/training",
+    "fma:armstrong/awakening",
+    "fma:armstrong/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

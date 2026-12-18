@@ -1,0 +1,36 @@
+{
+  "name": "Iron Palm — Mastery",
+  "description": "Master Iron Palm and unlock its ultimate technique: Hundred Palms.",
+  "prerequisites": [
+    "jjk:araru_li/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:araru_li/sweep",
+      "count": 5,
+      "description": "Use Sweep 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "jjk:spar",
+      "count": 3,
+      "description": "Spar with sorcerers until they yield (3)"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

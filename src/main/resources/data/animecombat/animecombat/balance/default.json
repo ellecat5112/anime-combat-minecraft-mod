@@ -1,0 +1,12 @@
+{
+  "priority": 0,
+  "health_per_point": 1.0,
+  "defense_flat_per_point": 0.02,
+  "defense_scale": 60,
+  "max_defense_reduction": 0.75,
+  "dash_cost": 20,
+  "dash_cooldown": 16,
+  "double_jump_cost": 15,
+  "base_double_jumps": 1,
+  "mode_lockout": 200
+}

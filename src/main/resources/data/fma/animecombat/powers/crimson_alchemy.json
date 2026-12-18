@@ -1,0 +1,225 @@
+{
+  "name": "Crimson Alchemy",
+  "description": "The Crimson Lotus Alchemist. With the sun and moon tattooed on his palms, he turns whatever he touches into a bomb, a person included, and enjoys the sound.",
+  "icon": "minecraft:blaze_powder",
+  "requirements": {
+    "stamina": 65
+  },
+  "tags": [
+    "fma/alchemist",
+    "tier/4",
+    "palette/crimson",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:crimson_alchemy/trial",
+      "hint": "Complete the quest 'Crimson Alchemy — Trial'."
+    },
+    {
+      "structure": "fma:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "craft": "fma:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "crimson_touch",
+      "name": "Crimson Touch",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {
+        "stamina": 21
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 3.5,
+        "explode": 1,
+        "damage": 24.3,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:crimson_alchemy/crimson_touch",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:crimson_alchemy/trial",
+          "hint": "Complete the quest 'Crimson Alchemy — Trial'."
+        },
+        {
+          "structure": "fma:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "transmuted_bomb",
+      "name": "Transmuted Bomb",
+      "requirements": {
+        "stamina": 69
+      },
+      "costs": {
+        "stamina": 27.3
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "explode": 1.6,
+        "damage": 26.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:crimson_alchemy/transmuted_bomb",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:crimson_alchemy/trial",
+          "hint": "Complete the quest 'Crimson Alchemy — Trial'."
+        },
+        {
+          "structure": "fma:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "ground_detonation",
+      "name": "Ground Detonation",
+      "requirements": {
+        "stamina": 75
+      },
+      "costs": {
+        "stamina": 54.6
+      },
+      "cooldown": 84,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 26,
+        "radius": 4.1,
+        "launch": 0.5,
+        "explode": 1.2,
+        "damage": 28.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:crimson_alchemy/ground_detonation",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:crimson_alchemy/training",
+          "hint": "Complete the quest 'Crimson Alchemy — Training'."
+        }
+      ]
+    },
+    {
+      "id": "living_bomb",
+      "name": "Living Bomb",
+      "requirements": {
+        "stamina": 83,
+        "spirit": 44
+      },
+      "costs": {
+        "stamina": 28
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:mark",
+      "params": {
+        "range": 28,
+        "duration": 200,
+        "count": 1,
+        "damage": 16.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:crimson_alchemy/living_bomb",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:crimson_alchemy/training",
+          "hint": "Complete the quest 'Crimson Alchemy — Training'."
+        }
+      ]
+    },
+    {
+      "id": "detonate",
+      "name": "Detonate",
+      "requirements": {
+        "stamina": 93,
+        "spirit": 48
+      },
+      "costs": {
+        "stamina": 45.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:resonance",
+      "params": {
+        "range": 64,
+        "explode": 1.6,
+        "consume": 1,
+        "damage": 28.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:crimson_alchemy/detonate",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:crimson_alchemy/awakening",
+          "hint": "Complete the quest 'Crimson Alchemy — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "crimson_lotus",
+      "name": "Crimson Lotus",
+      "requirements": {
+        "stamina": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 8,
+        "knockback": 0.6,
+        "explode": 3,
+        "damage": 46.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:crimson_alchemy/crimson_lotus",
+      "tags": [
+        "category/alchemist",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:crimson_alchemy/mastery",
+          "hint": "Complete the quest 'Crimson Alchemy — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

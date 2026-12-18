@@ -1,0 +1,34 @@
+{
+  "name": "Veil Technique: Student — Training",
+  "description": "Drill the basics of Veil Technique: Student.",
+  "prerequisites": [
+    "jjk:ijichi_student/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:ijichi_student/curtain",
+      "count": 10,
+      "description": "Use Curtain 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:ijichi_student/little_wall",
+      "count": 6,
+      "description": "Use Little Wall 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

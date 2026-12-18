@@ -1,0 +1,43 @@
+{
+  "name": "Kuchiyose: Summoning Jutsu — Clan Elder's Pact",
+  "description": "Push Kuchiyose: Summoning Jutsu's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:kuchiyose/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:kuchiyose/boss_summoner",
+      "count": 3,
+      "description": "Enter Boss Summoner 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:kuchiyose/summoning_triple_rashomon",
+      "count": 5,
+      "description": "Use Summoning: Triple Rashōmon 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 28,
+      "description": "Reach 28 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 30,
+      "description": "Reach 30 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    }
+  ]
+}

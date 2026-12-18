@@ -1,0 +1,16 @@
+{
+  "name": "Path of Mudslide",
+  "description": "Every step of Mudslide, from the trial to its mastery.",
+  "steps": [
+    "jjk:haba/trial",
+    "jjk:haba/training",
+    "jjk:haba/awakening",
+    "jjk:haba/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

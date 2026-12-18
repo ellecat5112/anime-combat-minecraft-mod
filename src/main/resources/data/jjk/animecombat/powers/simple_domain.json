@@ -1,0 +1,105 @@
+{
+  "name": "Simple Domain",
+  "description": "The New Shadow Style's technique for the weak: a small domain with no technique in it, which neutralises a domain's sure-hit.",
+  "icon": "minecraft:book",
+  "requirements": {
+    "stamina": 5
+  },
+  "tags": [
+    "jjk/extra",
+    "tier/2",
+    "palette/steel",
+    "animecombat:universal"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:simple_domain/trial",
+      "hint": "Complete the quest 'Simple Domain — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "simple_domain",
+      "name": "Simple Domain",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 31.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "simple_domain": 10,
+        "self_effects": "resistance:4:0"
+      },
+      "vfx": "jjk:simple_domain/simple_domain",
+      "tags": [
+        "category/extra"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:simple_domain/trial",
+          "hint": "Complete the quest 'Simple Domain — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "simple_domain_counter",
+      "name": "Simple Domain: Counter",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 20.6
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 3.8,
+        "knockback": 0.6,
+        "simple_domain": 6,
+        "damage": 8.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:simple_domain/simple_domain_counter",
+      "tags": [
+        "category/extra"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:simple_domain/trial",
+          "hint": "Complete the quest 'Simple Domain — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "batto_draw",
+      "name": "Batto Draw",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 26
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 13.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:simple_domain/batto_draw",
+      "tags": [
+        "category/extra"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:simple_domain/training",
+          "hint": "Complete the quest 'Simple Domain — Training'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

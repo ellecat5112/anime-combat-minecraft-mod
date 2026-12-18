@@ -1,0 +1,17 @@
+{
+  "name": "Path of Blue Flame Release",
+  "description": "Every step of Blue Flame Release: Azure Fire, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:blue_flame_release/trial",
+    "naruto:blue_flame_release/training",
+    "naruto:blue_flame_release/awakening",
+    "naruto:blue_flame_release/stage_2",
+    "naruto:blue_flame_release/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

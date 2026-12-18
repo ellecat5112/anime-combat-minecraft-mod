@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Comedian",
+  "hint": "Holds all of Comedian. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:fumihiko_takaba"
+    ],
+    "abilities": [
+      "jjk:fumihiko_takaba/punchline",
+      "jjk:fumihiko_takaba/slapstick",
+      "jjk:fumihiko_takaba/rimshot",
+      "jjk:fumihiko_takaba/pratfall",
+      "jjk:fumihiko_takaba/straight_man",
+      "jjk:fumihiko_takaba/comedian_showtime"
+    ],
+    "modes": []
+  }
+}

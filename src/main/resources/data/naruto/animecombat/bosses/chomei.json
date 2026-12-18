@@ -1,0 +1,13 @@
+{
+  "name": "Chōmei the Seven-Tails",
+  "description": "The flying beetle.",
+  "entity": "minecraft:vex",
+  "tag": "naruto_chomei",
+  "min_damage_share": 0.2,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

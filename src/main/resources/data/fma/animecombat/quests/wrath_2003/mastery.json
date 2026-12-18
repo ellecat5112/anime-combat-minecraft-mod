@@ -1,0 +1,36 @@
+{
+  "name": "Wrath (2003): The Stolen Gate — Mastery",
+  "description": "Master Wrath (2003): The Stolen Gate and unlock its ultimate technique: The Other Side of the Gate.",
+  "prerequisites": [
+    "fma:wrath_2003/training"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:wrath_2003/tantrum",
+      "count": 5,
+      "description": "Use Tantrum 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "again",
+      "type": "kill_entity",
+      "target": "#fma:enemies",
+      "count": 19,
+      "description": "Defeat 19 homunculi or monsters"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Atom Release: Transmutation — Trial",
+  "description": "Prove you can wield Atom Release: Transmutation.",
+  "prerequisites": [
+    "naruto:raiton/trial",
+    "naruto:doton/trial",
+    "naruto:inton/trial"
+  ],
+  "requirements": {
+    "spirit": 61
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 65,
+      "description": "Reach 65 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:enderman",
+      "count": 16,
+      "description": "Defeat 16 endermans"
+    },
+    {
+      "id": "use_raiton",
+      "type": "use_ability",
+      "target": "naruto:raiton/chidori_stream",
+      "count": 5,
+      "description": "Use Chidori Stream 5 times"
+    },
+    {
+      "id": "use_doton",
+      "type": "use_ability",
+      "target": "naruto:doton/earth_style_wall",
+      "count": 5,
+      "description": "Use Earth Style Wall 5 times"
+    },
+    {
+      "id": "use_inton",
+      "type": "use_ability",
+      "target": "naruto:inton/spirit_lash",
+      "count": 5,
+      "description": "Use Spirit Lash 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

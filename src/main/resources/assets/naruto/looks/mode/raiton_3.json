@@ -1,0 +1,56 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/raiton_3_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/raiton_3_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/raiton_3_2.png",
+      "inflate": 0.5,
+      "render": "glow",
+      "pulse": 0.5
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/raiton_3_3",
+      "texture": "naruto:textures/look/mode/raiton_3_3.png",
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/raiton_3_4.png",
+      "inflate": 0.9,
+      "render": "glow",
+      "pulse": 0.6
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/raiton_3_5.png",
+      "inflate": 1.2,
+      "render": "emissive",
+      "pulse": 0.4
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/raiton_3_6",
+      "texture": "naruto:textures/look/mode/raiton_3_6.png",
+      "render": "emissive",
+      "pulse": 0.4
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/raiton_3_7",
+      "texture": "naruto:textures/look/mode/raiton_3_7.png",
+      "render": "cutout"
+    }
+  ]
+}

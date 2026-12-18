@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Fluttering Grudge",
+  "hint": "Holds all of Fluttering Grudge. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:grade4_rag"
+    ],
+    "abilities": [
+      "jjk:grade4_rag/flap",
+      "jjk:grade4_rag/smother",
+      "jjk:grade4_rag/drift",
+      "jjk:grade4_rag/shiver",
+      "jjk:grade4_rag/snag",
+      "jjk:grade4_rag/tattered_storm"
+    ],
+    "modes": []
+  }
+}

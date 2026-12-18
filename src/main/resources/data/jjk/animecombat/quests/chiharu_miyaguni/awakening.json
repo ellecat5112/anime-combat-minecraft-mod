@@ -1,0 +1,40 @@
+{
+  "name": "Paper Wards — Awakening",
+  "description": "Draw out the rest of Paper Wards.",
+  "prerequisites": [
+    "jjk:chiharu_miyaguni/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:chiharu_miyaguni/binding_tag",
+      "count": 5,
+      "description": "Use Binding Tag 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:chiharu_miyaguni/paper_shield",
+      "count": 5,
+      "description": "Use Paper Shield 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

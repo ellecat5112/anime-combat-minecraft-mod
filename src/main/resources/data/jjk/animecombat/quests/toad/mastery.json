@@ -1,0 +1,29 @@
+{
+  "name": "Toad — Mastery",
+  "description": "Master Toad and unlock its ultimate technique: Big Gulp.",
+  "prerequisites": [
+    "jjk:toad/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:toad/slime",
+      "count": 5,
+      "description": "Use Slime 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

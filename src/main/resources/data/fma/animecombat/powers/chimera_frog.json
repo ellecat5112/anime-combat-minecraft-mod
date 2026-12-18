@@ -1,0 +1,140 @@
+{
+  "name": "Frog Synthesis",
+  "description": "A man fused with a frog: a long tongue, a long jump and stomach acid he can spit.",
+  "icon": "minecraft:lead",
+  "requirements": {
+    "stamina": 10
+  },
+  "tags": [
+    "fma/chimera",
+    "tier/1",
+    "palette/chimera"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:chimera_frog/trial",
+      "hint": "Complete the quest 'Frog Synthesis — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "acid_spit",
+      "name": "Acid Spit",
+      "requirements": {
+        "stamina": 10
+      },
+      "costs": {
+        "stamina": 10
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 7,
+        "scale_stamina": 0.012,
+        "effects": "poison:4:0"
+      },
+      "vfx": "fma:chimera_frog/acid_spit",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_frog/trial",
+          "hint": "Complete the quest 'Frog Synthesis — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "tongue_lash",
+      "name": "Tongue Lash",
+      "requirements": {
+        "stamina": 12
+      },
+      "costs": {
+        "stamina": 18
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "damage": 3.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:chimera_frog/tongue_lash",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_frog/trial",
+          "hint": "Complete the quest 'Frog Synthesis — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "frog_leap",
+      "name": "Frog Leap",
+      "requirements": {
+        "stamina": 15
+      },
+      "costs": {
+        "stamina": 22
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 10,
+        "radius": 2.5,
+        "damage": 9.3,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:chimera_frog/frog_leap",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_frog/training",
+          "hint": "Complete the quest 'Frog Synthesis — Training'."
+        }
+      ]
+    },
+    {
+      "id": "acid_flood",
+      "name": "Acid Flood",
+      "requirements": {
+        "stamina": 25,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 30
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "damage": 2.7,
+        "scale_stamina": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "fma:chimera_frog/acid_flood",
+      "tags": [
+        "category/chimera",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_frog/mastery",
+          "hint": "Complete the quest 'Frog Synthesis — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

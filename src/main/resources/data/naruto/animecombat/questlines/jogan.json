@@ -1,0 +1,17 @@
+{
+  "name": "Path of Jōgan",
+  "description": "Every step of Jōgan: Pure Eye, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:jogan/trial",
+    "naruto:jogan/training",
+    "naruto:jogan/awakening",
+    "naruto:jogan/stage_2",
+    "naruto:jogan/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

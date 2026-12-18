@@ -1,0 +1,133 @@
+{
+  "name": "Thunder God",
+  "description": "Speed and storms. Unlocked by the Storm path: quest, boss, structure, craft.",
+  "icon": "minecraft:lightning_rod",
+  "requirements": {
+    "stamina": 15,
+    "spirit": 10
+  },
+  "tags": [
+    "element/lightning"
+  ],
+  "unlock": [
+    {
+      "quest": "storm_caller"
+    },
+    {
+      "boss": "storm_herald",
+      "hint": "Defeat a Breeze."
+    },
+    {
+      "structure": "trial_chambers",
+      "hint": "Enter Trial Chambers."
+    },
+    {
+      "craft": "storm_rod",
+      "hint": "Craft a lightning rod."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "lightning_step",
+      "name": "Lightning Step",
+      "requirements": {
+        "stamina": 18
+      },
+      "costs": {
+        "stamina": 25
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10.0,
+        "damage": 2.0
+      },
+      "vfx": "animecombat:thunder_god/lightning_step",
+      "unlock": [
+        {
+          "craft": "storm_rod"
+        }
+      ]
+    },
+    {
+      "id": "thunder_clap",
+      "name": "Thunder Clap",
+      "requirements": {
+        "spirit": 14,
+        "defense": 10
+      },
+      "costs": {
+        "spirit": 20,
+        "stamina": 10
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "damage": 8.0,
+        "radius": 4.0,
+        "knockback": 0.6
+      },
+      "vfx": "animecombat:thunder_god/thunder_clap",
+      "unlock": [
+        {
+          "quest": "daily_training",
+          "count": 3,
+          "hint": "Complete Daily Training three times."
+        }
+      ]
+    },
+    {
+      "id": "raijin_strike",
+      "name": "Raijin Strike",
+      "description": "Mode Skill (Storm Avatar).",
+      "mode_stage": 1,
+      "costs": {
+        "mode": 20
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "damage": 14.0,
+        "range": 40.0
+      },
+      "vfx": "animecombat:thunder_god/raijin_strike",
+      "unlock": [
+        {
+          "boss": "storm_herald",
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "storm_avatar",
+      "name": "Storm Avatar",
+      "requirements": {
+        "mode": 15,
+        "stamina": 20
+      },
+      "entry_cost": 30,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 10
+        },
+        {
+          "stat": "spirit",
+          "multiply": 0.2
+        }
+      ],
+      "aura_vfx": "animecombat:thunder_god/storm_aura",
+      "enter_vfx": "animecombat:thunder_god/mode_enter",
+      "unlock": [
+        {
+          "boss": "storm_herald",
+          "count": 2,
+          "hint": "Defeat two Breezes."
+        }
+      ]
+    }
+  ]
+}

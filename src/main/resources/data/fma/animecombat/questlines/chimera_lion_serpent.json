@@ -1,0 +1,15 @@
+{
+  "name": "Path of Twin-Headed Synthesis",
+  "description": "Every step of Twin-Headed Synthesis, from the trial to its mastery.",
+  "steps": [
+    "fma:chimera_lion_serpent/trial",
+    "fma:chimera_lion_serpent/training",
+    "fma:chimera_lion_serpent/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Envy: The Shapeshifter — Awakening",
+  "description": "Draw out the rest of Envy: The Shapeshifter.",
+  "prerequisites": [
+    "fma:envy/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "fma:envy/arm_blade",
+      "count": 5,
+      "description": "Use Arm Blade 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "fma:envy/thousand_screaming_faces",
+      "count": 5,
+      "description": "Use Thousand Screaming Faces 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

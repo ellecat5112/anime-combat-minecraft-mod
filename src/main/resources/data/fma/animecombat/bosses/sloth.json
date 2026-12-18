@@ -1,0 +1,12 @@
+{
+  "name": "Sloth",
+  "description": "Divine — Sloth: The Fastest Homunculus.",
+  "entity": "fma:sloth",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

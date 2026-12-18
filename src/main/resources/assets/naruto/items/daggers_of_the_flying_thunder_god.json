@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "naruto:item/tool/fanon/daggers_of_the_flying_thunder_god",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -528278
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -14734780
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -11544321
+      }
+    ]
+  }
+}

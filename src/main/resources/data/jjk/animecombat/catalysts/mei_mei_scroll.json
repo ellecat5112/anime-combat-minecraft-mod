@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Black Bird Manipulation",
+  "hint": "Holds all of Black Bird Manipulation. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:mei_mei"
+    ],
+    "abilities": [
+      "jjk:mei_mei/crow_swarm",
+      "jjk:mei_mei/bird_s_eye",
+      "jjk:mei_mei/axe_cleave",
+      "jjk:mei_mei/crow_dive",
+      "jjk:mei_mei/murder",
+      "jjk:mei_mei/bird_strike"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "name": "Jinton: Swift Release",
+  "description": "Speed beyond sight. Strikes land before the user is seen to move.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "naruto/kekkei",
+    "tier/2",
+    "palette/swift"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:jinton_swift/trial"
+    },
+    {
+      "structure": "naruto:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shadowless_flight",
+      "name": "Shadowless Flight",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 17.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 16,
+        "radius": 2.5,
+        "damage": 8.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:jinton_swift/shadowless_flight",
+      "tags": [
+        "palette/swift",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jinton_swift/trial"
+        },
+        {
+          "structure": "naruto:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "thousand_cuts",
+      "name": "Thousand Cuts",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 22.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 30,
+        "range": 24,
+        "damage": 3.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:jinton_swift/thousand_cuts",
+      "tags": [
+        "palette/swift",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jinton_swift/trial"
+        },
+        {
+          "structure": "naruto:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "afterimage_rush",
+      "name": "Afterimage Rush",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 20
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 14,
+        "damage": 10.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:jinton_swift/afterimage_rush",
+      "tags": [
+        "palette/swift",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jinton_swift/training",
+          "hint": "Complete the quest 'Jinton: Swift Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "sonic_step",
+      "name": "Sonic Step",
+      "requirements": {
+        "stamina": 31,
+        "spirit": 23
+      },
+      "costs": {
+        "stamina": 38.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:12:2,jump_boost:12:1"
+      },
+      "vfx": "naruto:jinton_swift/sonic_step",
+      "tags": [
+        "palette/swift",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jinton_swift/training",
+          "hint": "Complete the quest 'Jinton: Swift Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "flash_kick",
+      "name": "Flash Kick",
+      "requirements": {
+        "stamina": 36,
+        "spirit": 27
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "knockback": 1.6,
+        "damage": 11.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:jinton_swift/flash_kick",
+      "tags": [
+        "palette/swift",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jinton_swift/awakening",
+          "hint": "Complete the quest 'Jinton: Swift Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "flash_massacre",
+      "name": "Flash Massacre",
+      "mode_stage": 1,
+      "requirements": {
+        "stamina": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "stamina": 7
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 20,
+        "radius": 4,
+        "damage": 16.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:jinton_swift/flash_massacre",
+      "tags": [
+        "palette/swift",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jinton_swift/awakening"
+        }
+      ]
+    },
+    {
+      "id": "hyper_rush",
+      "name": "Hyper Rush",
+      "mode_stage": 2,
+      "requirements": {
+        "stamina": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "stamina": 6
+      },
+      "cooldown": 57,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 18,
+        "knockback": 1.6,
+        "damage": 27.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:jinton_swift/hyper_rush",
+      "tags": [
+        "palette/swift",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jinton_swift/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "timeless_strike",
+      "name": "Timeless Strike",
+      "mode_stage": 3,
+      "requirements": {
+        "stamina": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "stamina": 10
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 7,
+        "knockback": 0.6,
+        "damage": 31.3,
+        "scale_stamina": 0.012,
+        "effects": "slowness:3:3"
+      },
+      "vfx": "naruto:jinton_swift/timeless_strike",
+      "tags": [
+        "palette/swift",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jinton_swift/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "swift_chakra",
+      "name": "Swift Chakra",
+      "requirements": {
+        "mode": 18,
+        "stamina": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 8
+        },
+        {
+          "stat": "spirit",
+          "add": 4
+        },
+        {
+          "stat": "defense",
+          "add": 4
+        },
+        {
+          "stat": "hp",
+          "add": 4
+        }
+      ],
+      "aura_vfx": "naruto:jinton_swift/mode_1_aura",
+      "enter_vfx": "naruto:jinton_swift/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:jinton_swift/awakening",
+          "hint": "Complete the quest 'Jinton: Swift Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "godspeed",
+      "name": "Godspeed",
+      "requirements": {
+        "mode": 26,
+        "stamina": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 20.0
+        },
+        {
+          "stat": "spirit",
+          "add": 6.0
+        }
+      ],
+      "aura_vfx": "naruto:jinton_swift/mode_2_aura",
+      "enter_vfx": "naruto:jinton_swift/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:jinton_swift/stage_2",
+          "hint": "Complete the quest 'Jinton: Swift Release — Godspeed'."
+        }
+      ]
+    },
+    {
+      "id": "lightspeed_form",
+      "name": "Lightspeed Form",
+      "requirements": {
+        "mode": 34,
+        "stamina": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 20
+        },
+        {
+          "stat": "spirit",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 12
+        },
+        {
+          "stat": "hp",
+          "add": 12
+        }
+      ],
+      "aura_vfx": "naruto:jinton_swift/mode_3_aura",
+      "enter_vfx": "naruto:jinton_swift/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:jinton_swift/stage_3",
+          "hint": "Complete the quest 'Jinton: Swift Release — Lightspeed Form'."
+        }
+      ]
+    }
+  ]
+}

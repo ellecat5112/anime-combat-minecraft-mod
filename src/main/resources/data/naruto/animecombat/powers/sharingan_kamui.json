@@ -1,0 +1,428 @@
+{
+  "name": "Sharingan (Obito & Kakashi's Lineage): Kamui",
+  "description": "Kamui sends things into a pocket dimension, or lets the user's body slip partly into it so attacks pass through.",
+  "icon": "minecraft:ender_eye",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/dojutsu",
+    "tier/3",
+    "palette/sharingan"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:sharingan_kamui/trial"
+    },
+    {
+      "structure": "naruto:stronghold",
+      "hint": "Discover a Stronghold."
+    },
+    {
+      "boss": "naruto:akatsuki_agent",
+      "hint": "Defeat Akatsuki Agent (/function naruto:summon/akatsuki_agent)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "lightning_blade",
+      "name": "Lightning Blade",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 23.4,
+        "stamina": 12
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 1.2,
+        "damage": 15.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sharingan_kamui/lightning_blade",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_kamui/trial"
+        },
+        {
+          "structure": "naruto:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "boss": "naruto:akatsuki_agent",
+          "hint": "Defeat Akatsuki Agent (/function naruto:summon/akatsuki_agent)."
+        }
+      ]
+    },
+    {
+      "id": "sharingan_copy",
+      "name": "Sharingan Copy",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 40.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:6:1,resistance:4:0"
+      },
+      "vfx": "naruto:sharingan_kamui/sharingan_copy",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_kamui/trial"
+        },
+        {
+          "structure": "naruto:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "boss": "naruto:akatsuki_agent",
+          "hint": "Defeat Akatsuki Agent (/function naruto:summon/akatsuki_agent)."
+        }
+      ]
+    },
+    {
+      "id": "water_release_water_dragon",
+      "name": "Water Release: Water Dragon",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 32,
+        "width": 0.8,
+        "knockback": 1.6,
+        "damage": 13.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sharingan_kamui/water_release_water_dragon",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_kamui/training",
+          "hint": "Complete the quest 'Sharingan (Obito & Kakashi's Lineage): Kamui — Training'."
+        }
+      ]
+    },
+    {
+      "id": "kamui_shuriken",
+      "name": "Kamui Shuriken",
+      "requirements": {
+        "spirit": 58,
+        "mode": 32
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "pierce": 1,
+        "damage": 5.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sharingan_kamui/kamui_shuriken",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_kamui/training",
+          "hint": "Complete the quest 'Sharingan (Obito & Kakashi's Lineage): Kamui — Training'."
+        }
+      ]
+    },
+    {
+      "id": "kamui_intangibility",
+      "name": "Kamui Intangibility",
+      "requirements": {
+        "spirit": 68,
+        "mode": 36
+      },
+      "costs": {
+        "spirit": 33,
+        "stamina": 12
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 10,
+        "radius": 2.5,
+        "self_effects": "resistance:3:4"
+      },
+      "vfx": "naruto:sharingan_kamui/kamui_intangibility",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_kamui/awakening",
+          "hint": "Complete the quest 'Sharingan (Obito & Kakashi's Lineage): Kamui — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "kamui_warp",
+      "name": "Kamui Warp",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 8.4
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 18,
+        "radius": 3,
+        "damage": 9.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sharingan_kamui/kamui_warp",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_kamui/awakening"
+        }
+      ]
+    },
+    {
+      "id": "kamui_vortex",
+      "name": "Kamui Vortex",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 13.2
+      },
+      "cooldown": 172,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 27.2,
+        "radius": 6,
+        "duration": 50,
+        "pull": 0.4,
+        "damage": 25.6,
+        "scale_spirit": 0.012,
+        "effects": "levitation:2:0,wither:3:0"
+      },
+      "vfx": "naruto:sharingan_kamui/kamui_vortex",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_kamui/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "kamui_raikiri",
+      "name": "Kamui Raikiri",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 7.2
+      },
+      "cooldown": 57,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 18,
+        "pierce": 1,
+        "damage": 60,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:3"
+      },
+      "vfx": "naruto:sharingan_kamui/kamui_raikiri",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_kamui/stage_3"
+        }
+      ]
+    },
+    {
+      "id": "susanoo_kamui_shuriken",
+      "name": "Susanoo: Kamui Shuriken",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 9.6
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 32.6,
+        "explode": 1,
+        "damage": 15.8,
+        "scale_spirit": 0.012,
+        "effects": "wither:4:0"
+      },
+      "vfx": "naruto:sharingan_kamui/susanoo_kamui_shuriken",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_kamui/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "sharingan",
+      "name": "Sharingan",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 14.0
+        },
+        {
+          "stat": "mode",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:sharingan_kamui/mode_1_aura",
+      "enter_vfx": "naruto:sharingan_kamui/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_kamui/awakening",
+          "hint": "Complete the quest 'Sharingan (Obito & Kakashi's Lineage): Kamui — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "mangekyo_sharingan",
+      "name": "Mangekyō Sharingan",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 24.0
+        },
+        {
+          "stat": "mode",
+          "add": 16.0
+        },
+        {
+          "stat": "defense",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:sharingan_kamui/mode_2_aura",
+      "enter_vfx": "naruto:sharingan_kamui/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_kamui/stage_2",
+          "hint": "Complete the quest 'Sharingan (Obito & Kakashi's Lineage): Kamui — Mangekyō Sharingan'."
+        }
+      ]
+    },
+    {
+      "id": "eternal_mangekyo_sharingan",
+      "name": "Eternal Mangekyō Sharingan",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 36.0
+        },
+        {
+          "stat": "mode",
+          "add": 24.0
+        },
+        {
+          "stat": "defense",
+          "add": 14.0
+        },
+        {
+          "stat": "hp",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:sharingan_kamui/mode_3_aura",
+      "enter_vfx": "naruto:sharingan_kamui/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_kamui/stage_3",
+          "hint": "Complete the quest 'Sharingan (Obito & Kakashi's Lineage): Kamui — Eternal Mangekyō Sharingan'."
+        },
+        {
+          "boss": "naruto:akatsuki_agent",
+          "count": 2,
+          "hint": "Defeat Akatsuki Agent twice."
+        }
+      ]
+    }
+  ]
+}

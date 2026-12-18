@@ -1,0 +1,12 @@
+{
+  "name": "Religion",
+  "description": "Divine — Religion.",
+  "entity": "fma:religion",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

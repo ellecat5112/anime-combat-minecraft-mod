@@ -1,0 +1,377 @@
+{
+  "name": "Byaku-Sharingan: Hybrid Eye",
+  "description": "A hybrid dōjutsu joining the white eye's sight and the red eye's insight.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/3",
+    "palette/sharingan"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:byaku_sharingan/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "gentle_fist_copy",
+      "name": "Gentle Fist Copy",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 18,
+        "stamina": 12
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 12,
+        "scale_spirit": 0.012,
+        "effects": "weakness:5:0"
+      },
+      "vfx": "naruto:byaku_sharingan/gentle_fist_copy",
+      "tags": [
+        "palette/sharingan",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:byaku_sharingan/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "hybrid_rotation",
+      "name": "Hybrid Rotation",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4,
+        "knockback": 2,
+        "damage": 13,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:byaku_sharingan/hybrid_rotation",
+      "tags": [
+        "palette/sharingan",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:byaku_sharingan/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "red_white_genjutsu",
+      "name": "Red-White Genjutsu",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 10,
+        "angle": 70,
+        "damage": 13.9,
+        "scale_spirit": 0.012,
+        "effects": "nausea:5:0,slowness:3:1"
+      },
+      "vfx": "naruto:byaku_sharingan/red_white_genjutsu",
+      "tags": [
+        "palette/sharingan",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:byaku_sharingan/training",
+          "hint": "Complete the quest 'Byaku-Sharingan: Hybrid Eye — Training'."
+        }
+      ]
+    },
+    {
+      "id": "tomoe_air_palm",
+      "name": "Tomoe Air Palm",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "knockback": 1.6,
+        "damage": 17.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:byaku_sharingan/tomoe_air_palm",
+      "tags": [
+        "palette/sharingan",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:byaku_sharingan/training",
+          "hint": "Complete the quest 'Byaku-Sharingan: Hybrid Eye — Training'."
+        }
+      ]
+    },
+    {
+      "id": "foreseen_palms",
+      "name": "Foreseen Palms",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 6,
+        "damage": 5.8,
+        "scale_spirit": 0.012,
+        "effects": "weakness:3:0"
+      },
+      "vfx": "naruto:byaku_sharingan/foreseen_palms",
+      "tags": [
+        "palette/sharingan",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:byaku_sharingan/awakening",
+          "hint": "Complete the quest 'Byaku-Sharingan: Hybrid Eye — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "copied_128_palms",
+      "name": "Copied 128 Palms",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 9.6
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 12,
+        "spread": 24,
+        "range": 6,
+        "damage": 12.3,
+        "scale_spirit": 0.012,
+        "effects": "weakness:6:0"
+      },
+      "vfx": "naruto:byaku_sharingan/copied_128_palms",
+      "tags": [
+        "palette/sharingan",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:byaku_sharingan/awakening"
+        }
+      ]
+    },
+    {
+      "id": "hybrid_tsukuyomi",
+      "name": "Hybrid Tsukuyomi",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 6
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "damage": 44.8,
+        "scale_spirit": 0.012,
+        "effects": "nausea:8:0,slowness:5:3,wither:3:0"
+      },
+      "vfx": "naruto:byaku_sharingan/hybrid_tsukuyomi",
+      "tags": [
+        "palette/sharingan",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:byaku_sharingan/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "white_susanoo",
+      "name": "White Susanoo",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 13.2
+      },
+      "cooldown": 288,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 4,
+        "duration": 80,
+        "block": "minecraft:white_stained_glass"
+      },
+      "vfx": "naruto:byaku_sharingan/white_susanoo",
+      "tags": [
+        "palette/sharingan",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:byaku_sharingan/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "byaku_sharingan",
+      "name": "Byaku-Sharingan",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 11
+        },
+        {
+          "stat": "stamina",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 3
+        }
+      ],
+      "aura_vfx": "naruto:byaku_sharingan/mode_1_aura",
+      "enter_vfx": "naruto:byaku_sharingan/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:byaku_sharingan/awakening",
+          "hint": "Complete the quest 'Byaku-Sharingan: Hybrid Eye — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "twin_insight",
+      "name": "Twin Insight",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "stamina",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:byaku_sharingan/mode_2_aura",
+      "enter_vfx": "naruto:byaku_sharingan/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:byaku_sharingan/stage_2",
+          "hint": "Complete the quest 'Byaku-Sharingan: Hybrid Eye — Twin Insight'."
+        }
+      ]
+    },
+    {
+      "id": "hybrid_mangekyo",
+      "name": "Hybrid Mangekyō",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 29
+        },
+        {
+          "stat": "stamina",
+          "add": 18
+        },
+        {
+          "stat": "defense",
+          "add": 9
+        }
+      ],
+      "aura_vfx": "naruto:byaku_sharingan/mode_3_aura",
+      "enter_vfx": "naruto:byaku_sharingan/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:byaku_sharingan/stage_3",
+          "hint": "Complete the quest 'Byaku-Sharingan: Hybrid Eye — Hybrid Mangekyō'."
+        }
+      ]
+    }
+  ]
+}

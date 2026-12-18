@@ -1,0 +1,376 @@
+{
+  "name": "Jujutsu: Curse Techniques",
+  "description": "Curse marks and blood rituals that bind fate between caster and target.",
+  "icon": "minecraft:book",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/jutsu",
+    "tier/2",
+    "palette/blood"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:jujutsu/trial"
+    },
+    {
+      "structure": "naruto:swamp_hut",
+      "hint": "Discover a Swamp Hut."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "curse_mark_lash",
+      "name": "Curse Mark Lash",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 12.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 10.2,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "naruto:jujutsu/curse_mark_lash",
+      "tags": [
+        "palette/blood",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jujutsu/trial"
+        },
+        {
+          "structure": "naruto:swamp_hut",
+          "hint": "Discover a Swamp Hut."
+        }
+      ]
+    },
+    {
+      "id": "blood_pact",
+      "name": "Blood Pact",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:red_concrete",
+        "damage": 4.7,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "naruto:jujutsu/blood_pact",
+      "tags": [
+        "palette/blood",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jujutsu/trial"
+        },
+        {
+          "structure": "naruto:swamp_hut",
+          "hint": "Discover a Swamp Hut."
+        }
+      ]
+    },
+    {
+      "id": "hex_circle",
+      "name": "Hex Circle",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "damage": 2.5,
+        "scale_spirit": 0.012,
+        "effects": "wither:2:0,weakness:3:0"
+      },
+      "vfx": "naruto:jujutsu/hex_circle",
+      "tags": [
+        "palette/blood",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jujutsu/training",
+          "hint": "Complete the quest 'Jujutsu: Curse Techniques — Training'."
+        }
+      ]
+    },
+    {
+      "id": "death_ruling_possessed_blood",
+      "name": "Death Ruling Possessed Blood",
+      "requirements": {
+        "spirit": 31,
+        "hp": 23
+      },
+      "costs": {
+        "spirit": 38.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 6,
+        "self_effects": "resistance:10:1,strength:8:0"
+      },
+      "vfx": "naruto:jujutsu/death_ruling_possessed_blood",
+      "tags": [
+        "palette/blood",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jujutsu/training",
+          "hint": "Complete the quest 'Jujutsu: Curse Techniques — Training'."
+        }
+      ]
+    },
+    {
+      "id": "grudge_spirits",
+      "name": "Grudge Spirits",
+      "requirements": {
+        "spirit": 36,
+        "hp": 27
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 5,
+        "spread": 24,
+        "range": 24,
+        "damage": 4.2,
+        "scale_spirit": 0.012,
+        "effects": "wither:2:0"
+      },
+      "vfx": "naruto:jujutsu/grudge_spirits",
+      "tags": [
+        "palette/blood",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jujutsu/awakening",
+          "hint": "Complete the quest 'Jujutsu: Curse Techniques — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "living_corpse_reincarnation",
+      "name": "Living Corpse Reincarnation",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 12.5
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 12,
+        "absorption": 10
+      },
+      "vfx": "naruto:jujutsu/living_corpse_reincarnation",
+      "tags": [
+        "palette/blood",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jujutsu/awakening"
+        }
+      ]
+    },
+    {
+      "id": "cursed_seal_burst",
+      "name": "Cursed Seal Burst",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 10
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 7,
+        "knockback": 0.6,
+        "damage": 27.8,
+        "scale_spirit": 0.012,
+        "effects": "wither:5:1"
+      },
+      "vfx": "naruto:jujutsu/cursed_seal_burst",
+      "tags": [
+        "palette/blood",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jujutsu/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "death_ruling_circle",
+      "name": "Death Ruling Circle",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 12
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 7,
+        "duration": 140,
+        "interval": 20,
+        "lifesteal": 0.3,
+        "damage": 7.8,
+        "scale_spirit": 0.012,
+        "effects": "wither:5:1"
+      },
+      "vfx": "naruto:jujutsu/death_ruling_circle",
+      "tags": [
+        "palette/blood",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jujutsu/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "curse_seal_stage_one",
+      "name": "Curse Seal Stage One",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "hp",
+          "add": 10.0
+        },
+        {
+          "stat": "spirit",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:jujutsu/mode_1_aura",
+      "enter_vfx": "naruto:jujutsu/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:jujutsu/awakening",
+          "hint": "Complete the quest 'Jujutsu: Curse Techniques — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "curse_seal_stage_two",
+      "name": "Curse Seal Stage Two",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "hp",
+          "add": 18.0
+        },
+        {
+          "stat": "spirit",
+          "add": 16.0
+        },
+        {
+          "stat": "stamina",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:jujutsu/mode_2_aura",
+      "enter_vfx": "naruto:jujutsu/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:jujutsu/stage_2",
+          "hint": "Complete the quest 'Jujutsu: Curse Techniques — Curse Seal Stage Two'."
+        }
+      ]
+    },
+    {
+      "id": "ritual_avatar",
+      "name": "Ritual Avatar",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "hp",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:jujutsu/mode_3_aura",
+      "enter_vfx": "naruto:jujutsu/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:jujutsu/stage_3",
+          "hint": "Complete the quest 'Jujutsu: Curse Techniques — Ritual Avatar'."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Cursed Speech",
+  "hint": "Holds all of Cursed Speech. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:toge_inumaki"
+    ],
+    "abilities": [
+      "jjk:toge_inumaki/don_t_move",
+      "jjk:toge_inumaki/blast_away",
+      "jjk:toge_inumaki/crush",
+      "jjk:toge_inumaki/twist",
+      "jjk:toge_inumaki/sleep",
+      "jjk:toge_inumaki/die"
+    ],
+    "modes": []
+  }
+}

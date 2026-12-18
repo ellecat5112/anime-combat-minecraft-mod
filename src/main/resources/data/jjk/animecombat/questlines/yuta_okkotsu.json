@@ -1,0 +1,16 @@
+{
+  "name": "Path of Copy",
+  "description": "Every step of Copy, from the trial to its mastery.",
+  "steps": [
+    "jjk:yuta_okkotsu/trial",
+    "jjk:yuta_okkotsu/training",
+    "jjk:yuta_okkotsu/awakening",
+    "jjk:yuta_okkotsu/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

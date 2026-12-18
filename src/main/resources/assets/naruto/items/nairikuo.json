@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "naruto:item/tool/fanon/nairikuo",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -42465
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -13948109
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -16051
+      }
+    ]
+  }
+}

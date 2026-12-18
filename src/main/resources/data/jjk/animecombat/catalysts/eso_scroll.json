@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Rot Technique: Eso",
+  "hint": "Holds all of Rot Technique: Eso. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:eso"
+    ],
+    "abilities": [
+      "jjk:eso/wing_king_blood",
+      "jjk:eso/decay",
+      "jjk:eso/blood_lash",
+      "jjk:eso/backward_wings",
+      "jjk:eso/corrosive_spray",
+      "jjk:eso/wing_king"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "name": "State Military Drill",
+  "description": "An Amestrian rifleman in the blue uniform.",
+  "icon": "minecraft:iron_sword",
+  "requirements": {
+    "stamina": 10
+  },
+  "tags": [
+    "fma/military",
+    "tier/1",
+    "palette/military"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:amestrian_soldier/trial",
+      "hint": "Complete the quest 'State Military Drill — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "rifle_shot",
+      "name": "Rifle Shot",
+      "requirements": {
+        "stamina": 10
+      },
+      "costs": {
+        "stamina": 7.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 23.8,
+        "damage": 5.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:amestrian_soldier/rifle_shot",
+      "tags": [
+        "category/military"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:amestrian_soldier/trial",
+          "hint": "Complete the quest 'State Military Drill — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "bayonet",
+      "name": "Bayonet",
+      "requirements": {
+        "stamina": 12
+      },
+      "costs": {
+        "stamina": 14
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 6.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:amestrian_soldier/bayonet",
+      "tags": [
+        "category/military"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:amestrian_soldier/trial",
+          "hint": "Complete the quest 'State Military Drill — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "grenade",
+      "name": "Grenade",
+      "requirements": {
+        "stamina": 15
+      },
+      "costs": {
+        "stamina": 24
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 3.5,
+        "launch": 0.5,
+        "explode": 0.8,
+        "damage": 8.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:amestrian_soldier/grenade",
+      "tags": [
+        "category/military"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:amestrian_soldier/training",
+          "hint": "Complete the quest 'State Military Drill — Training'."
+        }
+      ]
+    },
+    {
+      "id": "volley",
+      "name": "Volley",
+      "requirements": {
+        "stamina": 25,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 30
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 12,
+        "range": 24,
+        "damage": 3.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:amestrian_soldier/volley",
+      "tags": [
+        "category/military",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:amestrian_soldier/mastery",
+          "hint": "Complete the quest 'State Military Drill — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

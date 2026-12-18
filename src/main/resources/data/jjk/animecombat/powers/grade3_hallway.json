@@ -1,0 +1,198 @@
+{
+  "name": "School Ghost",
+  "description": "A grade 3 curse born from school ghost stories, all long limbs and hunched shoulders.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "spirit": 10
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/1",
+    "palette/cursed"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:grade3_hallway/trial",
+      "hint": "Complete the quest 'School Ghost — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "long_reach",
+      "name": "Long Reach",
+      "requirements": {
+        "spirit": 10
+      },
+      "costs": {
+        "spirit": 16
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "damage": 6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:grade3_hallway/long_reach",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade3_hallway/trial",
+          "hint": "Complete the quest 'School Ghost — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "lurch",
+      "name": "Lurch",
+      "requirements": {
+        "spirit": 12
+      },
+      "costs": {
+        "spirit": 14,
+        "stamina": 8
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 6.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:grade3_hallway/lurch",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade3_hallway/trial",
+          "hint": "Complete the quest 'School Ghost — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "locker_slam",
+      "name": "Locker Slam",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 18
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 3.8,
+        "knockback": 0.8,
+        "damage": 5.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:grade3_hallway/locker_slam",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade3_hallway/training",
+          "hint": "Complete the quest 'School Ghost — Training'."
+        }
+      ]
+    },
+    {
+      "id": "whisper",
+      "name": "Whisper",
+      "requirements": {
+        "spirit": 19,
+        "stamina": 17
+      },
+      "costs": {
+        "spirit": 22
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 70,
+        "damage": 7.4,
+        "scale_spirit": 0.012,
+        "effects": "nausea:2:0"
+      },
+      "vfx": "jjk:grade3_hallway/whisper",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade3_hallway/training",
+          "hint": "Complete the quest 'School Ghost — Training'."
+        }
+      ]
+    },
+    {
+      "id": "vanish",
+      "name": "Vanish",
+      "requirements": {
+        "spirit": 24,
+        "stamina": 21
+      },
+      "costs": {
+        "spirit": 22,
+        "stamina": 8
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 5.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:grade3_hallway/vanish",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade3_hallway/awakening",
+          "hint": "Complete the quest 'School Ghost — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "after_school_terror",
+      "name": "After-School Terror",
+      "requirements": {
+        "spirit": 25,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 30
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 5,
+        "spread": 24,
+        "range": 24,
+        "damage": 3.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:grade3_hallway/after_school_terror",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade3_hallway/mastery",
+          "hint": "Complete the quest 'School Ghost — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

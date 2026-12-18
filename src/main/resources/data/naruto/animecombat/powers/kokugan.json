@@ -1,0 +1,422 @@
+{
+  "name": "Kokugan: Black Eye of the Ōtsutsuki",
+  "description": "Isshiki's black-and-gold eye: shrink anything, then grow it back at the worst moment.",
+  "icon": "minecraft:ender_eye",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "naruto/dojutsu",
+    "tier/4",
+    "palette/otsutsuki"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:kokugan/trial"
+    },
+    {
+      "structure": "naruto:stronghold",
+      "hint": "Discover a Stronghold."
+    },
+    {
+      "boss": "naruto:otsutsuki_invader",
+      "hint": "Defeat Ōtsutsuki Invader (/function naruto:summon/otsutsuki_invader)."
+    },
+    {
+      "craft": "naruto:craft_end_crystal",
+      "hint": "Craft a end crystal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sukunahikona_shrink",
+      "name": "Sukunahikona: Shrink",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 17.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 18.9,
+        "scale_spirit": 0.012,
+        "effects": "weakness:6:0,slowness:6:2"
+      },
+      "vfx": "naruto:kokugan/sukunahikona_shrink",
+      "tags": [
+        "palette/otsutsuki",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:kokugan/trial"
+        },
+        {
+          "structure": "naruto:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "boss": "naruto:otsutsuki_invader",
+          "hint": "Defeat Ōtsutsuki Invader (/function naruto:summon/otsutsuki_invader)."
+        },
+        {
+          "craft": "naruto:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "daikokuten_cube_drop",
+      "name": "Daikokuten: Cube Drop",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 50.1
+      },
+      "cooldown": 84,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 26,
+        "radius": 4,
+        "launch": 0.2,
+        "damage": 26.5,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "naruto:kokugan/daikokuten_cube_drop",
+      "tags": [
+        "palette/otsutsuki",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:kokugan/trial"
+        },
+        {
+          "structure": "naruto:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "boss": "naruto:otsutsuki_invader",
+          "hint": "Defeat Ōtsutsuki Invader (/function naruto:summon/otsutsuki_invader)."
+        },
+        {
+          "craft": "naruto:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "black_rod_volley",
+      "name": "Black Rod Volley",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "pierce": 1,
+        "damage": 6.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:kokugan/black_rod_volley",
+      "tags": [
+        "palette/otsutsuki",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:kokugan/training",
+          "hint": "Complete the quest 'Kokugan: Black Eye of the Ōtsutsuki — Training'."
+        }
+      ]
+    },
+    {
+      "id": "daikokuten_rod_prison",
+      "name": "Daikokuten: Rod Prison",
+      "requirements": {
+        "spirit": 83,
+        "mode": 44
+      },
+      "costs": {
+        "spirit": 49
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:black_concrete",
+        "damage": 10,
+        "scale_spirit": 0.012,
+        "effects": "slowness:5:3"
+      },
+      "vfx": "naruto:kokugan/daikokuten_rod_prison",
+      "tags": [
+        "palette/otsutsuki",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:kokugan/training",
+          "hint": "Complete the quest 'Kokugan: Black Eye of the Ōtsutsuki — Training'."
+        }
+      ]
+    },
+    {
+      "id": "restore_size",
+      "name": "Restore Size",
+      "requirements": {
+        "spirit": 93,
+        "mode": 48
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 10,
+        "pull": 1.2,
+        "knockback": 1.2,
+        "damage": 10.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:kokugan/restore_size",
+      "tags": [
+        "palette/otsutsuki",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:kokugan/awakening",
+          "hint": "Complete the quest 'Kokugan: Black Eye of the Ōtsutsuki — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "daikokuten_pillar_rain",
+      "name": "Daikokuten: Pillar Rain",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 77,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 26,
+        "spirit": 11.2
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 24,
+        "range": 32.6,
+        "explode": 1,
+        "damage": 16.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:kokugan/daikokuten_pillar_rain",
+      "tags": [
+        "palette/otsutsuki",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:kokugan/awakening"
+        }
+      ]
+    },
+    {
+      "id": "sukunahikona_shrunken_army",
+      "name": "Sukunahikona: Shrunken Army",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 81,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 32,
+        "spirit": 14
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 8,
+        "knockback": 0.6,
+        "damage": 51.8,
+        "scale_spirit": 0.012,
+        "effects": "weakness:8:0,slowness:5:3"
+      },
+      "vfx": "naruto:kokugan/sukunahikona_shrunken_army",
+      "tags": [
+        "palette/otsutsuki",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:kokugan/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "daikokuten_gate_of_time",
+      "name": "Daikokuten: Gate of Time",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 85,
+        "mode": 42
+      },
+      "costs": {
+        "mode": 38,
+        "spirit": 15.4
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 21.8,
+        "duration": 60,
+        "block": "minecraft:obsidian",
+        "damage": 29.2,
+        "scale_spirit": 0.012,
+        "effects": "wither:5:1,slowness:6:3"
+      },
+      "vfx": "naruto:kokugan/daikokuten_gate_of_time",
+      "tags": [
+        "palette/otsutsuki",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:kokugan/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "kokugan",
+      "name": "Kokugan",
+      "requirements": {
+        "mode": 26,
+        "spirit": 71
+      },
+      "entry_cost": 28,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 24.0
+        },
+        {
+          "stat": "mode",
+          "add": 14.0
+        },
+        {
+          "stat": "defense",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:kokugan/mode_1_aura",
+      "enter_vfx": "naruto:kokugan/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:kokugan/awakening",
+          "hint": "Complete the quest 'Kokugan: Black Eye of the Ōtsutsuki — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "vessel_s_awakening",
+      "name": "Vessel's Awakening",
+      "requirements": {
+        "mode": 34,
+        "spirit": 77
+      },
+      "entry_cost": 36,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 36.0
+        },
+        {
+          "stat": "mode",
+          "add": 22.0
+        },
+        {
+          "stat": "defense",
+          "add": 16.0
+        },
+        {
+          "stat": "hp",
+          "add": 12.0
+        }
+      ],
+      "aura_vfx": "naruto:kokugan/mode_2_aura",
+      "enter_vfx": "naruto:kokugan/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:kokugan/stage_2",
+          "hint": "Complete the quest 'Kokugan: Black Eye of the Ōtsutsuki — Vessel's Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "otsutsuki_ascendant",
+      "name": "Ōtsutsuki Ascendant",
+      "requirements": {
+        "mode": 42,
+        "spirit": 83
+      },
+      "entry_cost": 44,
+      "drain": 7,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 50.0
+        },
+        {
+          "stat": "mode",
+          "add": 32.0
+        },
+        {
+          "stat": "defense",
+          "add": 24.0
+        },
+        {
+          "stat": "hp",
+          "add": 20.0
+        }
+      ],
+      "aura_vfx": "naruto:kokugan/mode_3_aura",
+      "enter_vfx": "naruto:kokugan/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:kokugan/stage_3",
+          "hint": "Complete the quest 'Kokugan: Black Eye of the Ōtsutsuki — Ōtsutsuki Ascendant'."
+        },
+        {
+          "boss": "naruto:otsutsuki_invader",
+          "count": 2,
+          "hint": "Defeat Ōtsutsuki Invader twice."
+        }
+      ]
+    }
+  ]
+}

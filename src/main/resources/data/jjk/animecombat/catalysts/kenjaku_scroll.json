@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Body Swap: Kenjaku",
+  "hint": "Holds all of Body Swap: Kenjaku. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:kenjaku"
+    ],
+    "abilities": [
+      "jjk:kenjaku/anti_gravity_system",
+      "jjk:kenjaku/gravity_crush",
+      "jjk:kenjaku/uzumaki_fragment",
+      "jjk:kenjaku/release_cursed_spirit",
+      "jjk:kenjaku/stitch_seal",
+      "jjk:kenjaku/domain_expansion_womb_profusion"
+    ],
+    "modes": []
+  }
+}

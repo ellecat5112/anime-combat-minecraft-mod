@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Living Shade",
+  "hint": "Holds all of Living Shade. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:semigrade1_shadow"
+    ],
+    "abilities": [
+      "jjk:semigrade1_shadow/shade_bolt",
+      "jjk:semigrade1_shadow/darkness",
+      "jjk:semigrade1_shadow/shadow_step",
+      "jjk:semigrade1_shadow/engulf",
+      "jjk:semigrade1_shadow/claw",
+      "jjk:semigrade1_shadow/lights_out"
+    ],
+    "modes": []
+  }
+}

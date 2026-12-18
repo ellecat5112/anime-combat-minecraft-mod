@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Black Chakra: Corrupted Beast Chakra",
+  "hint": "A sealed scroll holding all of Black Chakra: Corrupted Beast Chakra. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:black_chakra"
+    ],
+    "abilities": [
+      "naruto:black_chakra/black_chakra_bolt",
+      "naruto:black_chakra/corrupting_grip",
+      "naruto:black_chakra/dark_shroud",
+      "naruto:black_chakra/black_wave",
+      "naruto:black_chakra/ruin_burst",
+      "naruto:black_chakra/black_chakra_technique",
+      "naruto:black_chakra/corruption_field",
+      "naruto:black_chakra/black_tailed_beast_ball"
+    ],
+    "modes": [
+      "naruto:black_chakra/tainted_chakra",
+      "naruto:black_chakra/beast_cell_surge",
+      "naruto:black_chakra/black_chakra_cloak"
+    ]
+  }
+}

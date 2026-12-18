@@ -1,0 +1,83 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:ui.toast.challenge_complete",
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "delay": 0,
+      "offset": [
+        0,
+        0.3,
+        0
+      ],
+      "start_radius": 0.4,
+      "end_radius": 3.0,
+      "duration": 10,
+      "segments": 36,
+      "color": "#FFD24A",
+      "tilt": 0
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "delay": 2,
+      "offset": [
+        0,
+        1.1,
+        0
+      ],
+      "start_radius": 0.4,
+      "end_radius": 3.0,
+      "duration": 10,
+      "segments": 36,
+      "color": "#FF5ABF",
+      "tilt": 0
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "delay": 4,
+      "offset": [
+        0,
+        1.9000000000000001,
+        0
+      ],
+      "start_radius": 0.4,
+      "end_radius": 3.0,
+      "duration": 10,
+      "segments": 36,
+      "color": "#FFD24A",
+      "tilt": 0
+    },
+    {
+      "type": "burst",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.2,
+        0
+      ],
+      "particle": "minecraft:totem_of_undying",
+      "count": 60,
+      "spread": 0.8,
+      "speed": 0.6
+    },
+    {
+      "type": "aura",
+      "anchor": "source",
+      "radius": 1.0,
+      "height": 2.4,
+      "duration": 60,
+      "particle": "minecraft:wax_on",
+      "density": 3,
+      "follow": true
+    }
+  ]
+}

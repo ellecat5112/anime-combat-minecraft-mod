@@ -1,0 +1,34 @@
+{
+  "name": "Eye of God — Training",
+  "description": "Drill the basics of Eye of God.",
+  "prerequisites": [
+    "fma:eye_of_god/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:eye_of_god/gaze_of_the_sun",
+      "count": 10,
+      "description": "Use Gaze of the Sun 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:eye_of_god/solar_flare",
+      "count": 6,
+      "description": "Use Solar Flare 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

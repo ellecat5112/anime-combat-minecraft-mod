@@ -1,0 +1,237 @@
+{
+  "name": "Wrath: The Ultimate Eye",
+  "description": "A human raised to be Führer and given one stone: he ages like a man and does not regenerate, but the eye beneath his patch sees every bullet and every opening, and his sabres move faster than either.",
+  "icon": "minecraft:redstone",
+  "requirements": {
+    "stamina": 65
+  },
+  "tags": [
+    "fma/homunculus",
+    "tier/4",
+    "palette/wrath"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:wrath/trial",
+      "hint": "Complete the quest 'Wrath: The Ultimate Eye — Trial'."
+    },
+    {
+      "structure": "fma:ancient_city",
+      "hint": "Discover a Ancient City."
+    },
+    {
+      "boss": "fma:wrath",
+      "hint": "Defeat Wrath (King Bradley) (/function fma:summon/wrath)."
+    },
+    {
+      "craft": "fma:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "five_sabres",
+      "name": "Five Sabres",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {
+        "stamina": 24.5
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 5,
+        "width": 0.8,
+        "damage": 16.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:wrath/five_sabres",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:wrath/trial",
+          "hint": "Complete the quest 'Wrath: The Ultimate Eye — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "fma:wrath",
+          "hint": "Defeat Wrath (King Bradley) (/function fma:summon/wrath)."
+        },
+        {
+          "craft": "fma:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "bullet_read",
+      "name": "Bullet Read",
+      "requirements": {
+        "stamina": 69
+      },
+      "costs": {
+        "stamina": 45.5
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 60,
+        "radius": 1.5
+      },
+      "vfx": "fma:wrath/bullet_read",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:wrath/trial",
+          "hint": "Complete the quest 'Wrath: The Ultimate Eye — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "fma:wrath",
+          "hint": "Defeat Wrath (King Bradley) (/function fma:summon/wrath)."
+        },
+        {
+          "craft": "fma:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "lunging_thrust",
+      "name": "Lunging Thrust",
+      "requirements": {
+        "stamina": 75
+      },
+      "costs": {
+        "stamina": 31.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "behind": 1,
+        "radius": 0,
+        "damage": 18.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:wrath/lunging_thrust",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:wrath/training",
+          "hint": "Complete the quest 'Wrath: The Ultimate Eye — Training'."
+        }
+      ]
+    },
+    {
+      "id": "fatal_opening",
+      "name": "Fatal Opening",
+      "requirements": {
+        "stamina": 83,
+        "hp": 44
+      },
+      "costs": {
+        "stamina": 35
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "weakpoint": 1,
+        "crit": 1.6,
+        "damage": 46.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:wrath/fatal_opening",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:wrath/training",
+          "hint": "Complete the quest 'Wrath: The Ultimate Eye — Training'."
+        }
+      ]
+    },
+    {
+      "id": "ultimate_eye",
+      "name": "Ultimate Eye",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {},
+      "cooldown": 0,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:10:0,haste:10:0"
+      },
+      "tags": [
+        "category/homunculus",
+        "animecombat:passive"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:wrath/trial",
+          "hint": "Complete the quest 'Wrath: The Ultimate Eye — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "fma:wrath",
+          "hint": "Defeat Wrath (King Bradley) (/function fma:summon/wrath)."
+        },
+        {
+          "craft": "fma:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "tank_cleaving_charge",
+      "name": "Tank-Cleaving Charge",
+      "requirements": {
+        "stamina": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 18,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:wrath/tank_cleaving_charge",
+      "tags": [
+        "category/homunculus",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:wrath/mastery",
+          "hint": "Complete the quest 'Wrath: The Ultimate Eye — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Oni's Strength — Awakening",
+  "description": "Draw out the rest of Oni's Strength.",
+  "prerequisites": [
+    "jjk:grade1_ogre/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:grade1_ogre/charge",
+      "count": 5,
+      "description": "Use Charge 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:grade1_ogre/boulder_hurl",
+      "count": 5,
+      "description": "Use Boulder Hurl 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

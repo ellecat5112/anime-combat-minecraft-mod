@@ -1,0 +1,12 @@
+{
+  "name": "Uraume",
+  "description": "Special Grade — Ice Formation.",
+  "entity": "jjk:uraume",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

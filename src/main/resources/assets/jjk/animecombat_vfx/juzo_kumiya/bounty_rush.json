@@ -1,0 +1,64 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.enderman.teleport",
+      "volume": 1.0,
+      "pitch": 1.6,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "burst",
+      "anchor": "origin",
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:poof",
+      "count": 16,
+      "spread": 0.4,
+      "speed": 0.05
+    },
+    {
+      "type": "slash",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.1,
+        0
+      ],
+      "radius": 1.8,
+      "arc": 140,
+      "roll": 20,
+      "duration": 4,
+      "segments": 24,
+      "thickness": 0.2,
+      "color": "#B0001A",
+      "glow_color": "#FF4A4A",
+      "edge_color": "#2A0004"
+    },
+    {
+      "type": "burst",
+      "anchor": "target",
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:damage_indicator",
+      "count": 12,
+      "spread": 0.4,
+      "speed": 0.2
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.2,
+      "shake_ticks": 6,
+      "fov_punch": 0.03,
+      "radius": 10
+    }
+  ]
+}

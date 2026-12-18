@@ -1,0 +1,16 @@
+{
+  "name": "Path of Broom Flight",
+  "description": "Every step of Broom Flight, from the trial to its mastery.",
+  "steps": [
+    "jjk:momo_nishimiya/trial",
+    "jjk:momo_nishimiya/training",
+    "jjk:momo_nishimiya/awakening",
+    "jjk:momo_nishimiya/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.witch.throw",
+      "volume": 1.0,
+      "pitch": 0.6,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "slash",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.1,
+        0
+      ],
+      "radius": 7.2,
+      "arc": 90,
+      "roll": 0,
+      "duration": 5,
+      "segments": 32,
+      "thickness": 0.58,
+      "color": "#B8FF3A",
+      "glow_color": "#E6FFB0",
+      "edge_color": "#2A4A00"
+    },
+    {
+      "type": "slash",
+      "anchor": "source",
+      "delay": 2,
+      "offset": [
+        0,
+        1.0,
+        0
+      ],
+      "radius": 11.4,
+      "arc": 80,
+      "roll": 0,
+      "duration": 5,
+      "segments": 36,
+      "thickness": 0.46,
+      "color": "#E6FFB0",
+      "glow_color": "#B8FF3A"
+    },
+    {
+      "type": "burst",
+      "anchor": "source",
+      "delay": 2,
+      "offset": [
+        0,
+        1.2,
+        0
+      ],
+      "particle": "minecraft:item_slime",
+      "count": 55,
+      "spread": 1.2,
+      "speed": 0.35
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.35,
+      "shake_ticks": 10,
+      "fov_punch": 0.065,
+      "hitstop": 1,
+      "radius": 12
+    }
+  ]
+}

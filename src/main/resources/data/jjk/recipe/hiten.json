@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  F",
+    " I ",
+    "S  "
+  ],
+  "key": {
+    "F": "minecraft:feather",
+    "I": "minecraft:iron_sword",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "jjk:hiten",
+    "count": 1
+  }
+}

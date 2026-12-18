@@ -1,0 +1,16 @@
+{
+  "name": "Path of Ten Shadows Technique",
+  "description": "Every step of Ten Shadows Technique, from the trial to its mastery.",
+  "steps": [
+    "jjk:ten_shadows/trial",
+    "jjk:ten_shadows/training",
+    "jjk:ten_shadows/awakening",
+    "jjk:ten_shadows/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

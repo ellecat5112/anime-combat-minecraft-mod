@@ -1,0 +1,43 @@
+{
+  "name": "Tailed Beast: Shukaku the One-Tail — Version 1: Sand Armour",
+  "description": "Push Tailed Beast: Shukaku the One-Tail's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:one_tail/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:one_tail/jinchuriki_cloak",
+      "count": 3,
+      "description": "Enter Jinchūriki Cloak 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:one_tail/sand_waterfall_funeral",
+      "count": 5,
+      "description": "Use Sand Waterfall Funeral 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:defense",
+      "count": 52,
+      "description": "Reach 52 Defense"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 30,
+      "description": "Reach 30 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

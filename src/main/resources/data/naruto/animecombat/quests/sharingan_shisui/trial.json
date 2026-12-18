@@ -1,0 +1,29 @@
+{
+  "name": "Sharingan (Shisui's Lineage): Kotoamatsukami — Trial",
+  "description": "Prove you can wield Sharingan (Shisui's Lineage): Kotoamatsukami.",
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:pillager",
+      "count": 13,
+      "description": "Defeat 13 pillagers"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Mutated Soul",
+  "hint": "Holds all of Mutated Soul. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 10
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:transfigured_human"
+    ],
+    "abilities": [
+      "jjk:transfigured_human/lurching_grab",
+      "jjk:transfigured_human/mutated_swipe",
+      "jjk:transfigured_human/wail",
+      "jjk:transfigured_human/spasm",
+      "jjk:transfigured_human/clutch",
+      "jjk:transfigured_human/death_throes"
+    ],
+    "modes": []
+  }
+}

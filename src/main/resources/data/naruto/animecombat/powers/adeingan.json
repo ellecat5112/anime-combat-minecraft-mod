@@ -1,0 +1,372 @@
+{
+  "name": "Adeingan: Sparkling Illusion Eye",
+  "description": "A violet eye with pink sparkles that copies any genjutsu it sees, casts its own and shrugs off illusions aimed at its wielder.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/2",
+    "palette/genjutsu"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:adeingan/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sparkle_gaze",
+      "name": "Sparkle Gaze",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 10,
+        "angle": 70,
+        "damage": 8.7,
+        "scale_spirit": 0.012,
+        "effects": "nausea:4:0,slowness:3:1"
+      },
+      "vfx": "naruto:adeingan/sparkle_gaze",
+      "tags": [
+        "palette/genjutsu",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:adeingan/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "copied_illusion",
+      "name": "Copied Illusion",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 11,
+        "scale_spirit": 0.012,
+        "effects": "nausea:5:0,weakness:3:0"
+      },
+      "vfx": "naruto:adeingan/copied_illusion",
+      "tags": [
+        "palette/genjutsu",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:adeingan/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "glitter_veil",
+      "name": "Glitter Veil",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 36.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "invisibility:6:0,resistance:6:0"
+      },
+      "vfx": "naruto:adeingan/glitter_veil",
+      "tags": [
+        "palette/genjutsu",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:adeingan/training",
+          "hint": "Complete the quest 'Adeingan: Sparkling Illusion Eye — Training'."
+        }
+      ]
+    },
+    {
+      "id": "dazzle_burst",
+      "name": "Dazzle Burst",
+      "requirements": {
+        "spirit": 31,
+        "mode": 23
+      },
+      "costs": {
+        "spirit": 32.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.6,
+        "damage": 10.8,
+        "scale_spirit": 0.012,
+        "effects": "blindness:4:0"
+      },
+      "vfx": "naruto:adeingan/dazzle_burst",
+      "tags": [
+        "palette/genjutsu",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:adeingan/training",
+          "hint": "Complete the quest 'Adeingan: Sparkling Illusion Eye — Training'."
+        }
+      ]
+    },
+    {
+      "id": "pink_lotus_bind",
+      "name": "Pink Lotus Bind",
+      "requirements": {
+        "spirit": 36,
+        "mode": 27
+      },
+      "costs": {
+        "spirit": 37.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:pink_stained_glass",
+        "damage": 5.7,
+        "scale_spirit": 0.012,
+        "effects": "slowness:4:3"
+      },
+      "vfx": "naruto:adeingan/pink_lotus_bind",
+      "tags": [
+        "palette/genjutsu",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:adeingan/awakening",
+          "hint": "Complete the quest 'Adeingan: Sparkling Illusion Eye — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "thousand_glimmers",
+      "name": "Thousand Glimmers",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 8
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 28.3,
+        "damage": 7.3,
+        "scale_spirit": 0.012,
+        "effects": "nausea:3:0,blindness:2:0"
+      },
+      "vfx": "naruto:adeingan/thousand_glimmers",
+      "tags": [
+        "palette/genjutsu",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:adeingan/awakening"
+        }
+      ]
+    },
+    {
+      "id": "illusion_reversal",
+      "name": "Illusion Reversal",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 12
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 7,
+        "duration": 120,
+        "interval": 20,
+        "damage": 7,
+        "scale_spirit": 0.012,
+        "effects": "nausea:8:0,weakness:6:0"
+      },
+      "vfx": "naruto:adeingan/illusion_reversal",
+      "tags": [
+        "palette/genjutsu",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:adeingan/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "starfall_genjutsu",
+      "name": "Starfall Genjutsu",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 10
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 7,
+        "launch": 0.5,
+        "damage": 36.5,
+        "scale_spirit": 0.012,
+        "effects": "blindness:6:0,nausea:6:0"
+      },
+      "vfx": "naruto:adeingan/starfall_genjutsu",
+      "tags": [
+        "palette/genjutsu",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:adeingan/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "adeingan",
+      "name": "Adeingan",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 12.0
+        },
+        {
+          "stat": "mode",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:adeingan/mode_1_aura",
+      "enter_vfx": "naruto:adeingan/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:adeingan/awakening",
+          "hint": "Complete the quest 'Adeingan: Sparkling Illusion Eye — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "mirror_sight",
+      "name": "Mirror Sight",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20.0
+        },
+        {
+          "stat": "mode",
+          "add": 12.0
+        }
+      ],
+      "aura_vfx": "naruto:adeingan/mode_2_aura",
+      "enter_vfx": "naruto:adeingan/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:adeingan/stage_2",
+          "hint": "Complete the quest 'Adeingan: Sparkling Illusion Eye — Mirror Sight'."
+        }
+      ]
+    },
+    {
+      "id": "starlit_eye",
+      "name": "Starlit Eye",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 30.0
+        },
+        {
+          "stat": "mode",
+          "add": 18.0
+        },
+        {
+          "stat": "defense",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:adeingan/mode_3_aura",
+      "enter_vfx": "naruto:adeingan/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:adeingan/stage_3",
+          "hint": "Complete the quest 'Adeingan: Sparkling Illusion Eye — Starlit Eye'."
+        }
+      ]
+    }
+  ]
+}

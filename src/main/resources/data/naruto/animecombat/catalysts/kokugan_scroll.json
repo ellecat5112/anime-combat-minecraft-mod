@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Kokugan: Black Eye of the Ōtsutsuki",
+  "hint": "A sealed scroll holding all of Kokugan: Black Eye of the Ōtsutsuki. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:kokugan"
+    ],
+    "abilities": [
+      "naruto:kokugan/sukunahikona_shrink",
+      "naruto:kokugan/daikokuten_cube_drop",
+      "naruto:kokugan/black_rod_volley",
+      "naruto:kokugan/daikokuten_rod_prison",
+      "naruto:kokugan/restore_size",
+      "naruto:kokugan/daikokuten_pillar_rain",
+      "naruto:kokugan/sukunahikona_shrunken_army",
+      "naruto:kokugan/daikokuten_gate_of_time"
+    ],
+    "modes": [
+      "naruto:kokugan/kokugan",
+      "naruto:kokugan/vessel_s_awakening",
+      "naruto:kokugan/otsutsuki_ascendant"
+    ]
+  }
+}

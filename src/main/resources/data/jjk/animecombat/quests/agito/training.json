@@ -1,0 +1,34 @@
+{
+  "name": "Merged Beast Agito — Training",
+  "description": "Drill the basics of Merged Beast Agito.",
+  "prerequisites": [
+    "jjk:agito/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:agito/fused_charge",
+      "count": 10,
+      "description": "Use Fused Charge 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:agito/thunder_claw",
+      "count": 6,
+      "description": "Use Thunder Claw 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

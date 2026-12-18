@@ -1,0 +1,34 @@
+{
+  "name": "Fluttering Grudge — Training",
+  "description": "Drill the basics of Fluttering Grudge.",
+  "prerequisites": [
+    "jjk:grade4_rag/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:grade4_rag/flap",
+      "count": 10,
+      "description": "Use Flap 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:grade4_rag/smother",
+      "count": 6,
+      "description": "Use Smother 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

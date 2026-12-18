@@ -1,0 +1,14 @@
+{
+  "name": "Path of Six Eyes",
+  "description": "Every step of Six Eyes, from the trial to its mastery.",
+  "steps": [
+    "jjk:six_eyes/trial",
+    "jjk:six_eyes/training"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

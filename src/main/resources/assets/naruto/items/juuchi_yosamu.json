@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "naruto:item/tool/fanon/juuchi_yosamu",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -5708033
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -14401492
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -1
+      }
+    ]
+  }
+}

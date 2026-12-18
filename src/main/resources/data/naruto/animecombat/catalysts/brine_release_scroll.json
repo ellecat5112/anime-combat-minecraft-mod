@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Brine Release: Salt Water",
+  "hint": "A sealed scroll holding all of Brine Release: Salt Water. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "defense": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:brine_release"
+    ],
+    "abilities": [
+      "naruto:brine_release/brine_coffin",
+      "naruto:brine_release/salt_shuriken",
+      "naruto:brine_release/brine_shield",
+      "naruto:brine_release/salt_burial",
+      "naruto:brine_release/pickling_spray",
+      "naruto:brine_release/salt_tsunami",
+      "naruto:brine_release/salt_pillar_forest",
+      "naruto:brine_release/brine_imperial_funeral"
+    ],
+    "modes": [
+      "naruto:brine_release/salt_veins",
+      "naruto:brine_release/brine_armour",
+      "naruto:brine_release/salt_flats"
+    ]
+  }
+}

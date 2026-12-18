@@ -1,0 +1,36 @@
+{
+  "name": "Projection Sorcery: Cursed Spirit — Mastery",
+  "description": "Master Projection Sorcery: Cursed Spirit and unlock its Domain Expansion: Domain Expansion: Time Cell Moon Palace.",
+  "prerequisites": [
+    "jjk:naoya_curse/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:naoya_curse/mach_kick",
+      "count": 5,
+      "description": "Use Mach Kick 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "again",
+      "type": "kill_entity",
+      "target": "#jjk:curses",
+      "count": 22,
+      "description": "Exorcise 22 cursed spirits"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

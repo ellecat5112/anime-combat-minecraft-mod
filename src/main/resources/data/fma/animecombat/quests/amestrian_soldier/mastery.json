@@ -1,0 +1,29 @@
+{
+  "name": "State Military Drill — Mastery",
+  "description": "Master State Military Drill and unlock its ultimate technique: Volley.",
+  "prerequisites": [
+    "fma:amestrian_soldier/training"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:amestrian_soldier/grenade",
+      "count": 5,
+      "description": "Use Grenade 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Max Elephant — Awakening",
+  "description": "Draw out the rest of Max Elephant.",
+  "prerequisites": [
+    "jjk:max_elephant/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:max_elephant/body_drop",
+      "count": 5,
+      "description": "Use Body Drop 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:max_elephant/trample",
+      "count": 5,
+      "description": "Use Trample 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

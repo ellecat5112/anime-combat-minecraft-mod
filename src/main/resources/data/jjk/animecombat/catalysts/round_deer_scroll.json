@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Round Deer",
+  "hint": "Holds all of Round Deer. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:round_deer"
+    ],
+    "abilities": [
+      "jjk:round_deer/healing_light",
+      "jjk:round_deer/antler_toss",
+      "jjk:round_deer/negate",
+      "jjk:round_deer/gallop",
+      "jjk:round_deer/ward",
+      "jjk:round_deer/reverse_cursed_glow"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Sumo — Training",
+  "description": "Drill the basics of Sumo.",
+  "prerequisites": [
+    "jjk:rokujushi_miyo/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:rokujushi_miyo/tachiai",
+      "count": 10,
+      "description": "Use Tachiai 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:rokujushi_miyo/harite",
+      "count": 6,
+      "description": "Use Harite 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

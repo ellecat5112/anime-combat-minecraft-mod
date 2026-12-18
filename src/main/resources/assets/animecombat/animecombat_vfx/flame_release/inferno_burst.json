@@ -1,0 +1,89 @@
+{
+  "parts": [
+    {
+      "type": "aura",
+      "anchor": "source",
+      "radius": 1.2,
+      "height": 2.2,
+      "duration": 12,
+      "particle": "minecraft:flame",
+      "density": 10,
+      "follow": true
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "delay": 12,
+      "offset": [
+        0,
+        0.3,
+        0
+      ],
+      "start_radius": 1.0,
+      "end_radius": 5.5,
+      "duration": 8,
+      "segments": 36,
+      "color": "#FF6A00"
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "delay": 14,
+      "offset": [
+        0,
+        0.6,
+        0
+      ],
+      "start_radius": 0.5,
+      "end_radius": 4.0,
+      "duration": 8,
+      "segments": 28,
+      "color": "#FFD166"
+    },
+    {
+      "type": "sound",
+      "anchor": "source",
+      "delay": 10,
+      "sound": "minecraft:entity.generic.explode",
+      "volume": 1.2,
+      "pitch": 0.8
+    },
+    {
+      "type": "burst",
+      "anchor": "source",
+      "delay": 12,
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:flame",
+      "count": 80,
+      "spread": 2.5,
+      "speed": 0.35
+    },
+    {
+      "type": "burst",
+      "anchor": "source",
+      "delay": 12,
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:large_smoke",
+      "count": 30,
+      "spread": 2.0,
+      "speed": 0.1
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "delay": 12,
+      "shake": 0.6,
+      "shake_ticks": 12,
+      "hitstop": 3,
+      "radius": 12
+    }
+  ]
+}

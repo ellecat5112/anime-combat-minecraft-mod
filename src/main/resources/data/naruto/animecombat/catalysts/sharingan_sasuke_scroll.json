@@ -1,0 +1,30 @@
+{
+  "name": "Scroll: Sharingan (Sasuke's Lineage): Blaze Release & Susanoo",
+  "hint": "A sealed scroll holding all of Sharingan (Sasuke's Lineage): Blaze Release & Susanoo. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:sharingan_sasuke"
+    ],
+    "abilities": [
+      "naruto:sharingan_sasuke/chidori",
+      "naruto:sharingan_sasuke/fire_release_dragon_flame",
+      "naruto:sharingan_sasuke/lightning_release_chidori_senbon",
+      "naruto:sharingan_sasuke/sharingan_read",
+      "naruto:sharingan_sasuke/chidori_stream",
+      "naruto:sharingan_sasuke/kirin",
+      "naruto:sharingan_sasuke/blaze_release_kagutsuchi_sword",
+      "naruto:sharingan_sasuke/blaze_release_flame_control_spheres",
+      "naruto:sharingan_sasuke/susanoo_indra_s_arrow",
+      "naruto:sharingan_sasuke/perfect_susanoo_slash"
+    ],
+    "modes": [
+      "naruto:sharingan_sasuke/sharingan",
+      "naruto:sharingan_sasuke/mangekyo_sharingan",
+      "naruto:sharingan_sasuke/eternal_mangekyo_sharingan"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "naruto:item/tool/fanon/enkaku_ju_and_mukkaku_ho",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -42465
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -12961222
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -16051
+      }
+    ]
+  }
+}

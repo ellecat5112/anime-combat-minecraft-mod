@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Paper Wards",
+  "hint": "Holds all of Paper Wards. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:chiharu_miyaguni"
+    ],
+    "abilities": [
+      "jjk:chiharu_miyaguni/talisman_throw",
+      "jjk:chiharu_miyaguni/ward_wall",
+      "jjk:chiharu_miyaguni/binding_tag",
+      "jjk:chiharu_miyaguni/paper_shield",
+      "jjk:chiharu_miyaguni/exorcise",
+      "jjk:chiharu_miyaguni/thousand_talismans"
+    ],
+    "modes": []
+  }
+}

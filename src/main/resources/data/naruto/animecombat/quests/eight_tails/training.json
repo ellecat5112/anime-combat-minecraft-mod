@@ -1,0 +1,34 @@
+{
+  "name": "Tailed Beast: Gyūki the Eight-Tails — Training",
+  "description": "Drill the basics of Tailed Beast: Gyūki the Eight-Tails.",
+  "prerequisites": [
+    "naruto:eight_tails/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:eight_tails/lariat",
+      "count": 10,
+      "description": "Use Lariat 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:eight_tails/ink_creation",
+      "count": 6,
+      "description": "Use Ink Creation 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

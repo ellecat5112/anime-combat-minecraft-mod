@@ -1,0 +1,15 @@
+{
+  "name": "Path of Gorilla Synthesis",
+  "description": "Every step of Gorilla Synthesis, from the trial to its mastery.",
+  "steps": [
+    "fma:chimera_gorilla/trial",
+    "fma:chimera_gorilla/training",
+    "fma:chimera_gorilla/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Deiton: Mud Release — Training",
+  "description": "Drill the basics of Deiton: Mud Release.",
+  "prerequisites": [
+    "naruto:deiton/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:deiton/mud_wall",
+      "count": 10,
+      "description": "Use Mud Wall 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:deiton/swamp_of_the_underworld",
+      "count": 6,
+      "description": "Use Swamp of the Underworld 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Deep Coil",
+  "hint": "Holds all of Deep Coil. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "hp": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:grade1_serpent"
+    ],
+    "abilities": [
+      "jjk:grade1_serpent/crushing_coil",
+      "jjk:grade1_serpent/water_jet",
+      "jjk:grade1_serpent/tail_whip",
+      "jjk:grade1_serpent/fang_strike",
+      "jjk:grade1_serpent/whirlpool",
+      "jjk:grade1_serpent/leviathan"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Tailed Beast: Matatabi the Two-Tails — Training",
+  "description": "Drill the basics of Tailed Beast: Matatabi the Two-Tails.",
+  "prerequisites": [
+    "naruto:two_tails/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:two_tails/blue_flame_claws",
+      "count": 10,
+      "description": "Use Blue Flame Claws 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:two_tails/cat_fireballs",
+      "count": 6,
+      "description": "Use Cat Fireballs 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

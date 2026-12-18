@@ -1,0 +1,15 @@
+{
+  "name": "Path of Human Transmutation",
+  "description": "Every step of Human Transmutation, from the trial to its mastery.",
+  "steps": [
+    "fma:human_transmutation/trial",
+    "fma:human_transmutation/training",
+    "fma:human_transmutation/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

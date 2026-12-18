@@ -1,0 +1,36 @@
+{
+  "name": "Heavenly Restriction: Sorcerer Killer — Mastery",
+  "description": "Master Heavenly Restriction: Sorcerer Killer and unlock its ultimate technique: Sorcerer Killer.",
+  "prerequisites": [
+    "jjk:toji_fushiguro/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:toji_fushiguro/sorcerer_killer_s_step",
+      "count": 5,
+      "description": "Use Sorcerer Killer's Step 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "again",
+      "type": "kill_entity",
+      "target": "#jjk:curses",
+      "count": 22,
+      "description": "Exorcise 22 cursed spirits"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

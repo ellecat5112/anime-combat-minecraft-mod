@@ -1,0 +1,399 @@
+{
+  "name": "Jōgan: Pure Eye",
+  "description": "An eye that sees the flow of chakra and the boundaries between dimensions. It can awaken into the Tenseigan.",
+  "icon": "minecraft:ender_eye",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/dojutsu",
+    "tier/3",
+    "palette/tenseigan"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:jogan/trial"
+    },
+    {
+      "structure": "naruto:stronghold",
+      "hint": "Discover a Stronghold."
+    },
+    {
+      "boss": "naruto:rogue_ninja",
+      "hint": "Defeat Rogue Ninja (/function naruto:summon/rogue_ninja)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "chakra_sight_strike",
+      "name": "Chakra Sight Strike",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 14,
+        "scale_spirit": 0.012,
+        "effects": "glowing:8:0,weakness:3:0"
+      },
+      "vfx": "naruto:jogan/chakra_sight_strike",
+      "tags": [
+        "palette/tenseigan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jogan/trial"
+        },
+        {
+          "structure": "naruto:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "boss": "naruto:rogue_ninja",
+          "hint": "Defeat Rogue Ninja (/function naruto:summon/rogue_ninja)."
+        }
+      ]
+    },
+    {
+      "id": "boundary_rift",
+      "name": "Boundary Rift",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 24,
+        "stamina": 12
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 14,
+        "radius": 3,
+        "damage": 8.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:jogan/boundary_rift",
+      "tags": [
+        "palette/tenseigan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jogan/trial"
+        },
+        {
+          "structure": "naruto:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "boss": "naruto:rogue_ninja",
+          "hint": "Defeat Rogue Ninja (/function naruto:summon/rogue_ninja)."
+        }
+      ]
+    },
+    {
+      "id": "karma_seal_pulse",
+      "name": "Karma Seal Pulse",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.6,
+        "damage": 13.9,
+        "scale_spirit": 0.012,
+        "effects": "weakness:5:0"
+      },
+      "vfx": "naruto:jogan/karma_seal_pulse",
+      "tags": [
+        "palette/tenseigan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jogan/training",
+          "hint": "Complete the quest 'Jōgan: Pure Eye — Training'."
+        }
+      ]
+    },
+    {
+      "id": "dimensional_severance",
+      "name": "Dimensional Severance",
+      "requirements": {
+        "spirit": 58,
+        "mode": 32
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 32,
+        "width": 1,
+        "pierce": 1,
+        "damage": 14.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:jogan/dimensional_severance",
+      "tags": [
+        "palette/tenseigan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jogan/training",
+          "hint": "Complete the quest 'Jōgan: Pure Eye — Training'."
+        }
+      ]
+    },
+    {
+      "id": "pure_eye_barrier",
+      "name": "Pure Eye Barrier",
+      "requirements": {
+        "spirit": 68,
+        "mode": 36
+      },
+      "costs": {
+        "spirit": 45
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 3,
+        "duration": 80,
+        "block": "minecraft:light_blue_stained_glass"
+      },
+      "vfx": "naruto:jogan/pure_eye_barrier",
+      "tags": [
+        "palette/tenseigan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jogan/awakening",
+          "hint": "Complete the quest 'Jōgan: Pure Eye — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "planetary_rasengan",
+      "name": "Planetary Rasengan",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 9.6
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 28.3,
+        "explode": 1,
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:jogan/planetary_rasengan",
+      "tags": [
+        "palette/tenseigan",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jogan/awakening"
+        }
+      ]
+    },
+    {
+      "id": "golden_wheel_rebirth_explosion",
+      "name": "Golden Wheel Rebirth Explosion",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 12
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 8,
+        "knockback": 2.4,
+        "explode": 2,
+        "damage": 38.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:jogan/golden_wheel_rebirth_explosion",
+      "tags": [
+        "palette/tenseigan",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jogan/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "truth_seeking_gravity_spheres",
+      "name": "Truth-Seeking Gravity Spheres",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 9.6
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 14,
+        "pull": 1.2,
+        "damage": 21.6,
+        "scale_spirit": 0.012,
+        "effects": "levitation:2:0"
+      },
+      "vfx": "naruto:jogan/truth_seeking_gravity_spheres",
+      "tags": [
+        "palette/tenseigan",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jogan/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "jogan",
+      "name": "Jōgan",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 16.0
+        },
+        {
+          "stat": "mode",
+          "add": 8.0
+        },
+        {
+          "stat": "defense",
+          "add": 6.0
+        }
+      ],
+      "aura_vfx": "naruto:jogan/mode_1_aura",
+      "enter_vfx": "naruto:jogan/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:jogan/awakening",
+          "hint": "Complete the quest 'Jōgan: Pure Eye — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "tenseigan",
+      "name": "Tenseigan",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 26.0
+        },
+        {
+          "stat": "mode",
+          "add": 16.0
+        },
+        {
+          "stat": "defense",
+          "add": 12.0
+        }
+      ],
+      "aura_vfx": "naruto:jogan/mode_2_aura",
+      "enter_vfx": "naruto:jogan/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:jogan/stage_2",
+          "hint": "Complete the quest 'Jōgan: Pure Eye — Tenseigan'."
+        }
+      ]
+    },
+    {
+      "id": "tenseigan_chakra_mode",
+      "name": "Tenseigan Chakra Mode",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 38.0
+        },
+        {
+          "stat": "mode",
+          "add": 24.0
+        },
+        {
+          "stat": "defense",
+          "add": 18.0
+        },
+        {
+          "stat": "hp",
+          "add": 12.0
+        }
+      ],
+      "aura_vfx": "naruto:jogan/mode_3_aura",
+      "enter_vfx": "naruto:jogan/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:jogan/stage_3",
+          "hint": "Complete the quest 'Jōgan: Pure Eye — Tenseigan Chakra Mode'."
+        },
+        {
+          "boss": "naruto:rogue_ninja",
+          "count": 2,
+          "hint": "Defeat Rogue Ninja twice."
+        }
+      ]
+    }
+  ]
+}

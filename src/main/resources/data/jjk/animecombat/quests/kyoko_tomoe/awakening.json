@@ -1,0 +1,40 @@
+{
+  "name": "Twin Comma — Awakening",
+  "description": "Draw out the rest of Twin Comma.",
+  "prerequisites": [
+    "jjk:kyoko_tomoe/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:kyoko_tomoe/cast_out",
+      "count": 5,
+      "description": "Use Cast Out 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:kyoko_tomoe/spiral_step",
+      "count": 5,
+      "description": "Use Spiral Step 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

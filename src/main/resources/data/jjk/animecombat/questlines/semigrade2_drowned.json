@@ -1,0 +1,16 @@
+{
+  "name": "Path of Waterlogged",
+  "description": "Every step of Waterlogged, from the trial to its mastery.",
+  "steps": [
+    "jjk:semigrade2_drowned/trial",
+    "jjk:semigrade2_drowned/training",
+    "jjk:semigrade2_drowned/awakening",
+    "jjk:semigrade2_drowned/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

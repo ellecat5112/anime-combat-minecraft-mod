@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Nue",
+  "hint": "Holds all of Nue. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:nue"
+    ],
+    "abilities": [
+      "jjk:nue/thunder_dive",
+      "jjk:nue/static_wing",
+      "jjk:nue/lift",
+      "jjk:nue/spark_feather",
+      "jjk:nue/wing_gust",
+      "jjk:nue/storm_wing"
+    ],
+    "modes": []
+  }
+}

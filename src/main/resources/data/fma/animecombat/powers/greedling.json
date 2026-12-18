@@ -1,0 +1,222 @@
+{
+  "name": "Greedling: Shield and Sword",
+  "description": "Greed reborn in the body of Ling Yao, the prince of Xing: the ultimate shield, a Xingese swordsman's training, and Ling's sense for the flow of life that shows him homunculi through any disguise.",
+  "icon": "minecraft:redstone",
+  "requirements": {
+    "stamina": 65
+  },
+  "tags": [
+    "fma/homunculus",
+    "tier/4",
+    "palette/greed"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:greedling/trial",
+      "hint": "Complete the quest 'Greedling: Shield and Sword — Trial'."
+    },
+    {
+      "structure": "fma:ancient_city",
+      "hint": "Discover a Ancient City."
+    },
+    {
+      "craft": "fma:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "dao_cut",
+      "name": "Dao Cut",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {
+        "stamina": 24.5
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 2,
+        "width": 0.8,
+        "damage": 16.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:greedling/dao_cut",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:greedling/trial",
+          "hint": "Complete the quest 'Greedling: Shield and Sword — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "craft": "fma:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "carbon_claws",
+      "name": "Carbon Claws",
+      "requirements": {
+        "stamina": 69
+      },
+      "costs": {
+        "stamina": 24.5
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "damage": 32.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:greedling/carbon_claws",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:greedling/trial",
+          "hint": "Complete the quest 'Greedling: Shield and Sword — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "craft": "fma:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "qi_sense",
+      "name": "Qi Sense",
+      "requirements": {
+        "stamina": 75
+      },
+      "costs": {
+        "stamina": 24.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:mark",
+      "params": {
+        "range": 28,
+        "duration": 600,
+        "count": 1,
+        "damage": 15.7,
+        "scale_stamina": 0.012,
+        "effects": "glowing:20:0"
+      },
+      "vfx": "fma:greedling/qi_sense",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:greedling/training",
+          "hint": "Complete the quest 'Greedling: Shield and Sword — Training'."
+        }
+      ]
+    },
+    {
+      "id": "ultimate_shield",
+      "name": "Ultimate Shield",
+      "requirements": {
+        "stamina": 83,
+        "hp": 44
+      },
+      "costs": {
+        "stamina": 54.2
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 20,
+        "self_effects": "resistance:8:2"
+      },
+      "vfx": "fma:greedling/ultimate_shield",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:greedling/training",
+          "hint": "Complete the quest 'Greedling: Shield and Sword — Training'."
+        }
+      ]
+    },
+    {
+      "id": "prince_s_leap",
+      "name": "Prince's Leap",
+      "requirements": {
+        "stamina": 93,
+        "hp": 48
+      },
+      "costs": {
+        "stamina": 38.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 14,
+        "behind": 1,
+        "radius": 0,
+        "damage": 21.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:greedling/prince_s_leap",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:greedling/awakening",
+          "hint": "Complete the quest 'Greedling: Shield and Sword — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "shield_and_sword",
+      "name": "Shield and Sword",
+      "requirements": {
+        "stamina": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 12,
+        "range": 6,
+        "knockback": 1.2,
+        "damage": 16.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:greedling/shield_and_sword",
+      "tags": [
+        "category/homunculus",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:greedling/mastery",
+          "hint": "Complete the quest 'Greedling: Shield and Sword — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

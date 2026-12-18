@@ -1,0 +1,384 @@
+{
+  "name": "Cloud Release: Thunderheads",
+  "description": "A Kumogakure kekkei tōta: fire boils water away and wind condenses it into clouds.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/3",
+    "palette/cloud"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:cloud_release/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "cloud_bolt",
+      "name": "Cloud Bolt",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 14,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "naruto:cloud_release/cloud_bolt",
+      "tags": [
+        "palette/cloud",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:cloud_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "fog_bank",
+      "name": "Fog Bank",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 39
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 6,
+        "duration": 100,
+        "interval": 20,
+        "damage": 1.1,
+        "scale_spirit": 0.012,
+        "effects": "blindness:4:0"
+      },
+      "vfx": "naruto:cloud_release/fog_bank",
+      "tags": [
+        "palette/cloud",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:cloud_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "cloud_step",
+      "name": "Cloud Step",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 43.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "slow_falling:12:0,jump_boost:12:2,speed:8:1"
+      },
+      "vfx": "naruto:cloud_release/cloud_step",
+      "tags": [
+        "palette/cloud",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:cloud_release/training",
+          "hint": "Complete the quest 'Cloud Release: Thunderheads — Training'."
+        }
+      ]
+    },
+    {
+      "id": "downpour",
+      "name": "Downpour",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 39
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 5,
+        "launch": 0.5,
+        "damage": 17.4,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "naruto:cloud_release/downpour",
+      "tags": [
+        "palette/cloud",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:cloud_release/training",
+          "hint": "Complete the quest 'Cloud Release: Thunderheads — Training'."
+        }
+      ]
+    },
+    {
+      "id": "thunderhead_wall",
+      "name": "Thunderhead Wall",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 39
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 5,
+        "height": 3,
+        "duration": 100,
+        "block": "minecraft:white_wool",
+        "damage": 5.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:cloud_release/thunderhead_wall",
+      "tags": [
+        "palette/cloud",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:cloud_release/awakening",
+          "hint": "Complete the quest 'Cloud Release: Thunderheads — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "cumulonimbus_crash",
+      "name": "Cumulonimbus Crash",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 12
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 7,
+        "launch": 0.5,
+        "explode": 2,
+        "damage": 39.2,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "naruto:cloud_release/cumulonimbus_crash",
+      "tags": [
+        "palette/cloud",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:cloud_release/awakening"
+        }
+      ]
+    },
+    {
+      "id": "sea_of_clouds",
+      "name": "Sea of Clouds",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 14.4
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 10,
+        "duration": 160,
+        "interval": 20,
+        "damage": 9.6,
+        "scale_spirit": 0.012,
+        "effects": "blindness:6:0,slowness:3:2"
+      },
+      "vfx": "naruto:cloud_release/sea_of_clouds",
+      "tags": [
+        "palette/cloud",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:cloud_release/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "lightning_cloud_barrage",
+      "name": "Lightning Cloud Barrage",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 9.6
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 24,
+        "range": 32.6,
+        "damage": 15.8,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "naruto:cloud_release/lightning_cloud_barrage",
+      "tags": [
+        "palette/cloud",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:cloud_release/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "cloud_release",
+      "name": "Cloud Release",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 11
+        },
+        {
+          "stat": "stamina",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 3
+        }
+      ],
+      "aura_vfx": "naruto:cloud_release/mode_1_aura",
+      "enter_vfx": "naruto:cloud_release/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:cloud_release/awakening",
+          "hint": "Complete the quest 'Cloud Release: Thunderheads — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "storm_cloud",
+      "name": "Storm Cloud",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "stamina",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:cloud_release/mode_2_aura",
+      "enter_vfx": "naruto:cloud_release/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:cloud_release/stage_2",
+          "hint": "Complete the quest 'Cloud Release: Thunderheads — Storm Cloud'."
+        }
+      ]
+    },
+    {
+      "id": "sky_fortress",
+      "name": "Sky Fortress",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 29
+        },
+        {
+          "stat": "stamina",
+          "add": 18
+        },
+        {
+          "stat": "defense",
+          "add": 9
+        }
+      ],
+      "aura_vfx": "naruto:cloud_release/mode_3_aura",
+      "enter_vfx": "naruto:cloud_release/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:cloud_release/stage_3",
+          "hint": "Complete the quest 'Cloud Release: Thunderheads — Sky Fortress'."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Round Deer — Awakening",
+  "description": "Draw out the rest of Round Deer.",
+  "prerequisites": [
+    "jjk:round_deer/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:round_deer/negate",
+      "count": 5,
+      "description": "Use Negate 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:round_deer/gallop",
+      "count": 5,
+      "description": "Use Gallop 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

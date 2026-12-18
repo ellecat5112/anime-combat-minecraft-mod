@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Maid Service",
+  "hint": "Holds all of Maid Service. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 10
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:misato_kuroi"
+    ],
+    "abilities": [
+      "jjk:misato_kuroi/tea_tray_strike",
+      "jjk:misato_kuroi/hurry",
+      "jjk:misato_kuroi/bandages",
+      "jjk:misato_kuroi/shield_riko",
+      "jjk:misato_kuroi/thrown_cutlery",
+      "jjk:misato_kuroi/devoted_guard"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Gluttony: The Devourer — Awakening",
+  "description": "Draw out the rest of Gluttony: The Devourer.",
+  "prerequisites": [
+    "fma:gluttony/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "fma:gluttony/gorging_rush",
+      "count": 5,
+      "description": "Use Gorging Rush 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "fma:gluttony/gnashing_bite",
+      "count": 5,
+      "description": "Use Gnashing Bite 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

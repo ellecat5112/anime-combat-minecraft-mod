@@ -1,0 +1,296 @@
+{
+  "name": "Envy: The Shapeshifter",
+  "description": "Envy wears any face and any body: a slight youth by preference, a giant beast built from every soul in its stone when it stops pretending, and a tiny parasite once the stone runs dry.",
+  "icon": "minecraft:redstone",
+  "requirements": {
+    "stamina": 65
+  },
+  "tags": [
+    "fma/homunculus",
+    "tier/4",
+    "palette/envy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:envy/trial",
+      "hint": "Complete the quest 'Envy: The Shapeshifter — Trial'."
+    },
+    {
+      "structure": "fma:ancient_city",
+      "hint": "Discover a Ancient City."
+    },
+    {
+      "boss": "fma:envy",
+      "hint": "Defeat Envy (/function fma:summon/envy)."
+    },
+    {
+      "craft": "fma:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "borrowed_face",
+      "name": "Borrowed Face",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {
+        "stamina": 43.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "invisibility:8:0,speed:8:1"
+      },
+      "vfx": "fma:envy/borrowed_face",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:envy/trial",
+          "hint": "Complete the quest 'Envy: The Shapeshifter — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "fma:envy",
+          "hint": "Defeat Envy (/function fma:summon/envy)."
+        },
+        {
+          "craft": "fma:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "shifting_kick",
+      "name": "Shifting Kick",
+      "requirements": {
+        "stamina": 69
+      },
+      "costs": {
+        "stamina": 24.5
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "knockback": 1.4,
+        "damage": 26.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:envy/shifting_kick",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:envy/trial",
+          "hint": "Complete the quest 'Envy: The Shapeshifter — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "fma:envy",
+          "hint": "Defeat Envy (/function fma:summon/envy)."
+        },
+        {
+          "craft": "fma:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "arm_blade",
+      "name": "Arm Blade",
+      "requirements": {
+        "stamina": 75
+      },
+      "costs": {
+        "stamina": 38.5
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 5,
+        "count": 1,
+        "percent": 0.12,
+        "width": 1,
+        "damage": 25.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:envy/arm_blade",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:envy/training",
+          "hint": "Complete the quest 'Envy: The Shapeshifter — Training'."
+        }
+      ]
+    },
+    {
+      "id": "thousand_screaming_faces",
+      "name": "Thousand Screaming Faces",
+      "requirements": {
+        "stamina": 83,
+        "spirit": 44
+      },
+      "costs": {
+        "stamina": 38.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 30,
+        "range": 24,
+        "damage": 7.4,
+        "scale_stamina": 0.012,
+        "effects": "wither:2:0"
+      },
+      "vfx": "fma:envy/thousand_screaming_faces",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:envy/training",
+          "hint": "Complete the quest 'Envy: The Shapeshifter — Training'."
+        }
+      ]
+    },
+    {
+      "id": "impersonation",
+      "name": "Impersonation",
+      "requirements": {
+        "stamina": 93,
+        "spirit": 48
+      },
+      "costs": {
+        "stamina": 31.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 22,
+        "feint": 1,
+        "damage": 7.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:envy/impersonation",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:envy/awakening",
+          "hint": "Complete the quest 'Envy: The Shapeshifter — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "stampede_of_souls",
+      "name": "Stampede of Souls",
+      "mode_stage": 1,
+      "requirements": {
+        "stamina": 77,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 26,
+        "stamina": 12.6
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 10,
+        "radius": 6,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:envy/stampede_of_souls",
+      "tags": [
+        "category/homunculus",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:envy/awakening"
+        }
+      ]
+    },
+    {
+      "id": "monster_s_maw",
+      "name": "Monster's Maw",
+      "mode_stage": 1,
+      "requirements": {
+        "stamina": 77,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 26,
+        "stamina": 11.2
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 70,
+        "damage": 60,
+        "scale_stamina": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "fma:envy/monster_s_maw",
+      "tags": [
+        "category/homunculus",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:envy/awakening"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "true_form",
+      "name": "True Form",
+      "requirements": {
+        "mode": 26,
+        "stamina": 71
+      },
+      "entry_cost": 28,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "hp",
+          "add": 14.0
+        },
+        {
+          "stat": "stamina",
+          "add": 10.0
+        },
+        {
+          "stat": "defense",
+          "add": 6.0
+        }
+      ],
+      "aura_vfx": "fma:envy/mode_1_aura",
+      "enter_vfx": "fma:envy/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "fma:envy/awakening"
+        }
+      ]
+    }
+  ]
+}

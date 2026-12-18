@@ -1,0 +1,231 @@
+{
+  "name": "Puppet Manipulation",
+  "description": "Kokichi Muta's Heavenly Restriction traded his body for an enormous range and output, which he pours into Mechamaru, his remote-controlled puppet.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/puppet"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:puppet_manipulation/trial",
+      "hint": "Complete the quest 'Puppet Manipulation — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "mechamaru",
+      "name": "Mechamaru",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 45
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:mechamaru",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "jjk:puppet_manipulation/mechamaru",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:puppet_manipulation/trial",
+          "hint": "Complete the quest 'Puppet Manipulation — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "puppet_strings",
+      "name": "Puppet Strings",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 27
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 10,
+        "pull": 1.2,
+        "damage": 6.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:puppet_manipulation/puppet_strings",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:puppet_manipulation/trial",
+          "hint": "Complete the quest 'Puppet Manipulation — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "remote_cannon",
+      "name": "Remote Cannon",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 27.3
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "explode": 1,
+        "damage": 21.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:puppet_manipulation/remote_cannon",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:puppet_manipulation/training",
+          "hint": "Complete the quest 'Puppet Manipulation — Training'."
+        }
+      ]
+    },
+    {
+      "id": "drone_volley",
+      "name": "Drone Volley",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 5,
+        "spread": 24,
+        "range": 24,
+        "damage": 5.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:puppet_manipulation/drone_volley",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:puppet_manipulation/training",
+          "hint": "Complete the quest 'Puppet Manipulation — Training'."
+        }
+      ]
+    },
+    {
+      "id": "self_repair",
+      "name": "Self-Repair",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 49.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 10,
+        "absorption": 6
+      },
+      "vfx": "jjk:puppet_manipulation/self_repair",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:puppet_manipulation/awakening",
+          "hint": "Complete the quest 'Puppet Manipulation — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "heavenly_restriction_range",
+      "name": "Heavenly Restriction: Range",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {},
+      "cooldown": 0,
+      "behavior": "animecombat:self",
+      "params": {
+        "restore_spirit": 8
+      },
+      "tags": [
+        "category/sorcerer",
+        "animecombat:passive"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:puppet_manipulation/trial",
+          "hint": "Complete the quest 'Puppet Manipulation — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "ultimate_mechamaru",
+      "name": "Ultimate Mechamaru",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:ultimate_mechamaru",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "jjk:puppet_manipulation/ultimate_mechamaru",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:puppet_manipulation/mastery",
+          "hint": "Complete the quest 'Puppet Manipulation — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

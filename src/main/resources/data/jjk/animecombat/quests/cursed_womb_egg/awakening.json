@@ -1,0 +1,40 @@
+{
+  "name": "Gestation — Awakening",
+  "description": "Draw out the rest of Gestation.",
+  "prerequisites": [
+    "jjk:cursed_womb_egg/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:cursed_womb_egg/umbilical_lash",
+      "count": 5,
+      "description": "Use Umbilical Lash 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:cursed_womb_egg/fetal_pulse",
+      "count": 5,
+      "description": "Use Fetal Pulse 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

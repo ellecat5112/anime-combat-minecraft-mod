@@ -1,0 +1,207 @@
+{
+  "name": "Séance",
+  "description": "An old curse user who channels the dead into a living body. Her strongest séance brought back Toji Fushiguro.",
+  "icon": "minecraft:ender_eye",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/curse_user",
+    "tier/3",
+    "palette/soul"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:ogami/trial",
+      "hint": "Complete the quest 'Séance — Trial'."
+    },
+    {
+      "structure": "jjk:pillager_outpost",
+      "hint": "Discover a Pillager Outpost."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "spirit_wail",
+      "name": "Spirit Wail",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 70,
+        "damage": 12,
+        "scale_spirit": 0.012,
+        "effects": "nausea:3:0"
+      },
+      "vfx": "jjk:ogami/spirit_wail",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ogami/trial",
+          "hint": "Complete the quest 'Séance — Trial'."
+        },
+        {
+          "structure": "jjk:pillager_outpost",
+          "hint": "Discover a Pillager Outpost."
+        }
+      ]
+    },
+    {
+      "id": "ancestral_hand",
+      "name": "Ancestral Hand",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 18
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 15.1,
+        "scale_spirit": 0.012,
+        "effects": "wither:2:0"
+      },
+      "vfx": "jjk:ogami/ancestral_hand",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ogami/trial",
+          "hint": "Complete the quest 'Séance — Trial'."
+        },
+        {
+          "structure": "jjk:pillager_outpost",
+          "hint": "Discover a Pillager Outpost."
+        }
+      ]
+    },
+    {
+      "id": "grave_chant",
+      "name": "Grave Chant",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "damage": 3.5,
+        "scale_spirit": 0.012,
+        "effects": "weakness:3:0"
+      },
+      "vfx": "jjk:ogami/grave_chant",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ogami/training",
+          "hint": "Complete the quest 'Séance — Training'."
+        }
+      ]
+    },
+    {
+      "id": "possession",
+      "name": "Possession",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 6,
+        "pull": 1.2,
+        "damage": 7.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:ogami/possession",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ogami/training",
+          "hint": "Complete the quest 'Séance — Training'."
+        }
+      ]
+    },
+    {
+      "id": "medium_s_ward",
+      "name": "Medium's Ward",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 49.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 10
+      },
+      "vfx": "jjk:ogami/medium_s_ward",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ogami/awakening",
+          "hint": "Complete the quest 'Séance — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "seance_toji_fushiguro",
+      "name": "Séance: Toji Fushiguro",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:toji_fushiguro",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "jjk:ogami/seance_toji_fushiguro",
+      "tags": [
+        "category/curse_user",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ogami/mastery",
+          "hint": "Complete the quest 'Séance — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

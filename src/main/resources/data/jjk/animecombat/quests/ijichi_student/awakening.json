@@ -1,0 +1,40 @@
+{
+  "name": "Veil Technique: Student — Awakening",
+  "description": "Draw out the rest of Veil Technique: Student.",
+  "prerequisites": [
+    "jjk:ijichi_student/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:ijichi_student/run",
+      "count": 5,
+      "description": "Use Run! 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:ijichi_student/ward_tag",
+      "count": 5,
+      "description": "Use Ward Tag 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 14,
+      "description": "Reach 14 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Adeingan: Sparkling Illusion Eye — Mirror Sight",
+  "description": "Push Adeingan: Sparkling Illusion Eye's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:adeingan/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:adeingan/adeingan",
+      "count": 3,
+      "description": "Enter Adeingan 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:adeingan/thousand_glimmers",
+      "count": 5,
+      "description": "Use Thousand Glimmers 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 34,
+      "description": "Reach 34 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    }
+  ]
+}

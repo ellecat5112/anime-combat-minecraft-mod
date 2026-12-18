@@ -1,0 +1,40 @@
+{
+  "name": "Staring Malice — Awakening",
+  "description": "Draw out the rest of Staring Malice.",
+  "prerequisites": [
+    "jjk:grade4_eye/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:grade4_eye/unblinking",
+      "count": 5,
+      "description": "Use Unblinking 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:grade4_eye/tear_drop",
+      "count": 5,
+      "description": "Use Tear Drop 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 14,
+      "description": "Reach 14 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

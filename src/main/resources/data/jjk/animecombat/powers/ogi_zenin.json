@@ -1,0 +1,206 @@
+{
+  "name": "Blazing Courage",
+  "description": "Ogi Zen'in, Maki's father, whose technique sets his blade alight.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/flame"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:ogi_zenin/trial",
+      "hint": "Complete the quest 'Blazing Courage — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "blazing_slash",
+      "name": "Blazing Slash",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 24
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "fire_seconds": 4,
+        "damage": 12,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:ogi_zenin/blazing_slash",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ogi_zenin/trial",
+          "hint": "Complete the quest 'Blazing Courage — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "flame_draw",
+      "name": "Flame Draw",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 21
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "fire_seconds": 3,
+        "damage": 13,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:ogi_zenin/flame_draw",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ogi_zenin/trial",
+          "hint": "Complete the quest 'Blazing Courage — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "fire_arc",
+      "name": "Fire Arc",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 21
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "fire_seconds": 4,
+        "damage": 16.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:ogi_zenin/fire_arc",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ogi_zenin/training",
+          "hint": "Complete the quest 'Blazing Courage — Training'."
+        }
+      ]
+    },
+    {
+      "id": "heat_shimmer",
+      "name": "Heat Shimmer",
+      "requirements": {
+        "stamina": 58,
+        "spirit": 32
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 9.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:ogi_zenin/heat_shimmer",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ogi_zenin/training",
+          "hint": "Complete the quest 'Blazing Courage — Training'."
+        }
+      ]
+    },
+    {
+      "id": "kindling",
+      "name": "Kindling",
+      "requirements": {
+        "stamina": 68,
+        "spirit": 36
+      },
+      "costs": {
+        "stamina": 49.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:8:1"
+      },
+      "vfx": "jjk:ogi_zenin/kindling",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ogi_zenin/awakening",
+          "hint": "Complete the quest 'Blazing Courage — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "blazing_courage",
+      "name": "Blazing Courage",
+      "requirements": {
+        "stamina": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 70,
+        "fire_seconds": 8,
+        "damage": 34.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:ogi_zenin/blazing_courage",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ogi_zenin/mastery",
+          "hint": "Complete the quest 'Blazing Courage — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "naruto:item/tool/fanon/hashiramas_arsenal",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -8760784
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -14401492
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -9649590
+      }
+    ]
+  }
+}

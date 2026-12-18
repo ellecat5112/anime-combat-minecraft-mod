@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Order Release: Pure Law",
+  "hint": "A sealed scroll holding all of Order Release: Pure Law. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "defense": 65
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:order_release"
+    ],
+    "abilities": [
+      "naruto:order_release/law_of_stillness",
+      "naruto:order_release/symmetry_barrier",
+      "naruto:order_release/judgement_pillar",
+      "naruto:order_release/restoring_light",
+      "naruto:order_release/edict_wave",
+      "naruto:order_release/pillars_of_law",
+      "naruto:order_release/sanctuary",
+      "naruto:order_release/final_judgement"
+    ],
+    "modes": [
+      "naruto:order_release/order_release",
+      "naruto:order_release/golden_law",
+      "naruto:order_release/absolute_order"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Path of Straw Doll Technique",
+  "description": "Every step of Straw Doll Technique, from the trial to its mastery.",
+  "steps": [
+    "jjk:nobara_kugisaki/trial",
+    "jjk:nobara_kugisaki/training",
+    "jjk:nobara_kugisaki/awakening",
+    "jjk:nobara_kugisaki/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

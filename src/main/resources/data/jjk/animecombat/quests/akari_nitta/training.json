@@ -1,0 +1,34 @@
+{
+  "name": "Field Support — Training",
+  "description": "Drill the basics of Field Support.",
+  "prerequisites": [
+    "jjk:akari_nitta/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:akari_nitta/emergency_barrier",
+      "count": 10,
+      "description": "Use Emergency Barrier 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:akari_nitta/getaway_car",
+      "count": 6,
+      "description": "Use Getaway Car 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

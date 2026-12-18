@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Staring Malice",
+  "hint": "Holds all of Staring Malice. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:grade4_eye"
+    ],
+    "abilities": [
+      "jjk:grade4_eye/glare",
+      "jjk:grade4_eye/blink_away",
+      "jjk:grade4_eye/unblinking",
+      "jjk:grade4_eye/tear_drop",
+      "jjk:grade4_eye/eye_poke",
+      "jjk:grade4_eye/evil_eye"
+    ],
+    "modes": []
+  }
+}

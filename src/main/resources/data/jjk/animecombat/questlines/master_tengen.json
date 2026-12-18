@@ -1,0 +1,16 @@
+{
+  "name": "Path of Immortality",
+  "description": "Every step of Immortality: Barrier Arts, from the trial to its mastery.",
+  "steps": [
+    "jjk:master_tengen/trial",
+    "jjk:master_tengen/training",
+    "jjk:master_tengen/awakening",
+    "jjk:master_tengen/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "name": "Comedian",
+  "description": "Fumihiko Takaba, a struggling comedian. As long as he believes something is funny, it simply happens.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/4",
+    "palette/comedy"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:fumihiko_takaba/trial",
+      "hint": "Complete the quest 'Comedian — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "craft": "jjk:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "punchline",
+      "name": "Punchline",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 22.8
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "knockback": 1.4,
+        "damage": 24.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:fumihiko_takaba/punchline",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:fumihiko_takaba/trial",
+          "hint": "Complete the quest 'Comedian — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "slapstick",
+      "name": "Slapstick",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 31.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "launch": 0.8,
+        "damage": 17.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:fumihiko_takaba/slapstick",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:fumihiko_takaba/trial",
+          "hint": "Complete the quest 'Comedian — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "rimshot",
+      "name": "Rimshot",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1.2,
+        "damage": 18.8,
+        "scale_spirit": 0.012,
+        "effects": "nausea:3:0"
+      },
+      "vfx": "jjk:fumihiko_takaba/rimshot",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:fumihiko_takaba/training",
+          "hint": "Complete the quest 'Comedian — Training'."
+        }
+      ]
+    },
+    {
+      "id": "pratfall",
+      "name": "Pratfall",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 54.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 20,
+        "absorption": 10
+      },
+      "vfx": "jjk:fumihiko_takaba/pratfall",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:fumihiko_takaba/training",
+          "hint": "Complete the quest 'Comedian — Training'."
+        }
+      ]
+    },
+    {
+      "id": "straight_man",
+      "name": "Straight Man",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "damage": 10.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:fumihiko_takaba/straight_man",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:fumihiko_takaba/awakening",
+          "hint": "Complete the quest 'Comedian — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "comedian_showtime",
+      "name": "Comedian: Showtime",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 4.8,
+        "launch": 1.2,
+        "damage": 53.9,
+        "scale_spirit": 0.012,
+        "effects": "nausea:5:0"
+      },
+      "vfx": "jjk:fumihiko_takaba/comedian_showtime",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:fumihiko_takaba/mastery",
+          "hint": "Complete the quest 'Comedian — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

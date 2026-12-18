@@ -1,0 +1,29 @@
+{
+  "name": "Father: The Dwarf in the Flask — Trial",
+  "description": "Prove you can wield Father: The Dwarf in the Flask.",
+  "requirements": {
+    "spirit": 61
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 65,
+      "description": "Reach 65 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "fma:dwarf_in_the_flask",
+      "count": 4,
+      "description": "Defeat Dwarf in the Flask ×4"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

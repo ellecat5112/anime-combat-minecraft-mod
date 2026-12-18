@@ -1,0 +1,181 @@
+{
+  "name": "Chimera",
+  "description": "Chimeras you have bound by beating them inside their own transmutation circle. Any of them can be called whatever powers you have equipped.",
+  "icon": "minecraft:lead",
+  "requirements": {},
+  "tags": [
+    "fma/extra",
+    "animecombat:universal"
+  ],
+  "abilities": [
+    {
+      "id": "chimera_dog",
+      "name": "Call: Dog Chimera",
+      "requirements": {
+        "spirit": 17
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "fma:chimera_dog",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "fma:chimera/chimera_dog",
+      "tags": [
+        "category/extra"
+      ]
+    },
+    {
+      "id": "chimera_snake",
+      "name": "Call: Snake Chimera",
+      "requirements": {
+        "spirit": 17
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "fma:chimera_snake",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "fma:chimera/chimera_snake",
+      "tags": [
+        "category/extra"
+      ]
+    },
+    {
+      "id": "chimera_bull",
+      "name": "Call: Bull Chimera",
+      "requirements": {
+        "spirit": 21
+      },
+      "costs": {
+        "spirit": 22
+      },
+      "cooldown": 540,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "fma:chimera_bull",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "fma:chimera/chimera_bull",
+      "tags": [
+        "category/extra"
+      ]
+    },
+    {
+      "id": "chimera_lion",
+      "name": "Call: Lion Chimera",
+      "requirements": {
+        "spirit": 21
+      },
+      "costs": {
+        "spirit": 22
+      },
+      "cooldown": 540,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "fma:chimera_lion",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "fma:chimera/chimera_lion",
+      "tags": [
+        "category/extra"
+      ]
+    },
+    {
+      "id": "chimera_gorilla",
+      "name": "Call: Gorilla Chimera",
+      "requirements": {
+        "spirit": 21
+      },
+      "costs": {
+        "spirit": 22
+      },
+      "cooldown": 540,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "fma:chimera_gorilla",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "fma:chimera/chimera_gorilla",
+      "tags": [
+        "category/extra"
+      ]
+    },
+    {
+      "id": "chimera_boar",
+      "name": "Call: Boar Chimera",
+      "requirements": {
+        "spirit": 17
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "fma:chimera_boar",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "fma:chimera/chimera_boar",
+      "tags": [
+        "category/extra"
+      ]
+    },
+    {
+      "id": "chimera_frog",
+      "name": "Call: Frog Chimera",
+      "requirements": {
+        "spirit": 17
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "fma:chimera_frog",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "fma:chimera/chimera_frog",
+      "tags": [
+        "category/extra"
+      ]
+    },
+    {
+      "id": "chimera_lion_serpent",
+      "name": "Call: Lion-Serpent Chimera",
+      "requirements": {
+        "spirit": 21
+      },
+      "costs": {
+        "spirit": 22
+      },
+      "cooldown": 540,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "fma:chimera_lion_serpent",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "fma:chimera/chimera_lion_serpent",
+      "tags": [
+        "category/extra"
+      ]
+    }
+  ],
+  "modes": []
+}

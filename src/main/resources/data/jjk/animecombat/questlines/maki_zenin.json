@@ -1,0 +1,16 @@
+{
+  "name": "Path of Heavenly Restriction",
+  "description": "Every step of Heavenly Restriction: Maki, from the trial to its mastery.",
+  "steps": [
+    "jjk:maki_zenin/trial",
+    "jjk:maki_zenin/training",
+    "jjk:maki_zenin/awakening",
+    "jjk:maki_zenin/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

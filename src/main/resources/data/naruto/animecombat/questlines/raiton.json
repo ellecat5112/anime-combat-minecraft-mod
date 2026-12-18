@@ -1,0 +1,17 @@
+{
+  "name": "Path of Raiton",
+  "description": "Every step of Raiton: Lightning Release, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:raiton/trial",
+    "naruto:raiton/training",
+    "naruto:raiton/awakening",
+    "naruto:raiton/stage_2",
+    "naruto:raiton/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Katon: Fire Release",
+  "hint": "A sealed scroll holding all of Katon: Fire Release. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:katon"
+    ],
+    "abilities": [
+      "naruto:katon/great_fireball_technique",
+      "naruto:katon/phoenix_sage_fire_technique",
+      "naruto:katon/great_flame_technique",
+      "naruto:katon/ash_pile_burning",
+      "naruto:katon/fire_dragon_flame_bullet",
+      "naruto:katon/flaming_fist_barrage",
+      "naruto:katon/great_fire_annihilation",
+      "naruto:katon/majestic_destroyer_flame"
+    ],
+    "modes": [
+      "naruto:katon/burning_chakra",
+      "naruto:katon/flame_mantle",
+      "naruto:katon/inferno_avatar"
+    ]
+  }
+}

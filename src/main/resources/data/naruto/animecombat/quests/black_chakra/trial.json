@@ -1,0 +1,29 @@
+{
+  "name": "Black Chakra: Corrupted Beast Chakra — Trial",
+  "description": "Prove you can wield Black Chakra: Corrupted Beast Chakra.",
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:wither_skeleton",
+      "count": 13,
+      "description": "Defeat 13 wither skeletons"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

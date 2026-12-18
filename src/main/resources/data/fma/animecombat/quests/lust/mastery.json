@@ -1,0 +1,36 @@
+{
+  "name": "Lust: The Ultimate Spear — Mastery",
+  "description": "Master Lust: The Ultimate Spear and unlock its ultimate technique: Hundred Lances.",
+  "prerequisites": [
+    "fma:lust/training"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:lust/lattice_of_blades",
+      "count": 5,
+      "description": "Use Lattice of Blades 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "again",
+      "type": "kill_entity",
+      "target": "#fma:enemies",
+      "count": 22,
+      "description": "Defeat 22 homunculi or monsters"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

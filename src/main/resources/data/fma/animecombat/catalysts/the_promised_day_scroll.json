@@ -1,0 +1,21 @@
+{
+  "name": "Technique Scroll: The Promised Day",
+  "hint": "Holds all of The Promised Day. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "fma:the_promised_day"
+    ],
+    "abilities": [
+      "fma:the_promised_day/eclipse",
+      "fma:the_promised_day/mannequin_rising",
+      "fma:the_promised_day/five_sacrifices",
+      "fma:the_promised_day/tectonic_stillness",
+      "fma:the_promised_day/the_day_of_the_eclipse"
+    ],
+    "modes": []
+  }
+}

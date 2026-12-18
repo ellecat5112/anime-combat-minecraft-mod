@@ -1,0 +1,34 @@
+{
+  "name": "Leto's Radiance — Training",
+  "description": "Drill the basics of Leto's Radiance.",
+  "prerequisites": [
+    "fma:leto/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:leto/sunbeam",
+      "count": 10,
+      "description": "Use Sunbeam 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:leto/false_miracle",
+      "count": 6,
+      "description": "Use False Miracle 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

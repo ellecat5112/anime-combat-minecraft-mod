@@ -1,0 +1,34 @@
+{
+  "name": "G Warstaff — Training",
+  "description": "Drill the basics of G Warstaff.",
+  "prerequisites": [
+    "jjk:charles_bernard/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:charles_bernard/warstaff_slash",
+      "count": 10,
+      "description": "Use Warstaff Slash 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:charles_bernard/next_panel",
+      "count": 6,
+      "description": "Use Next Panel 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

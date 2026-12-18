@@ -1,0 +1,40 @@
+{
+  "name": "Simurian Arts: Dabura — Awakening",
+  "description": "Draw out the rest of Simurian Arts: Dabura.",
+  "prerequisites": [
+    "jjk:dabura/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:dabura/alien_cannon",
+      "count": 5,
+      "description": "Use Alien Cannon 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:dabura/ferocity",
+      "count": 5,
+      "description": "Use Ferocity 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

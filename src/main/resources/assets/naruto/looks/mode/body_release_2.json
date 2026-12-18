@@ -1,0 +1,30 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/body_release_2_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/body_release_2_1.png",
+      "slim_texture": "naruto:textures/look/mode/body_release_2_1_slim.png",
+      "inflate": 0.03,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/body_release_2_2.png",
+      "slim_texture": "naruto:textures/look/mode/body_release_2_2_slim.png",
+      "inflate": 0.015,
+      "render": "translucent"
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/body_release_2_3",
+      "texture": "naruto:textures/look/mode/body_release_2_3.png",
+      "render": "cutout"
+    }
+  ]
+}

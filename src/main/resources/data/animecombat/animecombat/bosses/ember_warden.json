@@ -1,0 +1,17 @@
+{
+  "name": "Ember Warden",
+  "description": "A blaze carrying the scoreboard tag 'animecombat_boss'.",
+  "entity": "minecraft:blaze",
+  "tag": "animecombat_boss",
+  "min_damage_share": 0.25,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "catalyst",
+      "catalyst": "iron_fist_manual"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Order Release: Pure Law — Trial",
+  "description": "Prove you can wield Order Release: Pure Law.",
+  "prerequisites": [
+    "naruto:yoton_yang/trial"
+  ],
+  "requirements": {
+    "defense": 61
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:defense",
+      "count": 65,
+      "description": "Reach 65 Defense"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:iron_golem",
+      "count": 16,
+      "description": "Defeat 16 iron golems"
+    },
+    {
+      "id": "use_yoton_yang",
+      "type": "use_ability",
+      "target": "naruto:yoton_yang/vital_pulse",
+      "count": 5,
+      "description": "Use Vital Pulse 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

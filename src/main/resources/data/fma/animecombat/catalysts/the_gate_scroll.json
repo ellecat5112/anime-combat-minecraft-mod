@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: The Gate",
+  "hint": "Holds all of The Gate. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "fma:the_gate"
+    ],
+    "abilities": [
+      "fma:the_gate/toll",
+      "fma:the_gate/hands_of_the_gate",
+      "fma:the_gate/flood_of_knowledge",
+      "fma:the_gate/equivalent_exchange",
+      "fma:the_gate/the_eye_opens",
+      "fma:the_gate/open_the_gate"
+    ],
+    "modes": []
+  }
+}

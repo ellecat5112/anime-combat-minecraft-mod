@@ -1,0 +1,43 @@
+{
+  "name": "Blood Release: Crimson Arts — Sanguine Lord",
+  "description": "Push Blood Release: Crimson Arts's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:blood_release/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:blood_release/crimson_flow",
+      "count": 3,
+      "description": "Enter Crimson Flow 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:blood_release/blood_moon_field",
+      "count": 5,
+      "description": "Use Blood Moon Field 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:hp",
+      "count": 40,
+      "description": "Reach 40 Hp"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 34,
+      "description": "Reach 34 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

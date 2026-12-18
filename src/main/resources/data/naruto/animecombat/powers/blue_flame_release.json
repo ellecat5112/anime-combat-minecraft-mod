@@ -1,0 +1,386 @@
+{
+  "name": "Blue Flame Release: Azure Fire",
+  "description": "Fire and wind combine into blue flames that burn hotter and longer than any ordinary fire.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/2",
+    "palette/blueflame"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:blue_flame_release/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "aodama",
+      "name": "Aōdama",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 16.2
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "fire_seconds": 6,
+        "damage": 13.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:blue_flame_release/aodama",
+      "tags": [
+        "palette/blueflame",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:blue_flame_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "blue_dragon_claws",
+      "name": "Blue Dragon Claws",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 70,
+        "fire_seconds": 5,
+        "damage": 9.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:blue_flame_release/blue_dragon_claws",
+      "tags": [
+        "palette/blueflame",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:blue_flame_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "blue_flame_wall",
+      "name": "Blue Flame Wall",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 27.5
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 5,
+        "height": 2,
+        "duration": 100,
+        "block": "minecraft:light_blue_stained_glass",
+        "fire_seconds": 5,
+        "damage": 3.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:blue_flame_release/blue_flame_wall",
+      "tags": [
+        "palette/blueflame",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:blue_flame_release/training",
+          "hint": "Complete the quest 'Blue Flame Release: Azure Fire — Training'."
+        }
+      ]
+    },
+    {
+      "id": "blue_great_fireball",
+      "name": "Blue Great Fireball",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 32.5
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 6,
+        "damage": 12.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:blue_flame_release/blue_great_fireball",
+      "tags": [
+        "palette/blueflame",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:blue_flame_release/training",
+          "hint": "Complete the quest 'Blue Flame Release: Azure Fire — Training'."
+        }
+      ]
+    },
+    {
+      "id": "azure_ember_volley",
+      "name": "Azure Ember Volley",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "fire_seconds": 4,
+        "damage": 4.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:blue_flame_release/azure_ember_volley",
+      "tags": [
+        "palette/blueflame",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:blue_flame_release/awakening",
+          "hint": "Complete the quest 'Blue Flame Release: Azure Fire — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "blue_phoenix_storm",
+      "name": "Blue Phoenix Storm",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 8
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 24,
+        "range": 32.6,
+        "fire_seconds": 6,
+        "damage": 8.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:blue_flame_release/blue_phoenix_storm",
+      "tags": [
+        "palette/blueflame",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:blue_flame_release/awakening"
+        }
+      ]
+    },
+    {
+      "id": "azure_hellfire",
+      "name": "Azure Hellfire",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 12
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 8,
+        "duration": 120,
+        "interval": 20,
+        "fire_seconds": 8,
+        "damage": 7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:blue_flame_release/azure_hellfire",
+      "tags": [
+        "palette/blueflame",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:blue_flame_release/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "blue_sun",
+      "name": "Blue Sun",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 5
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 3,
+        "fire_seconds": 12,
+        "damage": 36.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:blue_flame_release/blue_sun",
+      "tags": [
+        "palette/blueflame",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:blue_flame_release/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "blue_ember",
+      "name": "Blue Ember",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 8
+        },
+        {
+          "stat": "stamina",
+          "add": 4
+        },
+        {
+          "stat": "defense",
+          "add": 2
+        }
+      ],
+      "aura_vfx": "naruto:blue_flame_release/mode_1_aura",
+      "enter_vfx": "naruto:blue_flame_release/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:blue_flame_release/awakening",
+          "hint": "Complete the quest 'Blue Flame Release: Azure Fire — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "azure_blaze",
+      "name": "Azure Blaze",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 14
+        },
+        {
+          "stat": "stamina",
+          "add": 8
+        },
+        {
+          "stat": "defense",
+          "add": 4
+        }
+      ],
+      "aura_vfx": "naruto:blue_flame_release/mode_2_aura",
+      "enter_vfx": "naruto:blue_flame_release/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:blue_flame_release/stage_2",
+          "hint": "Complete the quest 'Blue Flame Release: Azure Fire — Azure Blaze'."
+        }
+      ]
+    },
+    {
+      "id": "sapphire_inferno",
+      "name": "Sapphire Inferno",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "stamina",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:blue_flame_release/mode_3_aura",
+      "enter_vfx": "naruto:blue_flame_release/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:blue_flame_release/stage_3",
+          "hint": "Complete the quest 'Blue Flame Release: Azure Fire — Sapphire Inferno'."
+        }
+      ]
+    }
+  ]
+}

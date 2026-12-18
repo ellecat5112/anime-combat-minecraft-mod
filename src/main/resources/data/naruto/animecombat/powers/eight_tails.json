@@ -1,0 +1,492 @@
+{
+  "name": "Tailed Beast: Gyūki the Eight-Tails",
+  "description": "The ox-octopus: ink, tentacle lariats and rapping its way through every fight.",
+  "icon": "minecraft:dragon_breath",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "naruto/beast",
+    "tier/3",
+    "palette/beast8"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:eight_tails/trial"
+    },
+    {
+      "structure": "naruto:monument",
+      "hint": "Discover a Monument."
+    },
+    {
+      "boss": "naruto:gyuki",
+      "hint": "Defeat Gyūki the Eight-Tails (/function naruto:summon/gyuki)."
+    },
+    {
+      "craft": "naruto:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "lariat",
+      "name": "Lariat",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 23.4
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 2,
+        "damage": 15.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:eight_tails/lariat",
+      "tags": [
+        "palette/beast8",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:eight_tails/trial"
+        },
+        {
+          "structure": "naruto:monument",
+          "hint": "Discover a Monument."
+        },
+        {
+          "boss": "naruto:gyuki",
+          "hint": "Defeat Gyūki the Eight-Tails (/function naruto:summon/gyuki)."
+        },
+        {
+          "craft": "naruto:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "ink_creation",
+      "name": "Ink Creation",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 27
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 70,
+        "damage": 13,
+        "scale_stamina": 0.012,
+        "effects": "blindness:4:0,slowness:3:0"
+      },
+      "vfx": "naruto:eight_tails/ink_creation",
+      "tags": [
+        "palette/beast8",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:eight_tails/trial"
+        },
+        {
+          "structure": "naruto:monument",
+          "hint": "Discover a Monument."
+        },
+        {
+          "boss": "naruto:gyuki",
+          "hint": "Defeat Gyūki the Eight-Tails (/function naruto:summon/gyuki)."
+        },
+        {
+          "craft": "naruto:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "tentacle_grab",
+      "name": "Tentacle Grab",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 9,
+        "pull": 1.2,
+        "damage": 7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:eight_tails/tentacle_grab",
+      "tags": [
+        "palette/beast8",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:eight_tails/training",
+          "hint": "Complete the quest 'Tailed Beast: Gyūki the Eight-Tails — Training'."
+        }
+      ]
+    },
+    {
+      "id": "octopus_hold",
+      "name": "Octopus Hold",
+      "requirements": {
+        "stamina": 58,
+        "hp": 32
+      },
+      "costs": {
+        "stamina": 42
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:purple_concrete",
+        "damage": 7.4,
+        "scale_stamina": 0.012,
+        "effects": "slowness:4:3"
+      },
+      "vfx": "naruto:eight_tails/octopus_hold",
+      "tags": [
+        "palette/beast8",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:eight_tails/training",
+          "hint": "Complete the quest 'Tailed Beast: Gyūki the Eight-Tails — Training'."
+        }
+      ]
+    },
+    {
+      "id": "ink_cannon",
+      "name": "Ink Cannon",
+      "requirements": {
+        "stamina": 68,
+        "hp": 36
+      },
+      "costs": {
+        "stamina": 35.1
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "knockback": 1.2,
+        "damage": 24,
+        "scale_stamina": 0.012,
+        "effects": "blindness:4:0"
+      },
+      "vfx": "naruto:eight_tails/ink_cannon",
+      "tags": [
+        "palette/beast8",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:eight_tails/awakening",
+          "hint": "Complete the quest 'Tailed Beast: Gyūki the Eight-Tails — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "octopus_hold_lariat",
+      "name": "Octopus Hold Lariat",
+      "mode_stage": 1,
+      "requirements": {
+        "stamina": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "stamina": 7.2
+      },
+      "cooldown": 57,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 16,
+        "knockback": 2.6,
+        "damage": 33.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:eight_tails/octopus_hold_lariat",
+      "tags": [
+        "palette/beast8",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:eight_tails/awakening"
+        }
+      ]
+    },
+    {
+      "id": "eight_tentacle_barrage",
+      "name": "Eight-Tentacle Barrage",
+      "mode_stage": 2,
+      "requirements": {
+        "stamina": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "stamina": 9.6
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 32.6,
+        "knockback": 1.4,
+        "damage": 14.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:eight_tails/eight_tentacle_barrage",
+      "tags": [
+        "palette/beast8",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:eight_tails/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "ink_storm",
+      "name": "Ink Storm",
+      "mode_stage": 3,
+      "requirements": {
+        "stamina": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "stamina": 14.4
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 9,
+        "duration": 120,
+        "interval": 20,
+        "damage": 10.8,
+        "scale_stamina": 0.012,
+        "effects": "blindness:6:0,slowness:3:2"
+      },
+      "vfx": "naruto:eight_tails/ink_storm",
+      "tags": [
+        "palette/beast8",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:eight_tails/stage_3"
+        }
+      ]
+    },
+    {
+      "id": "tailed_beast_ball_barrage",
+      "name": "Tailed Beast Ball Barrage",
+      "mode_stage": 4,
+      "requirements": {
+        "stamina": 62,
+        "mode": 46
+      },
+      "costs": {
+        "mode": 42,
+        "stamina": 9.6
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 32.6,
+        "explode": 2,
+        "damage": 17.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:eight_tails/tailed_beast_ball_barrage",
+      "tags": [
+        "palette/beast8",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:eight_tails/stage_4"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "jinchuriki_cloak",
+      "name": "Jinchūriki Cloak",
+      "requirements": {
+        "mode": 22,
+        "stamina": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 11
+        },
+        {
+          "stat": "hp",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        },
+        {
+          "stat": "hp",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:eight_tails/mode_1_aura",
+      "enter_vfx": "naruto:eight_tails/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:eight_tails/awakening",
+          "hint": "Complete the quest 'Tailed Beast: Gyūki the Eight-Tails — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "version_1_tentacle_cloak",
+      "name": "Version 1: Tentacle Cloak",
+      "requirements": {
+        "mode": 30,
+        "stamina": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 20
+        },
+        {
+          "stat": "hp",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 12
+        },
+        {
+          "stat": "hp",
+          "add": 12
+        }
+      ],
+      "aura_vfx": "naruto:eight_tails/mode_2_aura",
+      "enter_vfx": "naruto:eight_tails/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:eight_tails/stage_2",
+          "hint": "Complete the quest 'Tailed Beast: Gyūki the Eight-Tails — Version 1: Tentacle Cloak'."
+        }
+      ]
+    },
+    {
+      "id": "version_2",
+      "name": "Version 2",
+      "requirements": {
+        "mode": 38,
+        "stamina": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 29
+        },
+        {
+          "stat": "hp",
+          "add": 18
+        },
+        {
+          "stat": "defense",
+          "add": 18
+        },
+        {
+          "stat": "hp",
+          "add": 18
+        }
+      ],
+      "aura_vfx": "naruto:eight_tails/mode_3_aura",
+      "enter_vfx": "naruto:eight_tails/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:eight_tails/stage_3",
+          "hint": "Complete the quest 'Tailed Beast: Gyūki the Eight-Tails — Version 2'."
+        }
+      ]
+    },
+    {
+      "id": "gyuki_full_release",
+      "name": "Gyūki Full Release",
+      "requirements": {
+        "mode": 46,
+        "stamina": 64
+      },
+      "entry_cost": 50,
+      "drain": 7.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 38
+        },
+        {
+          "stat": "hp",
+          "add": 24
+        },
+        {
+          "stat": "defense",
+          "add": 24
+        },
+        {
+          "stat": "hp",
+          "add": 24
+        }
+      ],
+      "aura_vfx": "naruto:eight_tails/mode_4_aura",
+      "enter_vfx": "naruto:eight_tails/mode_4_enter",
+      "unlock": [
+        {
+          "quest": "naruto:eight_tails/stage_4",
+          "hint": "Complete the quest 'Tailed Beast: Gyūki the Eight-Tails — Gyūki Full Release'."
+        },
+        {
+          "boss": "naruto:gyuki",
+          "count": 2,
+          "hint": "Defeat Gyūki the Eight-Tails twice."
+        }
+      ]
+    }
+  ]
+}

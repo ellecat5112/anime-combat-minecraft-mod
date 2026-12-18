@@ -1,0 +1,381 @@
+{
+  "name": "Byakugan: All-Seeing White Eye",
+  "description": "Near-360° vision through walls and chakra networks, and the Gentle Fist that seals tenketsu.",
+  "icon": "minecraft:ender_eye",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "naruto/dojutsu",
+    "tier/2",
+    "palette/eye"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:byakugan/trial"
+    },
+    {
+      "structure": "naruto:stronghold",
+      "hint": "Discover a Stronghold."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "gentle_fist",
+      "name": "Gentle Fist",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 15
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "magic": 1,
+        "knockback": 0.3,
+        "damage": 10.2,
+        "scale_stamina": 0.012,
+        "effects": "weakness:4:0"
+      },
+      "vfx": "naruto:byakugan/gentle_fist",
+      "tags": [
+        "palette/eye",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:byakugan/trial"
+        },
+        {
+          "structure": "naruto:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "eight_trigrams_palm_rotation",
+      "name": "Eight Trigrams Palm Rotation",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 27.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 3.5,
+        "knockback": 1.8,
+        "damage": 9.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:byakugan/eight_trigrams_palm_rotation",
+      "tags": [
+        "palette/eye",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:byakugan/trial"
+        },
+        {
+          "structure": "naruto:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "air_palm",
+      "name": "Air Palm",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 17.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "knockback": 1.6,
+        "damage": 11.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:byakugan/air_palm",
+      "tags": [
+        "palette/eye",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:byakugan/training",
+          "hint": "Complete the quest 'Byakugan: All-Seeing White Eye — Training'."
+        }
+      ]
+    },
+    {
+      "id": "sixty_four_palms",
+      "name": "Sixty-Four Palms",
+      "requirements": {
+        "stamina": 31,
+        "spirit": 23
+      },
+      "costs": {
+        "stamina": 27.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 10,
+        "range": 6,
+        "damage": 4,
+        "scale_stamina": 0.012,
+        "effects": "weakness:5:0,slowness:3:0"
+      },
+      "vfx": "naruto:byakugan/sixty_four_palms",
+      "tags": [
+        "palette/eye",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:byakugan/training",
+          "hint": "Complete the quest 'Byakugan: All-Seeing White Eye — Training'."
+        }
+      ]
+    },
+    {
+      "id": "eight_trigrams_vacuum_wall_palm",
+      "name": "Eight Trigrams Vacuum Wall Palm",
+      "requirements": {
+        "stamina": 36,
+        "spirit": 27
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 70,
+        "knockback": 2,
+        "damage": 11.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:byakugan/eight_trigrams_vacuum_wall_palm",
+      "tags": [
+        "palette/eye",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:byakugan/awakening",
+          "hint": "Complete the quest 'Byakugan: All-Seeing White Eye — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "eight_trigrams_128_palms",
+      "name": "Eight Trigrams 128 Palms",
+      "mode_stage": 1,
+      "requirements": {
+        "stamina": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "stamina": 8
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 12,
+        "spread": 12,
+        "range": 6,
+        "damage": 7.3,
+        "scale_stamina": 0.012,
+        "effects": "weakness:6:0,slowness:3:1"
+      },
+      "vfx": "naruto:byakugan/eight_trigrams_128_palms",
+      "tags": [
+        "palette/eye",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:byakugan/awakening"
+        }
+      ]
+    },
+    {
+      "id": "twin_lion_fists",
+      "name": "Twin Lion Fists",
+      "mode_stage": 2,
+      "requirements": {
+        "stamina": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "stamina": 6
+      },
+      "cooldown": 57,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 1.6,
+        "lifesteal": 0.25,
+        "damage": 27.8,
+        "scale_stamina": 0.012,
+        "effects": "weakness:8:0"
+      },
+      "vfx": "naruto:byakugan/twin_lion_fists",
+      "tags": [
+        "palette/eye",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:byakugan/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "hundred_mile_gaze_strike",
+      "name": "Hundred-Mile Gaze Strike",
+      "mode_stage": 3,
+      "requirements": {
+        "stamina": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "stamina": 9
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "damage": 31.3,
+        "scale_stamina": 0.012,
+        "effects": "weakness:8:0,glowing:8:0"
+      },
+      "vfx": "naruto:byakugan/hundred_mile_gaze_strike",
+      "tags": [
+        "palette/eye",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:byakugan/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "byakugan",
+      "name": "Byakugan",
+      "requirements": {
+        "mode": 18,
+        "stamina": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 10.0
+        },
+        {
+          "stat": "spirit",
+          "add": 6.0
+        },
+        {
+          "stat": "defense",
+          "add": 4.0
+        }
+      ],
+      "aura_vfx": "naruto:byakugan/mode_1_aura",
+      "enter_vfx": "naruto:byakugan/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:byakugan/awakening",
+          "hint": "Complete the quest 'Byakugan: All-Seeing White Eye — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "tenketsu_sight",
+      "name": "Tenketsu Sight",
+      "requirements": {
+        "mode": 26,
+        "stamina": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 16.0
+        },
+        {
+          "stat": "spirit",
+          "add": 10.0
+        },
+        {
+          "stat": "defense",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:byakugan/mode_2_aura",
+      "enter_vfx": "naruto:byakugan/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:byakugan/stage_2",
+          "hint": "Complete the quest 'Byakugan: All-Seeing White Eye — Tenketsu Sight'."
+        }
+      ]
+    },
+    {
+      "id": "byakugan_perfected",
+      "name": "Byakugan Perfected",
+      "requirements": {
+        "mode": 34,
+        "stamina": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 24.0
+        },
+        {
+          "stat": "spirit",
+          "add": 16.0
+        },
+        {
+          "stat": "defense",
+          "add": 12.0
+        }
+      ],
+      "aura_vfx": "naruto:byakugan/mode_3_aura",
+      "enter_vfx": "naruto:byakugan/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:byakugan/stage_3",
+          "hint": "Complete the quest 'Byakugan: All-Seeing White Eye — Byakugan Perfected'."
+        }
+      ]
+    }
+  ]
+}

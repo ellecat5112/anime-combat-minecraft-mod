@@ -1,0 +1,179 @@
+{
+  "name": "Bio-Alchemy: Synthesis",
+  "description": "The Sewing-Life Alchemist's art: fusing living creatures into chimeras and sending them to fight. What he did to earn his certificate is why his name is spoken with disgust.",
+  "icon": "minecraft:blaze_powder",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "fma/alchemist",
+    "tier/3",
+    "palette/chimera",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:bio_alchemy/trial",
+      "hint": "Complete the quest 'Bio-Alchemy: Synthesis — Trial'."
+    },
+    {
+      "structure": "fma:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "synthesis_lion_serpent",
+      "name": "Synthesis: Lion-Serpent",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 45
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "fma:chimera_lion_serpent",
+        "count": 1,
+        "duration": 400
+      },
+      "vfx": "fma:bio_alchemy/synthesis_lion_serpent",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:bio_alchemy/trial",
+          "hint": "Complete the quest 'Bio-Alchemy: Synthesis — Trial'."
+        },
+        {
+          "structure": "fma:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "synthesis_hounds",
+      "name": "Synthesis: Hounds",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 48
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "fma:chimera_dog",
+        "count": 2,
+        "duration": 300
+      },
+      "vfx": "fma:bio_alchemy/synthesis_hounds",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:bio_alchemy/trial",
+          "hint": "Complete the quest 'Bio-Alchemy: Synthesis — Trial'."
+        },
+        {
+          "structure": "fma:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "binding_circle",
+      "name": "Binding Circle",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 39
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:mossy_cobblestone",
+        "damage": 7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:bio_alchemy/binding_circle",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:bio_alchemy/training",
+          "hint": "Complete the quest 'Bio-Alchemy: Synthesis — Training'."
+        }
+      ]
+    },
+    {
+      "id": "fusion_grasp",
+      "name": "Fusion Grasp",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "damage": 7.4,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:1"
+      },
+      "vfx": "fma:bio_alchemy/fusion_grasp",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:bio_alchemy/training",
+          "hint": "Complete the quest 'Bio-Alchemy: Synthesis — Training'."
+        }
+      ]
+    },
+    {
+      "id": "grand_synthesis",
+      "name": "Grand Synthesis",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "fma:chimera_gorilla",
+        "count": 2,
+        "duration": 500
+      },
+      "vfx": "fma:bio_alchemy/grand_synthesis",
+      "tags": [
+        "category/alchemist",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:bio_alchemy/mastery",
+          "hint": "Complete the quest 'Bio-Alchemy: Synthesis — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

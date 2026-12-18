@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Lure Song",
+  "hint": "Holds all of Lure Song. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:remi"
+    ],
+    "abilities": [
+      "jjk:remi/siren_note",
+      "jjk:remi/off_key",
+      "jjk:remi/lullaby",
+      "jjk:remi/vanishing_act",
+      "jjk:remi/encore",
+      "jjk:remi/siren_s_call"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Okkotsu Swordsmanship — Mastery",
+  "description": "Master Okkotsu Swordsmanship and unlock its ultimate technique: Sword of the Okkotsu.",
+  "prerequisites": [
+    "jjk:tsurugi_okkotsu/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:tsurugi_okkotsu/cross_cut",
+      "count": 5,
+      "description": "Use Cross Cut 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "jjk:spar",
+      "count": 3,
+      "description": "Spar with sorcerers until they yield (3)"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Tiger Funeral — Awakening",
+  "description": "Draw out the rest of Tiger Funeral.",
+  "prerequisites": [
+    "jjk:tiger_funeral/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:tiger_funeral/roar",
+      "count": 5,
+      "description": "Use Roar 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:tiger_funeral/shadow_prowl",
+      "count": 5,
+      "description": "Use Shadow Prowl 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

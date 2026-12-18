@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Cursed Guitar",
+  "hint": "Holds all of Cursed Guitar. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:yoshinobu_gakuganji"
+    ],
+    "abilities": [
+      "jjk:yoshinobu_gakuganji/power_chord",
+      "jjk:yoshinobu_gakuganji/feedback",
+      "jjk:yoshinobu_gakuganji/riff_barrage",
+      "jjk:yoshinobu_gakuganji/amp_overload",
+      "jjk:yoshinobu_gakuganji/encore",
+      "jjk:yoshinobu_gakuganji/guitar_solo_grand_finale"
+    ],
+    "modes": []
+  }
+}

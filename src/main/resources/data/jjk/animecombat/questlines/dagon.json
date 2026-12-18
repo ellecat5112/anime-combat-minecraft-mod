@@ -1,0 +1,16 @@
+{
+  "name": "Path of Disaster Tides",
+  "description": "Every step of Disaster Tides, from the trial to its mastery.",
+  "steps": [
+    "jjk:dagon/trial",
+    "jjk:dagon/training",
+    "jjk:dagon/awakening",
+    "jjk:dagon/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

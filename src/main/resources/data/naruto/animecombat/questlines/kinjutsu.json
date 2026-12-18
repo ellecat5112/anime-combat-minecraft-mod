@@ -1,0 +1,17 @@
+{
+  "name": "Path of Kinjutsu",
+  "description": "Every step of Kinjutsu: Forbidden Techniques, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:kinjutsu/trial",
+    "naruto:kinjutsu/training",
+    "naruto:kinjutsu/awakening",
+    "naruto:kinjutsu/stage_2",
+    "naruto:kinjutsu/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

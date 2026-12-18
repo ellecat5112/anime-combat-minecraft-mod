@@ -1,0 +1,68 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.lightning_bolt.impact",
+      "volume": 1.0,
+      "pitch": 0.7,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "ring",
+      "anchor": "origin",
+      "offset": [
+        0,
+        0.1,
+        0
+      ],
+      "start_radius": 0.4,
+      "end_radius": 7.5,
+      "duration": 8,
+      "segments": 36,
+      "color": "#2E9BFF"
+    },
+    {
+      "type": "burst",
+      "anchor": "origin",
+      "offset": [
+        0,
+        0.5,
+        0
+      ],
+      "particle": "minecraft:electric_spark",
+      "count": 49,
+      "spread": 2.8,
+      "speed": 0.25
+    },
+    {
+      "type": "aura",
+      "anchor": "origin",
+      "radius": 3.5,
+      "height": 6.24,
+      "duration": 10,
+      "particle": "minecraft:end_rod",
+      "density": 6,
+      "follow": false,
+      "color": "#BFF0FF"
+    },
+    {
+      "type": "sound",
+      "anchor": "origin",
+      "delay": 1,
+      "sound": "minecraft:block.beacon.power_select",
+      "volume": 1.0,
+      "pitch": 0.9,
+      "pitch_variance": 0.15
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.3,
+      "shake_ticks": 8,
+      "fov_punch": 0.05,
+      "hitstop": 1,
+      "radius": 12
+    }
+  ]
+}

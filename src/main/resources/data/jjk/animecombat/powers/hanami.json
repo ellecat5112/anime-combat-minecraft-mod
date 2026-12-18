@@ -1,0 +1,250 @@
+{
+  "name": "Plant Manipulation",
+  "description": "Hanami, the curse born of humanity's fear of the forests. Roots, buds that drain cursed energy, and a body as hard as the earth.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/4",
+    "palette/plant"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:hanami/trial",
+      "hint": "Complete the quest 'Plant Manipulation — Trial'."
+    },
+    {
+      "structure": "jjk:ruined_portal",
+      "hint": "Discover a Ruined Portal."
+    },
+    {
+      "boss": "jjk:hanami",
+      "hint": "Exorcise Hanami (/function jjk:summon/hanami)."
+    },
+    {
+      "craft": "jjk:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "cursed_buds",
+      "name": "Cursed Buds",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 28
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 30,
+        "range": 24,
+        "lifesteal": 0.2,
+        "damage": 5.9,
+        "scale_spirit": 0.012,
+        "effects": "weakness:4:0"
+      },
+      "vfx": "jjk:hanami/cursed_buds",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hanami/trial",
+          "hint": "Complete the quest 'Plant Manipulation — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        },
+        {
+          "boss": "jjk:hanami",
+          "hint": "Exorcise Hanami (/function jjk:summon/hanami)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "root_lance",
+      "name": "Root Lance",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 38.5
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 2,
+        "height": 2,
+        "duration": 50,
+        "block": "minecraft:rooted_dirt",
+        "damage": 14.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:hanami/root_lance",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hanami/trial",
+          "hint": "Complete the quest 'Plant Manipulation — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        },
+        {
+          "boss": "jjk:hanami",
+          "hint": "Exorcise Hanami (/function jjk:summon/hanami)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "wooden_ball",
+      "name": "Wooden Ball",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 31.9
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "knockback": 1.4,
+        "damage": 28.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:hanami/wooden_ball",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hanami/training",
+          "hint": "Complete the quest 'Plant Manipulation — Training'."
+        }
+      ]
+    },
+    {
+      "id": "flower_field",
+      "name": "Flower Field",
+      "requirements": {
+        "spirit": 83,
+        "hp": 44
+      },
+      "costs": {
+        "spirit": 52.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4.5,
+        "duration": 100,
+        "interval": 20,
+        "damage": 5,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:0,weakness:3:0"
+      },
+      "vfx": "jjk:hanami/flower_field",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hanami/training",
+          "hint": "Complete the quest 'Plant Manipulation — Training'."
+        }
+      ]
+    },
+    {
+      "id": "grove_wall",
+      "name": "Grove Wall",
+      "requirements": {
+        "spirit": 93,
+        "hp": 48
+      },
+      "costs": {
+        "spirit": 45.5
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 7,
+        "height": 4,
+        "duration": 100,
+        "block": "minecraft:oak_wood",
+        "damage": 7.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:hanami/grove_wall",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hanami/awakening",
+          "hint": "Complete the quest 'Plant Manipulation — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "domain_expansion_ceremonial_sea_of_light",
+      "name": "Domain Expansion: Ceremonial Sea of Light",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 10,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 400,
+        "block": "minecraft:green_concrete",
+        "damage": 4.5,
+        "scale_spirit": 0.012,
+        "effects": "weakness:3:0",
+        "self_effects": "regeneration:3:1",
+        "scatter": "minecraft:moss_block"
+      },
+      "vfx": "jjk:hanami/domain_expansion_ceremonial_sea_of_light",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hanami/mastery",
+          "hint": "Complete the quest 'Plant Manipulation — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

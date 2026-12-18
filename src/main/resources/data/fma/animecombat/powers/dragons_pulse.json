@@ -1,0 +1,183 @@
+{
+  "name": "Dragon's Pulse",
+  "description": "The flow of energy through the earth, as Xing's alchemists feel it. Read it and you know where every living thing stands; push on it and the ground answers. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:brewing_stand",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "fma/alchemy",
+    "tier/3",
+    "palette/xing",
+    "fma/invented",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:dragons_pulse/trial",
+      "hint": "Complete the quest 'Dragon's Pulse — Trial'."
+    },
+    {
+      "structure": "fma:stronghold",
+      "hint": "Discover a Stronghold."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "earth_pulse",
+      "name": "Earth Pulse",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 39
+      },
+      "cooldown": 84,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 26,
+        "radius": 4.1,
+        "launch": 1,
+        "damage": 18.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:dragons_pulse/earth_pulse",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:dragons_pulse/trial",
+          "hint": "Complete the quest 'Dragon's Pulse — Trial'."
+        },
+        {
+          "structure": "fma:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "read_the_flow",
+      "name": "Read the Flow",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 18
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:mark",
+      "params": {
+        "range": 28,
+        "duration": 400,
+        "count": 3,
+        "spread": 40,
+        "damage": 10.8,
+        "scale_spirit": 0.012,
+        "effects": "glowing:20:0"
+      },
+      "vfx": "fma:dragons_pulse/read_the_flow",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:dragons_pulse/trial",
+          "hint": "Complete the quest 'Dragon's Pulse — Trial'."
+        },
+        {
+          "structure": "fma:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "pulse_strike",
+      "name": "Pulse Strike",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "magic": 1,
+        "damage": 25.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:dragons_pulse/pulse_strike",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:dragons_pulse/training",
+          "hint": "Complete the quest 'Dragon's Pulse — Training'."
+        }
+      ]
+    },
+    {
+      "id": "healing_current",
+      "name": "Healing Current",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 46.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 14,
+        "self_effects": "regeneration:6:1"
+      },
+      "vfx": "fma:dragons_pulse/healing_current",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:dragons_pulse/training",
+          "hint": "Complete the quest 'Dragon's Pulse — Training'."
+        }
+      ]
+    },
+    {
+      "id": "dragon_s_vein_eruption",
+      "name": "Dragon's Vein Eruption",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 7,
+        "launch": 1.5,
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:dragons_pulse/dragon_s_vein_eruption",
+      "tags": [
+        "category/alchemy",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:dragons_pulse/mastery",
+          "hint": "Complete the quest 'Dragon's Pulse — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

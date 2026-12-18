@@ -1,0 +1,34 @@
+{
+  "name": "Gnawing Hunger — Training",
+  "description": "Drill the basics of Gnawing Hunger.",
+  "prerequisites": [
+    "jjk:grade4_mouth/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:grade4_mouth/bite",
+      "count": 10,
+      "description": "Use Bite 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:grade4_mouth/spit",
+      "count": 6,
+      "description": "Use Spit 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

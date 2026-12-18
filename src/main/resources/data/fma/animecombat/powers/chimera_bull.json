@@ -1,0 +1,137 @@
+{
+  "name": "Bull Synthesis",
+  "description": "A man fused with a bull: horns, mass and a charge that goes through walls.",
+  "icon": "minecraft:lead",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "fma/chimera",
+    "tier/2",
+    "palette/chimera"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:chimera_bull/trial",
+      "hint": "Complete the quest 'Bull Synthesis — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "horn_charge",
+      "name": "Horn Charge",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 19.5
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 2,
+        "damage": 11.3,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:chimera_bull/horn_charge",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_bull/trial",
+          "hint": "Complete the quest 'Bull Synthesis — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "stomp",
+      "name": "Stomp",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 25
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 10,
+        "radius": 3,
+        "damage": 12.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:chimera_bull/stomp",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_bull/trial",
+          "hint": "Complete the quest 'Bull Synthesis — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "gore",
+      "name": "Gore",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 20
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "knockback": 1.2,
+        "damage": 15.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:chimera_bull/gore",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_bull/training",
+          "hint": "Complete the quest 'Bull Synthesis — Training'."
+        }
+      ]
+    },
+    {
+      "id": "stampede",
+      "name": "Stampede",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 16,
+        "knockback": 2.4,
+        "damage": 24.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:chimera_bull/stampede",
+      "tags": [
+        "category/chimera",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_bull/mastery",
+          "hint": "Complete the quest 'Bull Synthesis — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

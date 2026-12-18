@@ -1,0 +1,197 @@
+{
+  "name": "Toll Keeper",
+  "description": "A grade 2 curse that lurks under bridges and demands its toll in blood.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/2",
+    "palette/earth"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:grade2_bridge/trial",
+      "hint": "Complete the quest 'Toll Keeper — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "club",
+      "name": "Club",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 20
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "knockback": 1.2,
+        "damage": 8.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:grade2_bridge/club",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade2_bridge/trial",
+          "hint": "Complete the quest 'Toll Keeper — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "boulder",
+      "name": "Boulder",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 19.5
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "damage": 14.3,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:grade2_bridge/boulder",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade2_bridge/trial",
+          "hint": "Complete the quest 'Toll Keeper — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "stomp",
+      "name": "Stomp",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1,
+        "damage": 10.1,
+        "scale_stamina": 0.012,
+        "effects": "slowness:2:0"
+      },
+      "vfx": "jjk:grade2_bridge/stomp",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade2_bridge/training",
+          "hint": "Complete the quest 'Toll Keeper — Training'."
+        }
+      ]
+    },
+    {
+      "id": "toll",
+      "name": "Toll",
+      "requirements": {
+        "stamina": 31,
+        "hp": 23
+      },
+      "costs": {
+        "stamina": 27.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 3,
+        "angle": 70,
+        "lifesteal": 0.3,
+        "damage": 10.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:grade2_bridge/toll",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade2_bridge/training",
+          "hint": "Complete the quest 'Toll Keeper — Training'."
+        }
+      ]
+    },
+    {
+      "id": "charge",
+      "name": "Charge",
+      "requirements": {
+        "stamina": 36,
+        "hp": 27
+      },
+      "costs": {
+        "stamina": 25
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 11.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:grade2_bridge/charge",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade2_bridge/awakening",
+          "hint": "Complete the quest 'Toll Keeper — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "bridge_collapse",
+      "name": "Bridge Collapse",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 4.8,
+        "launch": 0.8,
+        "damage": 28.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:grade2_bridge/bridge_collapse",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade2_bridge/mastery",
+          "hint": "Complete the quest 'Toll Keeper — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

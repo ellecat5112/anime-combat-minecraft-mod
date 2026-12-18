@@ -1,0 +1,29 @@
+{
+  "name": "Cursed Corpse Creation — Trial",
+  "description": "Prove you can wield Cursed Corpse Creation.",
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "jjk:spar/masamichi_yaga",
+      "count": 1,
+      "description": "Spar with Masamichi Yaga until they yield"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

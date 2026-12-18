@@ -1,0 +1,266 @@
+{
+  "name": "Gluttony: The Devourer",
+  "description": "Endlessly hungry and endlessly loyal to Lust. He tracks prey by smell and eats anything, and Father built a failed copy of the Gate of Truth inside him: open his belly and whatever stands before it is swallowed into darkness.",
+  "icon": "minecraft:redstone",
+  "requirements": {
+    "stamina": 65
+  },
+  "tags": [
+    "fma/homunculus",
+    "tier/4",
+    "palette/glutton"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:gluttony/trial",
+      "hint": "Complete the quest 'Gluttony: The Devourer — Trial'."
+    },
+    {
+      "structure": "fma:ancient_city",
+      "hint": "Discover a Ancient City."
+    },
+    {
+      "boss": "fma:gluttony_false_gate",
+      "hint": "Defeat Gluttony (False Gate) (/function fma:summon/gluttony_false_gate)."
+    },
+    {
+      "craft": "fma:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "devour",
+      "name": "Devour",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {
+        "stamina": 21
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 3.5,
+        "lifesteal": 0.4,
+        "damage": 27,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:gluttony/devour",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:gluttony/trial",
+          "hint": "Complete the quest 'Gluttony: The Devourer — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "fma:gluttony_false_gate",
+          "hint": "Defeat Gluttony (False Gate) (/function fma:summon/gluttony_false_gate)."
+        },
+        {
+          "craft": "fma:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "scent_lock",
+      "name": "Scent Lock",
+      "requirements": {
+        "stamina": 69
+      },
+      "costs": {
+        "stamina": 21
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:mark",
+      "params": {
+        "range": 28,
+        "duration": 600,
+        "count": 1,
+        "damage": 14.6,
+        "scale_stamina": 0.012,
+        "effects": "glowing:20:0"
+      },
+      "vfx": "fma:gluttony/scent_lock",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:gluttony/trial",
+          "hint": "Complete the quest 'Gluttony: The Devourer — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "fma:gluttony_false_gate",
+          "hint": "Defeat Gluttony (False Gate) (/function fma:summon/gluttony_false_gate)."
+        },
+        {
+          "craft": "fma:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "gorging_rush",
+      "name": "Gorging Rush",
+      "requirements": {
+        "stamina": 75
+      },
+      "costs": {
+        "stamina": 36.4
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 24.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:gluttony/gorging_rush",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:gluttony/training",
+          "hint": "Complete the quest 'Gluttony: The Devourer — Training'."
+        }
+      ]
+    },
+    {
+      "id": "gnashing_bite",
+      "name": "Gnashing Bite",
+      "requirements": {
+        "stamina": 83,
+        "hp": 44
+      },
+      "costs": {
+        "stamina": 38.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 40.2,
+        "scale_stamina": 0.012,
+        "effects": "wither:2:0"
+      },
+      "vfx": "fma:gluttony/gnashing_bite",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:gluttony/training",
+          "hint": "Complete the quest 'Gluttony: The Devourer — Training'."
+        }
+      ]
+    },
+    {
+      "id": "swallow_everything",
+      "name": "Swallow Everything",
+      "mode_stage": 1,
+      "requirements": {
+        "stamina": 77,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 26,
+        "stamina": 15.4
+      },
+      "cooldown": 172,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 27.2,
+        "radius": 8,
+        "duration": 60,
+        "pull": 0.6,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:gluttony/swallow_everything",
+      "tags": [
+        "category/homunculus",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:gluttony/awakening"
+        }
+      ]
+    },
+    {
+      "id": "empty_stomach",
+      "name": "Empty Stomach",
+      "mode_stage": 1,
+      "requirements": {
+        "stamina": 77,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 26,
+        "stamina": 11.2
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 10,
+        "angle": 60,
+        "damage": 60,
+        "scale_stamina": 0.012,
+        "effects": "wither:4:0"
+      },
+      "vfx": "fma:gluttony/empty_stomach",
+      "tags": [
+        "category/homunculus",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:gluttony/awakening"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "false_gate_of_truth",
+      "name": "False Gate of Truth",
+      "requirements": {
+        "mode": 26,
+        "stamina": 71
+      },
+      "entry_cost": 28,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "hp",
+          "add": 10.0
+        },
+        {
+          "stat": "stamina",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "fma:gluttony/mode_1_aura",
+      "enter_vfx": "fma:gluttony/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "fma:gluttony/awakening"
+        }
+      ]
+    }
+  ]
+}

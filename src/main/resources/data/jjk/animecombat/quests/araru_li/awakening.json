@@ -1,0 +1,40 @@
+{
+  "name": "Iron Palm — Awakening",
+  "description": "Draw out the rest of Iron Palm.",
+  "prerequisites": [
+    "jjk:araru_li/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:araru_li/palm_wave",
+      "count": 5,
+      "description": "Use Palm Wave 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:araru_li/stance",
+      "count": 5,
+      "description": "Use Stance 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Rinnegan: Six Paths Eye — Trial",
+  "description": "Prove you can wield Rinnegan: Six Paths Eye.",
+  "prerequisites": [
+    "naruto:yinyang/trial"
+  ],
+  "requirements": {
+    "spirit": 61
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 65,
+      "description": "Reach 65 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:enderman",
+      "count": 16,
+      "description": "Defeat 16 endermans"
+    },
+    {
+      "id": "use_yinyang",
+      "type": "use_ability",
+      "target": "naruto:yinyang/truth_seeking_orb",
+      "count": 5,
+      "description": "Use Truth-Seeking Orb 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

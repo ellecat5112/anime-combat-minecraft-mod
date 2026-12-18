@@ -1,0 +1,193 @@
+{
+  "name": "Divine Dog: White",
+  "description": "The white one of the Ten Shadows' first shikigami pair: a tracker and a biter.",
+  "icon": "minecraft:black_dye",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "jjk/shikigami",
+    "tier/2",
+    "palette/shadow"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:divine_dog_white/trial",
+      "hint": "Complete the quest 'Divine Dog: White — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "fang",
+      "name": "Fang",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 15
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 10.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:divine_dog_white/fang",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:divine_dog_white/trial",
+          "hint": "Complete the quest 'Divine Dog: White — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "track",
+      "name": "Track",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 33.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:10:1,night_vision:10:0"
+      },
+      "vfx": "jjk:divine_dog_white/track",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:divine_dog_white/trial",
+          "hint": "Complete the quest 'Divine Dog: White — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "howl",
+      "name": "Howl",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 25
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 70,
+        "damage": 10.1,
+        "scale_stamina": 0.012,
+        "effects": "weakness:2:0"
+      },
+      "vfx": "jjk:divine_dog_white/howl",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:divine_dog_white/training",
+          "hint": "Complete the quest 'Divine Dog: White — Training'."
+        }
+      ]
+    },
+    {
+      "id": "pounce",
+      "name": "Pounce",
+      "requirements": {
+        "stamina": 31,
+        "spirit": 23
+      },
+      "costs": {
+        "stamina": 32.5
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 3.5,
+        "launch": 0.4,
+        "damage": 12.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:divine_dog_white/pounce",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:divine_dog_white/training",
+          "hint": "Complete the quest 'Divine Dog: White — Training'."
+        }
+      ]
+    },
+    {
+      "id": "pack_bite",
+      "name": "Pack Bite",
+      "requirements": {
+        "stamina": 36,
+        "spirit": 27
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 3,
+        "angle": 70,
+        "lifesteal": 0.2,
+        "damage": 11.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:divine_dog_white/pack_bite",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:divine_dog_white/awakening",
+          "hint": "Complete the quest 'Divine Dog: White — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "shadow_pounce",
+      "name": "Shadow Pounce",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 40.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:divine_dog_white/shadow_pounce",
+      "tags": [
+        "category/shikigami",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:divine_dog_white/mastery",
+          "hint": "Complete the quest 'Divine Dog: White — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

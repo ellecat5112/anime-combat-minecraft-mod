@@ -1,0 +1,34 @@
+{
+  "name": "Cursed Spirit Manipulation — Training",
+  "description": "Drill the basics of Cursed Spirit Manipulation.",
+  "prerequisites": [
+    "jjk:suguru_geto/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:suguru_geto/release_grade_1_curse",
+      "count": 10,
+      "description": "Use Release: Grade 1 Curse 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:suguru_geto/release_rainbow_dragon",
+      "count": 6,
+      "description": "Use Release: Rainbow Dragon 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

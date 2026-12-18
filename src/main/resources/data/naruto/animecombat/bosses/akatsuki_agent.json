@@ -1,0 +1,13 @@
+{
+  "name": "Akatsuki Agent",
+  "description": "A cloaked member of a criminal organisation.",
+  "entity": "minecraft:evoker",
+  "tag": "naruto_akatsuki_agent",
+  "min_damage_share": 0.2,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

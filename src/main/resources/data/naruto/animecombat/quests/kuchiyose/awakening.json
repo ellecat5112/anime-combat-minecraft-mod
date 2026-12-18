@@ -1,0 +1,47 @@
+{
+  "name": "Kuchiyose: Summoning Jutsu — Awakening",
+  "description": "Awaken the first stage of Kuchiyose: Summoning Jutsu's Mode.",
+  "prerequisites": [
+    "naruto:kuchiyose/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:kuchiyose/summoning_rashomon",
+      "count": 5,
+      "description": "Use Summoning: Rashōmon 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:kuchiyose/summoning_hawk_strike",
+      "count": 5,
+      "description": "Use Summoning: Hawk Strike 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 14,
+      "description": "Reach 14 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:zombie",
+      "count": 10,
+      "description": "Defeat 10 zombies"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

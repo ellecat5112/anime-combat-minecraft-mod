@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Yōton: Yang Release",
+  "hint": "A sealed scroll holding all of Yōton: Yang Release. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:yoton_yang"
+    ],
+    "abilities": [
+      "naruto:yoton_yang/vital_pulse",
+      "naruto:yoton_yang/giant_fist",
+      "naruto:yoton_yang/life_spark",
+      "naruto:yoton_yang/body_enlargement",
+      "naruto:yoton_yang/radiant_push",
+      "naruto:yoton_yang/creation_rebirth",
+      "naruto:yoton_yang/great_radiant_palm",
+      "naruto:yoton_yang/sun_of_life"
+    ],
+    "modes": [
+      "naruto:yoton_yang/vitality_surge",
+      "naruto:yoton_yang/radiant_body",
+      "naruto:yoton_yang/creation_form"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Ninjutsu: Typeless Techniques — Training",
+  "description": "Drill the basics of Ninjutsu: Typeless Techniques.",
+  "prerequisites": [
+    "naruto:ninjutsu/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:ninjutsu/rasengan",
+      "count": 10,
+      "description": "Use Rasengan 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:ninjutsu/shadow_clone_technique",
+      "count": 6,
+      "description": "Use Shadow Clone Technique 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

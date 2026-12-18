@@ -1,0 +1,34 @@
+{
+  "name": "Mokuton: Wood Release — Training",
+  "description": "Drill the basics of Mokuton: Wood Release.",
+  "prerequisites": [
+    "naruto:mokuton/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:mokuton/wooden_spikes",
+      "count": 10,
+      "description": "Use Wooden Spikes 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:mokuton/four_pillar_prison",
+      "count": 6,
+      "description": "Use Four-Pillar Prison 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

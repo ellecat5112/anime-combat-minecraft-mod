@@ -1,0 +1,34 @@
+{
+  "name": "Rope's End — Training",
+  "description": "Drill the basics of Rope's End.",
+  "prerequisites": [
+    "jjk:grade2_hanging/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:grade2_hanging/noose",
+      "count": 10,
+      "description": "Use Noose 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:grade2_hanging/swing",
+      "count": 6,
+      "description": "Use Swing 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

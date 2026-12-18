@@ -1,0 +1,164 @@
+{
+  "name": "One Is All, All Is One",
+  "description": "The lesson Izumi Curtis left the Elric brothers on an island with a knife and nothing else: you are a small part of the world, and the world is in you. A body that understands it fights and transmutes as one motion.",
+  "icon": "minecraft:brewing_stand",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "fma/alchemy",
+    "tier/2",
+    "palette/alchemy",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:one_is_all/trial",
+      "hint": "Complete the quest 'One Is All, All Is One — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "teacher_s_throw",
+      "name": "Teacher's Throw",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 15
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "knockback": 1.8,
+        "damage": 11.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:one_is_all/teacher_s_throw",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:one_is_all/trial",
+          "hint": "Complete the quest 'One Is All, All Is One — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "all_is_one",
+      "name": "All Is One",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 33.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "regeneration:8:1,speed:6:1"
+      },
+      "vfx": "fma:one_is_all/all_is_one",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:one_is_all/trial",
+          "hint": "Complete the quest 'One Is All, All Is One — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "island_instinct",
+      "name": "Island Instinct",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 26
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 13.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:one_is_all/island_instinct",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:one_is_all/training",
+          "hint": "Complete the quest 'One Is All, All Is One — Training'."
+        }
+      ]
+    },
+    {
+      "id": "one_is_all",
+      "name": "One Is All",
+      "requirements": {
+        "stamina": 31,
+        "spirit": 23
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 10,
+        "radius": 4,
+        "damage": 14.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:one_is_all/one_is_all",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:one_is_all/training",
+          "hint": "Complete the quest 'One Is All, All Is One — Training'."
+        }
+      ]
+    },
+    {
+      "id": "the_flow_of_the_world",
+      "name": "The Flow of the World",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 6,
+        "launch": 1.3,
+        "damage": 28.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:one_is_all/the_flow_of_the_world",
+      "tags": [
+        "category/alchemy",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:one_is_all/mastery",
+          "hint": "Complete the quest 'One Is All, All Is One — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

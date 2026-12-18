@@ -1,0 +1,12 @@
+{
+  "name": "Envy (Ouroboros Serpent, 2003)",
+  "description": "Divine — Envy: The Shapeshifter.",
+  "entity": "fma:envy_serpent_2003",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

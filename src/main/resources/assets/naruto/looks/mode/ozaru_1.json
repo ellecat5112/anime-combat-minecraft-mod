@@ -1,0 +1,29 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/ozaru_1_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/ozaru_1_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/ozaru_1_2.png",
+      "slim_texture": "naruto:textures/look/mode/ozaru_1_2_slim.png",
+      "inflate": 0.06,
+      "render": "cutout"
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/ozaru_1_3",
+      "texture": "naruto:textures/look/mode/ozaru_1_3.png",
+      "render": "cutout"
+    }
+  ]
+}

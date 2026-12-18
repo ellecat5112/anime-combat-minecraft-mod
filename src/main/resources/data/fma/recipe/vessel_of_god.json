@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "TGF",
+    "IPL",
+    "NRN"
+  ],
+  "key": {
+    "T": "fma:truths_grin",
+    "G": "fma:gate_shard",
+    "F": "fma:fragment_of_god",
+    "I": "fma:ishvalas_mercy",
+    "P": "fma:philosophers_stone",
+    "L": "fma:sun_disc_of_leto",
+    "R": "fma:tenet_of_faith",
+    "N": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "fma:vessel_of_god",
+    "count": 1
+  }
+}

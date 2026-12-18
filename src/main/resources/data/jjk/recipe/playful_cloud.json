@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "GCG",
+    "GCG",
+    "GCG"
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "C": "minecraft:iron_chain"
+  },
+  "result": {
+    "id": "jjk:playful_cloud",
+    "count": 1
+  }
+}

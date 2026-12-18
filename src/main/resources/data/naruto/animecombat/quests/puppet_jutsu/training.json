@@ -1,0 +1,34 @@
+{
+  "name": "Kugutsu no Jutsu: Puppet Jutsu — Training",
+  "description": "Drill the basics of Kugutsu no Jutsu: Puppet Jutsu.",
+  "prerequisites": [
+    "naruto:puppet_jutsu/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:puppet_jutsu/puppet_blade_barrage",
+      "count": 10,
+      "description": "Use Puppet Blade Barrage 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:puppet_jutsu/chakra_threads",
+      "count": 6,
+      "description": "Use Chakra Threads 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

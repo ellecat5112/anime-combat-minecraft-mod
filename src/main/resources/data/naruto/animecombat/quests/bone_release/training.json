@@ -1,0 +1,34 @@
+{
+  "name": "Bone Release: Calcium Forge — Training",
+  "description": "Drill the basics of Bone Release: Calcium Forge.",
+  "prerequisites": [
+    "naruto:bone_release/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:bone_release/bone_battle_spear",
+      "count": 10,
+      "description": "Use Bone Battle Spear 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:bone_release/root_spikes",
+      "count": 6,
+      "description": "Use Root Spikes 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

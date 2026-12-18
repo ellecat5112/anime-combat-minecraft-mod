@@ -1,0 +1,34 @@
+{
+  "name": "Divine Dog: Totality — Training",
+  "description": "Drill the basics of Divine Dog: Totality.",
+  "prerequisites": [
+    "jjk:divine_dog_totality/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:divine_dog_totality/totality_fang",
+      "count": 10,
+      "description": "Use Totality Fang 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:divine_dog_totality/shadow_claws",
+      "count": 6,
+      "description": "Use Shadow Claws 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

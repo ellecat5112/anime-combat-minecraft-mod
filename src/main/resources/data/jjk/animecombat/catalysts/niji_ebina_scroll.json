@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Lure Bloom",
+  "hint": "Holds all of Lure Bloom. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:niji_ebina"
+    ],
+    "abilities": [
+      "jjk:niji_ebina/pollen_lure",
+      "jjk:niji_ebina/sting",
+      "jjk:niji_ebina/bloom_trap",
+      "jjk:niji_ebina/choking_spores",
+      "jjk:niji_ebina/withering_kiss",
+      "jjk:niji_ebina/carnivorous_garden"
+    ],
+    "modes": []
+  }
+}

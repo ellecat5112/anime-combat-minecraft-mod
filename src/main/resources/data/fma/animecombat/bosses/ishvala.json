@@ -1,0 +1,12 @@
+{
+  "name": "Ishvala",
+  "description": "Divine — Ishvala's Judgement.",
+  "entity": "fma:ishvala",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

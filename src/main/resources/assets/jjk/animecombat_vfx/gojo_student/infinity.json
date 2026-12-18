@@ -1,0 +1,38 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:block.beacon.power_select",
+      "volume": 0.6,
+      "pitch": 1.6,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "aura",
+      "anchor": "source",
+      "radius": 2.1,
+      "height": 2.4,
+      "duration": 22,
+      "particle": "minecraft:end_rod",
+      "density": 3,
+      "follow": true,
+      "color": "#9AD7FF"
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.0,
+        0
+      ],
+      "start_radius": 3,
+      "end_radius": 3,
+      "duration": 20,
+      "segments": 36,
+      "color": "#1E6BFF",
+      "tilt": 90
+    }
+  ]
+}

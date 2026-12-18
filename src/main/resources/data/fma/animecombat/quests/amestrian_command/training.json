@@ -1,0 +1,34 @@
+{
+  "name": "Amestrian High Command — Training",
+  "description": "Drill the basics of Amestrian High Command.",
+  "prerequisites": [
+    "fma:amestrian_command/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:amestrian_command/officer_s_pistol",
+      "count": 10,
+      "description": "Use Officer's Pistol 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:amestrian_command/call_the_guard",
+      "count": 6,
+      "description": "Use Call the Guard 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

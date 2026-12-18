@@ -1,0 +1,16 @@
+{
+  "name": "Path of Mythical Beast Amber",
+  "description": "Every step of Mythical Beast Amber, from the trial to its mastery.",
+  "steps": [
+    "jjk:hajime_kashimo/trial",
+    "jjk:hajime_kashimo/training",
+    "jjk:hajime_kashimo/awakening",
+    "jjk:hajime_kashimo/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

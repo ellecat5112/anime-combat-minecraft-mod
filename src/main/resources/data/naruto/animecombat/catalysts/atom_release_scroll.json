@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Atom Release: Transmutation",
+  "hint": "A sealed scroll holding all of Atom Release: Transmutation. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:atom_release"
+    ],
+    "abilities": [
+      "naruto:atom_release/transmute",
+      "naruto:atom_release/particle_shell",
+      "naruto:atom_release/fission_spark",
+      "naruto:atom_release/atomic_lattice",
+      "naruto:atom_release/isotope_beam",
+      "naruto:atom_release/chain_reaction",
+      "naruto:atom_release/matter_rewrite",
+      "naruto:atom_release/nuclear_detonation"
+    ],
+    "modes": [
+      "naruto:atom_release/atom_release",
+      "naruto:atom_release/nuclear_chakra",
+      "naruto:atom_release/critical_mass"
+    ]
+  }
+}

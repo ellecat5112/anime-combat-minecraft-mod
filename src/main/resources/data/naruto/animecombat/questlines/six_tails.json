@@ -1,0 +1,18 @@
+{
+  "name": "Path of Tailed Beast",
+  "description": "Every step of Tailed Beast: Saiken the Six-Tails, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:six_tails/trial",
+    "naruto:six_tails/training",
+    "naruto:six_tails/awakening",
+    "naruto:six_tails/stage_2",
+    "naruto:six_tails/stage_3",
+    "naruto:six_tails/stage_4"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

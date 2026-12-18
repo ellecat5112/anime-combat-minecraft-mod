@@ -1,0 +1,380 @@
+{
+  "name": "Aroma Release: Scent Arts",
+  "description": "A clan kekkei genkai of scents: a nose that tracks anything, perfumes that soothe allies and odours that sicken foes.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/2",
+    "palette/aroma"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:aroma_release/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "tracking_scent",
+      "name": "Tracking Scent",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 14,
+        "angle": 70,
+        "damage": 8.7,
+        "scale_spirit": 0.012,
+        "effects": "glowing:10:0"
+      },
+      "vfx": "naruto:aroma_release/tracking_scent",
+      "tags": [
+        "palette/aroma",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aroma_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "sickening_musk",
+      "name": "Sickening Musk",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 32.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "damage": 2.3,
+        "scale_spirit": 0.012,
+        "effects": "nausea:5:0,poison:2:0"
+      },
+      "vfx": "naruto:aroma_release/sickening_musk",
+      "tags": [
+        "palette/aroma",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aroma_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "soothing_perfume",
+      "name": "Soothing Perfume",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 36.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 8,
+        "self_effects": "regeneration:8:1"
+      },
+      "vfx": "naruto:aroma_release/soothing_perfume",
+      "tags": [
+        "palette/aroma",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aroma_release/training",
+          "hint": "Complete the quest 'Aroma Release: Scent Arts — Training'."
+        }
+      ]
+    },
+    {
+      "id": "pollen_burst",
+      "name": "Pollen Burst",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 32.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.6,
+        "damage": 10.8,
+        "scale_spirit": 0.012,
+        "effects": "blindness:3:0,weakness:3:0"
+      },
+      "vfx": "naruto:aroma_release/pollen_burst",
+      "tags": [
+        "palette/aroma",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aroma_release/training",
+          "hint": "Complete the quest 'Aroma Release: Scent Arts — Training'."
+        }
+      ]
+    },
+    {
+      "id": "stench_bolt",
+      "name": "Stench Bolt",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 13.4,
+        "scale_spirit": 0.012,
+        "effects": "nausea:5:0"
+      },
+      "vfx": "naruto:aroma_release/stench_bolt",
+      "tags": [
+        "palette/aroma",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aroma_release/awakening",
+          "hint": "Complete the quest 'Aroma Release: Scent Arts — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "bouquet_barrage",
+      "name": "Bouquet Barrage",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 8
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 28.3,
+        "damage": 7.3,
+        "scale_spirit": 0.012,
+        "effects": "nausea:3:0"
+      },
+      "vfx": "naruto:aroma_release/bouquet_barrage",
+      "tags": [
+        "palette/aroma",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aroma_release/awakening"
+        }
+      ]
+    },
+    {
+      "id": "garden_of_sleep",
+      "name": "Garden of Sleep",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 12
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 8,
+        "duration": 140,
+        "interval": 20,
+        "damage": 7,
+        "scale_spirit": 0.012,
+        "effects": "slowness:5:3,nausea:6:0"
+      },
+      "vfx": "naruto:aroma_release/garden_of_sleep",
+      "tags": [
+        "palette/aroma",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aroma_release/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "ten_thousand_petal_storm",
+      "name": "Ten-Thousand Petal Storm",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 8
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 12,
+        "angle": 70,
+        "damage": 31.3,
+        "scale_spirit": 0.012,
+        "effects": "blindness:5:0,poison:4:0"
+      },
+      "vfx": "naruto:aroma_release/ten_thousand_petal_storm",
+      "tags": [
+        "palette/aroma",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aroma_release/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "keen_nose",
+      "name": "Keen Nose",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 8
+        },
+        {
+          "stat": "stamina",
+          "add": 4
+        },
+        {
+          "stat": "defense",
+          "add": 2
+        }
+      ],
+      "aura_vfx": "naruto:aroma_release/mode_1_aura",
+      "enter_vfx": "naruto:aroma_release/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:aroma_release/awakening",
+          "hint": "Complete the quest 'Aroma Release: Scent Arts — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "blossom_aura",
+      "name": "Blossom Aura",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 14
+        },
+        {
+          "stat": "stamina",
+          "add": 8
+        },
+        {
+          "stat": "defense",
+          "add": 4
+        }
+      ],
+      "aura_vfx": "naruto:aroma_release/mode_2_aura",
+      "enter_vfx": "naruto:aroma_release/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:aroma_release/stage_2",
+          "hint": "Complete the quest 'Aroma Release: Scent Arts — Blossom Aura'."
+        }
+      ]
+    },
+    {
+      "id": "perfumer_s_garden",
+      "name": "Perfumer's Garden",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "stamina",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:aroma_release/mode_3_aura",
+      "enter_vfx": "naruto:aroma_release/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:aroma_release/stage_3",
+          "hint": "Complete the quest 'Aroma Release: Scent Arts — Perfumer's Garden'."
+        }
+      ]
+    }
+  ]
+}

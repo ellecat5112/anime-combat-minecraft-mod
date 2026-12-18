@@ -1,0 +1,29 @@
+{
+  "name": "One Is All, All Is One — Mastery",
+  "description": "Master One Is All, All Is One and unlock its ultimate technique: The Flow of the World.",
+  "prerequisites": [
+    "fma:one_is_all/training"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:one_is_all/one_is_all",
+      "count": 5,
+      "description": "Use One Is All 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

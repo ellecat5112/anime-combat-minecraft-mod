@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Simurian Arts: Cross",
+  "hint": "Holds all of Simurian Arts: Cross. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:cross"
+    ],
+    "abilities": [
+      "jjk:cross/cross_beam",
+      "jjk:cross/x_slash",
+      "jjk:cross/crossfire",
+      "jjk:cross/phase_step",
+      "jjk:cross/lattice",
+      "jjk:cross/grand_cross"
+    ],
+    "modes": []
+  }
+}

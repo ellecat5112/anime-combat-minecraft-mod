@@ -1,0 +1,36 @@
+{
+  "name": "Dragon-Bone",
+  "description": "A grade 1 cursed tool that stores the force of every blow it takes and releases it through jets in the blade.",
+  "icon": "jjk:dragon_bone",
+  "requirements": {
+    "stamina": 45
+  },
+  "items": [
+    "jjk:dragon_bone"
+  ],
+  "damage_bonus": 3.0,
+  "synergies": [
+    {
+      "power": "jjk:maki_zenin",
+      "damage_multiplier": 1.2
+    },
+    {
+      "power": "jjk:heavenly_restriction",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:tools/dragon_bone",
+      "hint": "Complete the quest 'Cursed Tool: Dragon-Bone'."
+    },
+    {
+      "structure": "jjk:ancient_city",
+      "hint": "Discover an Ancient City."
+    },
+    {
+      "craft": "jjk:craft_dragon_bone",
+      "hint": "Craft Dragon-Bone."
+    }
+  ]
+}

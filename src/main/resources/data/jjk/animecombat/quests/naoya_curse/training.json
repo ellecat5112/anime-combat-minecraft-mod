@@ -1,0 +1,34 @@
+{
+  "name": "Projection Sorcery: Cursed Spirit — Training",
+  "description": "Drill the basics of Projection Sorcery: Cursed Spirit.",
+  "prerequisites": [
+    "jjk:naoya_curse/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:naoya_curse/frame_lock",
+      "count": 10,
+      "description": "Use Frame Lock 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:naoya_curse/24_frame_rush",
+      "count": 6,
+      "description": "Use 24-Frame Rush 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

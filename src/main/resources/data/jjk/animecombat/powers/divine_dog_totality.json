@@ -1,0 +1,210 @@
+{
+  "name": "Divine Dog: Totality",
+  "description": "When one Divine Dog is destroyed, its strength passes to the survivor: Divine Dog Totality, a great wolf of shadow.",
+  "icon": "minecraft:black_dye",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "jjk/shikigami",
+    "tier/3",
+    "palette/shadow"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:divine_dog_totality/trial",
+      "hint": "Complete the quest 'Divine Dog: Totality — Trial'."
+    },
+    {
+      "structure": "jjk:stronghold",
+      "hint": "Discover a Stronghold."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "totality_fang",
+      "name": "Totality Fang",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 23.4
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 15.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:divine_dog_totality/totality_fang",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:divine_dog_totality/trial",
+          "hint": "Complete the quest 'Divine Dog: Totality — Trial'."
+        },
+        {
+          "structure": "jjk:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "shadow_claws",
+      "name": "Shadow Claws",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 27
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "damage": 21.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:divine_dog_totality/shadow_claws",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:divine_dog_totality/trial",
+          "hint": "Complete the quest 'Divine Dog: Totality — Trial'."
+        },
+        {
+          "structure": "jjk:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "pack_howl",
+      "name": "Pack Howl",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 36
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1,
+        "damage": 13.9,
+        "scale_stamina": 0.012,
+        "effects": "weakness:3:0"
+      },
+      "vfx": "jjk:divine_dog_totality/pack_howl",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:divine_dog_totality/training",
+          "hint": "Complete the quest 'Divine Dog: Totality — Training'."
+        }
+      ]
+    },
+    {
+      "id": "lunge",
+      "name": "Lunge",
+      "requirements": {
+        "stamina": 58,
+        "spirit": 32
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 9.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:divine_dog_totality/lunge",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:divine_dog_totality/training",
+          "hint": "Complete the quest 'Divine Dog: Totality — Training'."
+        }
+      ]
+    },
+    {
+      "id": "maul",
+      "name": "Maul",
+      "requirements": {
+        "stamina": 68,
+        "spirit": 36
+      },
+      "costs": {
+        "stamina": 36
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 3,
+        "angle": 70,
+        "damage": 15.8,
+        "scale_stamina": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "jjk:divine_dog_totality/maul",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:divine_dog_totality/awakening",
+          "hint": "Complete the quest 'Divine Dog: Totality — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "wolf_of_shadow",
+      "name": "Wolf of Shadow",
+      "requirements": {
+        "stamina": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.8,
+        "damage": 7.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:divine_dog_totality/wolf_of_shadow",
+      "tags": [
+        "category/shikigami",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:divine_dog_totality/mastery",
+          "hint": "Complete the quest 'Divine Dog: Totality — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

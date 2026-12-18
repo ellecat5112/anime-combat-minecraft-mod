@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Field Support",
+  "hint": "Holds all of Field Support. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:akari_nitta"
+    ],
+    "abilities": [
+      "jjk:akari_nitta/emergency_barrier",
+      "jjk:akari_nitta/getaway_car",
+      "jjk:akari_nitta/flare",
+      "jjk:akari_nitta/first_aid",
+      "jjk:akari_nitta/call_backup",
+      "jjk:akari_nitta/evacuation"
+    ],
+    "modes": []
+  }
+}

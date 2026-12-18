@@ -1,0 +1,207 @@
+{
+  "name": "Sloth: The Fastest Homunculus",
+  "description": "Too lazy to talk and strong enough to dig the nationwide circle by himself. When he finally bothers, he is the fastest of all homunculi: gone in one step and through anything in the next.",
+  "icon": "minecraft:redstone",
+  "requirements": {
+    "stamina": 65
+  },
+  "tags": [
+    "fma/homunculus",
+    "tier/4",
+    "palette/sloth"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:sloth/trial",
+      "hint": "Complete the quest 'Sloth: The Fastest Homunculus — Trial'."
+    },
+    {
+      "structure": "fma:ancient_city",
+      "hint": "Discover a Ancient City."
+    },
+    {
+      "boss": "fma:sloth",
+      "hint": "Defeat Sloth (/function fma:summon/sloth)."
+    },
+    {
+      "craft": "fma:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "fastest_charge",
+      "name": "Fastest Charge",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {
+        "stamina": 33.6
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 20,
+        "knockback": 2.4,
+        "damage": 25.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:sloth/fastest_charge",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:sloth/trial",
+          "hint": "Complete the quest 'Sloth: The Fastest Homunculus — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "fma:sloth",
+          "hint": "Defeat Sloth (/function fma:summon/sloth)."
+        },
+        {
+          "craft": "fma:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "lazy_smash",
+      "name": "Lazy Smash",
+      "requirements": {
+        "stamina": 69
+      },
+      "costs": {
+        "stamina": 45.5
+      },
+      "cooldown": 96,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 10,
+        "radius": 4.7,
+        "damage": 30.3,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:sloth/lazy_smash",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:sloth/trial",
+          "hint": "Complete the quest 'Sloth: The Fastest Homunculus — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "fma:sloth",
+          "hint": "Defeat Sloth (/function fma:summon/sloth)."
+        },
+        {
+          "craft": "fma:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "dig",
+      "name": "Dig",
+      "requirements": {
+        "stamina": 75
+      },
+      "costs": {
+        "stamina": 54.6
+      },
+      "cooldown": 84,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 26,
+        "radius": 4.1,
+        "launch": 1,
+        "damage": 28.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:sloth/dig",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:sloth/training",
+          "hint": "Complete the quest 'Sloth: The Fastest Homunculus — Training'."
+        }
+      ]
+    },
+    {
+      "id": "shackle_swing",
+      "name": "Shackle Swing",
+      "requirements": {
+        "stamina": 83,
+        "hp": 44
+      },
+      "costs": {
+        "stamina": 42
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.12,
+        "width": 1,
+        "knockback": 1.6,
+        "damage": 20.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:sloth/shackle_swing",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:sloth/training",
+          "hint": "Complete the quest 'Sloth: The Fastest Homunculus — Training'."
+        }
+      ]
+    },
+    {
+      "id": "speed_beyond_sight",
+      "name": "Speed Beyond Sight",
+      "requirements": {
+        "stamina": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 24,
+        "behind": 1,
+        "radius": 0,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:sloth/speed_beyond_sight",
+      "tags": [
+        "category/homunculus",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:sloth/mastery",
+          "hint": "Complete the quest 'Sloth: The Fastest Homunculus — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

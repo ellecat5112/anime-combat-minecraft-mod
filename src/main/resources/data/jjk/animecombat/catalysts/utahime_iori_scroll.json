@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Solo Forbidden Area",
+  "hint": "Holds all of Solo Forbidden Area. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:utahime_iori"
+    ],
+    "abilities": [
+      "jjk:utahime_iori/sacred_dance",
+      "jjk:utahime_iori/chant",
+      "jjk:utahime_iori/purifying_note",
+      "jjk:utahime_iori/shrine_bell",
+      "jjk:utahime_iori/retreat_step",
+      "jjk:utahime_iori/solo_forbidden_area"
+    ],
+    "modes": []
+  }
+}

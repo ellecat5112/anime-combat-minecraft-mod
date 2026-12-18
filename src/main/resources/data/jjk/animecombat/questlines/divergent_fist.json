@@ -1,0 +1,14 @@
+{
+  "name": "Path of Divergent Fist › Black Flash",
+  "description": "Every step of Divergent Fist › Black Flash, from the trial to its mastery.",
+  "steps": [
+    "jjk:divergent_fist/trial",
+    "jjk:divergent_fist/training"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

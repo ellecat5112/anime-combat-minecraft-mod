@@ -1,0 +1,40 @@
+{
+  "name": "Ishvala's Judgement — Awakening",
+  "description": "Draw out the rest of Ishvala's Judgement.",
+  "prerequisites": [
+    "fma:ishvala/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "fma:ishvala/wrath_of_the_desert",
+      "count": 5,
+      "description": "Use Wrath of the Desert 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "fma:ishvala/return_to_the_earth",
+      "count": 5,
+      "description": "Use Return to the Earth 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

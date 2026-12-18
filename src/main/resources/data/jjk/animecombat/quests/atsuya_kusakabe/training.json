@@ -1,0 +1,34 @@
+{
+  "name": "New Shadow Style — Training",
+  "description": "Drill the basics of New Shadow Style.",
+  "prerequisites": [
+    "jjk:atsuya_kusakabe/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:atsuya_kusakabe/batto_sword_draw",
+      "count": 10,
+      "description": "Use Batto Sword Draw 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:atsuya_kusakabe/evening_moon",
+      "count": 6,
+      "description": "Use Evening Moon 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

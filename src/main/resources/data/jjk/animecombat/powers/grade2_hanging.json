@@ -1,0 +1,201 @@
+{
+  "name": "Rope's End",
+  "description": "A grade 2 curse that hangs from nothing, its noose ready for the next neck.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/2",
+    "palette/shadow"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:grade2_hanging/trial",
+      "hint": "Complete the quest 'Rope's End — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "noose",
+      "name": "Noose",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "damage": 4.3,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:0"
+      },
+      "vfx": "jjk:grade2_hanging/noose",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade2_hanging/trial",
+          "hint": "Complete the quest 'Rope's End — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "swing",
+      "name": "Swing",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 17.5,
+        "stamina": 10
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 9.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:grade2_hanging/swing",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade2_hanging/trial",
+          "hint": "Complete the quest 'Rope's End — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "choke",
+      "name": "Choke",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 25
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 10.1,
+        "scale_spirit": 0.012,
+        "effects": "weakness:3:0"
+      },
+      "vfx": "jjk:grade2_hanging/choke",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade2_hanging/training",
+          "hint": "Complete the quest 'Rope's End — Training'."
+        }
+      ]
+    },
+    {
+      "id": "creak",
+      "name": "Creak",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 27.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 7,
+        "angle": 70,
+        "damage": 10.8,
+        "scale_spirit": 0.012,
+        "effects": "nausea:2:0"
+      },
+      "vfx": "jjk:grade2_hanging/creak",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade2_hanging/training",
+          "hint": "Complete the quest 'Rope's End — Training'."
+        }
+      ]
+    },
+    {
+      "id": "drop",
+      "name": "Drop",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 3.5,
+        "launch": -0.5,
+        "damage": 13.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:grade2_hanging/drop",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade2_hanging/awakening",
+          "hint": "Complete the quest 'Rope's End — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "gallows",
+      "name": "Gallows",
+      "requirements": {
+        "spirit": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:dark_oak_fence",
+        "damage": 7.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:grade2_hanging/gallows",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade2_hanging/mastery",
+          "hint": "Complete the quest 'Rope's End — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

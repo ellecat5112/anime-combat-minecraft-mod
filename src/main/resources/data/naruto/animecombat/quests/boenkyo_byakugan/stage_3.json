@@ -1,0 +1,43 @@
+{
+  "name": "Bōenkyō Byakugan: Telescope White Eye — Telescope Mastery",
+  "description": "Push Bōenkyō Byakugan: Telescope White Eye's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:boenkyo_byakugan/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:boenkyo_byakugan/no_limit_sight",
+      "count": 3,
+      "description": "Enter No-Limit Sight 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:boenkyo_byakugan/great_vacuum_cannon",
+      "count": 5,
+      "description": "Use Great Vacuum Cannon 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 58,
+      "description": "Reach 58 Stamina"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 38,
+      "description": "Reach 38 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 9
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Taijutsu: Body Techniques & the Eight Gates — Trial",
+  "description": "Prove you can wield Taijutsu: Body Techniques & the Eight Gates.",
+  "requirements": {
+    "stamina": 6
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 10,
+      "description": "Reach 10 Stamina"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:vindicator",
+      "count": 7,
+      "description": "Defeat 7 vindicators"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

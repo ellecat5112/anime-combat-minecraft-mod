@@ -1,0 +1,17 @@
+{
+  "name": "Path of Combustion Release",
+  "description": "Every step of Combustion Release: Plasma, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:combustion_release/trial",
+    "naruto:combustion_release/training",
+    "naruto:combustion_release/awakening",
+    "naruto:combustion_release/stage_2",
+    "naruto:combustion_release/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

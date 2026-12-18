@@ -1,0 +1,16 @@
+{
+  "name": "Path of Pestilence",
+  "description": "Every step of Pestilence, from the trial to its mastery.",
+  "steps": [
+    "jjk:smallpox_deity/trial",
+    "jjk:smallpox_deity/training",
+    "jjk:smallpox_deity/awakening",
+    "jjk:smallpox_deity/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

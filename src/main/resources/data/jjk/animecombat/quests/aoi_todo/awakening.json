@@ -1,0 +1,40 @@
+{
+  "name": "Boogie Woogie — Awakening",
+  "description": "Draw out the rest of Boogie Woogie.",
+  "prerequisites": [
+    "jjk:aoi_todo/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:aoi_todo/black_flash",
+      "count": 5,
+      "description": "Use Black Flash 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:aoi_todo/takada_chan_fanboy_rush",
+      "count": 5,
+      "description": "Use Takada-chan Fanboy Rush 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

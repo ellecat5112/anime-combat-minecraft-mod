@@ -1,0 +1,41 @@
+{
+  "name": "Heavy Weapons (Legendary)",
+  "description": "Ninja tools of the heavy weapons family, tier 3.",
+  "icon": "naruto:buster_blade",
+  "requirements": {
+    "stamina": 45,
+    "defense": 30
+  },
+  "items": [
+    "#naruto:weapons/heavy_t3"
+  ],
+  "damage_bonus": 2.0,
+  "synergies": [
+    {
+      "power": "naruto:bukijutsu",
+      "damage_multiplier": 1.2
+    },
+    {
+      "power": "naruto:doton",
+      "damage_multiplier": 1.2
+    },
+    {
+      "power": "naruto:koton",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:academy/heavy",
+      "hint": "Complete the Academy lesson: Heavy Weapons."
+    },
+    {
+      "structure": "naruto:mansion",
+      "hint": "Discover a Woodland Mansion."
+    },
+    {
+      "boss": "naruto:missing_nin",
+      "hint": "Defeat the Missing-nin (/function naruto:summon/missing_nin)."
+    }
+  ]
+}

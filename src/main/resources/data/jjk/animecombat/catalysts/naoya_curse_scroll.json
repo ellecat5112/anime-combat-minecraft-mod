@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Projection Sorcery: Cursed Spirit",
+  "hint": "Holds all of Projection Sorcery: Cursed Spirit. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:naoya_curse"
+    ],
+    "abilities": [
+      "jjk:naoya_curse/frame_lock",
+      "jjk:naoya_curse/24_frame_rush",
+      "jjk:naoya_curse/sonic_lunge",
+      "jjk:naoya_curse/afterimage_barrage",
+      "jjk:naoya_curse/mach_kick",
+      "jjk:naoya_curse/domain_expansion_time_cell_moon_palace"
+    ],
+    "modes": []
+  }
+}

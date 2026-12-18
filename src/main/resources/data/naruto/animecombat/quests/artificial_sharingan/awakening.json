@@ -1,0 +1,47 @@
+{
+  "name": "Artificial Sharingan > Artificial Rinnegan — Awakening",
+  "description": "Awaken the first stage of Artificial Sharingan > Artificial Rinnegan's Mode.",
+  "prerequisites": [
+    "naruto:artificial_sharingan/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:artificial_sharingan/synthetic_genjutsu",
+      "count": 5,
+      "description": "Use Synthetic Genjutsu 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:artificial_sharingan/predictive_strike",
+      "count": 5,
+      "description": "Use Predictive Strike 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:pillager",
+      "count": 14,
+      "description": "Defeat 14 pillagers"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

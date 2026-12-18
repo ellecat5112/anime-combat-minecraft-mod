@@ -1,0 +1,34 @@
+{
+  "name": "Genjutsu: Illusions — Training",
+  "description": "Drill the basics of Genjutsu: Illusions.",
+  "prerequisites": [
+    "naruto:genjutsu/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:genjutsu/demonic_illusion_tree_binding",
+      "count": 10,
+      "description": "Use Demonic Illusion: Tree Binding 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:genjutsu/hell_viewing",
+      "count": 6,
+      "description": "Use Hell Viewing 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

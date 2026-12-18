@@ -1,0 +1,23 @@
+{
+  "name": "Technique Scroll: Inversion",
+  "hint": "Holds all of Inversion. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:jiro_awasaka"
+    ],
+    "abilities": [
+      "jjk:jiro_awasaka/upside_down_punch",
+      "jjk:jiro_awasaka/reversed_impact",
+      "jjk:jiro_awasaka/counter_throw",
+      "jjk:jiro_awasaka/head_bash",
+      "jjk:jiro_awasaka/reverse_guard",
+      "jjk:jiro_awasaka/inverted_body",
+      "jjk:jiro_awasaka/total_inversion"
+    ],
+    "modes": []
+  }
+}

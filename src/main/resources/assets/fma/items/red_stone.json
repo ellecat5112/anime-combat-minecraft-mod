@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "fma:item/stone/red_stone",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -4190182
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -10878968
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -38294
+      }
+    ]
+  }
+}

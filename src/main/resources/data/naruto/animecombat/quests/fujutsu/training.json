@@ -1,0 +1,34 @@
+{
+  "name": "Fūinjutsu: Sealing Techniques — Training",
+  "description": "Drill the basics of Fūinjutsu: Sealing Techniques.",
+  "prerequisites": [
+    "naruto:fujutsu/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:fujutsu/five_elements_seal",
+      "count": 10,
+      "description": "Use Five Elements Seal 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:fujutsu/barrier_wall",
+      "count": 6,
+      "description": "Use Barrier Wall 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

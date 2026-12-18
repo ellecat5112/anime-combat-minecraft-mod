@@ -1,0 +1,24 @@
+{
+  "name": "Technique Scroll: Gluttony: The Devourer",
+  "hint": "Holds all of Gluttony: The Devourer. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 65
+  },
+  "unlocks": {
+    "powers": [
+      "fma:gluttony"
+    ],
+    "abilities": [
+      "fma:gluttony/devour",
+      "fma:gluttony/scent_lock",
+      "fma:gluttony/gorging_rush",
+      "fma:gluttony/gnashing_bite",
+      "fma:gluttony/swallow_everything",
+      "fma:gluttony/empty_stomach"
+    ],
+    "modes": [
+      "fma:gluttony/false_gate_of_truth"
+    ]
+  }
+}

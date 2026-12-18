@@ -1,0 +1,23 @@
+{
+  "name": "Technique Scroll: Limitless: Student",
+  "hint": "Holds all of Limitless: Student. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:gojo_student"
+    ],
+    "abilities": [
+      "jjk:gojo_student/lapse_blue",
+      "jjk:gojo_student/reversal_red",
+      "jjk:gojo_student/infinity",
+      "jjk:gojo_student/blink",
+      "jjk:gojo_student/martial_arts",
+      "jjk:gojo_student/six_eyes",
+      "jjk:gojo_student/hollow_technique_purple"
+    ],
+    "modes": []
+  }
+}

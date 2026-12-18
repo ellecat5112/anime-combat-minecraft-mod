@@ -1,0 +1,17 @@
+{
+  "name": "Path of Sharingan (Madara's Lineage)",
+  "description": "Every step of Sharingan (Madara's Lineage): Eternal Mangekyō of the Founder, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:sharingan_madara/trial",
+    "naruto:sharingan_madara/training",
+    "naruto:sharingan_madara/awakening",
+    "naruto:sharingan_madara/stage_2",
+    "naruto:sharingan_madara/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

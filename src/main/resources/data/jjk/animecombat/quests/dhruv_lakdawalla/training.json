@@ -1,0 +1,34 @@
+{
+  "name": "Shikigami Trail — Training",
+  "description": "Drill the basics of Shikigami Trail.",
+  "prerequisites": [
+    "jjk:dhruv_lakdawalla/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:dhruv_lakdawalla/sky_shikigami",
+      "count": 10,
+      "description": "Use Sky Shikigami 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:dhruv_lakdawalla/ground_shikigami",
+      "count": 6,
+      "description": "Use Ground Shikigami 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

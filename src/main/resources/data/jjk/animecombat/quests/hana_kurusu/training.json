@@ -1,0 +1,34 @@
+{
+  "name": "Angel — Training",
+  "description": "Drill the basics of Angel.",
+  "prerequisites": [
+    "jjk:hana_kurusu/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:hana_kurusu/holy_light",
+      "count": 10,
+      "description": "Use Holy Light 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:hana_kurusu/wings_of_light",
+      "count": 6,
+      "description": "Use Wings of Light 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

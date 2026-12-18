@@ -1,0 +1,34 @@
+{
+  "name": "Contract Re-creation — Training",
+  "description": "Drill the basics of Contract Re-creation.",
+  "prerequisites": [
+    "jjk:reggie_star/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:reggie_star/receipt_truck",
+      "count": 10,
+      "description": "Use Receipt: Truck 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:reggie_star/receipt_knives",
+      "count": 6,
+      "description": "Use Receipt: Knives 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Body Swap: Kenjaku — Awakening",
+  "description": "Draw out the rest of Body Swap: Kenjaku.",
+  "prerequisites": [
+    "jjk:kenjaku/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:kenjaku/uzumaki_fragment",
+      "count": 5,
+      "description": "Use Uzumaki: Fragment 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:kenjaku/release_cursed_spirit",
+      "count": 5,
+      "description": "Use Release: Cursed Spirit 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

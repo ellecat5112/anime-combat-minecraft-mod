@@ -1,0 +1,34 @@
+{
+  "name": "Veil Technique — Training",
+  "description": "Drill the basics of Veil Technique.",
+  "prerequisites": [
+    "jjk:kiyotaka_ijichi/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:kiyotaka_ijichi/curtain",
+      "count": 10,
+      "description": "Use Curtain 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:kiyotaka_ijichi/barrier_wall",
+      "count": 6,
+      "description": "Use Barrier Wall 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

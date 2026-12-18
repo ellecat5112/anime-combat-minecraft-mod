@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "naruto:item/tool/fanon/soul_blade",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -9448449
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -10871266
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -1
+      }
+    ]
+  }
+}

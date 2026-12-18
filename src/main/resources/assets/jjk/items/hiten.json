@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "jjk:item/tool/hiten",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -1644050
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -10864096
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -11892016
+      }
+    ]
+  }
+}

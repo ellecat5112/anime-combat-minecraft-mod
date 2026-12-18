@@ -1,0 +1,208 @@
+{
+  "name": "Lure Bloom",
+  "description": "A curse user of the Shibuya incident. Her technique is unknown; this lure of sickly cursed blossoms is the pack's own. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:ender_eye",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "jjk/curse_user",
+    "tier/2",
+    "palette/rot",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:niji_ebina/trial",
+      "hint": "Complete the quest 'Lure Bloom — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "pollen_lure",
+      "name": "Pollen Lure",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 7,
+        "pull": 1.2,
+        "damage": 4.3,
+        "scale_spirit": 0.012,
+        "effects": "nausea:2:0"
+      },
+      "vfx": "jjk:niji_ebina/pollen_lure",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:niji_ebina/trial",
+          "hint": "Complete the quest 'Lure Bloom — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "sting",
+      "name": "Sting",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 11,
+        "scale_spirit": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "jjk:niji_ebina/sting",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:niji_ebina/trial",
+          "hint": "Complete the quest 'Lure Bloom — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "bloom_trap",
+      "name": "Bloom Trap",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 2,
+        "height": 2,
+        "duration": 50,
+        "block": "minecraft:moss_block",
+        "damage": 8.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:niji_ebina/bloom_trap",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:niji_ebina/training",
+          "hint": "Complete the quest 'Lure Bloom — Training'."
+        }
+      ]
+    },
+    {
+      "id": "choking_spores",
+      "name": "Choking Spores",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 37.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "damage": 2.7,
+        "scale_spirit": 0.012,
+        "effects": "poison:2:0"
+      },
+      "vfx": "jjk:niji_ebina/choking_spores",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:niji_ebina/training",
+          "hint": "Complete the quest 'Lure Bloom — Training'."
+        }
+      ]
+    },
+    {
+      "id": "withering_kiss",
+      "name": "Withering Kiss",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 11.5,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "jjk:niji_ebina/withering_kiss",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:niji_ebina/awakening",
+          "hint": "Complete the quest 'Lure Bloom — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "carnivorous_garden",
+      "name": "Carnivorous Garden",
+      "requirements": {
+        "spirit": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 6,
+        "duration": 140,
+        "interval": 20,
+        "damage": 3.9,
+        "scale_spirit": 0.012,
+        "effects": "poison:3:0,slowness:2:0"
+      },
+      "vfx": "jjk:niji_ebina/carnivorous_garden",
+      "tags": [
+        "category/curse_user",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:niji_ebina/mastery",
+          "hint": "Complete the quest 'Lure Bloom — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

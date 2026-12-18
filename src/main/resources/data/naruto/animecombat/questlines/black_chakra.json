@@ -1,0 +1,17 @@
+{
+  "name": "Path of Black Chakra",
+  "description": "Every step of Black Chakra: Corrupted Beast Chakra, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:black_chakra/trial",
+    "naruto:black_chakra/training",
+    "naruto:black_chakra/awakening",
+    "naruto:black_chakra/stage_2",
+    "naruto:black_chakra/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

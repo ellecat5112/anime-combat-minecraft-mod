@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Wound Lock",
+  "hint": "Holds all of Wound Lock. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:arata_nitta"
+    ],
+    "abilities": [
+      "jjk:arata_nitta/wound_lock",
+      "jjk:arata_nitta/stabilise",
+      "jjk:arata_nitta/field_dressing",
+      "jjk:arata_nitta/needle",
+      "jjk:arata_nitta/fall_back",
+      "jjk:arata_nitta/triage_ward"
+    ],
+    "modes": []
+  }
+}

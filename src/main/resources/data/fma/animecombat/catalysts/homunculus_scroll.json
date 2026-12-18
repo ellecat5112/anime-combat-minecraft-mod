@@ -1,0 +1,21 @@
+{
+  "name": "Technique Scroll: Homunculus: Puppet Making",
+  "hint": "Holds all of Homunculus: Puppet Making. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "fma:homunculus"
+    ],
+    "abilities": [
+      "fma:homunculus/raise_mannequins",
+      "fma:homunculus/puppet_strings",
+      "fma:homunculus/artificial_body",
+      "fma:homunculus/ouroboros_seal",
+      "fma:homunculus/immortal_army"
+    ],
+    "modes": []
+  }
+}

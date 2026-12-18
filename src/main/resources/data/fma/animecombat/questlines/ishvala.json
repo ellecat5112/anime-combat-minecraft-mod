@@ -1,0 +1,16 @@
+{
+  "name": "Path of Ishvala's Judgement",
+  "description": "Every step of Ishvala's Judgement, from the trial to its mastery.",
+  "steps": [
+    "fma:ishvala/trial",
+    "fma:ishvala/training",
+    "fma:ishvala/awakening",
+    "fma:ishvala/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

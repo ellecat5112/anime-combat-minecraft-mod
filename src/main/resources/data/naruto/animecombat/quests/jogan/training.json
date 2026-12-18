@@ -1,0 +1,34 @@
+{
+  "name": "Jōgan: Pure Eye — Training",
+  "description": "Drill the basics of Jōgan: Pure Eye.",
+  "prerequisites": [
+    "naruto:jogan/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:jogan/chakra_sight_strike",
+      "count": 10,
+      "description": "Use Chakra Sight Strike 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:jogan/boundary_rift",
+      "count": 6,
+      "description": "Use Boundary Rift 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

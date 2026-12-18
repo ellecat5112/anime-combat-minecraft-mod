@@ -1,0 +1,40 @@
+{
+  "name": "Projection Sorcery: Cursed Spirit — Awakening",
+  "description": "Draw out the rest of Projection Sorcery: Cursed Spirit.",
+  "prerequisites": [
+    "jjk:naoya_curse/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:naoya_curse/sonic_lunge",
+      "count": 5,
+      "description": "Use Sonic Lunge 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:naoya_curse/afterimage_barrage",
+      "count": 5,
+      "description": "Use Afterimage Barrage 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+{
+  "name": "Senjutsu: Mount Myōboku Toad Sage",
+  "description": "Natural energy learned from the toads of Mount Myōboku. Toad features mark the user.",
+  "icon": "minecraft:verdant_froglight",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/sage",
+    "tier/3",
+    "palette/toad"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:sage_toad/trial"
+    },
+    {
+      "structure": "naruto:swamp_hut",
+      "hint": "Discover a Swamp Hut."
+    },
+    {
+      "boss": "naruto:rogue_sage",
+      "hint": "Defeat Rogue Sage (/function naruto:summon/rogue_sage)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "frog_kata",
+      "name": "Frog Kata",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 80,
+        "knockback": 1.6,
+        "damage": 12,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sage_toad/frog_kata",
+      "tags": [
+        "palette/toad",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_toad/trial"
+        },
+        {
+          "structure": "naruto:swamp_hut",
+          "hint": "Discover a Swamp Hut."
+        },
+        {
+          "boss": "naruto:rogue_sage",
+          "hint": "Defeat Rogue Sage (/function naruto:summon/rogue_sage)."
+        }
+      ]
+    },
+    {
+      "id": "sage_art_rasengan",
+      "name": "Sage Art: Rasengan",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 27.3,
+        "stamina": 12
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 1.6,
+        "damage": 16.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sage_toad/sage_art_rasengan",
+      "tags": [
+        "palette/toad",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_toad/trial"
+        },
+        {
+          "structure": "naruto:swamp_hut",
+          "hint": "Discover a Swamp Hut."
+        },
+        {
+          "boss": "naruto:rogue_sage",
+          "hint": "Defeat Rogue Sage (/function naruto:summon/rogue_sage)."
+        }
+      ]
+    },
+    {
+      "id": "toad_oil_flame_bullet",
+      "name": "Toad Oil Flame Bullet",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 27.3
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "fire_seconds": 5,
+        "damage": 21.1,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "naruto:sage_toad/toad_oil_flame_bullet",
+      "tags": [
+        "palette/toad",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_toad/training",
+          "hint": "Complete the quest 'Senjutsu: Mount Myōboku Toad Sage — Training'."
+        }
+      ]
+    },
+    {
+      "id": "frog_call",
+      "name": "Frog Call",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 39
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 6,
+        "knockback": 0.6,
+        "damage": 14.9,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:2,nausea:3:0"
+      },
+      "vfx": "naruto:sage_toad/frog_call",
+      "tags": [
+        "palette/toad",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_toad/training",
+          "hint": "Complete the quest 'Senjutsu: Mount Myōboku Toad Sage — Training'."
+        }
+      ]
+    },
+    {
+      "id": "sage_art_gate_of_the_great_god",
+      "name": "Sage Art: Gate of the Great God",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 45
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:red_concrete",
+        "damage": 7.9,
+        "scale_spirit": 0.012,
+        "effects": "slowness:5:3"
+      },
+      "vfx": "naruto:sage_toad/sage_art_gate_of_the_great_god",
+      "tags": [
+        "palette/toad",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_toad/awakening",
+          "hint": "Complete the quest 'Senjutsu: Mount Myōboku Toad Sage — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "sage_art_rasenshuriken",
+      "name": "Sage Art: Rasenshuriken",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 6
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 2,
+        "radius": 5,
+        "damage": 39.2,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "naruto:sage_toad/sage_art_rasenshuriken",
+      "tags": [
+        "palette/toad",
+        "category/sage",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_toad/awakening"
+        }
+      ]
+    },
+    {
+      "id": "sage_art_massive_rasengan_barrage",
+      "name": "Sage Art: Massive Rasengan Barrage",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 9.6
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 32.6,
+        "knockback": 1,
+        "damage": 14.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sage_toad/sage_art_massive_rasengan_barrage",
+      "tags": [
+        "palette/toad",
+        "category/sage",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_toad/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "sage_art_toad_song_genjutsu",
+      "name": "Sage Art: Toad Song Genjutsu",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 14.4
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 8,
+        "duration": 140,
+        "interval": 20,
+        "damage": 10.8,
+        "scale_spirit": 0.012,
+        "effects": "slowness:4:3,nausea:6:0"
+      },
+      "vfx": "naruto:sage_toad/sage_art_toad_song_genjutsu",
+      "tags": [
+        "palette/toad",
+        "category/sage",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_toad/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "sage_mode",
+      "name": "Sage Mode",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20.0
+        },
+        {
+          "stat": "stamina",
+          "add": 14.0
+        },
+        {
+          "stat": "defense",
+          "add": 8.0
+        },
+        {
+          "stat": "hp",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:sage_toad/mode_1_aura",
+      "enter_vfx": "naruto:sage_toad/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sage_toad/awakening",
+          "hint": "Complete the quest 'Senjutsu: Mount Myōboku Toad Sage — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "perfect_sage_mode",
+      "name": "Perfect Sage Mode",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 30.0
+        },
+        {
+          "stat": "stamina",
+          "add": 22.0
+        },
+        {
+          "stat": "defense",
+          "add": 12.0
+        },
+        {
+          "stat": "hp",
+          "add": 14.0
+        }
+      ],
+      "aura_vfx": "naruto:sage_toad/mode_2_aura",
+      "enter_vfx": "naruto:sage_toad/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sage_toad/stage_2",
+          "hint": "Complete the quest 'Senjutsu: Mount Myōboku Toad Sage — Perfect Sage Mode'."
+        }
+      ]
+    },
+    {
+      "id": "toad_sage_fusion",
+      "name": "Toad Sage Fusion",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 40.0
+        },
+        {
+          "stat": "stamina",
+          "add": 30.0
+        },
+        {
+          "stat": "defense",
+          "add": 16.0
+        },
+        {
+          "stat": "hp",
+          "add": 20.0
+        }
+      ],
+      "aura_vfx": "naruto:sage_toad/mode_3_aura",
+      "enter_vfx": "naruto:sage_toad/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sage_toad/stage_3",
+          "hint": "Complete the quest 'Senjutsu: Mount Myōboku Toad Sage — Toad Sage Fusion'."
+        },
+        {
+          "boss": "naruto:rogue_sage",
+          "count": 2,
+          "hint": "Defeat Rogue Sage twice."
+        }
+      ]
+    }
+  ]
+}

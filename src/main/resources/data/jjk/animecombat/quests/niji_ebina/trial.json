@@ -1,0 +1,29 @@
+{
+  "name": "Lure Bloom — Trial",
+  "description": "Prove you can wield Lure Bloom.",
+  "requirements": {
+    "spirit": 18
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 22,
+      "description": "Reach 22 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "jjk:niji_ebina",
+      "count": 5,
+      "description": "Defeat Niji Ebina ×5"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

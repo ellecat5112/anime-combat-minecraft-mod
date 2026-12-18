@@ -1,0 +1,29 @@
+{
+  "name": "Divergent Fist › Black Flash — Trial",
+  "description": "Prove you can wield Divergent Fist › Black Flash.",
+  "requirements": {
+    "stamina": 1
+  },
+  "objectives": [
+    {
+      "id": "o0",
+      "type": "kill_entity",
+      "target": "#jjk:curses",
+      "count": 15,
+      "description": "Defeat 15 cursed spirits"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 22,
+      "description": "Reach 22 Stamina"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

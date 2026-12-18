@@ -1,0 +1,35 @@
+{
+  "modes": {
+    "fma:envy#1": "mode/envy_1",
+    "fma:father#1": "mode/father_1",
+    "fma:father#2": "mode/father_2",
+    "fma:gluttony#1": "mode/gluttony_1",
+    "fma:godhood#1": "mode/godhood_1",
+    "fma:godhood#2": "mode/godhood_2",
+    "fma:grand_arcanum#1": "mode/grand_arcanum_1",
+    "fma:grand_arcanum#2": "mode/grand_arcanum_2",
+    "fma:grand_arcanum#3": "mode/grand_arcanum_3",
+    "fma:grand_arcanum#4": "mode/grand_arcanum_4"
+  },
+  "armor": {
+    "fma:hollow_armor_helm": "armor/hollow_armor_helm",
+    "fma:hollow_armor_cuirass": "armor/hollow_armor_cuirass",
+    "fma:hollow_armor_cuisses": "armor/hollow_armor_cuisses",
+    "fma:hollow_armor_sabatons": "armor/hollow_armor_sabatons",
+    "fma:state_military_cap": "armor/state_military_cap",
+    "fma:state_military_jacket": "armor/state_military_jacket",
+    "fma:state_military_trousers": "armor/state_military_trousers",
+    "fma:state_military_boots": "armor/state_military_boots",
+    "fma:fullmetal_coat": "armor/fullmetal_coat",
+    "fma:fullmetal_trousers": "armor/fullmetal_trousers",
+    "fma:fullmetal_boots": "armor/fullmetal_boots",
+    "fma:northern_wall_cap": "armor/northern_wall_cap",
+    "fma:northern_wall_greatcoat": "armor/northern_wall_greatcoat",
+    "fma:northern_wall_trousers": "armor/northern_wall_trousers",
+    "fma:northern_wall_boots": "armor/northern_wall_boots",
+    "fma:crimson_alchemist_hat": "armor/crimson_alchemist_hat",
+    "fma:crimson_alchemist_jacket": "armor/crimson_alchemist_jacket",
+    "fma:crimson_alchemist_trousers": "armor/crimson_alchemist_trousers",
+    "fma:crimson_alchemist_shoes": "armor/crimson_alchemist_shoes"
+  }
+}

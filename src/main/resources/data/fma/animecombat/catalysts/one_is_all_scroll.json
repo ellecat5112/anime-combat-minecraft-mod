@@ -1,0 +1,21 @@
+{
+  "name": "Technique Scroll: One Is All, All Is One",
+  "hint": "Holds all of One Is All, All Is One. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "fma:one_is_all"
+    ],
+    "abilities": [
+      "fma:one_is_all/teacher_s_throw",
+      "fma:one_is_all/all_is_one",
+      "fma:one_is_all/island_instinct",
+      "fma:one_is_all/one_is_all",
+      "fma:one_is_all/the_flow_of_the_world"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Path of Rot Technique",
+  "description": "Every step of Rot Technique: Eso, from the trial to its mastery.",
+  "steps": [
+    "jjk:eso/trial",
+    "jjk:eso/training",
+    "jjk:eso/awakening",
+    "jjk:eso/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

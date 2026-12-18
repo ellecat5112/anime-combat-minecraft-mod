@@ -1,0 +1,34 @@
+{
+  "name": "Yanaru Clan: Shared Consciousness — Training",
+  "description": "Drill the basics of Yanaru Clan: Shared Consciousness.",
+  "prerequisites": [
+    "naruto:yanaru/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:yanaru/linked_clones",
+      "count": 10,
+      "description": "Use Linked Clones 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:yanaru/clone_ambush",
+      "count": 6,
+      "description": "Use Clone Ambush 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

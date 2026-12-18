@@ -1,0 +1,43 @@
+{
+  "name": "Electromagnetism Release: Lodestone Storm — Electromagnetic Overlord",
+  "description": "Push Electromagnetism Release: Lodestone Storm's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:electromagnetism_release/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:electromagnetism_release/earth_s_magnetism",
+      "count": 3,
+      "description": "Enter Earth's Magnetism 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:electromagnetism_release/magnetic_storm",
+      "count": 5,
+      "description": "Use Magnetic Storm 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 58,
+      "description": "Reach 58 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 38,
+      "description": "Reach 38 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 9
+    }
+  ]
+}

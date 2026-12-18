@@ -1,0 +1,56 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:block.amethyst_block.resonate",
+      "volume": 1.0,
+      "pitch": 1.1,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "ring",
+      "anchor": "origin",
+      "offset": [
+        0,
+        0.1,
+        0
+      ],
+      "start_radius": 0.4,
+      "end_radius": 4,
+      "duration": 8,
+      "segments": 36,
+      "color": "#FFB3F0"
+    },
+    {
+      "type": "burst",
+      "anchor": "origin",
+      "offset": [
+        0,
+        0.5,
+        0
+      ],
+      "particle": "minecraft:wax_on",
+      "count": 24,
+      "spread": 1.4,
+      "speed": 0.25
+    },
+    {
+      "type": "sound",
+      "anchor": "origin",
+      "delay": 1,
+      "sound": "minecraft:block.glass.place",
+      "volume": 1.0,
+      "pitch": 0.9,
+      "pitch_variance": 0.15
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.12,
+      "shake_ticks": 4,
+      "fov_punch": 0.02,
+      "radius": 0
+    }
+  ]
+}

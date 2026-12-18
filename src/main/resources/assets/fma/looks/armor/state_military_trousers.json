@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "fma:textures/look/armor/state_military_trousers_0.png",
+      "inflate": 0.28,
+      "render": "cutout"
+    }
+  ]
+}

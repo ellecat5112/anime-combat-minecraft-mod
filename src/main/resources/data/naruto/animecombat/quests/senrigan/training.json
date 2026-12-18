@@ -1,0 +1,34 @@
+{
+  "name": "Senrigan: Clairvoyant Eye — Training",
+  "description": "Drill the basics of Senrigan: Clairvoyant Eye.",
+  "prerequisites": [
+    "naruto:senrigan/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:senrigan/distant_strike",
+      "count": 10,
+      "description": "Use Distant Strike 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:senrigan/foresight_step",
+      "count": 6,
+      "description": "Use Foresight Step 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

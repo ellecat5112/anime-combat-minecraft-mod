@@ -1,0 +1,17 @@
+{
+  "name": "Path of Shikotsumyaku",
+  "description": "Every step of Shikotsumyaku: Dead Bone Pulse, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:shikotsumyaku/trial",
+    "naruto:shikotsumyaku/training",
+    "naruto:shikotsumyaku/awakening",
+    "naruto:shikotsumyaku/stage_2",
+    "naruto:shikotsumyaku/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

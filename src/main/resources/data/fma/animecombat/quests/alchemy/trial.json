@@ -1,0 +1,29 @@
+{
+  "name": "Alchemy: Understanding, Deconstruction, Reconstruction — Trial",
+  "description": "Prove you can wield Alchemy: Understanding, Deconstruction, Reconstruction.",
+  "requirements": {
+    "spirit": 6
+  },
+  "objectives": [
+    {
+      "id": "o0",
+      "type": "kill_entity",
+      "target": "minecraft:zombie",
+      "count": 8,
+      "description": "Defeat 8 zombie"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 10,
+      "description": "Reach 10 Spirit"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "name": "Ishvala's Judgement",
+  "description": "The one god of the Ishvalan people, who teach that the earth must not be remade by human hands. Canon shows Ishvala only through faith, so this manifestation's abilities are the pack's own design.",
+  "icon": "minecraft:nether_star",
+  "requirements": {
+    "stamina": 65
+  },
+  "tags": [
+    "fma/deity",
+    "tier/4",
+    "palette/ishval",
+    "fma/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:ishvala/trial",
+      "hint": "Complete the quest 'Ishvala's Judgement — Trial'."
+    },
+    {
+      "structure": "fma:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    },
+    {
+      "boss": "fma:ishvala",
+      "hint": "Defeat Ishvala (/function fma:summon/ishvala)."
+    },
+    {
+      "craft": "fma:craft_end_crystal",
+      "hint": "Craft a end crystal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hand_of_destruction",
+      "name": "Hand of Destruction",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {
+        "stamina": 21
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "magic": 1,
+        "damage": 37.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:ishvala/hand_of_destruction",
+      "tags": [
+        "category/deity"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:ishvala/trial",
+          "hint": "Complete the quest 'Ishvala's Judgement — Trial'."
+        },
+        {
+          "structure": "fma:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        },
+        {
+          "boss": "fma:ishvala",
+          "hint": "Defeat Ishvala (/function fma:summon/ishvala)."
+        },
+        {
+          "craft": "fma:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "sandstorm",
+      "name": "Sandstorm",
+      "requirements": {
+        "stamina": 69
+      },
+      "costs": {
+        "stamina": 45.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 7,
+        "duration": 100,
+        "interval": 20,
+        "damage": 4.4,
+        "scale_stamina": 0.012,
+        "effects": "blindness:3:0,slowness:3:1"
+      },
+      "vfx": "fma:ishvala/sandstorm",
+      "tags": [
+        "category/deity"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:ishvala/trial",
+          "hint": "Complete the quest 'Ishvala's Judgement — Trial'."
+        },
+        {
+          "structure": "fma:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        },
+        {
+          "boss": "fma:ishvala",
+          "hint": "Defeat Ishvala (/function fma:summon/ishvala)."
+        },
+        {
+          "craft": "fma:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "wrath_of_the_desert",
+      "name": "Wrath of the Desert",
+      "requirements": {
+        "stamina": 75
+      },
+      "costs": {
+        "stamina": 54.6
+      },
+      "cooldown": 84,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 26,
+        "radius": 4.1,
+        "launch": 1,
+        "damage": 28.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:ishvala/wrath_of_the_desert",
+      "tags": [
+        "category/deity"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:ishvala/training",
+          "hint": "Complete the quest 'Ishvala's Judgement — Training'."
+        }
+      ]
+    },
+    {
+      "id": "return_to_the_earth",
+      "name": "Return to the Earth",
+      "requirements": {
+        "stamina": 83,
+        "hp": 44
+      },
+      "costs": {
+        "stamina": 45.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.1,
+        "magic": 1,
+        "damage": 26.1,
+        "scale_stamina": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "fma:ishvala/return_to_the_earth",
+      "tags": [
+        "category/deity"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:ishvala/training",
+          "hint": "Complete the quest 'Ishvala's Judgement — Training'."
+        }
+      ]
+    },
+    {
+      "id": "mercy",
+      "name": "Mercy",
+      "requirements": {
+        "stamina": 93,
+        "hp": 48
+      },
+      "costs": {
+        "stamina": 57.8
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 30,
+        "self_effects": "regeneration:10:2"
+      },
+      "vfx": "fma:ishvala/mercy",
+      "tags": [
+        "category/deity"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:ishvala/awakening",
+          "hint": "Complete the quest 'Ishvala's Judgement — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "judgement_of_ishvala",
+      "name": "Judgement of Ishvala",
+      "requirements": {
+        "stamina": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 10,
+        "radius": 8,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:ishvala/judgement_of_ishvala",
+      "tags": [
+        "category/deity",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:ishvala/mastery",
+          "hint": "Complete the quest 'Ishvala's Judgement — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Byaku-Sharingan: Hybrid Eye — Trial",
+  "description": "Prove you can wield Byaku-Sharingan: Hybrid Eye.",
+  "prerequisites": [
+    "naruto:byakugan/trial"
+  ],
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:vindicator",
+      "count": 13,
+      "description": "Defeat 13 vindicators"
+    },
+    {
+      "id": "use_byakugan",
+      "type": "use_ability",
+      "target": "naruto:byakugan/gentle_fist",
+      "count": 5,
+      "description": "Use Gentle Fist 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

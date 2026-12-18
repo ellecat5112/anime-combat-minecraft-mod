@@ -1,0 +1,40 @@
+{
+  "name": "Love Rendezvous — Awakening",
+  "description": "Draw out the rest of Love Rendezvous.",
+  "prerequisites": [
+    "jjk:kirara_hoshi/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:kirara_hoshi/southern_cross",
+      "count": 5,
+      "description": "Use Southern Cross 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:kirara_hoshi/constellation_shift",
+      "count": 5,
+      "description": "Use Constellation Shift 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

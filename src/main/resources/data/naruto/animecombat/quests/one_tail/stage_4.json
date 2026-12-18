@@ -1,0 +1,43 @@
+{
+  "name": "Tailed Beast: Shukaku the One-Tail — Shukaku Full Release",
+  "description": "Push Tailed Beast: Shukaku the One-Tail's Mode to stage 4.",
+  "prerequisites": [
+    "naruto:one_tail/stage_3"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:one_tail/version_2",
+      "count": 3,
+      "description": "Enter Version 2 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:one_tail/sand_tsunami",
+      "count": 5,
+      "description": "Use Sand Tsunami 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:defense",
+      "count": 64,
+      "description": "Reach 64 Defense"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 46,
+      "description": "Reach 46 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Combustion Release: Plasma — Training",
+  "description": "Drill the basics of Combustion Release: Plasma.",
+  "prerequisites": [
+    "naruto:combustion_release/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:combustion_release/plasma_sphere",
+      "count": 10,
+      "description": "Use Plasma Sphere 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:combustion_release/combustion_lance",
+      "count": 6,
+      "description": "Use Combustion Lance 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

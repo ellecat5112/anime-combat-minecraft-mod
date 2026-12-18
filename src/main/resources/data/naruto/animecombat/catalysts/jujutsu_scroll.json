@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Jujutsu: Curse Techniques",
+  "hint": "A sealed scroll holding all of Jujutsu: Curse Techniques. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:jujutsu"
+    ],
+    "abilities": [
+      "naruto:jujutsu/curse_mark_lash",
+      "naruto:jujutsu/blood_pact",
+      "naruto:jujutsu/hex_circle",
+      "naruto:jujutsu/death_ruling_possessed_blood",
+      "naruto:jujutsu/grudge_spirits",
+      "naruto:jujutsu/living_corpse_reincarnation",
+      "naruto:jujutsu/cursed_seal_burst",
+      "naruto:jujutsu/death_ruling_circle"
+    ],
+    "modes": [
+      "naruto:jujutsu/curse_seal_stage_one",
+      "naruto:jujutsu/curse_seal_stage_two",
+      "naruto:jujutsu/ritual_avatar"
+    ]
+  }
+}

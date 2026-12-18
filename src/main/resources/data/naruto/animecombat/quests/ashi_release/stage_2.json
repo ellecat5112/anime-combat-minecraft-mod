@@ -1,0 +1,43 @@
+{
+  "name": "Ashi Release: Reeds & Roots — Tsutsuji Stage",
+  "description": "Push Ashi Release: Reeds & Roots's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:ashi_release/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:ashi_release/hanagan_bloom",
+      "count": 3,
+      "description": "Enter Hanagan Bloom 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:ashi_release/strangling_vines",
+      "count": 5,
+      "description": "Use Strangling Vines 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 34,
+      "description": "Reach 34 Stamina"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    }
+  ]
+}

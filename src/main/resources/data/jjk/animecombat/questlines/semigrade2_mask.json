@@ -1,0 +1,16 @@
+{
+  "name": "Path of Grinning Fear",
+  "description": "Every step of Grinning Fear, from the trial to its mastery.",
+  "steps": [
+    "jjk:semigrade2_mask/trial",
+    "jjk:semigrade2_mask/training",
+    "jjk:semigrade2_mask/awakening",
+    "jjk:semigrade2_mask/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

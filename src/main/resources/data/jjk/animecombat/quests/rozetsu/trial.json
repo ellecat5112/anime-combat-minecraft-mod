@@ -1,0 +1,29 @@
+{
+  "name": "Rot Tongue — Trial",
+  "description": "Prove you can wield Rot Tongue.",
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "jjk:rozetsu",
+      "count": 3,
+      "description": "Defeat Rozetsu ×3"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Boogie Woogie",
+  "hint": "Holds all of Boogie Woogie. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:aoi_todo"
+    ],
+    "abilities": [
+      "jjk:aoi_todo/boogie_woogie",
+      "jjk:aoi_todo/clap_swap",
+      "jjk:aoi_todo/black_flash",
+      "jjk:aoi_todo/takada_chan_fanboy_rush",
+      "jjk:aoi_todo/brother_s_guard",
+      "jjk:aoi_todo/brotherly_bond"
+    ],
+    "modes": []
+  }
+}

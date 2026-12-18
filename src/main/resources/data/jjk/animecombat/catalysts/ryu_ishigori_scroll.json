@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Granite Blast",
+  "hint": "Holds all of Granite Blast. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:ryu_ishigori"
+    ],
+    "abilities": [
+      "jjk:ryu_ishigori/granite_blast",
+      "jjk:ryu_ishigori/cannon_fist",
+      "jjk:ryu_ishigori/output_surge",
+      "jjk:ryu_ishigori/scatter_blast",
+      "jjk:ryu_ishigori/pompadour_charge",
+      "jjk:ryu_ishigori/granite_blast_maximum_output"
+    ],
+    "modes": []
+  }
+}

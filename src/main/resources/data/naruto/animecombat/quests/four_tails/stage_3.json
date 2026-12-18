@@ -1,0 +1,43 @@
+{
+  "name": "Tailed Beast: Son Gokū the Four-Tails — Version 2",
+  "description": "Push Tailed Beast: Son Gokū the Four-Tails's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:four_tails/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:four_tails/version_1_lava_cloak",
+      "count": 3,
+      "description": "Enter Version 1: Lava Cloak 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:four_tails/lava_release_volcano",
+      "count": 5,
+      "description": "Use Lava Release: Volcano 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 58,
+      "description": "Reach 58 Stamina"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 38,
+      "description": "Reach 38 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 9
+    }
+  ]
+}

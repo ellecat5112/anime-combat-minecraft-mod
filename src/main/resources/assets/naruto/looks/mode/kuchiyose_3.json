@@ -1,0 +1,23 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/kuchiyose_3_0.png",
+      "slim_texture": "naruto:textures/look/mode/kuchiyose_3_0_slim.png",
+      "inflate": 0.03,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/kuchiyose_3_1.png",
+      "inflate": 0.04,
+      "render": "glow"
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/kuchiyose_3_2",
+      "texture": "naruto:textures/look/mode/kuchiyose_3_2.png",
+      "render": "cutout"
+    }
+  ]
+}

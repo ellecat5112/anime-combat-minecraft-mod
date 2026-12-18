@@ -1,0 +1,40 @@
+{
+  "name": "Moon Dregs — Awakening",
+  "description": "Draw out the rest of Moon Dregs.",
+  "prerequisites": [
+    "jjk:moon_dregs/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:moon_dregs/drift",
+      "count": 5,
+      "description": "Use Drift 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:moon_dregs/venom_mist",
+      "count": 5,
+      "description": "Use Venom Mist 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

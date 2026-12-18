@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Star Plasma Vessel",
+  "hint": "Holds all of Star Plasma Vessel. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:riko_amanai"
+    ],
+    "abilities": [
+      "jjk:riko_amanai/bright_spark",
+      "jjk:riko_amanai/run_away",
+      "jjk:riko_amanai/starlight",
+      "jjk:riko_amanai/tengen_s_favour",
+      "jjk:riko_amanai/little_flare",
+      "jjk:riko_amanai/vessel_s_light"
+    ],
+    "modes": []
+  }
+}

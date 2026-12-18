@@ -1,0 +1,16 @@
+{
+  "name": "Path of Lure Song",
+  "description": "Every step of Lure Song, from the trial to its mastery.",
+  "steps": [
+    "jjk:remi/trial",
+    "jjk:remi/training",
+    "jjk:remi/awakening",
+    "jjk:remi/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

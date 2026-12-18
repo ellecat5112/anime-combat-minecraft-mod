@@ -1,0 +1,10 @@
+{
+  "name": "End City",
+  "structure": "minecraft:end_city",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 2
+    }
+  ]
+}

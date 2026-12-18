@@ -1,0 +1,34 @@
+{
+  "name": "Piercing Ox — Training",
+  "description": "Drill the basics of Piercing Ox.",
+  "prerequisites": [
+    "jjk:piercing_ox/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:piercing_ox/piercing_charge",
+      "count": 10,
+      "description": "Use Piercing Charge 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:piercing_ox/horn_toss",
+      "count": 6,
+      "description": "Use Horn Toss 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

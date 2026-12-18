@@ -1,0 +1,219 @@
+{
+  "name": "Rat King's Plague",
+  "description": "A grade 1 curse: a tangle of rats knotted at the tails, spreading plague wherever it scurries.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/3",
+    "palette/plague"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:grade1_rat/trial",
+      "hint": "Complete the quest 'Rat King's Plague — Trial'."
+    },
+    {
+      "structure": "jjk:ruined_portal",
+      "hint": "Discover a Ruined Portal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "plague_bite",
+      "name": "Plague Bite",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 18,
+        "stamina": 12
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 12,
+        "scale_spirit": 0.012,
+        "effects": "poison:4:0"
+      },
+      "vfx": "jjk:grade1_rat/plague_bite",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade1_rat/trial",
+          "hint": "Complete the quest 'Rat King's Plague — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        }
+      ]
+    },
+    {
+      "id": "rat_swarm",
+      "name": "Rat Swarm",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 27
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 40,
+        "range": 24,
+        "damage": 4.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:grade1_rat/rat_swarm",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade1_rat/trial",
+          "hint": "Complete the quest 'Rat King's Plague — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        }
+      ]
+    },
+    {
+      "id": "miasma",
+      "name": "Miasma",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "damage": 3.5,
+        "scale_spirit": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "jjk:grade1_rat/miasma",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade1_rat/training",
+          "hint": "Complete the quest 'Rat King's Plague — Training'."
+        }
+      ]
+    },
+    {
+      "id": "gnaw",
+      "name": "Gnaw",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 3,
+        "angle": 70,
+        "damage": 14.9,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "jjk:grade1_rat/gnaw",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade1_rat/training",
+          "hint": "Complete the quest 'Rat King's Plague — Training'."
+        }
+      ]
+    },
+    {
+      "id": "scatter",
+      "name": "Scatter",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 33,
+        "stamina": 12
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 10.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:grade1_rat/scatter",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade1_rat/awakening",
+          "hint": "Complete the quest 'Rat King's Plague — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "black_death",
+      "name": "Black Death",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 6,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "damage": 5.4,
+        "scale_spirit": 0.012,
+        "effects": "poison:4:0,wither:2:0"
+      },
+      "vfx": "jjk:grade1_rat/black_death",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade1_rat/mastery",
+          "hint": "Complete the quest 'Rat King's Plague — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

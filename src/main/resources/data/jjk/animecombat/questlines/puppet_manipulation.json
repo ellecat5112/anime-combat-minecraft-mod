@@ -1,0 +1,16 @@
+{
+  "name": "Path of Puppet Manipulation",
+  "description": "Every step of Puppet Manipulation, from the trial to its mastery.",
+  "steps": [
+    "jjk:puppet_manipulation/trial",
+    "jjk:puppet_manipulation/training",
+    "jjk:puppet_manipulation/awakening",
+    "jjk:puppet_manipulation/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

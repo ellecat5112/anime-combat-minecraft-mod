@@ -1,0 +1,36 @@
+{
+  "name": "Oni's Strength — Mastery",
+  "description": "Master Oni's Strength and unlock its ultimate technique: Oni Rampage.",
+  "prerequisites": [
+    "jjk:grade1_ogre/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:grade1_ogre/ground_pound",
+      "count": 5,
+      "description": "Use Ground Pound 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "again",
+      "type": "kill_entity",
+      "target": "#jjk:curses",
+      "count": 19,
+      "description": "Exorcise 19 cursed spirits"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

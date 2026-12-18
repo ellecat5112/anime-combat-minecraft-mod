@@ -1,0 +1,47 @@
+{
+  "name": "Chemical Release: Alchemy — Awakening",
+  "description": "Awaken the first stage of Chemical Release: Alchemy's Mode.",
+  "prerequisites": [
+    "naruto:chemical_release/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:chemical_release/reactive_cloud",
+      "count": 5,
+      "description": "Use Reactive Cloud 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:chemical_release/catalyst_burst",
+      "count": 5,
+      "description": "Use Catalyst Burst 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:witch",
+      "count": 14,
+      "description": "Defeat 14 witchs"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

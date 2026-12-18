@@ -1,0 +1,43 @@
+{
+  "name": "Brine Release: Salt Water — Brine Armour",
+  "description": "Push Brine Release: Salt Water's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:brine_release/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:brine_release/salt_veins",
+      "count": 3,
+      "description": "Enter Salt Veins 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:brine_release/salt_tsunami",
+      "count": 5,
+      "description": "Use Salt Tsunami 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:defense",
+      "count": 34,
+      "description": "Reach 34 Defense"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    }
+  ]
+}

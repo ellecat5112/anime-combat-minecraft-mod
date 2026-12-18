@@ -1,0 +1,34 @@
+{
+  "name": "Rot Tongue — Training",
+  "description": "Drill the basics of Rot Tongue.",
+  "prerequisites": [
+    "jjk:rozetsu/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:rozetsu/tongue_lash",
+      "count": 10,
+      "description": "Use Tongue Lash 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:rozetsu/spoil",
+      "count": 6,
+      "description": "Use Spoil 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

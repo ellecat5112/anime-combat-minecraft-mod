@@ -1,0 +1,43 @@
+{
+  "name": "Taijutsu: Body Techniques & the Eight Gates — Eighth Gate: Death",
+  "description": "Push Taijutsu: Body Techniques & the Eight Gates's Mode to stage 5.",
+  "prerequisites": [
+    "naruto:taijutsu/stage_4"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:taijutsu/seventh_gate_wonder",
+      "count": 3,
+      "description": "Enter Seventh Gate: Wonder 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:taijutsu/daytime_tiger",
+      "count": 5,
+      "description": "Use Daytime Tiger 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 40,
+      "description": "Reach 40 Stamina"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 46,
+      "description": "Reach 46 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 9
+    }
+  ]
+}

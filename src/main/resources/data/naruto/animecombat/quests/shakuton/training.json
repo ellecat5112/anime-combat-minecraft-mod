@@ -1,0 +1,34 @@
+{
+  "name": "Shakuton: Scorch Release — Training",
+  "description": "Drill the basics of Shakuton: Scorch Release.",
+  "prerequisites": [
+    "naruto:shakuton/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:shakuton/extreme_steaming_murder",
+      "count": 10,
+      "description": "Use Extreme Steaming Murder 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:shakuton/scorch_orb",
+      "count": 6,
+      "description": "Use Scorch Orb 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

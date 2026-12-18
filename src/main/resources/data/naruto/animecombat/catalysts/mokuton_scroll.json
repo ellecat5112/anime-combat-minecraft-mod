@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Mokuton: Wood Release",
+  "hint": "A sealed scroll holding all of Mokuton: Wood Release. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:mokuton"
+    ],
+    "abilities": [
+      "naruto:mokuton/wooden_spikes",
+      "naruto:mokuton/four_pillar_prison",
+      "naruto:mokuton/wood_clone_ambush",
+      "naruto:mokuton/cutting_branches",
+      "naruto:mokuton/deep_forest_emergence",
+      "naruto:mokuton/wood_dragon_technique",
+      "naruto:mokuton/wood_golem_technique",
+      "naruto:mokuton/deep_forest_bloom"
+    ],
+    "modes": [
+      "naruto:mokuton/wood_chakra",
+      "naruto:mokuton/forest_guardian",
+      "naruto:mokuton/wood_dragon_form"
+    ]
+  }
+}

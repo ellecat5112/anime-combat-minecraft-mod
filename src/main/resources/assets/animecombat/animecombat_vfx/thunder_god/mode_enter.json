@@ -1,0 +1,46 @@
+{
+  "parts": [
+    {
+      "type": "ring",
+      "anchor": "source",
+      "offset": [
+        0,
+        0.1,
+        0
+      ],
+      "start_radius": 0.4,
+      "end_radius": 3.5,
+      "duration": 6,
+      "segments": 32,
+      "color": "#C9F0FF"
+    },
+    {
+      "type": "burst",
+      "anchor": "source",
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:electric_spark",
+      "count": 50,
+      "spread": 1.0,
+      "speed": 0.5
+    },
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.lightning_bolt.thunder",
+      "volume": 0.6,
+      "pitch": 1.0
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.4,
+      "shake_ticks": 8,
+      "fov_punch": 0.12,
+      "radius": 0
+    }
+  ]
+}

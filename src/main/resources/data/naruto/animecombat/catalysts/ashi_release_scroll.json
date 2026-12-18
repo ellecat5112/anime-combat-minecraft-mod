@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Ashi Release: Reeds & Roots",
+  "hint": "A sealed scroll holding all of Ashi Release: Reeds & Roots. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:ashi_release"
+    ],
+    "abilities": [
+      "naruto:ashi_release/reed_lash",
+      "naruto:ashi_release/root_snare",
+      "naruto:ashi_release/vine_whip",
+      "naruto:ashi_release/reed_needles",
+      "naruto:ashi_release/thorn_bed",
+      "naruto:ashi_release/strangling_vines",
+      "naruto:ashi_release/root_eruption",
+      "naruto:ashi_release/marsh_of_reeds"
+    ],
+    "modes": [
+      "naruto:ashi_release/hanagan_bloom",
+      "naruto:ashi_release/tsutsuji_stage",
+      "naruto:ashi_release/reed_forest"
+    ]
+  }
+}

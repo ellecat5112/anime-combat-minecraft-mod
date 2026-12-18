@@ -1,0 +1,16 @@
+{
+  "name": "Path of Idle Transfiguration",
+  "description": "Every step of Idle Transfiguration, from the trial to its mastery.",
+  "steps": [
+    "jjk:mahito/trial",
+    "jjk:mahito/training",
+    "jjk:mahito/awakening",
+    "jjk:mahito/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

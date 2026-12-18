@@ -1,0 +1,242 @@
+{
+  "name": "Finger's Hunger",
+  "description": "A special grade curse that grew powerful by eating one of Sukuna's fingers. Its domain is a crude, unfinished thing.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/4",
+    "palette/cursed"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:finger_bearer/trial",
+      "hint": "Complete the quest 'Finger's Hunger — Trial'."
+    },
+    {
+      "structure": "jjk:ruined_portal",
+      "hint": "Discover a Ruined Portal."
+    },
+    {
+      "boss": "jjk:finger_bearer",
+      "hint": "Exorcise Finger Bearer (/function jjk:summon/finger_bearer)."
+    },
+    {
+      "craft": "jjk:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "gnashing_charge",
+      "name": "Gnashing Charge",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 27.3,
+        "stamina": 14
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 21.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:finger_bearer/gnashing_charge",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:finger_bearer/trial",
+          "hint": "Complete the quest 'Finger's Hunger — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        },
+        {
+          "boss": "jjk:finger_bearer",
+          "hint": "Exorcise Finger Bearer (/function jjk:summon/finger_bearer)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "finger_fed_blast",
+      "name": "Finger-Fed Blast",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 27.3
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "explode": 1,
+        "damage": 26.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:finger_bearer/finger_fed_blast",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:finger_bearer/trial",
+          "hint": "Complete the quest 'Finger's Hunger — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        },
+        {
+          "boss": "jjk:finger_bearer",
+          "hint": "Exorcise Finger Bearer (/function jjk:summon/finger_bearer)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "scattering_hands",
+      "name": "Scattering Hands",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 7,
+        "spread": 35,
+        "range": 24,
+        "damage": 6.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:finger_bearer/scattering_hands",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:finger_bearer/training",
+          "hint": "Complete the quest 'Finger's Hunger — Training'."
+        }
+      ]
+    },
+    {
+      "id": "bone_crush",
+      "name": "Bone-Crush",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 90,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "pillar",
+        "range": 18,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.9,
+        "block": "minecraft:bone_block",
+        "damage": 16.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:finger_bearer/bone_crush",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:finger_bearer/training",
+          "hint": "Complete the quest 'Finger's Hunger — Training'."
+        }
+      ]
+    },
+    {
+      "id": "grasping_flesh",
+      "name": "Grasping Flesh",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "damage": 10.7,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:0"
+      },
+      "vfx": "jjk:finger_bearer/grasping_flesh",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:finger_bearer/awakening",
+          "hint": "Complete the quest 'Finger's Hunger — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "domain_expansion_flesh_chapel",
+      "name": "Domain Expansion: Flesh Chapel",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 8,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 400,
+        "block": "minecraft:black_concrete",
+        "damage": 5.2,
+        "scale_spirit": 0.012,
+        "effects": "wither:2:0",
+        "scatter": "minecraft:bone_block"
+      },
+      "vfx": "jjk:finger_bearer/domain_expansion_flesh_chapel",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:finger_bearer/mastery",
+          "hint": "Complete the quest 'Finger's Hunger — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Eye of God",
+  "description": "Divine — Eye of God.",
+  "entity": "fma:eye_of_god",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

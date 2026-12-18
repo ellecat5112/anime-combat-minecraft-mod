@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Needlework",
+  "hint": "Holds all of Needlework. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:chizuru_hari"
+    ],
+    "abilities": [
+      "jjk:chizuru_hari/needle_volley",
+      "jjk:chizuru_hari/stitch_up",
+      "jjk:chizuru_hari/thread_pull",
+      "jjk:chizuru_hari/pin_down",
+      "jjk:chizuru_hari/mend",
+      "jjk:chizuru_hari/tailor_s_finale"
+    ],
+    "modes": []
+  }
+}

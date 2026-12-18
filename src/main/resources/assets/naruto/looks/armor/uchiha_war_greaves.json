@@ -1,0 +1,16 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/armor/uchiha_war_greaves_0.png",
+      "inflate": 0.4,
+      "render": "cutout"
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/armor/uchiha_war_greaves_1",
+      "texture": "naruto:textures/look/armor/uchiha_war_greaves_1.png",
+      "render": "cutout"
+    }
+  ]
+}

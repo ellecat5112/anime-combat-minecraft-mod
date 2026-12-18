@@ -1,0 +1,34 @@
+{
+  "name": "Sharingan (Sasuke's Lineage): Blaze Release & Susanoo — Training",
+  "description": "Drill the basics of Sharingan (Sasuke's Lineage): Blaze Release & Susanoo.",
+  "prerequisites": [
+    "naruto:sharingan_sasuke/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:sharingan_sasuke/chidori",
+      "count": 10,
+      "description": "Use Chidori 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:sharingan_sasuke/fire_release_dragon_flame",
+      "count": 6,
+      "description": "Use Fire Release: Dragon Flame 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

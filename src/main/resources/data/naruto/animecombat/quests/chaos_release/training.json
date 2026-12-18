@@ -1,0 +1,34 @@
+{
+  "name": "Chaos Release: Dark Scorch — Training",
+  "description": "Drill the basics of Chaos Release: Dark Scorch.",
+  "prerequisites": [
+    "naruto:chaos_release/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:chaos_release/chaos_sphere",
+      "count": 10,
+      "description": "Use Chaos Sphere 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:chaos_release/dark_scorch_wave",
+      "count": 6,
+      "description": "Use Dark Scorch Wave 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

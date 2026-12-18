@@ -1,0 +1,10 @@
+{
+  "name": "Craft Slaughter Demon",
+  "item": "jjk:slaughter_demon",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 1
+    }
+  ]
+}

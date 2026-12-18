@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Iburi Clan: Smoke Body",
+  "hint": "A sealed scroll holding all of Iburi Clan: Smoke Body. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:iburi"
+    ],
+    "abilities": [
+      "naruto:iburi/smoke_body_step",
+      "naruto:iburi/choking_smoke",
+      "naruto:iburi/smoke_lash",
+      "naruto:iburi/smoke_cocoon",
+      "naruto:iburi/smoke_bullet",
+      "naruto:iburi/smoke_shroud",
+      "naruto:iburi/suffocating_fog",
+      "naruto:iburi/smoke_dragon"
+    ],
+    "modes": [
+      "naruto:iburi/smoke_form",
+      "naruto:iburi/smoke_cloud",
+      "naruto:iburi/living_smog"
+    ]
+  }
+}

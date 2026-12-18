@@ -1,0 +1,29 @@
+{
+  "name": "Flame Alchemy — Trial",
+  "description": "Prove you can wield Flame Alchemy.",
+  "requirements": {
+    "spirit": 61
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 65,
+      "description": "Reach 65 Spirit"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "fma:spar/roy_mustang",
+      "count": 1,
+      "description": "Spar with Roy Mustang until they yield"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

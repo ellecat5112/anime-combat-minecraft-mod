@@ -1,0 +1,40 @@
+{
+  "name": "Ratio Technique — Awakening",
+  "description": "Draw out the rest of Ratio Technique.",
+  "prerequisites": [
+    "jjk:kento_nanami/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:kento_nanami/bandaged_blade",
+      "count": 5,
+      "description": "Use Bandaged Blade 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:kento_nanami/overtime",
+      "count": 5,
+      "description": "Use Overtime 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

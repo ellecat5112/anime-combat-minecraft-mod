@@ -1,0 +1,34 @@
+{
+  "name": "Rot Technique: Eso — Training",
+  "description": "Drill the basics of Rot Technique: Eso.",
+  "prerequisites": [
+    "jjk:eso/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:eso/wing_king_blood",
+      "count": 10,
+      "description": "Use Wing King Blood 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:eso/decay",
+      "count": 6,
+      "description": "Use Decay 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

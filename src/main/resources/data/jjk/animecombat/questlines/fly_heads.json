@@ -1,0 +1,16 @@
+{
+  "name": "Path of Buzzing Swarm",
+  "description": "Every step of Buzzing Swarm, from the trial to its mastery.",
+  "steps": [
+    "jjk:fly_heads/trial",
+    "jjk:fly_heads/training",
+    "jjk:fly_heads/awakening",
+    "jjk:fly_heads/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

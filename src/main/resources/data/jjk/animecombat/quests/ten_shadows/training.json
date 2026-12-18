@@ -1,0 +1,34 @@
+{
+  "name": "Ten Shadows Technique — Training",
+  "description": "Drill the basics of Ten Shadows Technique.",
+  "prerequisites": [
+    "jjk:ten_shadows/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:ten_shadows/divine_dog_white",
+      "count": 10,
+      "description": "Use Divine Dog: White 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:ten_shadows/divine_dog_black",
+      "count": 6,
+      "description": "Use Divine Dog: Black 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

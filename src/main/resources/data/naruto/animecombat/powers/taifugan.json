@@ -1,0 +1,423 @@
+{
+  "name": "\"Original\" Taifugan: Eye of the Typhoon",
+  "description": "Said to be the original dōjutsu, born in the Ten-Tails: the eye that later thinned into the Rinnegan and Sharingan. It commands storms and gravity alike.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/4",
+    "palette/storm"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:taifugan/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    },
+    {
+      "boss": "naruto:otsutsuki_invader",
+      "hint": "Defeat Ōtsutsuki Invader (/function naruto:summon/otsutsuki_invader)."
+    },
+    {
+      "craft": "naruto:craft_end_crystal",
+      "hint": "Craft a end crystal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "eye_of_the_storm",
+      "name": "Eye of the Storm",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 28
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 10,
+        "pull": 1.2,
+        "damage": 8.1,
+        "scale_spirit": 0.012,
+        "effects": "levitation:2:0"
+      },
+      "vfx": "naruto:taifugan/eye_of_the_storm",
+      "tags": [
+        "palette/storm",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:taifugan/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        },
+        {
+          "boss": "naruto:otsutsuki_invader",
+          "hint": "Defeat Ōtsutsuki Invader (/function naruto:summon/otsutsuki_invader)."
+        },
+        {
+          "craft": "naruto:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "typhoon_lance",
+      "name": "Typhoon Lance",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 32,
+        "width": 0.8,
+        "knockback": 1.6,
+        "damage": 17.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:taifugan/typhoon_lance",
+      "tags": [
+        "palette/storm",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:taifugan/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        },
+        {
+          "boss": "naruto:otsutsuki_invader",
+          "hint": "Defeat Ōtsutsuki Invader (/function naruto:summon/otsutsuki_invader)."
+        },
+        {
+          "craft": "naruto:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "primordial_gaze",
+      "name": "Primordial Gaze",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 12,
+        "angle": 70,
+        "damage": 18.8,
+        "scale_spirit": 0.012,
+        "effects": "nausea:5:0,slowness:3:2"
+      },
+      "vfx": "naruto:taifugan/primordial_gaze",
+      "tags": [
+        "palette/storm",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:taifugan/training",
+          "hint": "Complete the quest '\"Original\" Taifugan: Eye of the Typhoon — Training'."
+        }
+      ]
+    },
+    {
+      "id": "cyclone_wall",
+      "name": "Cyclone Wall",
+      "requirements": {
+        "spirit": 83,
+        "mode": 44
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 5,
+        "height": 4,
+        "duration": 100,
+        "block": "minecraft:light_gray_stained_glass",
+        "damage": 6.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:taifugan/cyclone_wall",
+      "tags": [
+        "palette/storm",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:taifugan/training",
+          "hint": "Complete the quest '\"Original\" Taifugan: Eye of the Typhoon — Training'."
+        }
+      ]
+    },
+    {
+      "id": "thunderhead_strike",
+      "name": "Thunderhead Strike",
+      "requirements": {
+        "spirit": 93,
+        "mode": 48
+      },
+      "costs": {
+        "spirit": 63.7
+      },
+      "cooldown": 84,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 26,
+        "radius": 4,
+        "launch": 0.5,
+        "damage": 32.4,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "naruto:taifugan/thunderhead_strike",
+      "tags": [
+        "palette/storm",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:taifugan/awakening",
+          "hint": "Complete the quest '\"Original\" Taifugan: Eye of the Typhoon — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "eyewall_barrage",
+      "name": "Eyewall Barrage",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 77,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 26,
+        "spirit": 11.2
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 9,
+        "spread": 24,
+        "range": 32.6,
+        "knockback": 1.2,
+        "damage": 16.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:taifugan/eyewall_barrage",
+      "tags": [
+        "palette/storm",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:taifugan/awakening"
+        }
+      ]
+    },
+    {
+      "id": "heaven_splitting_typhoon",
+      "name": "Heaven-Splitting Typhoon",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 81,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 32,
+        "spirit": 16.8
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 10,
+        "duration": 120,
+        "interval": 20,
+        "knockback": 1,
+        "damage": 13,
+        "scale_spirit": 0.012,
+        "effects": "levitation:2:0,slowness:3:2"
+      },
+      "vfx": "naruto:taifugan/heaven_splitting_typhoon",
+      "tags": [
+        "palette/storm",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:taifugan/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "progenitor_tempest",
+      "name": "Progenitor Tempest",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 85,
+        "mode": 42
+      },
+      "costs": {
+        "mode": 38,
+        "spirit": 14
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 11,
+        "knockback": 3,
+        "explode": 3,
+        "damage": 58.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:taifugan/progenitor_tempest",
+      "tags": [
+        "palette/storm",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:taifugan/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "taifugan",
+      "name": "Taifugan",
+      "requirements": {
+        "mode": 26,
+        "spirit": 71
+      },
+      "entry_cost": 28,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 26.0
+        },
+        {
+          "stat": "mode",
+          "add": 16.0
+        },
+        {
+          "stat": "defense",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:taifugan/mode_1_aura",
+      "enter_vfx": "naruto:taifugan/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:taifugan/awakening",
+          "hint": "Complete the quest '\"Original\" Taifugan: Eye of the Typhoon — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "storm_eye_awakened",
+      "name": "Storm Eye Awakened",
+      "requirements": {
+        "mode": 34,
+        "spirit": 77
+      },
+      "entry_cost": 36,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 40.0
+        },
+        {
+          "stat": "mode",
+          "add": 26.0
+        },
+        {
+          "stat": "defense",
+          "add": 16.0
+        },
+        {
+          "stat": "hp",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:taifugan/mode_2_aura",
+      "enter_vfx": "naruto:taifugan/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:taifugan/stage_2",
+          "hint": "Complete the quest '\"Original\" Taifugan: Eye of the Typhoon — Storm Eye Awakened'."
+        }
+      ]
+    },
+    {
+      "id": "original_eye",
+      "name": "Original Eye",
+      "requirements": {
+        "mode": 42,
+        "spirit": 83
+      },
+      "entry_cost": 44,
+      "drain": 7,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 56.0
+        },
+        {
+          "stat": "mode",
+          "add": 36.0
+        },
+        {
+          "stat": "defense",
+          "add": 24.0
+        },
+        {
+          "stat": "hp",
+          "add": 18.0
+        }
+      ],
+      "aura_vfx": "naruto:taifugan/mode_3_aura",
+      "enter_vfx": "naruto:taifugan/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:taifugan/stage_3",
+          "hint": "Complete the quest '\"Original\" Taifugan: Eye of the Typhoon — Original Eye'."
+        },
+        {
+          "boss": "naruto:otsutsuki_invader",
+          "count": 2,
+          "hint": "Defeat Ōtsutsuki Invader twice."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Oni's Strength",
+  "hint": "Holds all of Oni's Strength. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:grade1_ogre"
+    ],
+    "abilities": [
+      "jjk:grade1_ogre/club_smash",
+      "jjk:grade1_ogre/oni_roar",
+      "jjk:grade1_ogre/charge",
+      "jjk:grade1_ogre/boulder_hurl",
+      "jjk:grade1_ogre/ground_pound",
+      "jjk:grade1_ogre/oni_rampage"
+    ],
+    "modes": []
+  }
+}

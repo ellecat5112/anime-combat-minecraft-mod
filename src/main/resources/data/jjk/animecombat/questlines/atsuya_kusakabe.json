@@ -1,0 +1,16 @@
+{
+  "name": "Path of New Shadow Style",
+  "description": "Every step of New Shadow Style, from the trial to its mastery.",
+  "steps": [
+    "jjk:atsuya_kusakabe/trial",
+    "jjk:atsuya_kusakabe/training",
+    "jjk:atsuya_kusakabe/awakening",
+    "jjk:atsuya_kusakabe/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

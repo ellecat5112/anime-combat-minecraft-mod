@@ -1,0 +1,34 @@
+{
+  "name": "Gaze Binding — Training",
+  "description": "Drill the basics of Gaze Binding.",
+  "prerequisites": [
+    "jjk:ranta_zenin/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:ranta_zenin/paralysing_gaze",
+      "count": 10,
+      "description": "Use Paralysing Gaze 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:ranta_zenin/stare_down",
+      "count": 6,
+      "description": "Use Stare Down 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

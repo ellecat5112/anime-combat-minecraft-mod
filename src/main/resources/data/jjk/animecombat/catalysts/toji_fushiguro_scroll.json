@@ -1,0 +1,23 @@
+{
+  "name": "Technique Scroll: Heavenly Restriction: Sorcerer Killer",
+  "hint": "Holds all of Heavenly Restriction: Sorcerer Killer. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:toji_fushiguro"
+    ],
+    "abilities": [
+      "jjk:toji_fushiguro/inverted_spear_of_heaven",
+      "jjk:toji_fushiguro/playful_cloud",
+      "jjk:toji_fushiguro/split_soul_katana",
+      "jjk:toji_fushiguro/chain_of_a_thousand_miles",
+      "jjk:toji_fushiguro/sorcerer_killer_s_step",
+      "jjk:toji_fushiguro/heavenly_body",
+      "jjk:toji_fushiguro/sorcerer_killer"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Fūinjutsu: Sealing Techniques",
+  "hint": "A sealed scroll holding all of Fūinjutsu: Sealing Techniques. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:fujutsu"
+    ],
+    "abilities": [
+      "naruto:fujutsu/five_elements_seal",
+      "naruto:fujutsu/barrier_wall",
+      "naruto:fujutsu/sealing_chains",
+      "naruto:fujutsu/four_violet_flames_formation",
+      "naruto:fujutsu/chakra_suppression_tag",
+      "naruto:fujutsu/eight_trigrams_sealing_style",
+      "naruto:fujutsu/reaper_death_seal",
+      "naruto:fujutsu/ultimate_seal_mountain_of_barriers"
+    ],
+    "modes": [
+      "naruto:fujutsu/seal_formation",
+      "naruto:fujutsu/adamantine_sealing_chains",
+      "naruto:fujutsu/sage_of_seals"
+    ]
+  }
+}

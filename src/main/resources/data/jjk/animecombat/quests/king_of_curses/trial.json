@@ -1,0 +1,19 @@
+{
+  "name": "King of Curses — The First Finger",
+  "description": "Swallow one of Sukuna's fingers.",
+  "objectives": [
+    {
+      "id": "finger",
+      "type": "trigger",
+      "target": "jjk:sukuna_finger",
+      "count": 1,
+      "description": "Consume one of Sukuna's fingers"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

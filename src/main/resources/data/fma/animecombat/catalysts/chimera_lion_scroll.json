@@ -1,0 +1,20 @@
+{
+  "name": "Technique Scroll: Lion Synthesis",
+  "hint": "Holds all of Lion Synthesis. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "fma:chimera_lion"
+    ],
+    "abilities": [
+      "fma:chimera_lion/rending_claw",
+      "fma:chimera_lion/roar",
+      "fma:chimera_lion/leaping_strike",
+      "fma:chimera_lion/king_of_beasts"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Path of Hei Drill",
+  "description": "Every step of Hei Drill, from the trial to its mastery.",
+  "steps": [
+    "jjk:nobuaki_zenin/trial",
+    "jjk:nobuaki_zenin/training",
+    "jjk:nobuaki_zenin/awakening",
+    "jjk:nobuaki_zenin/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

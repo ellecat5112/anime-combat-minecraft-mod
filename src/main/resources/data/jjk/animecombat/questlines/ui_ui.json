@@ -1,0 +1,16 @@
+{
+  "name": "Path of Sudden Transition",
+  "description": "Every step of Sudden Transition, from the trial to its mastery.",
+  "steps": [
+    "jjk:ui_ui/trial",
+    "jjk:ui_ui/training",
+    "jjk:ui_ui/awakening",
+    "jjk:ui_ui/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Wrath: The Ultimate Eye",
+  "hint": "Holds all of Wrath: The Ultimate Eye. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 65
+  },
+  "unlocks": {
+    "powers": [
+      "fma:wrath"
+    ],
+    "abilities": [
+      "fma:wrath/five_sabres",
+      "fma:wrath/bullet_read",
+      "fma:wrath/lunging_thrust",
+      "fma:wrath/fatal_opening",
+      "fma:wrath/ultimate_eye",
+      "fma:wrath/tank_cleaving_charge"
+    ],
+    "modes": []
+  }
+}

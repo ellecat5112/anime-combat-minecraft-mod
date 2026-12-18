@@ -1,0 +1,34 @@
+{
+  "name": "Body Release: Flesh Shaping — Training",
+  "description": "Drill the basics of Body Release: Flesh Shaping.",
+  "prerequisites": [
+    "naruto:body_release/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:body_release/stretch_punch",
+      "count": 10,
+      "description": "Use Stretch Punch 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:body_release/hardened_skin",
+      "count": 6,
+      "description": "Use Hardened Skin 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

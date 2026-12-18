@@ -1,0 +1,29 @@
+{
+  "name": "Moon Dregs — Trial",
+  "description": "Prove you can wield Moon Dregs.",
+  "requirements": {
+    "spirit": 18
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 22,
+      "description": "Reach 22 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "jjk:junpei_yoshino",
+      "count": 6,
+      "description": "Defeat Junpei Yoshino ×6"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Rot Technique: Kechizu — Training",
+  "description": "Drill the basics of Rot Technique: Kechizu.",
+  "prerequisites": [
+    "jjk:kechizu/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:kechizu/rot_spit",
+      "count": 10,
+      "description": "Use Rot Spit 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:kechizu/crawling_lunge",
+      "count": 6,
+      "description": "Use Crawling Lunge 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

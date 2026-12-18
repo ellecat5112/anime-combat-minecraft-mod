@@ -1,0 +1,34 @@
+{
+  "name": "Moon Dregs — Training",
+  "description": "Drill the basics of Moon Dregs.",
+  "prerequisites": [
+    "jjk:moon_dregs/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:moon_dregs/sting",
+      "count": 10,
+      "description": "Use Sting 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:moon_dregs/tentacle_wrap",
+      "count": 6,
+      "description": "Use Tentacle Wrap 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

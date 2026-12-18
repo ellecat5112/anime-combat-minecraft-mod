@@ -1,0 +1,16 @@
+{
+  "name": "Path of Blood Manipulation",
+  "description": "Every step of Blood Manipulation: Kamo, from the trial to its mastery.",
+  "steps": [
+    "jjk:noritoshi_kamo/trial",
+    "jjk:noritoshi_kamo/training",
+    "jjk:noritoshi_kamo/awakening",
+    "jjk:noritoshi_kamo/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

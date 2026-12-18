@@ -1,0 +1,10 @@
+{
+  "name": "Craft G Warstaff",
+  "item": "jjk:g_warstaff",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 1
+    }
+  ]
+}

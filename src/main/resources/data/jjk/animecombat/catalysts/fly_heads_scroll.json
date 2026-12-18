@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Buzzing Swarm",
+  "hint": "Holds all of Buzzing Swarm. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 10
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:fly_heads"
+    ],
+    "abilities": [
+      "jjk:fly_heads/buzz_bite",
+      "jjk:fly_heads/swarm_cloud",
+      "jjk:fly_heads/dive",
+      "jjk:fly_heads/drone",
+      "jjk:fly_heads/scatter",
+      "jjk:fly_heads/plague_of_flies"
+    ],
+    "modes": []
+  }
+}

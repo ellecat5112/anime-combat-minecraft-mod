@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Meiton: Dark Release",
+  "hint": "A sealed scroll holding all of Meiton: Dark Release. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:meiton"
+    ],
+    "abilities": [
+      "naruto:meiton/chakra_absorption",
+      "naruto:meiton/shadow_void",
+      "naruto:meiton/black_hole_seal",
+      "naruto:meiton/night_shroud",
+      "naruto:meiton/devouring_darkness",
+      "naruto:meiton/dark_release_black_gravity",
+      "naruto:meiton/chakra_eclipse",
+      "naruto:meiton/event_horizon"
+    ],
+    "modes": [
+      "naruto:meiton/dark_chakra",
+      "naruto:meiton/abyssal_cloak",
+      "naruto:meiton/void_sovereign"
+    ]
+  }
+}

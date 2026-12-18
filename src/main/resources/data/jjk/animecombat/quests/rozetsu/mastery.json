@@ -1,0 +1,36 @@
+{
+  "name": "Rot Tongue — Mastery",
+  "description": "Master Rot Tongue and unlock its ultimate technique: Total Rot.",
+  "prerequisites": [
+    "jjk:rozetsu/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:rozetsu/decay_burst",
+      "count": 5,
+      "description": "Use Decay Burst 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "again",
+      "type": "kill_entity",
+      "target": "#jjk:curses",
+      "count": 19,
+      "description": "Exorcise 19 cursed spirits"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

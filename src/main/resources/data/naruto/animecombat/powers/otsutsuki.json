@@ -1,0 +1,427 @@
+{
+  "name": "Ōtsutsuki Clan: Kekkei Mōra",
+  "description": "Kaguya's powers beyond kekkei genkai: dimension-hopping portals, the All-Killing Ash Bones and her Expansive Truth-Seeking Ball.",
+  "icon": "minecraft:nether_star",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "naruto/otsutsuki",
+    "tier/4",
+    "palette/otsutsuki"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:otsutsuki/trial"
+    },
+    {
+      "structure": "naruto:end_city",
+      "hint": "Discover a End City."
+    },
+    {
+      "boss": "naruto:otsutsuki_invader",
+      "hint": "Defeat Ōtsutsuki Invader (/function naruto:summon/otsutsuki_invader)."
+    },
+    {
+      "craft": "naruto:craft_end_crystal",
+      "hint": "Craft a end crystal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "all_killing_ash_bones",
+      "name": "All-Killing Ash Bones",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 28
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "pierce": 1,
+        "damage": 5.9,
+        "scale_spirit": 0.012,
+        "effects": "wither:4:1"
+      },
+      "vfx": "naruto:otsutsuki/all_killing_ash_bones",
+      "tags": [
+        "palette/otsutsuki",
+        "category/otsutsuki"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:otsutsuki/trial"
+        },
+        {
+          "structure": "naruto:end_city",
+          "hint": "Discover a End City."
+        },
+        {
+          "boss": "naruto:otsutsuki_invader",
+          "hint": "Defeat Ōtsutsuki Invader (/function naruto:summon/otsutsuki_invader)."
+        },
+        {
+          "craft": "naruto:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "yomotsu_hirasaka",
+      "name": "Yomotsu Hirasaka",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 36.4,
+        "stamina": 14
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 18,
+        "radius": 3,
+        "damage": 15.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:otsutsuki/yomotsu_hirasaka",
+      "tags": [
+        "palette/otsutsuki",
+        "category/otsutsuki"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:otsutsuki/trial"
+        },
+        {
+          "structure": "naruto:end_city",
+          "hint": "Discover a End City."
+        },
+        {
+          "boss": "naruto:otsutsuki_invader",
+          "hint": "Defeat Ōtsutsuki Invader (/function naruto:summon/otsutsuki_invader)."
+        },
+        {
+          "craft": "naruto:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "hair_needle_senbon",
+      "name": "Hair Needle Senbon",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 30,
+        "range": 24,
+        "damage": 6.9,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:0"
+      },
+      "vfx": "naruto:otsutsuki/hair_needle_senbon",
+      "tags": [
+        "palette/otsutsuki",
+        "category/otsutsuki"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:otsutsuki/training",
+          "hint": "Complete the quest 'Ōtsutsuki Clan: Kekkei Mōra — Training'."
+        }
+      ]
+    },
+    {
+      "id": "eight_hand_grasp",
+      "name": "Eight-Hand Grasp",
+      "requirements": {
+        "spirit": 83,
+        "mode": 44
+      },
+      "costs": {
+        "spirit": 38.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 10,
+        "pull": 1.2,
+        "damage": 10,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "naruto:otsutsuki/eight_hand_grasp",
+      "tags": [
+        "palette/otsutsuki",
+        "category/otsutsuki"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:otsutsuki/training",
+          "hint": "Complete the quest 'Ōtsutsuki Clan: Kekkei Mōra — Training'."
+        }
+      ]
+    },
+    {
+      "id": "rabbit_goddess_s_palm",
+      "name": "Rabbit Goddess's Palm",
+      "requirements": {
+        "spirit": 93,
+        "mode": 48
+      },
+      "costs": {
+        "spirit": 45.5,
+        "stamina": 14
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 2,
+        "damage": 27.8,
+        "scale_spirit": 0.012,
+        "effects": "weakness:6:0"
+      },
+      "vfx": "naruto:otsutsuki/rabbit_goddess_s_palm",
+      "tags": [
+        "palette/otsutsuki",
+        "category/otsutsuki"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:otsutsuki/awakening",
+          "hint": "Complete the quest 'Ōtsutsuki Clan: Kekkei Mōra — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "dimension_shift_ice_world",
+      "name": "Dimension Shift: Ice World",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 77,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 26,
+        "spirit": 16.8
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 10,
+        "duration": 120,
+        "interval": 20,
+        "freeze_seconds": 8,
+        "damage": 11.3,
+        "scale_spirit": 0.012,
+        "effects": "slowness:5:3"
+      },
+      "vfx": "naruto:otsutsuki/dimension_shift_ice_world",
+      "tags": [
+        "palette/otsutsuki",
+        "category/otsutsuki",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:otsutsuki/awakening"
+        }
+      ]
+    },
+    {
+      "id": "dimension_shift_lava_world",
+      "name": "Dimension Shift: Lava World",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 81,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 32,
+        "spirit": 16.8
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 10,
+        "duration": 120,
+        "interval": 20,
+        "fire_seconds": 10,
+        "damage": 13,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:otsutsuki/dimension_shift_lava_world",
+      "tags": [
+        "palette/otsutsuki",
+        "category/otsutsuki",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:otsutsuki/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "expansive_truth_seeking_ball",
+      "name": "Expansive Truth-Seeking Ball",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 85,
+        "mode": 42
+      },
+      "costs": {
+        "mode": 38,
+        "spirit": 14
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 10,
+        "launch": 0.5,
+        "explode": 5,
+        "damage": 60,
+        "scale_spirit": 0.012,
+        "effects": "wither:6:2"
+      },
+      "vfx": "naruto:otsutsuki/expansive_truth_seeking_ball",
+      "tags": [
+        "palette/otsutsuki",
+        "category/otsutsuki",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:otsutsuki/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "byakugan_mora",
+      "name": "Byakugan Mōra",
+      "requirements": {
+        "mode": 26,
+        "spirit": 71
+      },
+      "entry_cost": 28,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 28.0
+        },
+        {
+          "stat": "mode",
+          "add": 16.0
+        },
+        {
+          "stat": "defense",
+          "add": 12.0
+        }
+      ],
+      "aura_vfx": "naruto:otsutsuki/mode_1_aura",
+      "enter_vfx": "naruto:otsutsuki/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:otsutsuki/awakening",
+          "hint": "Complete the quest 'Ōtsutsuki Clan: Kekkei Mōra — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "rabbit_goddess",
+      "name": "Rabbit Goddess",
+      "requirements": {
+        "mode": 34,
+        "spirit": 77
+      },
+      "entry_cost": 36,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 42.0
+        },
+        {
+          "stat": "mode",
+          "add": 26.0
+        },
+        {
+          "stat": "defense",
+          "add": 18.0
+        },
+        {
+          "stat": "hp",
+          "add": 14.0
+        }
+      ],
+      "aura_vfx": "naruto:otsutsuki/mode_2_aura",
+      "enter_vfx": "naruto:otsutsuki/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:otsutsuki/stage_2",
+          "hint": "Complete the quest 'Ōtsutsuki Clan: Kekkei Mōra — Rabbit Goddess'."
+        }
+      ]
+    },
+    {
+      "id": "progenitor_of_chakra",
+      "name": "Progenitor of Chakra",
+      "requirements": {
+        "mode": 42,
+        "spirit": 83
+      },
+      "entry_cost": 44,
+      "drain": 7,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 58.0
+        },
+        {
+          "stat": "mode",
+          "add": 36.0
+        },
+        {
+          "stat": "defense",
+          "add": 26.0
+        },
+        {
+          "stat": "hp",
+          "add": 24.0
+        }
+      ],
+      "aura_vfx": "naruto:otsutsuki/mode_3_aura",
+      "enter_vfx": "naruto:otsutsuki/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:otsutsuki/stage_3",
+          "hint": "Complete the quest 'Ōtsutsuki Clan: Kekkei Mōra — Progenitor of Chakra'."
+        },
+        {
+          "boss": "naruto:otsutsuki_invader",
+          "count": 2,
+          "hint": "Defeat Ōtsutsuki Invader twice."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Queen of Curses",
+  "hint": "Holds all of Queen of Curses. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:rika"
+    ],
+    "abilities": [
+      "jjk:rika/rika_s_grasp",
+      "jjk:rika/cursed_energy_ray",
+      "jjk:rika/rika_s_fury",
+      "jjk:rika/crushing_embrace",
+      "jjk:rika/wailing",
+      "jjk:rika/pure_love_full_manifestation"
+    ],
+    "modes": []
+  }
+}

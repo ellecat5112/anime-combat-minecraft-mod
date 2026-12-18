@@ -1,0 +1,47 @@
+{
+  "name": "Godhood — Trial",
+  "description": "Prove you can wield Godhood.",
+  "prerequisites": [
+    "fma:philosophers_stone/trial",
+    "fma:the_promised_day/trial"
+  ],
+  "requirements": {
+    "spirit": 61
+  },
+  "objectives": [
+    {
+      "id": "o0",
+      "type": "kill_entity",
+      "target": "#fma:enemies",
+      "count": 40,
+      "description": "Defeat 40 homunculi and monsters"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 65,
+      "description": "Reach 65 Spirit"
+    },
+    {
+      "id": "use_philosophers_stone",
+      "type": "use_ability",
+      "target": "fma:philosophers_stone/circleless_transmutation",
+      "count": 5,
+      "description": "Use Circleless Transmutation 5 times"
+    },
+    {
+      "id": "use_the_promised_day",
+      "type": "use_ability",
+      "target": "fma:the_promised_day/eclipse",
+      "count": 5,
+      "description": "Use Eclipse 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

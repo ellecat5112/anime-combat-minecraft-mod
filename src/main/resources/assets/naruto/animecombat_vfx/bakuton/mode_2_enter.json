@@ -1,0 +1,81 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.firework_rocket.large_blast",
+      "volume": 1.2,
+      "pitch": 0.74
+    },
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:block.beacon.activate",
+      "volume": 0.6,
+      "pitch": 1.2
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "offset": [
+        0,
+        0.1,
+        0
+      ],
+      "start_radius": 0.5,
+      "end_radius": 6,
+      "duration": 10,
+      "segments": 48,
+      "color": "#FFD166"
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "delay": 3,
+      "offset": [
+        0,
+        1.0,
+        0
+      ],
+      "start_radius": 0.3,
+      "end_radius": 5,
+      "duration": 10,
+      "segments": 40,
+      "color": "#FF8A3D",
+      "tilt": 90
+    },
+    {
+      "type": "burst",
+      "anchor": "source",
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:explosion",
+      "count": 54,
+      "spread": 1.0,
+      "speed": 0.4
+    },
+    {
+      "type": "aura",
+      "anchor": "source",
+      "radius": 1.0,
+      "height": 2.6,
+      "duration": 20,
+      "particle": "minecraft:flame",
+      "density": 6,
+      "follow": true,
+      "color": "#FFD166"
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.45,
+      "shake_ticks": 8,
+      "fov_punch": 0.09,
+      "hitstop": 2,
+      "radius": 16
+    }
+  ]
+}

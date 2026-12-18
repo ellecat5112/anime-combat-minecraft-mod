@@ -1,0 +1,478 @@
+{
+  "name": "Tailed Beast: Shukaku the One-Tail",
+  "description": "The sand tanuki. Absolute sand defence and crushing sand coffins.",
+  "icon": "minecraft:dragon_breath",
+  "requirements": {
+    "defense": 40
+  },
+  "tags": [
+    "naruto/beast",
+    "tier/3",
+    "palette/beast1"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:one_tail/trial"
+    },
+    {
+      "structure": "naruto:desert_pyramid",
+      "hint": "Discover a Desert Pyramid."
+    },
+    {
+      "boss": "naruto:shukaku",
+      "hint": "Defeat Shukaku the One-Tail (/function naruto:summon/shukaku)."
+    },
+    {
+      "craft": "naruto:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sand_coffin",
+      "name": "Sand Coffin",
+      "requirements": {
+        "defense": 40
+      },
+      "costs": {
+        "stamina": 33
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:smooth_sandstone",
+        "damage": 6,
+        "scale_defense": 0.012,
+        "effects": "slowness:4:3"
+      },
+      "vfx": "naruto:one_tail/sand_coffin",
+      "tags": [
+        "palette/beast1",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:one_tail/trial"
+        },
+        {
+          "structure": "naruto:desert_pyramid",
+          "hint": "Discover a Desert Pyramid."
+        },
+        {
+          "boss": "naruto:shukaku",
+          "hint": "Defeat Shukaku the One-Tail (/function naruto:summon/shukaku)."
+        },
+        {
+          "craft": "naruto:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "sand_shuriken",
+      "name": "Sand Shuriken",
+      "requirements": {
+        "defense": 44
+      },
+      "costs": {
+        "stamina": 27
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 7,
+        "spread": 24,
+        "range": 24,
+        "damage": 4.8,
+        "scale_defense": 0.012
+      },
+      "vfx": "naruto:one_tail/sand_shuriken",
+      "tags": [
+        "palette/beast1",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:one_tail/trial"
+        },
+        {
+          "structure": "naruto:desert_pyramid",
+          "hint": "Discover a Desert Pyramid."
+        },
+        {
+          "boss": "naruto:shukaku",
+          "hint": "Defeat Shukaku the One-Tail (/function naruto:summon/shukaku)."
+        },
+        {
+          "craft": "naruto:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "ultimate_sand_shield",
+      "name": "Ultimate Sand Shield",
+      "requirements": {
+        "defense": 50
+      },
+      "costs": {
+        "stamina": 39
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 3,
+        "duration": 80,
+        "block": "minecraft:smooth_sandstone"
+      },
+      "vfx": "naruto:one_tail/ultimate_sand_shield",
+      "tags": [
+        "palette/beast1",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:one_tail/training",
+          "hint": "Complete the quest 'Tailed Beast: Shukaku the One-Tail — Training'."
+        }
+      ]
+    },
+    {
+      "id": "sand_burial",
+      "name": "Sand Burial",
+      "requirements": {
+        "defense": 58,
+        "spirit": 32
+      },
+      "costs": {
+        "stamina": 39
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 4,
+        "launch": 0.5,
+        "damage": 17.4,
+        "scale_defense": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "naruto:one_tail/sand_burial",
+      "tags": [
+        "palette/beast1",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:one_tail/training",
+          "hint": "Complete the quest 'Tailed Beast: Shukaku the One-Tail — Training'."
+        }
+      ]
+    },
+    {
+      "id": "wind_release_drilling_air_bullet",
+      "name": "Wind Release: Drilling Air Bullet",
+      "requirements": {
+        "defense": 68,
+        "spirit": 36
+      },
+      "costs": {
+        "stamina": 35.1
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "knockback": 1.6,
+        "damage": 24,
+        "scale_defense": 0.012
+      },
+      "vfx": "naruto:one_tail/wind_release_drilling_air_bullet",
+      "tags": [
+        "palette/beast1",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:one_tail/awakening",
+          "hint": "Complete the quest 'Tailed Beast: Shukaku the One-Tail — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "sand_waterfall_funeral",
+      "name": "Sand Waterfall Funeral",
+      "mode_stage": 1,
+      "requirements": {
+        "defense": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "stamina": 12
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 6,
+        "launch": 0.6,
+        "damage": 39.2,
+        "scale_defense": 0.012,
+        "effects": "slowness:4:3"
+      },
+      "vfx": "naruto:one_tail/sand_waterfall_funeral",
+      "tags": [
+        "palette/beast1",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:one_tail/awakening"
+        }
+      ]
+    },
+    {
+      "id": "imperial_funeral",
+      "name": "Imperial Funeral",
+      "mode_stage": 2,
+      "requirements": {
+        "defense": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "stamina": 14.4
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 8,
+        "duration": 120,
+        "interval": 20,
+        "damage": 9.6,
+        "scale_defense": 0.012,
+        "effects": "slowness:3:3"
+      },
+      "vfx": "naruto:one_tail/imperial_funeral",
+      "tags": [
+        "palette/beast1",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:one_tail/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "sand_tsunami",
+      "name": "Sand Tsunami",
+      "mode_stage": 3,
+      "requirements": {
+        "defense": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "stamina": 9.6
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 14,
+        "angle": 70,
+        "knockback": 2,
+        "damage": 43.2,
+        "scale_defense": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "naruto:one_tail/sand_tsunami",
+      "tags": [
+        "palette/beast1",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:one_tail/stage_3"
+        }
+      ]
+    },
+    {
+      "id": "tailed_beast_ball_sand",
+      "name": "Tailed Beast Ball: Sand",
+      "mode_stage": 4,
+      "requirements": {
+        "defense": 62,
+        "mode": 46
+      },
+      "costs": {
+        "mode": 42,
+        "stamina": 6
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 4,
+        "radius": 6,
+        "damage": 56,
+        "scale_defense": 0.012
+      },
+      "vfx": "naruto:one_tail/tailed_beast_ball_sand",
+      "tags": [
+        "palette/beast1",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:one_tail/stage_4"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "jinchuriki_cloak",
+      "name": "Jinchūriki Cloak",
+      "requirements": {
+        "mode": 22,
+        "defense": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 20.0
+        },
+        {
+          "stat": "hp",
+          "add": 14.0
+        },
+        {
+          "stat": "spirit",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:one_tail/mode_1_aura",
+      "enter_vfx": "naruto:one_tail/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:one_tail/awakening",
+          "hint": "Complete the quest 'Tailed Beast: Shukaku the One-Tail — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "version_1_sand_armour",
+      "name": "Version 1: Sand Armour",
+      "requirements": {
+        "mode": 30,
+        "defense": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 30.0
+        },
+        {
+          "stat": "hp",
+          "add": 20.0
+        },
+        {
+          "stat": "spirit",
+          "add": 16.0
+        }
+      ],
+      "aura_vfx": "naruto:one_tail/mode_2_aura",
+      "enter_vfx": "naruto:one_tail/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:one_tail/stage_2",
+          "hint": "Complete the quest 'Tailed Beast: Shukaku the One-Tail — Version 1: Sand Armour'."
+        }
+      ]
+    },
+    {
+      "id": "version_2",
+      "name": "Version 2",
+      "requirements": {
+        "mode": 38,
+        "defense": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 40.0
+        },
+        {
+          "stat": "hp",
+          "add": 26.0
+        },
+        {
+          "stat": "spirit",
+          "add": 22.0
+        }
+      ],
+      "aura_vfx": "naruto:one_tail/mode_3_aura",
+      "enter_vfx": "naruto:one_tail/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:one_tail/stage_3",
+          "hint": "Complete the quest 'Tailed Beast: Shukaku the One-Tail — Version 2'."
+        }
+      ]
+    },
+    {
+      "id": "shukaku_full_release",
+      "name": "Shukaku Full Release",
+      "requirements": {
+        "mode": 46,
+        "defense": 64
+      },
+      "entry_cost": 50,
+      "drain": 7.5,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 54.0
+        },
+        {
+          "stat": "hp",
+          "add": 36.0
+        },
+        {
+          "stat": "spirit",
+          "add": 30.0
+        }
+      ],
+      "aura_vfx": "naruto:one_tail/mode_4_aura",
+      "enter_vfx": "naruto:one_tail/mode_4_enter",
+      "unlock": [
+        {
+          "quest": "naruto:one_tail/stage_4",
+          "hint": "Complete the quest 'Tailed Beast: Shukaku the One-Tail — Shukaku Full Release'."
+        },
+        {
+          "boss": "naruto:shukaku",
+          "count": 2,
+          "hint": "Defeat Shukaku the One-Tail twice."
+        }
+      ]
+    }
+  ]
+}

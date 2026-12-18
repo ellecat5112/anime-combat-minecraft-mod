@@ -1,0 +1,34 @@
+{
+  "name": "Shōton: Crystal Release — Training",
+  "description": "Drill the basics of Shōton: Crystal Release.",
+  "prerequisites": [
+    "naruto:shoton/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:shoton/crystal_shards",
+      "count": 10,
+      "description": "Use Crystal Shards 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:shoton/crystal_prison",
+      "count": 6,
+      "description": "Use Crystal Prison 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

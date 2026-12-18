@@ -1,0 +1,16 @@
+{
+  "name": "Path of Needle Grudge",
+  "description": "Every step of Needle Grudge, from the trial to its mastery.",
+  "steps": [
+    "jjk:grade3_doll/trial",
+    "jjk:grade3_doll/training",
+    "jjk:grade3_doll/awakening",
+    "jjk:grade3_doll/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

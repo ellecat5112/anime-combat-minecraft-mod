@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "fma:item/contract/contract_chimera_dog",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -9807302
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -1186096
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -13722625
+      }
+    ]
+  }
+}

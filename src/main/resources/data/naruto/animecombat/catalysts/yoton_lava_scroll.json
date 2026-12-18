@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Yōton: Lava Release",
+  "hint": "A sealed scroll holding all of Yōton: Lava Release. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:yoton_lava"
+    ],
+    "abilities": [
+      "naruto:yoton_lava/melting_apparition",
+      "naruto:yoton_lava/quicklime_congealing",
+      "naruto:yoton_lava/lava_globs",
+      "naruto:yoton_lava/scorching_stream_rock",
+      "naruto:yoton_lava/lava_monster",
+      "naruto:yoton_lava/rubber_wall",
+      "naruto:yoton_lava/lava_flood",
+      "naruto:yoton_lava/volcanic_eruption"
+    ],
+    "modes": [
+      "naruto:yoton_lava/molten_chakra",
+      "naruto:yoton_lava/magma_mantle",
+      "naruto:yoton_lava/volcanic_titan"
+    ]
+  }
+}

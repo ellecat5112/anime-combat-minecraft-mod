@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Jōgan: Pure Eye",
+  "hint": "A sealed scroll holding all of Jōgan: Pure Eye. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:jogan"
+    ],
+    "abilities": [
+      "naruto:jogan/chakra_sight_strike",
+      "naruto:jogan/boundary_rift",
+      "naruto:jogan/karma_seal_pulse",
+      "naruto:jogan/dimensional_severance",
+      "naruto:jogan/pure_eye_barrier",
+      "naruto:jogan/planetary_rasengan",
+      "naruto:jogan/golden_wheel_rebirth_explosion",
+      "naruto:jogan/truth_seeking_gravity_spheres"
+    ],
+    "modes": [
+      "naruto:jogan/jogan",
+      "naruto:jogan/tenseigan",
+      "naruto:jogan/tenseigan_chakra_mode"
+    ]
+  }
+}

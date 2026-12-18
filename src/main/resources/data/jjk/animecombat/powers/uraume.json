@@ -1,0 +1,241 @@
+{
+  "name": "Ice Formation",
+  "description": "Uraume, Sukuna's loyal servant since the Heian era, whose ice freezes what it touches in an instant.",
+  "icon": "minecraft:ender_eye",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/curse_user",
+    "tier/4",
+    "palette/frost"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:uraume/trial",
+      "hint": "Complete the quest 'Ice Formation — Trial'."
+    },
+    {
+      "structure": "jjk:pillager_outpost",
+      "hint": "Discover a Pillager Outpost."
+    },
+    {
+      "boss": "jjk:uraume",
+      "hint": "Exorcise Uraume (/function jjk:summon/uraume)."
+    },
+    {
+      "craft": "jjk:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "icefall",
+      "name": "Icefall",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 45.5
+      },
+      "cooldown": 84,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 26,
+        "radius": 4.1,
+        "launch": 0.5,
+        "freeze_seconds": 4,
+        "damage": 24.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:uraume/icefall",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:uraume/trial",
+          "hint": "Complete the quest 'Ice Formation — Trial'."
+        },
+        {
+          "structure": "jjk:pillager_outpost",
+          "hint": "Discover a Pillager Outpost."
+        },
+        {
+          "boss": "jjk:uraume",
+          "hint": "Exorcise Uraume (/function jjk:summon/uraume)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "frost_calm",
+      "name": "Frost Calm",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 31.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 9,
+        "angle": 70,
+        "freeze_seconds": 6,
+        "damage": 17.5,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "jjk:uraume/frost_calm",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:uraume/trial",
+          "hint": "Complete the quest 'Ice Formation — Trial'."
+        },
+        {
+          "structure": "jjk:pillager_outpost",
+          "hint": "Discover a Pillager Outpost."
+        },
+        {
+          "boss": "jjk:uraume",
+          "hint": "Exorcise Uraume (/function jjk:summon/uraume)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "ice_spear",
+      "name": "Ice Spear",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 24.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "freeze_seconds": 3,
+        "damage": 21.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:uraume/ice_spear",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:uraume/training",
+          "hint": "Complete the quest 'Ice Formation — Training'."
+        }
+      ]
+    },
+    {
+      "id": "glacier_wall",
+      "name": "Glacier Wall",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 5,
+        "height": 3,
+        "duration": 100,
+        "block": "minecraft:packed_ice",
+        "damage": 6.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:uraume/glacier_wall",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:uraume/training",
+          "hint": "Complete the quest 'Ice Formation — Training'."
+        }
+      ]
+    },
+    {
+      "id": "direct_cold",
+      "name": "Direct Cold",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 35,
+        "stamina": 14
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "freeze_seconds": 4,
+        "damage": 21.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:uraume/direct_cold",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:uraume/awakening",
+          "hint": "Complete the quest 'Ice Formation — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "ultimate_frost_calm",
+      "name": "Ultimate: Frost Calm",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 6.1,
+        "knockback": 0.6,
+        "freeze_seconds": 10,
+        "damage": 46.2,
+        "scale_spirit": 0.012,
+        "effects": "slowness:4:3"
+      },
+      "vfx": "jjk:uraume/ultimate_frost_calm",
+      "tags": [
+        "category/curse_user",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:uraume/mastery",
+          "hint": "Complete the quest 'Ice Formation — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

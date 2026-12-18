@@ -1,0 +1,16 @@
+{
+  "name": "Path of Rat King's Plague",
+  "description": "Every step of Rat King's Plague, from the trial to its mastery.",
+  "steps": [
+    "jjk:grade1_rat/trial",
+    "jjk:grade1_rat/training",
+    "jjk:grade1_rat/awakening",
+    "jjk:grade1_rat/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

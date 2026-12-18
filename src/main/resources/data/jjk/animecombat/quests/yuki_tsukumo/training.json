@@ -1,0 +1,34 @@
+{
+  "name": "Star Rage — Training",
+  "description": "Drill the basics of Star Rage.",
+  "prerequisites": [
+    "jjk:yuki_tsukumo/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:yuki_tsukumo/massive_punch",
+      "count": 10,
+      "description": "Use Massive Punch 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:yuki_tsukumo/garuda",
+      "count": 6,
+      "description": "Use Garuda 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

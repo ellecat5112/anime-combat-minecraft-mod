@@ -1,0 +1,15 @@
+{
+  "name": "Path of Rebound",
+  "description": "Every step of Rebound, from the trial to its mastery.",
+  "steps": [
+    "fma:rebound/trial",
+    "fma:rebound/training",
+    "fma:rebound/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

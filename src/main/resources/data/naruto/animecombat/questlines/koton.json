@@ -1,0 +1,17 @@
+{
+  "name": "Path of Kōton",
+  "description": "Every step of Kōton: Steel Release, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:koton/trial",
+    "naruto:koton/training",
+    "naruto:koton/awakening",
+    "naruto:koton/stage_2",
+    "naruto:koton/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

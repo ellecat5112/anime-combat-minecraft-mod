@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Iron Palm",
+  "hint": "Holds all of Iron Palm. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:araru_li"
+    ],
+    "abilities": [
+      "jjk:araru_li/iron_palm",
+      "jjk:araru_li/step_in",
+      "jjk:araru_li/palm_wave",
+      "jjk:araru_li/stance",
+      "jjk:araru_li/sweep",
+      "jjk:araru_li/hundred_palms"
+    ],
+    "modes": []
+  }
+}

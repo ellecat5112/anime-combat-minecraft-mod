@@ -1,0 +1,16 @@
+{
+  "name": "Path of Finger's Hunger",
+  "description": "Every step of Finger's Hunger, from the trial to its mastery.",
+  "steps": [
+    "jjk:finger_bearer/trial",
+    "jjk:finger_bearer/training",
+    "jjk:finger_bearer/awakening",
+    "jjk:finger_bearer/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

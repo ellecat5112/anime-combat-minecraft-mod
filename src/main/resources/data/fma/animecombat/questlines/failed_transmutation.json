@@ -1,0 +1,15 @@
+{
+  "name": "Path of Rebounded Flesh",
+  "description": "Every step of Rebounded Flesh, from the trial to its mastery.",
+  "steps": [
+    "fma:failed_transmutation/trial",
+    "fma:failed_transmutation/training",
+    "fma:failed_transmutation/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Path of Acid Release",
+  "description": "Every step of Acid Release: Corrosion, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:acid_release/trial",
+    "naruto:acid_release/training",
+    "naruto:acid_release/awakening",
+    "naruto:acid_release/stage_2",
+    "naruto:acid_release/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

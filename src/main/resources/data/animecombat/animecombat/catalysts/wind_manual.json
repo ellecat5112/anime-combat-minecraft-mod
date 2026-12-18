@@ -1,0 +1,9 @@
+{
+  "name": "Wind Manual",
+  "hint": "Reward for 'First Steps'.",
+  "unlocks": {
+    "fighting_styles": [
+      "wind_dance"
+    ]
+  }
+}

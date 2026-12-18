@@ -1,0 +1,34 @@
+{
+  "name": "Alkahestry — Training",
+  "description": "Drill the basics of Alkahestry.",
+  "prerequisites": [
+    "fma:alkahestry/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:alkahestry/kunai_points",
+      "count": 10,
+      "description": "Use Kunai Points 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:alkahestry/remote_transmutation",
+      "count": 6,
+      "description": "Use Remote Transmutation 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

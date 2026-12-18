@@ -1,0 +1,20 @@
+{
+  "name": "Technique Scroll: Boar Synthesis",
+  "hint": "Holds all of Boar Synthesis. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "fma:chimera_boar"
+    ],
+    "abilities": [
+      "fma:chimera_boar/quill_spray",
+      "fma:chimera_boar/tusk_charge",
+      "fma:chimera_boar/rooting",
+      "fma:chimera_boar/quill_storm"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Path of Divine Dog",
+  "description": "Every step of Divine Dog: White, from the trial to its mastery.",
+  "steps": [
+    "jjk:divine_dog_white/trial",
+    "jjk:divine_dog_white/training",
+    "jjk:divine_dog_white/awakening",
+    "jjk:divine_dog_white/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

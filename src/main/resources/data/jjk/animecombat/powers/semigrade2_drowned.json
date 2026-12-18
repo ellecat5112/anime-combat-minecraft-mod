@@ -1,0 +1,204 @@
+{
+  "name": "Waterlogged",
+  "description": "A semi-grade 2 curse of the river, swollen and dripping.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "hp": 22
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/2",
+    "palette/tide"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:semigrade2_drowned/trial",
+      "hint": "Complete the quest 'Waterlogged — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "waterlogged_grip",
+      "name": "Waterlogged Grip",
+      "requirements": {
+        "hp": 22
+      },
+      "costs": {
+        "stamina": 20
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 5,
+        "pull": 1.2,
+        "damage": 4.3,
+        "scale_hp": 0.012,
+        "effects": "slowness:2:0"
+      },
+      "vfx": "jjk:semigrade2_drowned/waterlogged_grip",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade2_drowned/trial",
+          "hint": "Complete the quest 'Waterlogged — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "brine_spit",
+      "name": "Brine Spit",
+      "requirements": {
+        "hp": 24
+      },
+      "costs": {
+        "stamina": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 11,
+        "scale_hp": 0.012,
+        "effects": "slowness:2:0"
+      },
+      "vfx": "jjk:semigrade2_drowned/brine_spit",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade2_drowned/trial",
+          "hint": "Complete the quest 'Waterlogged — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "undertow",
+      "name": "Undertow",
+      "requirements": {
+        "hp": 27
+      },
+      "costs": {
+        "stamina": 35
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "damage": 2.5,
+        "scale_hp": 0.012,
+        "effects": "slowness:2:1"
+      },
+      "vfx": "jjk:semigrade2_drowned/undertow",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade2_drowned/training",
+          "hint": "Complete the quest 'Waterlogged — Training'."
+        }
+      ]
+    },
+    {
+      "id": "bloat_burst",
+      "name": "Bloat Burst",
+      "requirements": {
+        "hp": 31,
+        "spirit": 23
+      },
+      "costs": {
+        "stamina": 32.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1,
+        "damage": 10.8,
+        "scale_hp": 0.012,
+        "effects": "nausea:2:0"
+      },
+      "vfx": "jjk:semigrade2_drowned/bloat_burst",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade2_drowned/training",
+          "hint": "Complete the quest 'Waterlogged — Training'."
+        }
+      ]
+    },
+    {
+      "id": "sink",
+      "name": "Sink",
+      "requirements": {
+        "hp": 36,
+        "spirit": 27
+      },
+      "costs": {
+        "stamina": 27.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 7.7,
+        "scale_hp": 0.012
+      },
+      "vfx": "jjk:semigrade2_drowned/sink",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade2_drowned/awakening",
+          "hint": "Complete the quest 'Waterlogged — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "drowning_pool",
+      "name": "Drowning Pool",
+      "requirements": {
+        "hp": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "pull": 0.3,
+        "damage": 3.9,
+        "scale_hp": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "jjk:semigrade2_drowned/drowning_pool",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade2_drowned/mastery",
+          "hint": "Complete the quest 'Waterlogged — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

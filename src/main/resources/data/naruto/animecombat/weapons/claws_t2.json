@@ -1,0 +1,33 @@
+{
+  "name": "Claws & Knuckle Blades (Rare)",
+  "description": "Ninja tools of the claws & knuckle blades family, tier 2.",
+  "icon": "naruto:chakra_blade",
+  "requirements": {
+    "stamina": 25,
+    "spirit": 15
+  },
+  "items": [
+    "#naruto:weapons/claws_t2"
+  ],
+  "damage_bonus": 1.0,
+  "synergies": [
+    {
+      "power": "naruto:taijutsu",
+      "damage_multiplier": 1.16
+    },
+    {
+      "power": "naruto:raiton",
+      "damage_multiplier": 1.16
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:academy/claws",
+      "hint": "Complete the Academy lesson: Claws & Knuckle Blades."
+    },
+    {
+      "structure": "naruto:pillager_outpost",
+      "hint": "Discover a Pillager Outpost."
+    }
+  ]
+}

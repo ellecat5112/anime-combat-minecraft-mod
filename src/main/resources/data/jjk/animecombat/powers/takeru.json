@@ -1,0 +1,195 @@
+{
+  "name": "Cursed Corpse: Takeru",
+  "description": "A cursed corpse sewn by Principal Yaga. Its abilities are the pack's own design.",
+  "icon": "minecraft:white_wool",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "jjk/corpse",
+    "tier/2",
+    "palette/puppet",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:takeru/trial",
+      "hint": "Complete the quest 'Cursed Corpse: Takeru — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "stitched_fist",
+      "name": "Stitched Fist",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 20
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "knockback": 1.2,
+        "damage": 8.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:takeru/stitched_fist",
+      "tags": [
+        "category/corpse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:takeru/trial",
+          "hint": "Complete the quest 'Cursed Corpse: Takeru — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "lunge",
+      "name": "Lunge",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 17.5
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 9.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:takeru/lunge",
+      "tags": [
+        "category/corpse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:takeru/trial",
+          "hint": "Complete the quest 'Cursed Corpse: Takeru — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "core_pulse",
+      "name": "Core Pulse",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1,
+        "damage": 10.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:takeru/core_pulse",
+      "tags": [
+        "category/corpse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:takeru/training",
+          "hint": "Complete the quest 'Cursed Corpse: Takeru — Training'."
+        }
+      ]
+    },
+    {
+      "id": "guard",
+      "name": "Guard",
+      "requirements": {
+        "stamina": 31,
+        "hp": 23
+      },
+      "costs": {
+        "stamina": 38.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 10
+      },
+      "vfx": "jjk:takeru/guard",
+      "tags": [
+        "category/corpse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:takeru/training",
+          "hint": "Complete the quest 'Cursed Corpse: Takeru — Training'."
+        }
+      ]
+    },
+    {
+      "id": "throw",
+      "name": "Throw",
+      "requirements": {
+        "stamina": 36,
+        "hp": 27
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 6,
+        "pull": 1.2,
+        "launch": 0.6,
+        "damage": 5.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:takeru/throw",
+      "tags": [
+        "category/corpse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:takeru/awakening",
+          "hint": "Complete the quest 'Cursed Corpse: Takeru — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "core_overload",
+      "name": "Core Overload",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5.3,
+        "knockback": 1.6,
+        "explode": 1,
+        "damage": 20.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:takeru/core_overload",
+      "tags": [
+        "category/corpse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:takeru/mastery",
+          "hint": "Complete the quest 'Cursed Corpse: Takeru — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

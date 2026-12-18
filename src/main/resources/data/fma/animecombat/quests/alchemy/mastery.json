@@ -1,0 +1,29 @@
+{
+  "name": "Alchemy: Understanding, Deconstruction, Reconstruction — Mastery",
+  "description": "Master Alchemy: Understanding, Deconstruction, Reconstruction and unlock its ultimate technique: Grand Transmutation.",
+  "prerequisites": [
+    "fma:alchemy/training"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:alchemy/pit",
+      "count": 5,
+      "description": "Use Pit 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

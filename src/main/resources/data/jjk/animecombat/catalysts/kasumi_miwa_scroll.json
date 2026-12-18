@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: New Shadow Style: Miwa",
+  "hint": "Holds all of New Shadow Style: Miwa. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:kasumi_miwa"
+    ],
+    "abilities": [
+      "jjk:kasumi_miwa/simple_domain",
+      "jjk:kasumi_miwa/batto",
+      "jjk:kasumi_miwa/quick_draw",
+      "jjk:kasumi_miwa/parry",
+      "jjk:kasumi_miwa/feint",
+      "jjk:kasumi_miwa/simple_domain_batto_sword_drawing"
+    ],
+    "modes": []
+  }
+}

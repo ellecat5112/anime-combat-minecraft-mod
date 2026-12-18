@@ -1,0 +1,40 @@
+{
+  "name": "Miracles — Awakening",
+  "description": "Draw out the rest of Miracles.",
+  "prerequisites": [
+    "jjk:haruto_shigemo/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:haruto_shigemo/fluke_dodge",
+      "count": 5,
+      "description": "Use Fluke Dodge 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:haruto_shigemo/stolen_fortune",
+      "count": 5,
+      "description": "Use Stolen Fortune 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

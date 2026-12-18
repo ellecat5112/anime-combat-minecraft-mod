@@ -1,0 +1,29 @@
+{
+  "name": "Blood Release: Crimson Arts — Trial",
+  "description": "Prove you can wield Blood Release: Crimson Arts.",
+  "requirements": {
+    "hp": 18
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:hp",
+      "count": 22,
+      "description": "Reach 22 Hp"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:witch",
+      "count": 10,
+      "description": "Defeat 10 witchs"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

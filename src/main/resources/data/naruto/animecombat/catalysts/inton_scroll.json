@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Inton: Yin Release",
+  "hint": "A sealed scroll holding all of Inton: Yin Release. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:inton"
+    ],
+    "abilities": [
+      "naruto:inton/spirit_lash",
+      "naruto:inton/shadow_bind",
+      "naruto:inton/phantom_chains",
+      "naruto:inton/nightmare_vision",
+      "naruto:inton/mind_body_disturbance",
+      "naruto:inton/soul_severance",
+      "naruto:inton/dreamscape",
+      "naruto:inton/yin_annihilation"
+    ],
+    "modes": [
+      "naruto:inton/spirit_awakening",
+      "naruto:inton/shade_form",
+      "naruto:inton/yin_seal_release"
+    ]
+  }
+}

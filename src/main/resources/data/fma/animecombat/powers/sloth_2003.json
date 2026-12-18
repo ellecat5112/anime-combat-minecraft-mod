@@ -1,0 +1,182 @@
+{
+  "name": "Sloth (2003): Liquid Body",
+  "description": "The first anime's Sloth: a homunculus whose body turns to water at will. She drowns her enemies from the inside and lets blades pass through her.",
+  "icon": "minecraft:redstone",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "fma/homunculus",
+    "tier/3",
+    "palette/water"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:sloth_2003/trial",
+      "hint": "Complete the quest 'Sloth (2003): Liquid Body — Trial'."
+    },
+    {
+      "structure": "fma:ancient_city",
+      "hint": "Discover a Ancient City."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "drowning_embrace",
+      "name": "Drowning Embrace",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:blue_stained_glass",
+        "damage": 6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:sloth_2003/drowning_embrace",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:sloth_2003/trial",
+          "hint": "Complete the quest 'Sloth (2003): Liquid Body — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        }
+      ]
+    },
+    {
+      "id": "tide_lash",
+      "name": "Tide Lash",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 27
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 7,
+        "angle": 70,
+        "knockback": 1.4,
+        "damage": 13,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:sloth_2003/tide_lash",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:sloth_2003/trial",
+          "hint": "Complete the quest 'Sloth (2003): Liquid Body — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        }
+      ]
+    },
+    {
+      "id": "liquid_body",
+      "name": "Liquid Body",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 43.5
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 16,
+        "self_effects": "resistance:6:1"
+      },
+      "vfx": "fma:sloth_2003/liquid_body",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:sloth_2003/training",
+          "hint": "Complete the quest 'Sloth (2003): Liquid Body — Training'."
+        }
+      ]
+    },
+    {
+      "id": "flood_spear",
+      "name": "Flood Spear",
+      "requirements": {
+        "spirit": 58,
+        "hp": 32
+      },
+      "costs": {
+        "spirit": 31.2
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "damage": 22.6,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:0"
+      },
+      "vfx": "fma:sloth_2003/flood_spear",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:sloth_2003/training",
+          "hint": "Complete the quest 'Sloth (2003): Liquid Body — Training'."
+        }
+      ]
+    },
+    {
+      "id": "deluge",
+      "name": "Deluge",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 8,
+        "duration": 100,
+        "interval": 20,
+        "damage": 8.5,
+        "scale_spirit": 0.012,
+        "effects": "slowness:4:2,nausea:3:0"
+      },
+      "vfx": "fma:sloth_2003/deluge",
+      "tags": [
+        "category/homunculus",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:sloth_2003/mastery",
+          "hint": "Complete the quest 'Sloth (2003): Liquid Body — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

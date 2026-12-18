@@ -1,0 +1,15 @@
+{
+  "name": "Path of Ouroboros",
+  "description": "Every step of Ouroboros, from the trial to its mastery.",
+  "steps": [
+    "fma:ouroboros/trial",
+    "fma:ouroboros/training",
+    "fma:ouroboros/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Jiton: Magnet Release",
+  "hint": "A sealed scroll holding all of Jiton: Magnet Release. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:jiton"
+    ],
+    "abilities": [
+      "naruto:jiton/iron_sand_drizzle",
+      "naruto:jiton/iron_sand_spikes",
+      "naruto:jiton/magnetic_pull",
+      "naruto:jiton/iron_sand_wall",
+      "naruto:jiton/gold_dust_wave",
+      "naruto:jiton/iron_sand_world_method",
+      "naruto:jiton/magnetic_collapse",
+      "naruto:jiton/gold_dust_burial"
+    ],
+    "modes": [
+      "naruto:jiton/magnetic_field",
+      "naruto:jiton/iron_sand_armour",
+      "naruto:jiton/gold_dust_avalanche"
+    ]
+  }
+}

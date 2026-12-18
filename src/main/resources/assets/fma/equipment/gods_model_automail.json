@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "fma:gods_model_automail"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "fma:gods_model_automail"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Saiken the Six-Tails",
+  "description": "The acid slug.",
+  "entity": "minecraft:slime",
+  "tag": "naruto_saiken",
+  "min_damage_share": 0.2,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

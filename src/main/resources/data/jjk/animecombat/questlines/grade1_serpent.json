@@ -1,0 +1,16 @@
+{
+  "name": "Path of Deep Coil",
+  "description": "Every step of Deep Coil, from the trial to its mastery.",
+  "steps": [
+    "jjk:grade1_serpent/trial",
+    "jjk:grade1_serpent/training",
+    "jjk:grade1_serpent/awakening",
+    "jjk:grade1_serpent/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

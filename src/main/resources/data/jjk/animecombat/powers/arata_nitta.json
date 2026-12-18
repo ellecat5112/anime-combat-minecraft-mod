@@ -1,0 +1,186 @@
+{
+  "name": "Wound Lock",
+  "description": "Arata Nitta's technique stops a wound from getting any worse — a lifesaver in a field hospital.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/2",
+    "palette/heal"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:arata_nitta/trial",
+      "hint": "Complete the quest 'Wound Lock — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "wound_lock",
+      "name": "Wound Lock",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 31.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "resistance:10:1"
+      },
+      "vfx": "jjk:arata_nitta/wound_lock",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:arata_nitta/trial",
+          "hint": "Complete the quest 'Wound Lock — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "stabilise",
+      "name": "Stabilise",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 33.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 10
+      },
+      "vfx": "jjk:arata_nitta/stabilise",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:arata_nitta/trial",
+          "hint": "Complete the quest 'Wound Lock — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "field_dressing",
+      "name": "Field Dressing",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 36.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "regeneration:8:1"
+      },
+      "vfx": "jjk:arata_nitta/field_dressing",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:arata_nitta/training",
+          "hint": "Complete the quest 'Wound Lock — Training'."
+        }
+      ]
+    },
+    {
+      "id": "needle",
+      "name": "Needle",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 23.8,
+        "damage": 9.4,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:0"
+      },
+      "vfx": "jjk:arata_nitta/needle",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:arata_nitta/training",
+          "hint": "Complete the quest 'Wound Lock — Training'."
+        }
+      ]
+    },
+    {
+      "id": "fall_back",
+      "name": "Fall Back",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 27.5,
+        "stamina": 10
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 7.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:arata_nitta/fall_back",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:arata_nitta/awakening",
+          "hint": "Complete the quest 'Wound Lock — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "triage_ward",
+      "name": "Triage Ward",
+      "requirements": {
+        "spirit": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 25,
+        "absorption": 15,
+        "self_effects": "regeneration:10:1"
+      },
+      "vfx": "jjk:arata_nitta/triage_ward",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:arata_nitta/mastery",
+          "hint": "Complete the quest 'Wound Lock — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

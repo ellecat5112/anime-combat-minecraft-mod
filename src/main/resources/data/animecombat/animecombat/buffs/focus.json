@@ -1,0 +1,15 @@
+{
+  "name": "Focus",
+  "modifiers": [
+    {
+      "stat": "spirit",
+      "add": 3
+    },
+    {
+      "stat": "mode",
+      "add": 2
+    }
+  ],
+  "duration": 1200,
+  "stacking": "refresh"
+}

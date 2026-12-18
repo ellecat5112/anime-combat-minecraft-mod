@@ -1,0 +1,29 @@
+{
+  "name": "Ratio Technique — Trial",
+  "description": "Prove you can wield Ratio Technique.",
+  "requirements": {
+    "stamina": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 40,
+      "description": "Reach 40 Stamina"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "jjk:spar/kento_nanami",
+      "count": 1,
+      "description": "Spar with Kento Nanami until they yield"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

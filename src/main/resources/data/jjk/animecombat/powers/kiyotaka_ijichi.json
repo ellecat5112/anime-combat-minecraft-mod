@@ -1,0 +1,198 @@
+{
+  "name": "Veil Technique",
+  "description": "Kiyotaka Ijichi, assistant supervisor and an expert at the barriers that hide sorcerers' battles from the world.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/2",
+    "palette/barrier"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:kiyotaka_ijichi/trial",
+      "hint": "Complete the quest 'Veil Technique — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "curtain",
+      "name": "Curtain",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 27.5
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 4,
+        "duration": 100,
+        "block": "minecraft:white_stained_glass"
+      },
+      "vfx": "jjk:kiyotaka_ijichi/curtain",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kiyotaka_ijichi/trial",
+          "hint": "Complete the quest 'Veil Technique — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "barrier_wall",
+      "name": "Barrier Wall",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 25
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 5,
+        "height": 3,
+        "duration": 100,
+        "block": "minecraft:white_stained_glass",
+        "damage": 3.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:kiyotaka_ijichi/barrier_wall",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kiyotaka_ijichi/trial",
+          "hint": "Complete the quest 'Veil Technique — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "ward_seal",
+      "name": "Ward Seal",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 32.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:white_stained_glass",
+        "damage": 5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:kiyotaka_ijichi/ward_seal",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kiyotaka_ijichi/training",
+          "hint": "Complete the quest 'Veil Technique — Training'."
+        }
+      ]
+    },
+    {
+      "id": "retreat",
+      "name": "Retreat",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 25,
+        "stamina": 10
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 7.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:kiyotaka_ijichi/retreat",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kiyotaka_ijichi/training",
+          "hint": "Complete the quest 'Veil Technique — Training'."
+        }
+      ]
+    },
+    {
+      "id": "supervisor_s_order",
+      "name": "Supervisor's Order",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 41.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:10:1"
+      },
+      "vfx": "jjk:kiyotaka_ijichi/supervisor_s_order",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kiyotaka_ijichi/awakening",
+          "hint": "Complete the quest 'Veil Technique — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "veil_total_cover",
+      "name": "Veil: Total Cover",
+      "requirements": {
+        "spirit": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 7,
+        "duration": 160,
+        "block": "minecraft:white_stained_glass"
+      },
+      "vfx": "jjk:kiyotaka_ijichi/veil_total_cover",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kiyotaka_ijichi/mastery",
+          "hint": "Complete the quest 'Veil Technique — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

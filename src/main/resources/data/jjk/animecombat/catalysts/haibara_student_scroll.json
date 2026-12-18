@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Sunny Fist",
+  "hint": "Holds all of Sunny Fist. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:haibara_student"
+    ],
+    "abilities": [
+      "jjk:haibara_student/big_smile_punch",
+      "jjk:haibara_student/rising_kick",
+      "jjk:haibara_student/can_do_spirit",
+      "jjk:haibara_student/charge",
+      "jjk:haibara_student/bright_burst",
+      "jjk:haibara_student/never_give_up"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Blood Manipulation: Choso — Training",
+  "description": "Drill the basics of Blood Manipulation: Choso.",
+  "prerequisites": [
+    "jjk:choso/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:choso/piercing_blood",
+      "count": 10,
+      "description": "Use Piercing Blood 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:choso/supernova",
+      "count": 6,
+      "description": "Use Supernova 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

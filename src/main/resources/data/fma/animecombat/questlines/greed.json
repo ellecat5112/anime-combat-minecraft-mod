@@ -1,0 +1,15 @@
+{
+  "name": "Path of Greed",
+  "description": "Every step of Greed: The Ultimate Shield, from the trial to its mastery.",
+  "steps": [
+    "fma:greed/trial",
+    "fma:greed/training",
+    "fma:greed/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Womb Domain — Mastery",
+  "description": "Master Womb Domain and unlock its Domain Expansion: Domain Expansion: Incomplete Womb.",
+  "prerequisites": [
+    "jjk:cursed_womb/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:cursed_womb/howl_of_the_unborn",
+      "count": 5,
+      "description": "Use Howl of the Unborn 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "again",
+      "type": "kill_entity",
+      "target": "#jjk:curses",
+      "count": 22,
+      "description": "Exorcise 22 cursed spirits"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

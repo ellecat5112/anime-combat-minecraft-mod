@@ -1,0 +1,367 @@
+{
+  "name": "Raiton: Lightning Release",
+  "description": "The lightning nature. Fast, piercing and paralysing: bolts, armour and lightning blades.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "tags": [
+    "naruto/nature",
+    "tier/1",
+    "palette/lightning"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:raiton/trial"
+    }
+  ],
+  "abilities": [
+    {
+      "id": "chidori_stream",
+      "name": "Chidori Stream",
+      "requirements": {
+        "spirit": 10
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 3.5,
+        "knockback": 0.6,
+        "damage": 6,
+        "scale_spirit": 0.012,
+        "effects": "slowness:1.5:2"
+      },
+      "vfx": "naruto:raiton/chidori_stream",
+      "tags": [
+        "palette/lightning",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:raiton/trial"
+        }
+      ]
+    },
+    {
+      "id": "lightning_ball",
+      "name": "Lightning Ball",
+      "requirements": {
+        "spirit": 12
+      },
+      "costs": {
+        "spirit": 12
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 7.6,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:1"
+      },
+      "vfx": "naruto:raiton/lightning_ball",
+      "tags": [
+        "palette/lightning",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:raiton/trial"
+        }
+      ]
+    },
+    {
+      "id": "false_darkness",
+      "name": "False Darkness",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 28.6
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "damage": 9,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:1"
+      },
+      "vfx": "naruto:raiton/false_darkness",
+      "tags": [
+        "palette/lightning",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:raiton/training",
+          "hint": "Complete the quest 'Raiton: Lightning Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "lightning_hound",
+      "name": "Lightning Hound",
+      "requirements": {
+        "spirit": 19,
+        "stamina": 17
+      },
+      "costs": {
+        "spirit": 18,
+        "stamina": 8
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 12,
+        "damage": 7.4,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:1"
+      },
+      "vfx": "naruto:raiton/lightning_hound",
+      "tags": [
+        "palette/lightning",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:raiton/training",
+          "hint": "Complete the quest 'Raiton: Lightning Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "kirin_spark",
+      "name": "Kirin Spark",
+      "requirements": {
+        "spirit": 24,
+        "stamina": 21
+      },
+      "costs": {
+        "spirit": 28
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 3.5,
+        "launch": 0.5,
+        "damage": 9.2,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:2"
+      },
+      "vfx": "naruto:raiton/kirin_spark",
+      "tags": [
+        "palette/lightning",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:raiton/awakening",
+          "hint": "Complete the quest 'Raiton: Lightning Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "chidori",
+      "name": "Chidori",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 16,
+        "mode": 14
+      },
+      "costs": {
+        "mode": 20,
+        "spirit": 4.8
+      },
+      "cooldown": 57,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 13.7,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:2"
+      },
+      "vfx": "naruto:raiton/chidori",
+      "tags": [
+        "palette/lightning",
+        "category/nature",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:raiton/awakening"
+        }
+      ]
+    },
+    {
+      "id": "raikiri",
+      "name": "Raikiri",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 20,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 26,
+        "spirit": 4.8
+      },
+      "cooldown": 57,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 12,
+        "damage": 19.2,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:3"
+      },
+      "vfx": "naruto:raiton/raikiri",
+      "tags": [
+        "palette/lightning",
+        "category/nature",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:raiton/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "kirin",
+      "name": "Kirin",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 24,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 32,
+        "spirit": 8
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 5,
+        "launch": 0.5,
+        "explode": 1,
+        "damage": 25.2,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:3"
+      },
+      "vfx": "naruto:raiton/kirin",
+      "tags": [
+        "palette/lightning",
+        "category/nature",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:raiton/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "lightning_chakra_mode",
+      "name": "Lightning Chakra Mode",
+      "requirements": {
+        "mode": 14,
+        "spirit": 16
+      },
+      "entry_cost": 22,
+      "drain": 3.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 5
+        },
+        {
+          "stat": "stamina",
+          "add": 2
+        },
+        {
+          "stat": "defense",
+          "add": 1
+        }
+      ],
+      "aura_vfx": "naruto:raiton/mode_1_aura",
+      "enter_vfx": "naruto:raiton/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:raiton/awakening",
+          "hint": "Complete the quest 'Raiton: Lightning Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "lightning_armour",
+      "name": "Lightning Armour",
+      "requirements": {
+        "mode": 22,
+        "spirit": 22
+      },
+      "entry_cost": 30,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 12.0
+        },
+        {
+          "stat": "defense",
+          "add": 6.0
+        },
+        {
+          "stat": "spirit",
+          "add": 4.0
+        }
+      ],
+      "aura_vfx": "naruto:raiton/mode_2_aura",
+      "enter_vfx": "naruto:raiton/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:raiton/stage_2",
+          "hint": "Complete the quest 'Raiton: Lightning Release — Lightning Armour'."
+        }
+      ]
+    },
+    {
+      "id": "thunder_god_form",
+      "name": "Thunder God Form",
+      "requirements": {
+        "mode": 30,
+        "spirit": 28
+      },
+      "entry_cost": 38,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 11
+        },
+        {
+          "stat": "stamina",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 3
+        }
+      ],
+      "aura_vfx": "naruto:raiton/mode_3_aura",
+      "enter_vfx": "naruto:raiton/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:raiton/stage_3",
+          "hint": "Complete the quest 'Raiton: Lightning Release — Thunder God Form'."
+        }
+      ]
+    }
+  ]
+}

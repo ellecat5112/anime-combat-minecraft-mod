@@ -1,0 +1,232 @@
+{
+  "name": "Greed: The Ultimate Shield",
+  "description": "The homunculus who wants everything. He rearranges the carbon of his own skin into a shell hard as diamond, from a patch on a fist to the whole body.",
+  "icon": "minecraft:redstone",
+  "requirements": {
+    "stamina": 65
+  },
+  "tags": [
+    "fma/homunculus",
+    "tier/4",
+    "palette/greed"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:greed/trial",
+      "hint": "Complete the quest 'Greed: The Ultimate Shield — Trial'."
+    },
+    {
+      "structure": "fma:ancient_city",
+      "hint": "Discover a Ancient City."
+    },
+    {
+      "boss": "fma:greed",
+      "hint": "Defeat Greed (/function fma:summon/greed)."
+    },
+    {
+      "craft": "fma:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "ultimate_shield",
+      "name": "Ultimate Shield",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {
+        "stamina": 43.8
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 20,
+        "self_effects": "resistance:8:2"
+      },
+      "vfx": "fma:greed/ultimate_shield",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:greed/trial",
+          "hint": "Complete the quest 'Greed: The Ultimate Shield — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "fma:greed",
+          "hint": "Defeat Greed (/function fma:summon/greed)."
+        },
+        {
+          "craft": "fma:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "carbon_claws",
+      "name": "Carbon Claws",
+      "requirements": {
+        "stamina": 69
+      },
+      "costs": {
+        "stamina": 24.5
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "damage": 32.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:greed/carbon_claws",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:greed/trial",
+          "hint": "Complete the quest 'Greed: The Ultimate Shield — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "fma:greed",
+          "hint": "Defeat Greed (/function fma:summon/greed)."
+        },
+        {
+          "craft": "fma:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "shield_breaker_rush",
+      "name": "Shield Breaker Rush",
+      "requirements": {
+        "stamina": 75
+      },
+      "costs": {
+        "stamina": 36.4
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 24.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:greed/shield_breaker_rush",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:greed/training",
+          "hint": "Complete the quest 'Greed: The Ultimate Shield — Training'."
+        }
+      ]
+    },
+    {
+      "id": "hardened_uppercut",
+      "name": "Hardened Uppercut",
+      "requirements": {
+        "stamina": 83,
+        "hp": 44
+      },
+      "costs": {
+        "stamina": 42
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 6,
+        "radius": 3,
+        "damage": 26.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:greed/hardened_uppercut",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:greed/training",
+          "hint": "Complete the quest 'Greed: The Ultimate Shield — Training'."
+        }
+      ]
+    },
+    {
+      "id": "carbon_skin",
+      "name": "Carbon Skin",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {},
+      "cooldown": 0,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "resistance:10:0"
+      },
+      "tags": [
+        "category/homunculus",
+        "animecombat:passive"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:greed/trial",
+          "hint": "Complete the quest 'Greed: The Ultimate Shield — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "fma:greed",
+          "hint": "Defeat Greed (/function fma:summon/greed)."
+        },
+        {
+          "craft": "fma:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "total_carbon_armor",
+      "name": "Total Carbon Armor",
+      "requirements": {
+        "stamina": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 160,
+        "radius": 2.5,
+        "absorption": 30
+      },
+      "vfx": "fma:greed/total_carbon_armor",
+      "tags": [
+        "category/homunculus",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:greed/mastery",
+          "hint": "Complete the quest 'Greed: The Ultimate Shield — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

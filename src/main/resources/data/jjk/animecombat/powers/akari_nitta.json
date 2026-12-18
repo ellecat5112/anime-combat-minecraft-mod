@@ -1,0 +1,193 @@
+{
+  "name": "Field Support",
+  "description": "Akari Nitta, assistant supervisor. She has no technique the story shows; this support kit is the pack's own. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 10
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/1",
+    "palette/barrier",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:akari_nitta/trial",
+      "hint": "Complete the quest 'Field Support — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "emergency_barrier",
+      "name": "Emergency Barrier",
+      "requirements": {
+        "spirit": 10
+      },
+      "costs": {
+        "spirit": 18
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 5,
+        "height": 3,
+        "duration": 100,
+        "block": "minecraft:white_stained_glass",
+        "damage": 2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:akari_nitta/emergency_barrier",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:akari_nitta/trial",
+          "hint": "Complete the quest 'Field Support — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "getaway_car",
+      "name": "Getaway Car",
+      "requirements": {
+        "spirit": 12
+      },
+      "costs": {
+        "spirit": 14,
+        "stamina": 8
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 6.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:akari_nitta/getaway_car",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:akari_nitta/trial",
+          "hint": "Complete the quest 'Field Support — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "flare",
+      "name": "Flare",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 8.1,
+        "scale_spirit": 0.012,
+        "effects": "glowing:10:0"
+      },
+      "vfx": "jjk:akari_nitta/flare",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:akari_nitta/training",
+          "hint": "Complete the quest 'Field Support — Training'."
+        }
+      ]
+    },
+    {
+      "id": "first_aid",
+      "name": "First Aid",
+      "requirements": {
+        "spirit": 19,
+        "stamina": 17
+      },
+      "costs": {
+        "spirit": 31
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 8
+      },
+      "vfx": "jjk:akari_nitta/first_aid",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:akari_nitta/training",
+          "hint": "Complete the quest 'Field Support — Training'."
+        }
+      ]
+    },
+    {
+      "id": "call_backup",
+      "name": "Call Backup",
+      "requirements": {
+        "spirit": 24,
+        "stamina": 21
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:8:1"
+      },
+      "vfx": "jjk:akari_nitta/call_backup",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:akari_nitta/awakening",
+          "hint": "Complete the quest 'Field Support — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "evacuation",
+      "name": "Evacuation",
+      "requirements": {
+        "spirit": 25,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 30
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 5,
+        "duration": 120,
+        "block": "minecraft:white_stained_glass"
+      },
+      "vfx": "jjk:akari_nitta/evacuation",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:akari_nitta/mastery",
+          "hint": "Complete the quest 'Field Support — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

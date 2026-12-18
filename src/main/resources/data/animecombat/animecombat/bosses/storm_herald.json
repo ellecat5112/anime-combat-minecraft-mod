@@ -1,0 +1,14 @@
+{
+  "name": "Storm Herald",
+  "description": "Any Breeze.",
+  "entity": "minecraft:breeze",
+  "min_damage_share": 0.2,
+  "repeat_rewards": true,
+  "rewards": [
+    {
+      "type": "resource",
+      "resource": "mode",
+      "amount": 25
+    }
+  ]
+}

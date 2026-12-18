@@ -1,0 +1,30 @@
+{
+  "name": "Scroll: Tailed Beast: Chōmei the Seven-Tails",
+  "hint": "A sealed scroll holding all of Tailed Beast: Chōmei the Seven-Tails. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:seven_tails"
+    ],
+    "abilities": [
+      "naruto:seven_tails/scale_powder",
+      "naruto:seven_tails/beetle_dive",
+      "naruto:seven_tails/insect_swarm",
+      "naruto:seven_tails/wing_gust",
+      "naruto:seven_tails/silk_cocoon",
+      "naruto:seven_tails/seven_tailed_flight",
+      "naruto:seven_tails/blinding_scale_storm",
+      "naruto:seven_tails/hornet_barrage",
+      "naruto:seven_tails/tailed_beast_ball_wing"
+    ],
+    "modes": [
+      "naruto:seven_tails/jinchuriki_cloak",
+      "naruto:seven_tails/version_1_wing_cloak",
+      "naruto:seven_tails/version_2",
+      "naruto:seven_tails/chomei_full_release"
+    ]
+  }
+}

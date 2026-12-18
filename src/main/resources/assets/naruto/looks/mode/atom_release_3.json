@@ -1,0 +1,44 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/atom_release_3_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/atom_release_3_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/atom_release_3_2.png",
+      "slim_texture": "naruto:textures/look/mode/atom_release_3_2_slim.png",
+      "inflate": 0.05,
+      "render": "glow"
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/atom_release_3_3",
+      "texture": "naruto:textures/look/mode/atom_release_3_3.png",
+      "render": "emissive",
+      "pulse": 0.3
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/atom_release_3_4.png",
+      "inflate": 0.8,
+      "render": "emissive",
+      "pulse": 0.4
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/atom_release_3_5.png",
+      "inflate": 1.1,
+      "render": "glow",
+      "pulse": 0.6
+    }
+  ]
+}

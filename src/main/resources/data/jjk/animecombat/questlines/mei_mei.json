@@ -1,0 +1,16 @@
+{
+  "name": "Path of Black Bird Manipulation",
+  "description": "Every step of Black Bird Manipulation, from the trial to its mastery.",
+  "steps": [
+    "jjk:mei_mei/trial",
+    "jjk:mei_mei/training",
+    "jjk:mei_mei/awakening",
+    "jjk:mei_mei/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Sharingan (Sasuke's Lineage): Blaze Release & Susanoo — Awakening",
+  "description": "Awaken the first stage of Sharingan (Sasuke's Lineage): Blaze Release & Susanoo's Mode.",
+  "prerequisites": [
+    "naruto:sharingan_sasuke/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:sharingan_sasuke/lightning_release_chidori_senbon",
+      "count": 5,
+      "description": "Use Lightning Release: Chidori Senbon 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:sharingan_sasuke/sharingan_read",
+      "count": 5,
+      "description": "Use Sharingan Read 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:blaze",
+      "count": 14,
+      "description": "Defeat 14 blazes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

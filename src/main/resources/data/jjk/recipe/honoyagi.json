@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  B",
+    " D ",
+    "S  "
+  ],
+  "key": {
+    "B": "minecraft:blaze_rod",
+    "D": "minecraft:diamond_sword",
+    "S": "minecraft:magma_block"
+  },
+  "result": {
+    "id": "jjk:honoyagi",
+    "count": 1
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Supervisor's Instinct — Trial",
+  "description": "Prove you can wield Supervisor's Instinct.",
+  "requirements": {
+    "spirit": 6
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 10,
+      "description": "Reach 10 Spirit"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "jjk:spar/osada",
+      "count": 1,
+      "description": "Spar with Osada until they yield"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

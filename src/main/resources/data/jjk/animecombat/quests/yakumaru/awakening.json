@@ -1,0 +1,40 @@
+{
+  "name": "Medicine Seller — Awakening",
+  "description": "Draw out the rest of Medicine Seller.",
+  "prerequisites": [
+    "jjk:yakumaru/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:yakumaru/smoke_pellet",
+      "count": 5,
+      "description": "Use Smoke Pellet 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:yakumaru/numbing_needle",
+      "count": 5,
+      "description": "Use Numbing Needle 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

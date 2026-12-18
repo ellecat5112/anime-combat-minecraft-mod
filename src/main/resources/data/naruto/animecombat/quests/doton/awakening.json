@@ -1,0 +1,47 @@
+{
+  "name": "Doton: Earth Release — Awakening",
+  "description": "Awaken the first stage of Doton: Earth Release's Mode.",
+  "prerequisites": [
+    "naruto:doton/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:doton/mud_river",
+      "count": 5,
+      "description": "Use Mud River 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:doton/rock_shelter",
+      "count": 5,
+      "description": "Use Rock Shelter 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 14,
+      "description": "Reach 14 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:husk",
+      "count": 10,
+      "description": "Defeat 10 husks"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

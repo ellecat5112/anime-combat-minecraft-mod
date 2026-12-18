@@ -1,0 +1,43 @@
+{
+  "name": "Genjutsu: Illusions — Dream Weaver",
+  "description": "Push Genjutsu: Illusions's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:genjutsu/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:genjutsu/illusory_focus",
+      "count": 3,
+      "description": "Enter Illusory Focus 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:genjutsu/bringer_of_darkness",
+      "count": 5,
+      "description": "Use Bringer of Darkness 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 22,
+      "description": "Reach 22 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

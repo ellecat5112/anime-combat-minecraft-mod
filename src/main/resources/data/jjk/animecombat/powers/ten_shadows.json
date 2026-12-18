@@ -1,0 +1,443 @@
+{
+  "name": "Ten Shadows Technique",
+  "description": "The Zen'in clan's inherited technique: ten shikigami called from the user's shadow with hand signs. Every shikigami is ready from the start; Mahoraga obeys only those who have defeated it.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/4",
+    "palette/shadow"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:ten_shadows/trial",
+      "hint": "Complete the quest 'Ten Shadows Technique — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "craft": "jjk:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "divine_dog_white",
+      "name": "Divine Dog: White",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 52.5
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:divine_dog_white",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "jjk:ten_shadows/divine_dog_white",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ten_shadows/trial",
+          "hint": "Complete the quest 'Ten Shadows Technique — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "divine_dog_black",
+      "name": "Divine Dog: Black",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 56
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:divine_dog_black",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "jjk:ten_shadows/divine_dog_black",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ten_shadows/trial",
+          "hint": "Complete the quest 'Ten Shadows Technique — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "nue",
+      "name": "Nue",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 59.5
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:nue",
+        "count": 1,
+        "duration": 500
+      },
+      "vfx": "jjk:ten_shadows/nue",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ten_shadows/training",
+          "hint": "Complete the quest 'Ten Shadows Technique — Training'."
+        }
+      ]
+    },
+    {
+      "id": "toad",
+      "name": "Toad",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 63
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:toad",
+        "count": 1,
+        "duration": 400
+      },
+      "vfx": "jjk:ten_shadows/toad",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ten_shadows/training",
+          "hint": "Complete the quest 'Ten Shadows Technique — Training'."
+        }
+      ]
+    },
+    {
+      "id": "great_serpent",
+      "name": "Great Serpent",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 66.5
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:great_serpent",
+        "count": 1,
+        "duration": 300
+      },
+      "vfx": "jjk:ten_shadows/great_serpent",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ten_shadows/awakening",
+          "hint": "Complete the quest 'Ten Shadows Technique — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "max_elephant",
+      "name": "Max Elephant",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 66.5
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:max_elephant",
+        "count": 1,
+        "duration": 300
+      },
+      "vfx": "jjk:ten_shadows/max_elephant",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ten_shadows/awakening",
+          "hint": "Complete the quest 'Ten Shadows Technique — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "rabbit_escape",
+      "name": "Rabbit Escape",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 66.5
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:rabbit_escape",
+        "count": 6,
+        "duration": 300
+      },
+      "vfx": "jjk:ten_shadows/rabbit_escape",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ten_shadows/awakening",
+          "hint": "Complete the quest 'Ten Shadows Technique — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "round_deer",
+      "name": "Round Deer",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 66.5
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:round_deer",
+        "count": 1,
+        "duration": 400
+      },
+      "vfx": "jjk:ten_shadows/round_deer",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ten_shadows/awakening",
+          "hint": "Complete the quest 'Ten Shadows Technique — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "piercing_ox",
+      "name": "Piercing Ox",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 66.5
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:piercing_ox",
+        "count": 1,
+        "duration": 200
+      },
+      "vfx": "jjk:ten_shadows/piercing_ox",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ten_shadows/awakening",
+          "hint": "Complete the quest 'Ten Shadows Technique — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "tiger_funeral",
+      "name": "Tiger Funeral",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 66.5
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:tiger_funeral",
+        "count": 1,
+        "duration": 400
+      },
+      "vfx": "jjk:ten_shadows/tiger_funeral",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ten_shadows/awakening",
+          "hint": "Complete the quest 'Ten Shadows Technique — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "divine_dog_totality",
+      "name": "Divine Dog: Totality",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 66.5
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:divine_dog_totality",
+        "count": 1,
+        "duration": 500
+      },
+      "vfx": "jjk:ten_shadows/divine_dog_totality",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ten_shadows/awakening",
+          "hint": "Complete the quest 'Ten Shadows Technique — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "merged_beast_agito",
+      "name": "Merged Beast Agito",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 66.5
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:agito",
+        "count": 1,
+        "duration": 500
+      },
+      "vfx": "jjk:ten_shadows/merged_beast_agito",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ten_shadows/awakening",
+          "hint": "Complete the quest 'Ten Shadows Technique — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "eight_handled_sword_divergent_sila_divine_general_mahoraga",
+      "name": "Eight-Handled Sword Divergent Sila Divine General Mahoraga",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 66.5
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:mahoraga",
+        "count": 1,
+        "duration": 900
+      },
+      "vfx": "jjk:ten_shadows/eight_handled_sword_divergent_sila_divine_general_mahoraga",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ten_shadows/awakening",
+          "hint": "Complete the quest 'Ten Shadows Technique — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "domain_expansion_chimera_shadow_garden",
+      "name": "Domain Expansion: Chimera Shadow Garden",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 10,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 400,
+        "block": "minecraft:black_concrete",
+        "damage": 5.9,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:1,blindness:2:0",
+        "scatter": "minecraft:black_concrete"
+      },
+      "vfx": "jjk:ten_shadows/domain_expansion_chimera_shadow_garden",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ten_shadows/mastery",
+          "hint": "Complete the quest 'Ten Shadows Technique — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

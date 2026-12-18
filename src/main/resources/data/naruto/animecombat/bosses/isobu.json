@@ -1,0 +1,13 @@
+{
+  "name": "Isobu the Three-Tails",
+  "description": "The coral-shelled turtle.",
+  "entity": "minecraft:elder_guardian",
+  "tag": "naruto_isobu",
+  "min_damage_share": 0.2,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

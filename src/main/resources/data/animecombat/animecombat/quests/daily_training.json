@@ -1,0 +1,29 @@
+{
+  "name": "Daily Training",
+  "description": "Repeatable. Hit a training target 20 times (posted via /animecombat quest trigger training_dummy).",
+  "repeatable": true,
+  "auto_claim": true,
+  "objectives": [
+    {
+      "id": "drills",
+      "type": "trigger",
+      "target": "training_dummy",
+      "count": 20,
+      "description": "Training drills"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 1
+    },
+    {
+      "type": "buff",
+      "buff": "adrenaline"
+    },
+    {
+      "type": "resource",
+      "resource": "stamina"
+    }
+  ]
+}

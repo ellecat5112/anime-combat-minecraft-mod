@@ -1,0 +1,236 @@
+{
+  "name": "Queen of Curses",
+  "description": "Rika Orimoto, the Queen of Curses: a love so great it became a special grade curse. Bottomless cursed energy.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/4",
+    "palette/cursed"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:rika/trial",
+      "hint": "Complete the quest 'Queen of Curses — Trial'."
+    },
+    {
+      "structure": "jjk:ruined_portal",
+      "hint": "Discover a Ruined Portal."
+    },
+    {
+      "boss": "jjk:rika",
+      "hint": "Exorcise Rika Orimoto (/function jjk:summon/rika)."
+    },
+    {
+      "craft": "jjk:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "rika_s_grasp",
+      "name": "Rika's Grasp",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 28
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 70,
+        "damage": 27,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:rika/rika_s_grasp",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rika/trial",
+          "hint": "Complete the quest 'Queen of Curses — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        },
+        {
+          "boss": "jjk:rika",
+          "hint": "Exorcise Rika Orimoto (/function jjk:summon/rika)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "cursed_energy_ray",
+      "name": "Cursed Energy Ray",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 56
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "damage": 28,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:rika/cursed_energy_ray",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rika/trial",
+          "hint": "Complete the quest 'Queen of Curses — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        },
+        {
+          "boss": "jjk:rika",
+          "hint": "Exorcise Rika Orimoto (/function jjk:summon/rika)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "rika_s_fury",
+      "name": "Rika's Fury",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 54.6
+      },
+      "cooldown": 96,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5.3,
+        "knockback": 1.8,
+        "damage": 24.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:rika/rika_s_fury",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rika/training",
+          "hint": "Complete the quest 'Queen of Curses — Training'."
+        }
+      ]
+    },
+    {
+      "id": "crushing_embrace",
+      "name": "Crushing Embrace",
+      "requirements": {
+        "spirit": 83,
+        "hp": 44
+      },
+      "costs": {
+        "spirit": 49
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:black_concrete",
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:rika/crushing_embrace",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rika/training",
+          "hint": "Complete the quest 'Queen of Curses — Training'."
+        }
+      ]
+    },
+    {
+      "id": "wailing",
+      "name": "Wailing",
+      "requirements": {
+        "spirit": 93,
+        "hp": 48
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 10,
+        "angle": 70,
+        "damage": 21.4,
+        "scale_spirit": 0.012,
+        "effects": "nausea:4:0,weakness:4:0"
+      },
+      "vfx": "jjk:rika/wailing",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rika/awakening",
+          "hint": "Complete the quest 'Queen of Curses — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "pure_love_full_manifestation",
+      "name": "Pure Love: Full Manifestation",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "pierce": 1,
+        "explode": 2,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:rika/pure_love_full_manifestation",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rika/mastery",
+          "hint": "Complete the quest 'Queen of Curses — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

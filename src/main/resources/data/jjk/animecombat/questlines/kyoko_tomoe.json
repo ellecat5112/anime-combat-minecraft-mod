@@ -1,0 +1,16 @@
+{
+  "name": "Path of Twin Comma",
+  "description": "Every step of Twin Comma, from the trial to its mastery.",
+  "steps": [
+    "jjk:kyoko_tomoe/trial",
+    "jjk:kyoko_tomoe/training",
+    "jjk:kyoko_tomoe/awakening",
+    "jjk:kyoko_tomoe/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "name": "New Shadow Style",
+  "description": "Atsuya Kusakabe, grade 1 sorcerer with no technique, who has made the New Shadow Style's Simple Domain into a weapon.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/steel"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:atsuya_kusakabe/trial",
+      "hint": "Complete the quest 'New Shadow Style — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "batto_sword_draw",
+      "name": "Batto Sword Draw",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 23.4
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 15.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:atsuya_kusakabe/batto_sword_draw",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:atsuya_kusakabe/trial",
+          "hint": "Complete the quest 'New Shadow Style — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "evening_moon",
+      "name": "Evening Moon",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 27
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "damage": 21.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:atsuya_kusakabe/evening_moon",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:atsuya_kusakabe/trial",
+          "hint": "Complete the quest 'New Shadow Style — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "simple_domain",
+      "name": "Simple Domain",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 43.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "simple_domain": 8,
+        "self_effects": "resistance:4:1"
+      },
+      "vfx": "jjk:atsuya_kusakabe/simple_domain",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:atsuya_kusakabe/training",
+          "hint": "Complete the quest 'New Shadow Style — Training'."
+        }
+      ]
+    },
+    {
+      "id": "flash_cut",
+      "name": "Flash Cut",
+      "requirements": {
+        "stamina": 58,
+        "spirit": 32
+      },
+      "costs": {
+        "stamina": 24
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "pierce": 1,
+        "damage": 17.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:atsuya_kusakabe/flash_cut",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:atsuya_kusakabe/training",
+          "hint": "Complete the quest 'New Shadow Style — Training'."
+        }
+      ]
+    },
+    {
+      "id": "counter_stance",
+      "name": "Counter Stance",
+      "requirements": {
+        "stamina": 68,
+        "spirit": 36
+      },
+      "costs": {
+        "stamina": 49.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 10
+      },
+      "vfx": "jjk:atsuya_kusakabe/counter_stance",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:atsuya_kusakabe/awakening",
+          "hint": "Complete the quest 'New Shadow Style — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "simple_domain_moon_cutter",
+      "name": "Simple Domain: Moon Cutter",
+      "requirements": {
+        "stamina": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5.3,
+        "knockback": 1.2,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:atsuya_kusakabe/simple_domain_moon_cutter",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:atsuya_kusakabe/mastery",
+          "hint": "Complete the quest 'New Shadow Style — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Technique Scroll: Amestrian High Command",
+  "hint": "Holds all of Amestrian High Command. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "fma:amestrian_command"
+    ],
+    "abilities": [
+      "fma:amestrian_command/officer_s_pistol",
+      "fma:amestrian_command/call_the_guard",
+      "fma:amestrian_command/bayonet_order",
+      "fma:amestrian_command/flash_grenade",
+      "fma:amestrian_command/martial_law"
+    ],
+    "modes": []
+  }
+}

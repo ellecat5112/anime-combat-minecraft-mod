@@ -1,0 +1,29 @@
+{
+  "name": "Bull Synthesis — Mastery",
+  "description": "Master Bull Synthesis and unlock its ultimate technique: Stampede.",
+  "prerequisites": [
+    "fma:chimera_bull/training"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:chimera_bull/gore",
+      "count": 5,
+      "description": "Use Gore 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Wound Lock — Training",
+  "description": "Drill the basics of Wound Lock.",
+  "prerequisites": [
+    "jjk:arata_nitta/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:arata_nitta/wound_lock",
+      "count": 10,
+      "description": "Use Wound Lock 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:arata_nitta/stabilise",
+      "count": 6,
+      "description": "Use Stabilise 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

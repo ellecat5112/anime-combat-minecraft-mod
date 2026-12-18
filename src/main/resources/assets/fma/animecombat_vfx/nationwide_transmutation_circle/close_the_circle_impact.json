@@ -1,0 +1,40 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "origin",
+      "sound": "minecraft:entity.generic.explode",
+      "volume": 0.6,
+      "pitch": 1.6,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "burst",
+      "anchor": "origin",
+      "offset": [
+        0,
+        1.2,
+        0
+      ],
+      "particle": "minecraft:damage_indicator",
+      "count": 24,
+      "spread": 0.3,
+      "speed": 0.4
+    },
+    {
+      "type": "ring",
+      "anchor": "origin",
+      "offset": [
+        0,
+        1.2,
+        0
+      ],
+      "start_radius": 0.1,
+      "end_radius": 1.8,
+      "duration": 5,
+      "segments": 16,
+      "color": "#C0101A",
+      "tilt": 90
+    }
+  ]
+}

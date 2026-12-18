@@ -1,0 +1,16 @@
+{
+  "name": "Path of Love Rendezvous",
+  "description": "Every step of Love Rendezvous, from the trial to its mastery.",
+  "steps": [
+    "jjk:kirara_hoshi/trial",
+    "jjk:kirara_hoshi/training",
+    "jjk:kirara_hoshi/awakening",
+    "jjk:kirara_hoshi/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

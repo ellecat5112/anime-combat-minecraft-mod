@@ -1,0 +1,16 @@
+{
+  "name": "Path of Rope's End",
+  "description": "Every step of Rope's End, from the trial to its mastery.",
+  "steps": [
+    "jjk:grade2_hanging/trial",
+    "jjk:grade2_hanging/training",
+    "jjk:grade2_hanging/awakening",
+    "jjk:grade2_hanging/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

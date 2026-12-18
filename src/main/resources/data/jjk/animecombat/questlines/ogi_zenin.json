@@ -1,0 +1,16 @@
+{
+  "name": "Path of Blazing Courage",
+  "description": "Every step of Blazing Courage, from the trial to its mastery.",
+  "steps": [
+    "jjk:ogi_zenin/trial",
+    "jjk:ogi_zenin/training",
+    "jjk:ogi_zenin/awakening",
+    "jjk:ogi_zenin/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

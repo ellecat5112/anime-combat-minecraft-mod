@@ -1,0 +1,34 @@
+{
+  "name": "Wrath (2003): The Stolen Gate — Training",
+  "description": "Drill the basics of Wrath (2003): The Stolen Gate.",
+  "prerequisites": [
+    "fma:wrath_2003/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:wrath_2003/clapless_spikes",
+      "count": 10,
+      "description": "Use Clapless Spikes 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:wrath_2003/earthen_fist",
+      "count": 6,
+      "description": "Use Earthen Fist 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

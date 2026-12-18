@@ -1,0 +1,34 @@
+{
+  "name": "Ketsuryūgan: Blood Dragon Eye — Training",
+  "description": "Drill the basics of Ketsuryūgan: Blood Dragon Eye.",
+  "prerequisites": [
+    "naruto:ketsuryugan/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:ketsuryugan/blood_gaze",
+      "count": 10,
+      "description": "Use Blood Gaze 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:ketsuryugan/blood_needles",
+      "count": 6,
+      "description": "Use Blood Needles 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

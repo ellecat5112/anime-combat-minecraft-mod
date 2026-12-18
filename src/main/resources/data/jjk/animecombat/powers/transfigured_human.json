@@ -1,0 +1,196 @@
+{
+  "name": "Mutated Soul",
+  "description": "A person whose soul Mahito reshaped. What is left of them only knows how to lash out.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "stamina": 10
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/1",
+    "palette/soul"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:transfigured_human/trial",
+      "hint": "Complete the quest 'Mutated Soul — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "lurching_grab",
+      "name": "Lurching Grab",
+      "requirements": {
+        "stamina": 10
+      },
+      "costs": {
+        "stamina": 16
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 3,
+        "angle": 70,
+        "damage": 6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:transfigured_human/lurching_grab",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:transfigured_human/trial",
+          "hint": "Complete the quest 'Mutated Soul — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "mutated_swipe",
+      "name": "Mutated Swipe",
+      "requirements": {
+        "stamina": 12
+      },
+      "costs": {
+        "stamina": 10.5
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 4.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:transfigured_human/mutated_swipe",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:transfigured_human/trial",
+          "hint": "Complete the quest 'Mutated Soul — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "wail",
+      "name": "Wail",
+      "requirements": {
+        "stamina": 15
+      },
+      "costs": {
+        "stamina": 20
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "damage": 7,
+        "scale_stamina": 0.012,
+        "effects": "nausea:2:0"
+      },
+      "vfx": "jjk:transfigured_human/wail",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:transfigured_human/training",
+          "hint": "Complete the quest 'Mutated Soul — Training'."
+        }
+      ]
+    },
+    {
+      "id": "spasm",
+      "name": "Spasm",
+      "requirements": {
+        "stamina": 19,
+        "hp": 17
+      },
+      "costs": {
+        "stamina": 19.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 3.8,
+        "knockback": 0.6,
+        "damage": 5.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:transfigured_human/spasm",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:transfigured_human/training",
+          "hint": "Complete the quest 'Mutated Soul — Training'."
+        }
+      ]
+    },
+    {
+      "id": "clutch",
+      "name": "Clutch",
+      "requirements": {
+        "stamina": 24,
+        "hp": 21
+      },
+      "costs": {
+        "stamina": 24
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 4,
+        "pull": 1.2,
+        "damage": 4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:transfigured_human/clutch",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:transfigured_human/awakening",
+          "hint": "Complete the quest 'Mutated Soul — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "death_throes",
+      "name": "Death Throes",
+      "requirements": {
+        "stamina": 25,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 30
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1.2,
+        "damage": 10.7,
+        "scale_stamina": 0.012,
+        "effects": "nausea:3:0"
+      },
+      "vfx": "jjk:transfigured_human/death_throes",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:transfigured_human/mastery",
+          "hint": "Complete the quest 'Mutated Soul — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

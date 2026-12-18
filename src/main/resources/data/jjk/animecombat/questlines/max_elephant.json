@@ -1,0 +1,16 @@
+{
+  "name": "Path of Max Elephant",
+  "description": "Every step of Max Elephant, from the trial to its mastery.",
+  "steps": [
+    "jjk:max_elephant/trial",
+    "jjk:max_elephant/training",
+    "jjk:max_elephant/awakening",
+    "jjk:max_elephant/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Blast Release: Superheated Air — Training",
+  "description": "Drill the basics of Blast Release: Superheated Air.",
+  "prerequisites": [
+    "naruto:blast_release/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:blast_release/pressure_blast",
+      "count": 10,
+      "description": "Use Pressure Blast 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:blast_release/heat_siphon",
+      "count": 6,
+      "description": "Use Heat Siphon 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

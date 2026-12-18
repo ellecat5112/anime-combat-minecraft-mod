@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Straw Doll Technique",
+  "hint": "Holds all of Straw Doll Technique. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:nobara_kugisaki"
+    ],
+    "abilities": [
+      "jjk:nobara_kugisaki/hairpin",
+      "jjk:nobara_kugisaki/nail_shot",
+      "jjk:nobara_kugisaki/resonance",
+      "jjk:nobara_kugisaki/hammer_swing",
+      "jjk:nobara_kugisaki/straw_doll",
+      "jjk:nobara_kugisaki/resonance_total"
+    ],
+    "modes": []
+  }
+}

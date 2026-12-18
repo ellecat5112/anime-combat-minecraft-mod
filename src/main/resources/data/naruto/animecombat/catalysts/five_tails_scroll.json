@@ -1,0 +1,30 @@
+{
+  "name": "Scroll: Tailed Beast: Kokuō the Five-Tails",
+  "hint": "A sealed scroll holding all of Tailed Beast: Kokuō the Five-Tails. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:five_tails"
+    ],
+    "abilities": [
+      "naruto:five_tails/steam_charge",
+      "naruto:five_tails/horn_thrust",
+      "naruto:five_tails/steam_burst",
+      "naruto:five_tails/boiling_mist",
+      "naruto:five_tails/hoof_quake",
+      "naruto:five_tails/boil_release_unrivalled_charge",
+      "naruto:five_tails/scalding_typhoon",
+      "naruto:five_tails/five_tailed_stampede",
+      "naruto:five_tails/tailed_beast_ball_steam"
+    ],
+    "modes": [
+      "naruto:five_tails/jinchuriki_cloak",
+      "naruto:five_tails/version_1_steam_armour",
+      "naruto:five_tails/version_2",
+      "naruto:five_tails/kokuo_full_release"
+    ]
+  }
+}

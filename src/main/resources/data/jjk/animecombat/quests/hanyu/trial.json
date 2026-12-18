@@ -1,0 +1,29 @@
+{
+  "name": "Feather Edge — Trial",
+  "description": "Prove you can wield Feather Edge.",
+  "requirements": {
+    "stamina": 18
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 22,
+      "description": "Reach 22 Stamina"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "jjk:spar/hanyu",
+      "count": 1,
+      "description": "Spar with Hanyu until they yield"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Broom Flight — Training",
+  "description": "Drill the basics of Broom Flight.",
+  "prerequisites": [
+    "jjk:momo_nishimiya/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:momo_nishimiya/wind_blade",
+      "count": 10,
+      "description": "Use Wind Blade 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:momo_nishimiya/gust",
+      "count": 6,
+      "description": "Use Gust 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

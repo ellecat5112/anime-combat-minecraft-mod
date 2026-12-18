@@ -1,0 +1,34 @@
+{
+  "name": "Blood Release: Crimson Arts — Training",
+  "description": "Drill the basics of Blood Release: Crimson Arts.",
+  "prerequisites": [
+    "naruto:blood_release/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:blood_release/blood_blade",
+      "count": 10,
+      "description": "Use Blood Blade 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:blood_release/crimson_needles",
+      "count": 6,
+      "description": "Use Crimson Needles 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "hp",
+      "amount": 1
+    }
+  ]
+}

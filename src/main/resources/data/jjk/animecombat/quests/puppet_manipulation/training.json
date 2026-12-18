@@ -1,0 +1,34 @@
+{
+  "name": "Puppet Manipulation — Training",
+  "description": "Drill the basics of Puppet Manipulation.",
+  "prerequisites": [
+    "jjk:puppet_manipulation/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:puppet_manipulation/mechamaru",
+      "count": 10,
+      "description": "Use Mechamaru 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:puppet_manipulation/puppet_strings",
+      "count": 6,
+      "description": "Use Puppet Strings 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

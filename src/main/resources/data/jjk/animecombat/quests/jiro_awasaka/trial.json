@@ -1,0 +1,29 @@
+{
+  "name": "Inversion — Trial",
+  "description": "Prove you can wield Inversion.",
+  "requirements": {
+    "stamina": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 40,
+      "description": "Reach 40 Stamina"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "jjk:jiro_awasaka",
+      "count": 4,
+      "description": "Defeat Jiro Awasaka ×4"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

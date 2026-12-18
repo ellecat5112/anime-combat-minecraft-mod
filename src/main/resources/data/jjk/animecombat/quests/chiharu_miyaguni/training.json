@@ -1,0 +1,34 @@
+{
+  "name": "Paper Wards — Training",
+  "description": "Drill the basics of Paper Wards.",
+  "prerequisites": [
+    "jjk:chiharu_miyaguni/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:chiharu_miyaguni/talisman_throw",
+      "count": 10,
+      "description": "Use Talisman Throw 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:chiharu_miyaguni/ward_wall",
+      "count": 6,
+      "description": "Use Ward Wall 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

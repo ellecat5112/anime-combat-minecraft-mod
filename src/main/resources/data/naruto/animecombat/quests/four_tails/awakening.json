@@ -1,0 +1,47 @@
+{
+  "name": "Tailed Beast: Son Gokū the Four-Tails — Awakening",
+  "description": "Awaken the first stage of Tailed Beast: Son Gokū the Four-Tails's Mode.",
+  "prerequisites": [
+    "naruto:four_tails/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:four_tails/lava_globule",
+      "count": 5,
+      "description": "Use Lava Globule 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:four_tails/volcanic_ground",
+      "count": 5,
+      "description": "Use Volcanic Ground 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:magma_cube",
+      "count": 14,
+      "description": "Defeat 14 magma cubes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

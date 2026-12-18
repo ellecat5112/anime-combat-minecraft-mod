@@ -1,0 +1,30 @@
+{
+  "name": "Scroll: Tailed Beast: Shukaku the One-Tail",
+  "hint": "A sealed scroll holding all of Tailed Beast: Shukaku the One-Tail. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "defense": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:one_tail"
+    ],
+    "abilities": [
+      "naruto:one_tail/sand_coffin",
+      "naruto:one_tail/sand_shuriken",
+      "naruto:one_tail/ultimate_sand_shield",
+      "naruto:one_tail/sand_burial",
+      "naruto:one_tail/wind_release_drilling_air_bullet",
+      "naruto:one_tail/sand_waterfall_funeral",
+      "naruto:one_tail/imperial_funeral",
+      "naruto:one_tail/sand_tsunami",
+      "naruto:one_tail/tailed_beast_ball_sand"
+    ],
+    "modes": [
+      "naruto:one_tail/jinchuriki_cloak",
+      "naruto:one_tail/version_1_sand_armour",
+      "naruto:one_tail/version_2",
+      "naruto:one_tail/shukaku_full_release"
+    ]
+  }
+}

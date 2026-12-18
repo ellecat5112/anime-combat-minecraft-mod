@@ -1,0 +1,16 @@
+{
+  "name": "Path of Tiger Funeral",
+  "description": "Every step of Tiger Funeral, from the trial to its mastery.",
+  "steps": [
+    "jjk:tiger_funeral/trial",
+    "jjk:tiger_funeral/training",
+    "jjk:tiger_funeral/awakening",
+    "jjk:tiger_funeral/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

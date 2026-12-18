@@ -1,0 +1,34 @@
+{
+  "name": "Nationwide Transmutation Circle — Training",
+  "description": "Drill the basics of Nationwide Transmutation Circle.",
+  "prerequisites": [
+    "fma:nationwide_transmutation_circle/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:nationwide_transmutation_circle/blood_crest",
+      "count": 10,
+      "description": "Use Blood Crest 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:nationwide_transmutation_circle/close_the_circle",
+      "count": 6,
+      "description": "Use Close the Circle 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

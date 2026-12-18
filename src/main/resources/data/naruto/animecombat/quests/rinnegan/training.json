@@ -1,0 +1,34 @@
+{
+  "name": "Rinnegan: Six Paths Eye — Training",
+  "description": "Drill the basics of Rinnegan: Six Paths Eye.",
+  "prerequisites": [
+    "naruto:rinnegan/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:rinnegan/deva_path_almighty_push",
+      "count": 10,
+      "description": "Use Deva Path: Almighty Push 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:rinnegan/deva_path_universal_pull",
+      "count": 6,
+      "description": "Use Deva Path: Universal Pull 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

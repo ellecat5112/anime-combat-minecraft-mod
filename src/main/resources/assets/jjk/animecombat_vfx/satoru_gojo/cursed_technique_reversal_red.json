@@ -1,0 +1,28 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:block.beacon.ambient",
+      "volume": 1.0,
+      "pitch": 1.8,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.4,
+        0
+      ],
+      "speed": 3.0,
+      "lifetime": 12,
+      "head_particle": "minecraft:glow",
+      "trail_particle": "minecraft:end_rod",
+      "trail_density": 4,
+      "size": 0.96,
+      "color": "#1E6BFF"
+    }
+  ]
+}

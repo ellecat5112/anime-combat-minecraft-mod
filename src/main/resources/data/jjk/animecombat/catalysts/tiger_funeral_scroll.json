@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Tiger Funeral",
+  "hint": "Holds all of Tiger Funeral. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:tiger_funeral"
+    ],
+    "abilities": [
+      "jjk:tiger_funeral/claw_swipe",
+      "jjk:tiger_funeral/pounce",
+      "jjk:tiger_funeral/roar",
+      "jjk:tiger_funeral/shadow_prowl",
+      "jjk:tiger_funeral/maul",
+      "jjk:tiger_funeral/funeral_rites"
+    ],
+    "modes": []
+  }
+}

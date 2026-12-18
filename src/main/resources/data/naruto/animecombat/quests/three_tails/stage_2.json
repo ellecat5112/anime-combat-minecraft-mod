@@ -1,0 +1,43 @@
+{
+  "name": "Tailed Beast: Isobu the Three-Tails — Version 1: Shell Armour",
+  "description": "Push Tailed Beast: Isobu the Three-Tails's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:three_tails/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:three_tails/jinchuriki_cloak",
+      "count": 3,
+      "description": "Enter Jinchūriki Cloak 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:three_tails/coral_forest",
+      "count": 5,
+      "description": "Use Coral Forest 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:defense",
+      "count": 52,
+      "description": "Reach 52 Defense"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 30,
+      "description": "Reach 30 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Cloud Release: Thunderheads — Awakening",
+  "description": "Awaken the first stage of Cloud Release: Thunderheads's Mode.",
+  "prerequisites": [
+    "naruto:cloud_release/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:cloud_release/cloud_step",
+      "count": 5,
+      "description": "Use Cloud Step 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:cloud_release/downpour",
+      "count": 5,
+      "description": "Use Downpour 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:phantom",
+      "count": 14,
+      "description": "Defeat 14 phantoms"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

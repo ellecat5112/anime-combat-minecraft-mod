@@ -1,0 +1,40 @@
+{
+  "name": "New Shadow Style: Miwa — Awakening",
+  "description": "Draw out the rest of New Shadow Style: Miwa.",
+  "prerequisites": [
+    "jjk:kasumi_miwa/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:kasumi_miwa/quick_draw",
+      "count": 5,
+      "description": "Use Quick Draw 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:kasumi_miwa/parry",
+      "count": 5,
+      "description": "Use Parry 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Drain Haunt",
+  "hint": "Holds all of Drain Haunt. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:grade3_toilet"
+    ],
+    "abilities": [
+      "jjk:grade3_toilet/grabbing_hand",
+      "jjk:grade3_toilet/splash",
+      "jjk:grade3_toilet/drain",
+      "jjk:grade3_toilet/gurgle",
+      "jjk:grade3_toilet/flush",
+      "jjk:grade3_toilet/bottomless_drain"
+    ],
+    "modes": []
+  }
+}

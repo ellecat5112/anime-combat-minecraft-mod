@@ -1,0 +1,34 @@
+{
+  "name": "Finger's Hunger — Training",
+  "description": "Drill the basics of Finger's Hunger.",
+  "prerequisites": [
+    "jjk:finger_bearer/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:finger_bearer/gnashing_charge",
+      "count": 10,
+      "description": "Use Gnashing Charge 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:finger_bearer/finger_fed_blast",
+      "count": 6,
+      "description": "Use Finger-Fed Blast 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

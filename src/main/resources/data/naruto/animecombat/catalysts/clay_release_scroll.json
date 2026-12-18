@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Clay Release: Living Clay",
+  "hint": "A sealed scroll holding all of Clay Release: Living Clay. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:clay_release"
+    ],
+    "abilities": [
+      "naruto:clay_release/clay_bullet",
+      "naruto:clay_release/clay_bind",
+      "naruto:clay_release/clay_wall",
+      "naruto:clay_release/clay_spider_swarm",
+      "naruto:clay_release/clay_golem",
+      "naruto:clay_release/clay_dragon_bomb",
+      "naruto:clay_release/terracotta_army",
+      "naruto:clay_release/kiln_burst"
+    ],
+    "modes": [
+      "naruto:clay_release/potter_s_chakra",
+      "naruto:clay_release/kiln_body",
+      "naruto:clay_release/master_sculptor"
+    ]
+  }
+}

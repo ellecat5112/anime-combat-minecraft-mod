@@ -1,0 +1,34 @@
+{
+  "name": "Cursed Corpse: Takeru — Training",
+  "description": "Drill the basics of Cursed Corpse: Takeru.",
+  "prerequisites": [
+    "jjk:takeru/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:takeru/stitched_fist",
+      "count": 10,
+      "description": "Use Stitched Fist 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:takeru/lunge",
+      "count": 6,
+      "description": "Use Lunge 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

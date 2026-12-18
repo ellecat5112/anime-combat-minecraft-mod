@@ -1,0 +1,11 @@
+{
+  "name": "Second Wind",
+  "modifiers": [
+    {
+      "stat": "hp",
+      "multiply": 0.25
+    }
+  ],
+  "duration": 600,
+  "stacking": "extend"
+}

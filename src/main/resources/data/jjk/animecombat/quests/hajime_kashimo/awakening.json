@@ -1,0 +1,40 @@
+{
+  "name": "Mythical Beast Amber — Awakening",
+  "description": "Draw out the rest of Mythical Beast Amber.",
+  "prerequisites": [
+    "jjk:hajime_kashimo/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:hajime_kashimo/thunder_staff",
+      "count": 5,
+      "description": "Use Thunder Staff 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:hajime_kashimo/discharge",
+      "count": 5,
+      "description": "Use Discharge 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

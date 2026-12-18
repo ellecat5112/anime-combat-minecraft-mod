@@ -1,0 +1,16 @@
+{
+  "name": "Path of Crimson Alchemy",
+  "description": "Every step of Crimson Alchemy, from the trial to its mastery.",
+  "steps": [
+    "fma:crimson_alchemy/trial",
+    "fma:crimson_alchemy/training",
+    "fma:crimson_alchemy/awakening",
+    "fma:crimson_alchemy/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

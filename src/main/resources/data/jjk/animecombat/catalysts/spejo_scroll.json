@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Simurian Arts: Spejo",
+  "hint": "Holds all of Simurian Arts: Spejo. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:spejo"
+    ],
+    "abilities": [
+      "jjk:spejo/mirror_light",
+      "jjk:spejo/reflect",
+      "jjk:spejo/glint",
+      "jjk:spejo/phase_step",
+      "jjk:spejo/prism",
+      "jjk:spejo/mirror_world"
+    ],
+    "modes": []
+  }
+}

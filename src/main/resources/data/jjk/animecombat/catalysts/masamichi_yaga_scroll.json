@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Cursed Corpse Creation",
+  "hint": "Holds all of Cursed Corpse Creation. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:masamichi_yaga"
+    ],
+    "abilities": [
+      "jjk:masamichi_yaga/cursed_corpse_bear",
+      "jjk:masamichi_yaga/cursed_corpse_swarm",
+      "jjk:masamichi_yaga/stitch_strike",
+      "jjk:masamichi_yaga/glove_punch",
+      "jjk:masamichi_yaga/stuffing_guard",
+      "jjk:masamichi_yaga/cursed_corpse_army"
+    ],
+    "modes": []
+  }
+}

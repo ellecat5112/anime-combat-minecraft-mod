@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Byaku-Sharingan: Hybrid Eye",
+  "hint": "A sealed scroll holding all of Byaku-Sharingan: Hybrid Eye. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:byaku_sharingan"
+    ],
+    "abilities": [
+      "naruto:byaku_sharingan/gentle_fist_copy",
+      "naruto:byaku_sharingan/hybrid_rotation",
+      "naruto:byaku_sharingan/red_white_genjutsu",
+      "naruto:byaku_sharingan/tomoe_air_palm",
+      "naruto:byaku_sharingan/foreseen_palms",
+      "naruto:byaku_sharingan/copied_128_palms",
+      "naruto:byaku_sharingan/hybrid_tsukuyomi",
+      "naruto:byaku_sharingan/white_susanoo"
+    ],
+    "modes": [
+      "naruto:byaku_sharingan/byaku_sharingan",
+      "naruto:byaku_sharingan/twin_insight",
+      "naruto:byaku_sharingan/hybrid_mangekyo"
+    ]
+  }
+}

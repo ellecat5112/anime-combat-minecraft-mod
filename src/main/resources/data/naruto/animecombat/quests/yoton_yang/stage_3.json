@@ -1,0 +1,43 @@
+{
+  "name": "Yōton: Yang Release — Creation Form",
+  "description": "Push Yōton: Yang Release's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:yoton_yang/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:yoton_yang/radiant_body",
+      "count": 3,
+      "description": "Enter Radiant Body 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:yoton_yang/great_radiant_palm",
+      "count": 5,
+      "description": "Use Great Radiant Palm 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 28,
+      "description": "Reach 28 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 30,
+      "description": "Reach 30 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    }
+  ]
+}

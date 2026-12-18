@@ -1,0 +1,34 @@
+{
+  "name": "Rebound — Training",
+  "description": "Drill the basics of Rebound.",
+  "prerequisites": [
+    "fma:rebound/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:rebound/backlash",
+      "count": 10,
+      "description": "Use Backlash 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:rebound/recoil_field",
+      "count": 6,
+      "description": "Use Recoil Field 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

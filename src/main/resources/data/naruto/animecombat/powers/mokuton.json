@@ -1,0 +1,387 @@
+{
+  "name": "Mokuton: Wood Release",
+  "description": "Earth and water joined into living wood: forests, cages and binding branches.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/kekkei",
+    "tier/2",
+    "palette/wood"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:mokuton/trial"
+    },
+    {
+      "structure": "naruto:mansion",
+      "hint": "Discover a Mansion."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "wooden_spikes",
+      "name": "Wooden Spikes",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 25
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 2,
+        "height": 2,
+        "duration": 50,
+        "block": "minecraft:oak_log",
+        "damage": 7.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:mokuton/wooden_spikes",
+      "tags": [
+        "palette/wood",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:mokuton/trial"
+        },
+        {
+          "structure": "naruto:mansion",
+          "hint": "Discover a Mansion."
+        }
+      ]
+    },
+    {
+      "id": "four_pillar_prison",
+      "name": "Four-Pillar Prison",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:oak_log",
+        "damage": 4.7,
+        "scale_spirit": 0.012,
+        "effects": "slowness:4:2"
+      },
+      "vfx": "naruto:mokuton/four_pillar_prison",
+      "tags": [
+        "palette/wood",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:mokuton/trial"
+        },
+        {
+          "structure": "naruto:mansion",
+          "hint": "Discover a Mansion."
+        }
+      ]
+    },
+    {
+      "id": "wood_clone_ambush",
+      "name": "Wood Clone Ambush",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 42.5
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:iron_golem",
+        "count": 1,
+        "duration": 300,
+        "health": 40
+      },
+      "vfx": "naruto:mokuton/wood_clone_ambush",
+      "tags": [
+        "palette/wood",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:mokuton/training",
+          "hint": "Complete the quest 'Mokuton: Wood Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "cutting_branches",
+      "name": "Cutting Branches",
+      "requirements": {
+        "spirit": 31,
+        "hp": 23
+      },
+      "costs": {
+        "spirit": 27.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "damage": 4,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:0"
+      },
+      "vfx": "naruto:mokuton/cutting_branches",
+      "tags": [
+        "palette/wood",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:mokuton/training",
+          "hint": "Complete the quest 'Mokuton: Wood Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "deep_forest_emergence",
+      "name": "Deep Forest Emergence",
+      "requirements": {
+        "spirit": 36,
+        "hp": 27
+      },
+      "costs": {
+        "spirit": 40
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 6,
+        "duration": 140,
+        "interval": 20,
+        "damage": 2.9,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:1,poison:3:0"
+      },
+      "vfx": "naruto:mokuton/deep_forest_emergence",
+      "tags": [
+        "palette/wood",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:mokuton/awakening",
+          "hint": "Complete the quest 'Mokuton: Wood Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "wood_dragon_technique",
+      "name": "Wood Dragon Technique",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 9
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "pull": 0.6,
+        "damage": 24.4,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "naruto:mokuton/wood_dragon_technique",
+      "tags": [
+        "palette/wood",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:mokuton/awakening"
+        }
+      ]
+    },
+    {
+      "id": "wood_golem_technique",
+      "name": "Wood Golem Technique",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 15
+      },
+      "cooldown": 720,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:iron_golem",
+        "count": 2,
+        "duration": 500,
+        "health": 80
+      },
+      "vfx": "naruto:mokuton/wood_golem_technique",
+      "tags": [
+        "palette/wood",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:mokuton/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "deep_forest_bloom",
+      "name": "Deep Forest Bloom",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 10
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 9,
+        "knockback": 0.6,
+        "heal": 8,
+        "damage": 31.3,
+        "scale_spirit": 0.012,
+        "effects": "slowness:4:2"
+      },
+      "vfx": "naruto:mokuton/deep_forest_bloom",
+      "tags": [
+        "palette/wood",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:mokuton/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "wood_chakra",
+      "name": "Wood Chakra",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 8
+        },
+        {
+          "stat": "hp",
+          "add": 4
+        },
+        {
+          "stat": "defense",
+          "add": 2
+        }
+      ],
+      "aura_vfx": "naruto:mokuton/mode_1_aura",
+      "enter_vfx": "naruto:mokuton/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:mokuton/awakening",
+          "hint": "Complete the quest 'Mokuton: Wood Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "forest_guardian",
+      "name": "Forest Guardian",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "hp",
+          "add": 12.0
+        },
+        {
+          "stat": "defense",
+          "add": 10.0
+        },
+        {
+          "stat": "spirit",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:mokuton/mode_2_aura",
+      "enter_vfx": "naruto:mokuton/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:mokuton/stage_2",
+          "hint": "Complete the quest 'Mokuton: Wood Release — Forest Guardian'."
+        }
+      ]
+    },
+    {
+      "id": "wood_dragon_form",
+      "name": "Wood Dragon Form",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "hp",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:mokuton/mode_3_aura",
+      "enter_vfx": "naruto:mokuton/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:mokuton/stage_3",
+          "hint": "Complete the quest 'Mokuton: Wood Release — Wood Dragon Form'."
+        }
+      ]
+    }
+  ]
+}

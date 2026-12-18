@@ -1,0 +1,491 @@
+{
+  "name": "Taijutsu: Body Techniques & the Eight Gates",
+  "description": "Pure physical combat. The Eight Inner Gates unlock power at the cost of the body.",
+  "icon": "minecraft:book",
+  "requirements": {
+    "stamina": 10
+  },
+  "tags": [
+    "naruto/jutsu",
+    "tier/1",
+    "palette/taijutsu"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:taijutsu/trial"
+    }
+  ],
+  "abilities": [
+    {
+      "id": "leaf_hurricane",
+      "name": "Leaf Hurricane",
+      "requirements": {
+        "stamina": 10
+      },
+      "costs": {
+        "stamina": 20
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 3,
+        "knockback": 1.4,
+        "damage": 6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:taijutsu/leaf_hurricane",
+      "tags": [
+        "palette/taijutsu",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:taijutsu/trial"
+        }
+      ]
+    },
+    {
+      "id": "dynamic_entry",
+      "name": "Dynamic Entry",
+      "requirements": {
+        "stamina": 12
+      },
+      "costs": {
+        "stamina": 14
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 12,
+        "knockback": 1.6,
+        "damage": 6.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:taijutsu/dynamic_entry",
+      "tags": [
+        "palette/taijutsu",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:taijutsu/trial"
+        }
+      ]
+    },
+    {
+      "id": "leaf_rising_wind",
+      "name": "Leaf Rising Wind",
+      "requirements": {
+        "stamina": 15
+      },
+      "costs": {
+        "stamina": 24
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 4,
+        "radius": 2,
+        "launch": 1.4,
+        "damage": 8.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:taijutsu/leaf_rising_wind",
+      "tags": [
+        "palette/taijutsu",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:taijutsu/training",
+          "hint": "Complete the quest 'Taijutsu: Body Techniques & the Eight Gates — Training'."
+        }
+      ]
+    },
+    {
+      "id": "primary_lotus",
+      "name": "Primary Lotus",
+      "requirements": {
+        "stamina": 19,
+        "hp": 17
+      },
+      "costs": {
+        "stamina": 31.2
+      },
+      "cooldown": 96,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 6,
+        "radius": 3.5,
+        "damage": 12.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:taijutsu/primary_lotus",
+      "tags": [
+        "palette/taijutsu",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:taijutsu/training",
+          "hint": "Complete the quest 'Taijutsu: Body Techniques & the Eight Gates — Training'."
+        }
+      ]
+    },
+    {
+      "id": "strong_fist_combo",
+      "name": "Strong Fist Combo",
+      "requirements": {
+        "stamina": 24,
+        "hp": 21
+      },
+      "costs": {
+        "stamina": 24
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 60,
+        "knockback": 1,
+        "damage": 7.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:taijutsu/strong_fist_combo",
+      "tags": [
+        "palette/taijutsu",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:taijutsu/awakening",
+          "hint": "Complete the quest 'Taijutsu: Body Techniques & the Eight Gates — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "reverse_lotus",
+      "name": "Reverse Lotus",
+      "mode_stage": 1,
+      "requirements": {
+        "stamina": 16,
+        "mode": 14
+      },
+      "costs": {
+        "mode": 20,
+        "stamina": 4.8
+      },
+      "cooldown": 57,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "launch": 1.2,
+        "knockback": 1.2,
+        "damage": 16.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:taijutsu/reverse_lotus",
+      "tags": [
+        "palette/taijutsu",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:taijutsu/awakening"
+        }
+      ]
+    },
+    {
+      "id": "front_lotus",
+      "name": "Front Lotus",
+      "mode_stage": 2,
+      "requirements": {
+        "stamina": 20,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 26,
+        "stamina": 8
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 5,
+        "radius": 3,
+        "launch": 1.6,
+        "damage": 18.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:taijutsu/front_lotus",
+      "tags": [
+        "palette/taijutsu",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:taijutsu/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "morning_peacock",
+      "name": "Morning Peacock",
+      "mode_stage": 3,
+      "requirements": {
+        "stamina": 24,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 32,
+        "stamina": 6.4
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 12,
+        "spread": 24,
+        "range": 32.6,
+        "fire_seconds": 3,
+        "damage": 7.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:taijutsu/morning_peacock",
+      "tags": [
+        "palette/taijutsu",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:taijutsu/stage_3"
+        }
+      ]
+    },
+    {
+      "id": "daytime_tiger",
+      "name": "Daytime Tiger",
+      "mode_stage": 4,
+      "requirements": {
+        "stamina": 28,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 38,
+        "stamina": 4
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 2.5,
+        "knockback": 2,
+        "damage": 28,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:taijutsu/daytime_tiger",
+      "tags": [
+        "palette/taijutsu",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:taijutsu/stage_4"
+        }
+      ]
+    },
+    {
+      "id": "night_guy",
+      "name": "Night Guy",
+      "mode_stage": 5,
+      "requirements": {
+        "stamina": 32,
+        "mode": 46
+      },
+      "costs": {
+        "mode": 44,
+        "stamina": 4.8
+      },
+      "cooldown": 57,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 20,
+        "explode": 3,
+        "damage": 44,
+        "scale_stamina": 0.012,
+        "self_effects": "wither:4:1"
+      },
+      "vfx": "naruto:taijutsu/night_guy",
+      "tags": [
+        "palette/taijutsu",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:taijutsu/stage_5"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "first_gate_opening",
+      "name": "First Gate: Opening",
+      "requirements": {
+        "mode": 14,
+        "stamina": 16
+      },
+      "entry_cost": 22,
+      "drain": 3.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 8.0
+        },
+        {
+          "stat": "hp",
+          "add": 4.0
+        }
+      ],
+      "aura_vfx": "naruto:taijutsu/mode_1_aura",
+      "enter_vfx": "naruto:taijutsu/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:taijutsu/awakening",
+          "hint": "Complete the quest 'Taijutsu: Body Techniques & the Eight Gates — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "third_gate_life",
+      "name": "Third Gate: Life",
+      "requirements": {
+        "mode": 22,
+        "stamina": 22
+      },
+      "entry_cost": 30,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 16.0
+        },
+        {
+          "stat": "hp",
+          "add": 8.0
+        },
+        {
+          "stat": "defense",
+          "add": 4.0
+        }
+      ],
+      "aura_vfx": "naruto:taijutsu/mode_2_aura",
+      "enter_vfx": "naruto:taijutsu/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:taijutsu/stage_2",
+          "hint": "Complete the quest 'Taijutsu: Body Techniques & the Eight Gates — Third Gate: Life'."
+        }
+      ]
+    },
+    {
+      "id": "sixth_gate_view",
+      "name": "Sixth Gate: View",
+      "requirements": {
+        "mode": 30,
+        "stamina": 28
+      },
+      "entry_cost": 38,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 26.0
+        },
+        {
+          "stat": "hp",
+          "add": 10.0
+        },
+        {
+          "stat": "defense",
+          "add": 6.0
+        }
+      ],
+      "aura_vfx": "naruto:taijutsu/mode_3_aura",
+      "enter_vfx": "naruto:taijutsu/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:taijutsu/stage_3",
+          "hint": "Complete the quest 'Taijutsu: Body Techniques & the Eight Gates — Sixth Gate: View'."
+        }
+      ]
+    },
+    {
+      "id": "seventh_gate_wonder",
+      "name": "Seventh Gate: Wonder",
+      "requirements": {
+        "mode": 38,
+        "stamina": 34
+      },
+      "entry_cost": 46,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 36.0
+        },
+        {
+          "stat": "hp",
+          "add": 12.0
+        },
+        {
+          "stat": "defense",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:taijutsu/mode_4_aura",
+      "enter_vfx": "naruto:taijutsu/mode_4_enter",
+      "unlock": [
+        {
+          "quest": "naruto:taijutsu/stage_4",
+          "hint": "Complete the quest 'Taijutsu: Body Techniques & the Eight Gates — Seventh Gate: Wonder'."
+        }
+      ]
+    },
+    {
+      "id": "eighth_gate_death",
+      "name": "Eighth Gate: Death",
+      "requirements": {
+        "mode": 46,
+        "stamina": 40
+      },
+      "entry_cost": 54,
+      "drain": 7.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 50.0
+        },
+        {
+          "stat": "hp",
+          "add": 16.0
+        },
+        {
+          "stat": "defense",
+          "add": 12.0
+        }
+      ],
+      "aura_vfx": "naruto:taijutsu/mode_5_aura",
+      "enter_vfx": "naruto:taijutsu/mode_5_enter",
+      "unlock": [
+        {
+          "quest": "naruto:taijutsu/stage_5",
+          "hint": "Complete the quest 'Taijutsu: Body Techniques & the Eight Gates — Eighth Gate: Death'."
+        }
+      ]
+    }
+  ]
+}

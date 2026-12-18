@@ -1,0 +1,384 @@
+{
+  "name": "Acid Release: Corrosion",
+  "description": "An advanced nature whose techniques melt and corrode whatever they touch.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/2",
+    "palette/acid"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:acid_release/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "acid_spit",
+      "name": "Acid Spit",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 12.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 10.2,
+        "scale_spirit": 0.012,
+        "effects": "poison:4:0"
+      },
+      "vfx": "naruto:acid_release/acid_spit",
+      "tags": [
+        "palette/acid",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:acid_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "corrosive_spray",
+      "name": "Corrosive Spray",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 70,
+        "damage": 9.4,
+        "scale_spirit": 0.012,
+        "effects": "poison:4:0,weakness:3:0"
+      },
+      "vfx": "naruto:acid_release/corrosive_spray",
+      "tags": [
+        "palette/acid",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:acid_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "acid_rain",
+      "name": "Acid Rain",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 4,
+        "launch": 0.5,
+        "damage": 11.8,
+        "scale_spirit": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "naruto:acid_release/acid_rain",
+      "tags": [
+        "palette/acid",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:acid_release/training",
+          "hint": "Complete the quest 'Acid Release: Corrosion — Training'."
+        }
+      ]
+    },
+    {
+      "id": "melting_pool",
+      "name": "Melting Pool",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 37.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "damage": 2.7,
+        "scale_spirit": 0.012,
+        "effects": "poison:4:0,slowness:3:0"
+      },
+      "vfx": "naruto:acid_release/melting_pool",
+      "tags": [
+        "palette/acid",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:acid_release/training",
+          "hint": "Complete the quest 'Acid Release: Corrosion — Training'."
+        }
+      ]
+    },
+    {
+      "id": "acid_wave",
+      "name": "Acid Wave",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 32.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 32,
+        "width": 0.8,
+        "damage": 11.5,
+        "scale_spirit": 0.012,
+        "effects": "poison:4:0"
+      },
+      "vfx": "naruto:acid_release/acid_wave",
+      "tags": [
+        "palette/acid",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:acid_release/awakening",
+          "hint": "Complete the quest 'Acid Release: Corrosion — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "acid_release_deadly_upheaval",
+      "name": "Acid Release: Deadly Upheaval",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 10
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 6,
+        "launch": 1,
+        "damage": 28.4,
+        "scale_spirit": 0.012,
+        "effects": "poison:6:1"
+      },
+      "vfx": "naruto:acid_release/acid_release_deadly_upheaval",
+      "tags": [
+        "palette/acid",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:acid_release/awakening"
+        }
+      ]
+    },
+    {
+      "id": "dissolving_mist",
+      "name": "Dissolving Mist",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 12
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 8,
+        "duration": 120,
+        "interval": 20,
+        "damage": 7,
+        "scale_spirit": 0.012,
+        "effects": "poison:6:1,weakness:6:0"
+      },
+      "vfx": "naruto:acid_release/dissolving_mist",
+      "tags": [
+        "palette/acid",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:acid_release/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "corrosion_flood",
+      "name": "Corrosion Flood",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 8
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 12,
+        "angle": 70,
+        "damage": 31.3,
+        "scale_spirit": 0.012,
+        "effects": "poison:8:1,wither:3:0"
+      },
+      "vfx": "naruto:acid_release/corrosion_flood",
+      "tags": [
+        "palette/acid",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:acid_release/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "caustic_chakra",
+      "name": "Caustic Chakra",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 8
+        },
+        {
+          "stat": "stamina",
+          "add": 4
+        },
+        {
+          "stat": "defense",
+          "add": 2
+        }
+      ],
+      "aura_vfx": "naruto:acid_release/mode_1_aura",
+      "enter_vfx": "naruto:acid_release/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:acid_release/awakening",
+          "hint": "Complete the quest 'Acid Release: Corrosion — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "acid_veins",
+      "name": "Acid Veins",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 14
+        },
+        {
+          "stat": "stamina",
+          "add": 8
+        },
+        {
+          "stat": "defense",
+          "add": 4
+        }
+      ],
+      "aura_vfx": "naruto:acid_release/mode_2_aura",
+      "enter_vfx": "naruto:acid_release/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:acid_release/stage_2",
+          "hint": "Complete the quest 'Acid Release: Corrosion — Acid Veins'."
+        }
+      ]
+    },
+    {
+      "id": "deadly_upheaval",
+      "name": "Deadly Upheaval",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "stamina",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:acid_release/mode_3_aura",
+      "enter_vfx": "naruto:acid_release/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:acid_release/stage_3",
+          "hint": "Complete the quest 'Acid Release: Corrosion — Deadly Upheaval'."
+        }
+      ]
+    }
+  ]
+}

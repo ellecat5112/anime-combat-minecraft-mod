@@ -1,0 +1,16 @@
+{
+  "name": "Path of Body Swap",
+  "description": "Every step of Body Swap: Kenjaku, from the trial to its mastery.",
+  "steps": [
+    "jjk:kenjaku/trial",
+    "jjk:kenjaku/training",
+    "jjk:kenjaku/awakening",
+    "jjk:kenjaku/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

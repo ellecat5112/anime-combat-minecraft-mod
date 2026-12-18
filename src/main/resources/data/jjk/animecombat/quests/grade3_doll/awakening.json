@@ -1,0 +1,40 @@
+{
+  "name": "Needle Grudge — Awakening",
+  "description": "Draw out the rest of Needle Grudge.",
+  "prerequisites": [
+    "jjk:grade3_doll/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:grade3_doll/stitch",
+      "count": 5,
+      "description": "Use Stitch 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:grade3_doll/button_eyes",
+      "count": 5,
+      "description": "Use Button Eyes 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 14,
+      "description": "Reach 14 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

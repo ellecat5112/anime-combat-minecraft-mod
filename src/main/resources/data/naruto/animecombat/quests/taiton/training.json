@@ -1,0 +1,34 @@
+{
+  "name": "Taiton: Typhoon Release — Training",
+  "description": "Drill the basics of Taiton: Typhoon Release.",
+  "prerequisites": [
+    "naruto:taiton/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:taiton/consecutive_bursting_winds",
+      "count": 10,
+      "description": "Use Consecutive Bursting Winds 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:taiton/great_vortex",
+      "count": 6,
+      "description": "Use Great Vortex 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

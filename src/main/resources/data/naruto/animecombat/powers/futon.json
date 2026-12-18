@@ -1,0 +1,365 @@
+{
+  "name": "Fūton: Wind Release",
+  "description": "The wind nature. Sharp, fast and piercing: vacuum blades, gales and cutting air.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "tags": [
+    "naruto/nature",
+    "tier/1",
+    "palette/wind"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:futon/trial"
+    }
+  ],
+  "abilities": [
+    {
+      "id": "vacuum_wave",
+      "name": "Vacuum Wave",
+      "requirements": {
+        "spirit": 10
+      },
+      "costs": {
+        "spirit": 16
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 70,
+        "knockback": 1.2,
+        "damage": 6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:futon/vacuum_wave",
+      "tags": [
+        "palette/wind",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:futon/trial"
+        }
+      ]
+    },
+    {
+      "id": "vacuum_bullets",
+      "name": "Vacuum Bullets",
+      "requirements": {
+        "spirit": 12
+      },
+      "costs": {
+        "spirit": 18
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 5,
+        "spread": 18,
+        "range": 24,
+        "damage": 2.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:futon/vacuum_bullets",
+      "tags": [
+        "palette/wind",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:futon/trial"
+        }
+      ]
+    },
+    {
+      "id": "great_breakthrough",
+      "name": "Great Breakthrough",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 6,
+        "knockback": 1.8,
+        "damage": 7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:futon/great_breakthrough",
+      "tags": [
+        "palette/wind",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:futon/training",
+          "hint": "Complete the quest 'Fūton: Wind Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "pressure_damage",
+      "name": "Pressure Damage",
+      "requirements": {
+        "spirit": 19,
+        "stamina": 17
+      },
+      "costs": {
+        "spirit": 20.8
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "pierce": 1,
+        "launch": 0.4,
+        "damage": 11.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:futon/pressure_damage",
+      "tags": [
+        "palette/wind",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:futon/training",
+          "hint": "Complete the quest 'Fūton: Wind Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "wind_cutter",
+      "name": "Wind Cutter",
+      "requirements": {
+        "spirit": 24,
+        "stamina": 21
+      },
+      "costs": {
+        "spirit": 26
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 32,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 7.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:futon/wind_cutter",
+      "tags": [
+        "palette/wind",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:futon/awakening",
+          "hint": "Complete the quest 'Fūton: Wind Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "rasengan_wind_spiral",
+      "name": "Rasengan: Wind Spiral",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 16,
+        "mode": 14
+      },
+      "costs": {
+        "mode": 20,
+        "spirit": 4.8
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 1.4,
+        "damage": 10.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:futon/rasengan_wind_spiral",
+      "tags": [
+        "palette/wind",
+        "category/nature",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:futon/awakening"
+        }
+      ]
+    },
+    {
+      "id": "rasenshuriken",
+      "name": "Rasenshuriken",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 20,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 26,
+        "spirit": 4
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 1.5,
+        "radius": 4,
+        "damage": 22.4,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "naruto:futon/rasenshuriken",
+      "tags": [
+        "palette/wind",
+        "category/nature",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:futon/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "tornado_of_annihilation",
+      "name": "Tornado of Annihilation",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 24,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 32,
+        "spirit": 9.6
+      },
+      "cooldown": 192,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 6,
+        "duration": 120,
+        "interval": 10,
+        "pull": 0.5,
+        "damage": 3.4,
+        "scale_spirit": 0.012,
+        "effects": "levitation:1:0"
+      },
+      "vfx": "naruto:futon/tornado_of_annihilation",
+      "tags": [
+        "palette/wind",
+        "category/nature",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:futon/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "wind_chakra_flow",
+      "name": "Wind Chakra Flow",
+      "requirements": {
+        "mode": 14,
+        "spirit": 16
+      },
+      "entry_cost": 22,
+      "drain": 3.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 5
+        },
+        {
+          "stat": "stamina",
+          "add": 2
+        },
+        {
+          "stat": "defense",
+          "add": 1
+        }
+      ],
+      "aura_vfx": "naruto:futon/mode_1_aura",
+      "enter_vfx": "naruto:futon/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:futon/awakening",
+          "hint": "Complete the quest 'Fūton: Wind Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "gale_shroud",
+      "name": "Gale Shroud",
+      "requirements": {
+        "mode": 22,
+        "spirit": 22
+      },
+      "entry_cost": 30,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 8.0
+        },
+        {
+          "stat": "spirit",
+          "add": 6.0
+        }
+      ],
+      "aura_vfx": "naruto:futon/mode_2_aura",
+      "enter_vfx": "naruto:futon/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:futon/stage_2",
+          "hint": "Complete the quest 'Fūton: Wind Release — Gale Shroud'."
+        }
+      ]
+    },
+    {
+      "id": "tempest_form",
+      "name": "Tempest Form",
+      "requirements": {
+        "mode": 30,
+        "spirit": 28
+      },
+      "entry_cost": 38,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 11
+        },
+        {
+          "stat": "stamina",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 3
+        }
+      ],
+      "aura_vfx": "naruto:futon/mode_3_aura",
+      "enter_vfx": "naruto:futon/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:futon/stage_3",
+          "hint": "Complete the quest 'Fūton: Wind Release — Tempest Form'."
+        }
+      ]
+    }
+  ]
+}

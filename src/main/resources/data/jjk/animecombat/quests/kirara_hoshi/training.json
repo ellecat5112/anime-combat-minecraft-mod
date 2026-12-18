@@ -1,0 +1,34 @@
+{
+  "name": "Love Rendezvous — Training",
+  "description": "Drill the basics of Love Rendezvous.",
+  "prerequisites": [
+    "jjk:kirara_hoshi/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:kirara_hoshi/star_mark",
+      "count": 10,
+      "description": "Use Star Mark 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:kirara_hoshi/spica",
+      "count": 6,
+      "description": "Use Spica 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Bukijutsu: Weapon Techniques",
+  "hint": "A sealed scroll holding all of Bukijutsu: Weapon Techniques. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 10
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:bukijutsu"
+    ],
+    "abilities": [
+      "naruto:bukijutsu/shuriken_shadow_clone",
+      "naruto:bukijutsu/kunai_rain",
+      "naruto:bukijutsu/twin_rising_dragons",
+      "naruto:bukijutsu/chakra_flow_blade",
+      "naruto:bukijutsu/exploding_tag_kunai",
+      "naruto:bukijutsu/manipulated_tools_chain_shot",
+      "naruto:bukijutsu/rising_twin_dragons_barrage",
+      "naruto:bukijutsu/ultimate_weapon_storm"
+    ],
+    "modes": [
+      "naruto:bukijutsu/weapon_focus",
+      "naruto:bukijutsu/blade_dancer",
+      "naruto:bukijutsu/thousand_weapons"
+    ]
+  }
+}

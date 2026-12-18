@@ -1,0 +1,16 @@
+{
+  "name": "Path of Endless Night",
+  "description": "Every step of Endless Night, from the trial to its mastery.",
+  "steps": [
+    "jjk:special_dark/trial",
+    "jjk:special_dark/training",
+    "jjk:special_dark/awakening",
+    "jjk:special_dark/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

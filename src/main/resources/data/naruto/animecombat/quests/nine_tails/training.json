@@ -1,0 +1,34 @@
+{
+  "name": "Tailed Beast: Kurama the Nine-Tails — Training",
+  "description": "Drill the basics of Tailed Beast: Kurama the Nine-Tails.",
+  "prerequisites": [
+    "naruto:nine_tails/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:nine_tails/chakra_arm_swipe",
+      "count": 10,
+      "description": "Use Chakra Arm Swipe 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:nine_tails/fox_fire_claws",
+      "count": 6,
+      "description": "Use Fox Fire Claws 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

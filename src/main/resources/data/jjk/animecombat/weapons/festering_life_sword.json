@@ -1,0 +1,36 @@
+{
+  "name": "Festering Life Sword",
+  "description": "A cursed blade grown rather than forged. Wounds it opens rot.",
+  "icon": "jjk:festering_life_sword",
+  "requirements": {
+    "stamina": 35
+  },
+  "items": [
+    "jjk:festering_life_sword"
+  ],
+  "damage_bonus": 2.0,
+  "synergies": [
+    {
+      "power": "jjk:eso",
+      "damage_multiplier": 1.2
+    },
+    {
+      "power": "jjk:kechizu",
+      "damage_multiplier": 1.2
+    },
+    {
+      "power": "jjk:choso",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:tools/festering_life_sword",
+      "hint": "Complete the quest 'Cursed Tool: Festering Life Sword'."
+    },
+    {
+      "structure": "jjk:trial_chambers",
+      "hint": "Discover Trial Chambers."
+    }
+  ]
+}

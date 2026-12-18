@@ -1,0 +1,34 @@
+{
+  "name": "Bull Synthesis — Training",
+  "description": "Drill the basics of Bull Synthesis.",
+  "prerequisites": [
+    "fma:chimera_bull/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:chimera_bull/horn_charge",
+      "count": 10,
+      "description": "Use Horn Charge 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:chimera_bull/stomp",
+      "count": 6,
+      "description": "Use Stomp 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

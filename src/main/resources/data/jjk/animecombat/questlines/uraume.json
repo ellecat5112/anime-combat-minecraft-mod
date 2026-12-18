@@ -1,0 +1,16 @@
+{
+  "name": "Path of Ice Formation",
+  "description": "Every step of Ice Formation, from the trial to its mastery.",
+  "steps": [
+    "jjk:uraume/trial",
+    "jjk:uraume/training",
+    "jjk:uraume/awakening",
+    "jjk:uraume/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

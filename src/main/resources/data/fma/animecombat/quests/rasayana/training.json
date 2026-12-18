@@ -1,0 +1,34 @@
+{
+  "name": "Rasayana — Training",
+  "description": "Drill the basics of Rasayana.",
+  "prerequisites": [
+    "fma:rasayana/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:rasayana/mercury_elixir",
+      "count": 10,
+      "description": "Use Mercury Elixir 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:rasayana/quicksilver_lash",
+      "count": 6,
+      "description": "Use Quicksilver Lash 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

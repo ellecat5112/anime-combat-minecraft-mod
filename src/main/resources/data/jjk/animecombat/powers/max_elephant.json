@@ -1,0 +1,214 @@
+{
+  "name": "Max Elephant",
+  "description": "A Ten Shadows shikigami that drops tremendous weight and floods the battlefield with water.",
+  "icon": "minecraft:black_dye",
+  "requirements": {
+    "hp": 40
+  },
+  "tags": [
+    "jjk/shikigami",
+    "tier/3",
+    "palette/tide"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:max_elephant/trial",
+      "hint": "Complete the quest 'Max Elephant — Trial'."
+    },
+    {
+      "structure": "jjk:stronghold",
+      "hint": "Discover a Stronghold."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "water_cannon",
+      "name": "Water Cannon",
+      "requirements": {
+        "hp": 40
+      },
+      "costs": {
+        "stamina": 35.1
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "knockback": 1.6,
+        "damage": 15.6,
+        "scale_hp": 0.012
+      },
+      "vfx": "jjk:max_elephant/water_cannon",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:max_elephant/trial",
+          "hint": "Complete the quest 'Max Elephant — Trial'."
+        },
+        {
+          "structure": "jjk:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "trunk_slam",
+      "name": "Trunk Slam",
+      "requirements": {
+        "hp": 44
+      },
+      "costs": {
+        "stamina": 27
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "knockback": 1.4,
+        "damage": 13,
+        "scale_hp": 0.012
+      },
+      "vfx": "jjk:max_elephant/trunk_slam",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:max_elephant/trial",
+          "hint": "Complete the quest 'Max Elephant — Trial'."
+        },
+        {
+          "structure": "jjk:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "body_drop",
+      "name": "Body Drop",
+      "requirements": {
+        "hp": 50
+      },
+      "costs": {
+        "stamina": 46.8
+      },
+      "cooldown": 84,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 26,
+        "radius": 4.1,
+        "launch": -1,
+        "damage": 21.1,
+        "scale_hp": 0.012
+      },
+      "vfx": "jjk:max_elephant/body_drop",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:max_elephant/training",
+          "hint": "Complete the quest 'Max Elephant — Training'."
+        }
+      ]
+    },
+    {
+      "id": "trample",
+      "name": "Trample",
+      "requirements": {
+        "hp": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "stamina": 35.1
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 19.3,
+        "scale_hp": 0.012
+      },
+      "vfx": "jjk:max_elephant/trample",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:max_elephant/training",
+          "hint": "Complete the quest 'Max Elephant — Training'."
+        }
+      ]
+    },
+    {
+      "id": "flood",
+      "name": "Flood",
+      "requirements": {
+        "hp": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "stamina": 48
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "damage": 4,
+        "scale_hp": 0.012,
+        "effects": "slowness:2:1"
+      },
+      "vfx": "jjk:max_elephant/flood",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:max_elephant/awakening",
+          "hint": "Complete the quest 'Max Elephant — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "deluge",
+      "name": "Deluge",
+      "requirements": {
+        "hp": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 4.8,
+        "launch": -1.2,
+        "damage": 40,
+        "scale_hp": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "jjk:max_elephant/deluge",
+      "tags": [
+        "category/shikigami",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:max_elephant/mastery",
+          "hint": "Complete the quest 'Max Elephant — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

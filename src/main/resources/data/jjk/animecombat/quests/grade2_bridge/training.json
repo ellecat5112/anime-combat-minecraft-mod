@@ -1,0 +1,34 @@
+{
+  "name": "Toll Keeper — Training",
+  "description": "Drill the basics of Toll Keeper.",
+  "prerequisites": [
+    "jjk:grade2_bridge/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:grade2_bridge/club",
+      "count": 10,
+      "description": "Use Club 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:grade2_bridge/boulder",
+      "count": 6,
+      "description": "Use Boulder 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

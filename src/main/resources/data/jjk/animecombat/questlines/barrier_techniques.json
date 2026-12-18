@@ -1,0 +1,14 @@
+{
+  "name": "Path of Barrier Techniques",
+  "description": "Every step of Barrier Techniques, from the trial to its mastery.",
+  "steps": [
+    "jjk:barrier_techniques/trial",
+    "jjk:barrier_techniques/training"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

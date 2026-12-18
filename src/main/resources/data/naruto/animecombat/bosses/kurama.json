@@ -1,0 +1,13 @@
+{
+  "name": "Kurama the Nine-Tails",
+  "description": "The nine-tailed fox.",
+  "entity": "minecraft:zoglin",
+  "tag": "naruto_kurama",
+  "min_damage_share": 0.2,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

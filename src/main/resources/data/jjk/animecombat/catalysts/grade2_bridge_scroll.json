@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Toll Keeper",
+  "hint": "Holds all of Toll Keeper. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:grade2_bridge"
+    ],
+    "abilities": [
+      "jjk:grade2_bridge/club",
+      "jjk:grade2_bridge/boulder",
+      "jjk:grade2_bridge/stomp",
+      "jjk:grade2_bridge/toll",
+      "jjk:grade2_bridge/charge",
+      "jjk:grade2_bridge/bridge_collapse"
+    ],
+    "modes": []
+  }
+}

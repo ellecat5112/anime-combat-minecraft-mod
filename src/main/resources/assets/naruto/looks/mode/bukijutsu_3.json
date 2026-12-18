@@ -1,0 +1,22 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/bukijutsu_3_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/bukijutsu_3_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/bukijutsu_3_2",
+      "texture": "naruto:textures/look/mode/bukijutsu_3_2.png",
+      "render": "cutout"
+    }
+  ]
+}

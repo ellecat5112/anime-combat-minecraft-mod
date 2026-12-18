@@ -1,0 +1,34 @@
+{
+  "name": "Simurian Arts: Daru — Training",
+  "description": "Drill the basics of Simurian Arts: Daru.",
+  "prerequisites": [
+    "jjk:daru/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:daru/alien_punch",
+      "count": 10,
+      "description": "Use Alien Punch 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:daru/leap",
+      "count": 6,
+      "description": "Use Leap 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

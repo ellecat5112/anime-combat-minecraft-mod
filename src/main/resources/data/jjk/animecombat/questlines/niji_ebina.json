@@ -1,0 +1,16 @@
+{
+  "name": "Path of Lure Bloom",
+  "description": "Every step of Lure Bloom, from the trial to its mastery.",
+  "steps": [
+    "jjk:niji_ebina/trial",
+    "jjk:niji_ebina/training",
+    "jjk:niji_ebina/awakening",
+    "jjk:niji_ebina/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

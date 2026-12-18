@@ -1,0 +1,34 @@
+{
+  "name": "Innate Barrier — Training",
+  "description": "Drill the basics of Innate Barrier.",
+  "prerequisites": [
+    "jjk:innate_barrier/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:innate_barrier/domain_amplification",
+      "count": 10,
+      "description": "Use Domain Amplification 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:innate_barrier/hollow_wicker_basket",
+      "count": 6,
+      "description": "Use Hollow Wicker Basket 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

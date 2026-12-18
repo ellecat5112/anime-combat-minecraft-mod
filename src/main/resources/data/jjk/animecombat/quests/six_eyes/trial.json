@@ -1,0 +1,29 @@
+{
+  "name": "Six Eyes — Trial",
+  "description": "Prove you can wield Six Eyes.",
+  "requirements": {
+    "spirit": 1
+  },
+  "objectives": [
+    {
+      "id": "o0",
+      "type": "trigger",
+      "target": "jjk:spar/satoru_gojo",
+      "count": 1,
+      "description": "Spar with Satoru Gojo until he yields"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 65,
+      "description": "Reach 65 Spirit"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

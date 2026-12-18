@@ -1,0 +1,39 @@
+{
+  "name": "Artificial Sharingan > Artificial Rinnegan — Trial",
+  "description": "Prove you can wield Artificial Sharingan > Artificial Rinnegan.",
+  "prerequisites": [
+    "naruto:sharingan_itachi/trial"
+  ],
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:pillager",
+      "count": 13,
+      "description": "Defeat 13 pillagers"
+    },
+    {
+      "id": "use_sharingan_itachi",
+      "type": "use_ability",
+      "target": "naruto:sharingan_itachi/fire_release_great_fireball",
+      "count": 5,
+      "description": "Use Fire Release: Great Fireball 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

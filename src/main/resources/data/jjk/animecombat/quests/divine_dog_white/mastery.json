@@ -1,0 +1,29 @@
+{
+  "name": "Divine Dog: White — Mastery",
+  "description": "Master Divine Dog: White and unlock its ultimate technique: Shadow Pounce.",
+  "prerequisites": [
+    "jjk:divine_dog_white/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:divine_dog_white/pack_bite",
+      "count": 5,
+      "description": "Use Pack Bite 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

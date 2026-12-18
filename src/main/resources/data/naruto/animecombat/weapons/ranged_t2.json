@@ -1,0 +1,33 @@
+{
+  "name": "Ranged Tools (Rare)",
+  "description": "Ninja tools of the ranged tools family, tier 2.",
+  "icon": "naruto:akumi",
+  "requirements": {
+    "spirit": 25,
+    "stamina": 15
+  },
+  "items": [
+    "#naruto:weapons/ranged_t2"
+  ],
+  "damage_bonus": 1.0,
+  "synergies": [
+    {
+      "power": "naruto:ninjutsu",
+      "damage_multiplier": 1.16
+    },
+    {
+      "power": "naruto:bukijutsu",
+      "damage_multiplier": 1.16
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:academy/ranged",
+      "hint": "Complete the Academy lesson: Ranged Tools."
+    },
+    {
+      "structure": "naruto:pillager_outpost",
+      "hint": "Discover a Pillager Outpost."
+    }
+  ]
+}

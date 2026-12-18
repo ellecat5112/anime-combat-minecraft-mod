@@ -1,0 +1,201 @@
+{
+  "name": "Solo Forbidden Area",
+  "description": "Utahime Iori's ritual dance and song raise the cursed energy output of everyone around her.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/sound"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:utahime_iori/trial",
+      "hint": "Complete the quest 'Solo Forbidden Area — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sacred_dance",
+      "name": "Sacred Dance",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 37.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:10:1,speed:10:0"
+      },
+      "vfx": "jjk:utahime_iori/sacred_dance",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:utahime_iori/trial",
+          "hint": "Complete the quest 'Solo Forbidden Area — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "chant",
+      "name": "Chant",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 40.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "restore_spirit": 20
+      },
+      "vfx": "jjk:utahime_iori/chant",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:utahime_iori/trial",
+          "hint": "Complete the quest 'Solo Forbidden Area — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "purifying_note",
+      "name": "Purifying Note",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 70,
+        "damage": 13.9,
+        "scale_spirit": 0.012,
+        "effects": "weakness:3:0"
+      },
+      "vfx": "jjk:utahime_iori/purifying_note",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:utahime_iori/training",
+          "hint": "Complete the quest 'Solo Forbidden Area — Training'."
+        }
+      ]
+    },
+    {
+      "id": "shrine_bell",
+      "name": "Shrine Bell",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 39
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 0.8,
+        "damage": 14.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:utahime_iori/shrine_bell",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:utahime_iori/training",
+          "hint": "Complete the quest 'Solo Forbidden Area — Training'."
+        }
+      ]
+    },
+    {
+      "id": "retreat_step",
+      "name": "Retreat Step",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 33,
+        "stamina": 12
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 10.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:utahime_iori/retreat_step",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:utahime_iori/awakening",
+          "hint": "Complete the quest 'Solo Forbidden Area — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "solo_forbidden_area",
+      "name": "Solo Forbidden Area",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:self",
+      "params": {
+        "restore_spirit": 40,
+        "self_effects": "strength:20:2,resistance:20:1,speed:20:1"
+      },
+      "vfx": "jjk:utahime_iori/solo_forbidden_area",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:utahime_iori/mastery",
+          "hint": "Complete the quest 'Solo Forbidden Area — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

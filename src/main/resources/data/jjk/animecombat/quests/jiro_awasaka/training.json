@@ -1,0 +1,34 @@
+{
+  "name": "Inversion — Training",
+  "description": "Drill the basics of Inversion.",
+  "prerequisites": [
+    "jjk:jiro_awasaka/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:jiro_awasaka/upside_down_punch",
+      "count": 10,
+      "description": "Use Upside-Down Punch 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:jiro_awasaka/reversed_impact",
+      "count": 6,
+      "description": "Use Reversed Impact 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

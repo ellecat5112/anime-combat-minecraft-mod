@@ -1,0 +1,29 @@
+{
+  "name": "Cursed Tool: Chain of a Thousand Miles",
+  "description": "Learn to wield Chain of a Thousand Miles.",
+  "requirements": {
+    "stamina": 20
+  },
+  "objectives": [
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#jjk:curses",
+      "count": 14,
+      "description": "Exorcise 14 cursed spirits"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 35,
+      "description": "Reach 35 Stamina"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

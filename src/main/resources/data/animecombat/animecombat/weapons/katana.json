@@ -1,0 +1,31 @@
+{
+  "name": "Katana",
+  "description": "Any sword counts as a katana. Wind Dance and Flame Release users hit harder.",
+  "icon": "minecraft:iron_sword",
+  "requirements": {
+    "defense": 12,
+    "stamina": 12
+  },
+  "items": [
+    "#minecraft:swords"
+  ],
+  "damage_bonus": 1.5,
+  "synergies": [
+    {
+      "fighting_style": "wind_dance",
+      "stats": [
+        {
+          "stat": "stamina",
+          "add": 2
+        }
+      ],
+      "damage_multiplier": 1.15,
+      "vfx": "animecombat:combo/light_slash"
+    },
+    {
+      "power": "flame_release",
+      "damage_multiplier": 1.1,
+      "vfx": "animecombat:flame_release/flame_edge"
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "name": "Occult Ape Demonic Transformation",
+  "description": "Sage chakra swells the body into a towering ape; in its second form the user shrinks back down with all the ape's power inside.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/3",
+    "palette/ape"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:ozaru/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "ape_fist",
+      "name": "Ape Fist",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 23.4
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 1.8,
+        "damage": 15.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:ozaru/ape_fist",
+      "tags": [
+        "palette/ape",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ozaru/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "ground_pound",
+      "name": "Ground Pound",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 33
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 4,
+        "launch": 1,
+        "damage": 15.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:ozaru/ground_pound",
+      "tags": [
+        "palette/ape",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ozaru/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "primal_roar",
+      "name": "Primal Roar",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 9,
+        "angle": 70,
+        "knockback": 1.6,
+        "damage": 13.9,
+        "scale_stamina": 0.012,
+        "effects": "weakness:4:0"
+      },
+      "vfx": "naruto:ozaru/primal_roar",
+      "tags": [
+        "palette/ape",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ozaru/training",
+          "hint": "Complete the quest 'Occult Ape Demonic Transformation — Training'."
+        }
+      ]
+    },
+    {
+      "id": "boulder_hurl",
+      "name": "Boulder Hurl",
+      "requirements": {
+        "stamina": 58,
+        "hp": 32
+      },
+      "costs": {
+        "stamina": 31.2
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "explode": 1,
+        "damage": 22.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:ozaru/boulder_hurl",
+      "tags": [
+        "palette/ape",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ozaru/training",
+          "hint": "Complete the quest 'Occult Ape Demonic Transformation — Training'."
+        }
+      ]
+    },
+    {
+      "id": "chest_drum",
+      "name": "Chest Drum",
+      "requirements": {
+        "stamina": 68,
+        "hp": 36
+      },
+      "costs": {
+        "stamina": 49.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:8:1,resistance:8:0"
+      },
+      "vfx": "naruto:ozaru/chest_drum",
+      "tags": [
+        "palette/ape",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ozaru/awakening",
+          "hint": "Complete the quest 'Occult Ape Demonic Transformation — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "titan_slam",
+      "name": "Titan Slam",
+      "mode_stage": 1,
+      "requirements": {
+        "stamina": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "stamina": 12
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 7,
+        "launch": 1.6,
+        "damage": 39.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:ozaru/titan_slam",
+      "tags": [
+        "palette/ape",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ozaru/awakening"
+        }
+      ]
+    },
+    {
+      "id": "rampage",
+      "name": "Rampage",
+      "mode_stage": 2,
+      "requirements": {
+        "stamina": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "stamina": 9.6
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 6,
+        "knockback": 1.6,
+        "damage": 14.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:ozaru/rampage",
+      "tags": [
+        "palette/ape",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ozaru/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "ape_king_s_rush",
+      "name": "Ape King's Rush",
+      "mode_stage": 3,
+      "requirements": {
+        "stamina": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "stamina": 7.2
+      },
+      "cooldown": 57,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 18,
+        "knockback": 2.6,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:ozaru/ape_king_s_rush",
+      "tags": [
+        "palette/ape",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ozaru/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "ape_blood",
+      "name": "Ape Blood",
+      "requirements": {
+        "mode": 22,
+        "stamina": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 16.0
+        },
+        {
+          "stat": "hp",
+          "add": 14.0
+        },
+        {
+          "stat": "defense",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:ozaru/mode_1_aura",
+      "enter_vfx": "naruto:ozaru/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ozaru/awakening",
+          "hint": "Complete the quest 'Occult Ape Demonic Transformation — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "great_ape_form",
+      "name": "Great Ape Form",
+      "requirements": {
+        "mode": 30,
+        "stamina": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 26.0
+        },
+        {
+          "stat": "hp",
+          "add": 24.0
+        },
+        {
+          "stat": "defense",
+          "add": 14.0
+        }
+      ],
+      "aura_vfx": "naruto:ozaru/mode_2_aura",
+      "enter_vfx": "naruto:ozaru/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ozaru/stage_2",
+          "hint": "Complete the quest 'Occult Ape Demonic Transformation — Great Ape Form'."
+        }
+      ]
+    },
+    {
+      "id": "second_form_sage_ape",
+      "name": "Second Form: Sage Ape",
+      "requirements": {
+        "mode": 38,
+        "stamina": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 38.0
+        },
+        {
+          "stat": "hp",
+          "add": 32.0
+        },
+        {
+          "stat": "defense",
+          "add": 20.0
+        }
+      ],
+      "aura_vfx": "naruto:ozaru/mode_3_aura",
+      "enter_vfx": "naruto:ozaru/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ozaru/stage_3",
+          "hint": "Complete the quest 'Occult Ape Demonic Transformation — Second Form: Sage Ape'."
+        }
+      ]
+    }
+  ]
+}

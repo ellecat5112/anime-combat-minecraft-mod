@@ -1,0 +1,244 @@
+{
+  "name": "Lust: The Ultimate Spear",
+  "description": "The first sin. Her fingernails lengthen in an instant into blades that pierce anything, at any distance her reach allows, and she heals from any wound while her stone holds.",
+  "icon": "minecraft:redstone",
+  "requirements": {
+    "stamina": 65
+  },
+  "tags": [
+    "fma/homunculus",
+    "tier/4",
+    "palette/lust"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:lust/trial",
+      "hint": "Complete the quest 'Lust: The Ultimate Spear — Trial'."
+    },
+    {
+      "structure": "fma:ancient_city",
+      "hint": "Discover a Ancient City."
+    },
+    {
+      "boss": "fma:lust",
+      "hint": "Defeat Lust (/function fma:summon/lust)."
+    },
+    {
+      "craft": "fma:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "ultimate_spear",
+      "name": "Ultimate Spear",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {
+        "stamina": 24.5
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 16,
+        "count": 1,
+        "width": 0.5,
+        "damage": 27,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:lust/ultimate_spear",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:lust/trial",
+          "hint": "Complete the quest 'Lust: The Ultimate Spear — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "fma:lust",
+          "hint": "Defeat Lust (/function fma:summon/lust)."
+        },
+        {
+          "craft": "fma:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "five_lances",
+      "name": "Five Lances",
+      "requirements": {
+        "stamina": 69
+      },
+      "costs": {
+        "stamina": 28
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 14,
+        "count": 5,
+        "width": 0.6,
+        "damage": 17.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:lust/five_lances",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:lust/trial",
+          "hint": "Complete the quest 'Lust: The Ultimate Spear — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "fma:lust",
+          "hint": "Defeat Lust (/function fma:summon/lust)."
+        },
+        {
+          "craft": "fma:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "lance_sweep",
+      "name": "Lance Sweep",
+      "requirements": {
+        "stamina": 75
+      },
+      "costs": {
+        "stamina": 38.5
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 8,
+        "count": 1,
+        "percent": 0.12,
+        "width": 1,
+        "damage": 28.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:lust/lance_sweep",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:lust/training",
+          "hint": "Complete the quest 'Lust: The Ultimate Spear — Training'."
+        }
+      ]
+    },
+    {
+      "id": "lattice_of_blades",
+      "name": "Lattice of Blades",
+      "requirements": {
+        "stamina": 83,
+        "spirit": 44
+      },
+      "costs": {
+        "stamina": 49
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 18,
+        "radius": 4,
+        "count": 4,
+        "damage": 16.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:lust/lattice_of_blades",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:lust/training",
+          "hint": "Complete the quest 'Lust: The Ultimate Spear — Training'."
+        }
+      ]
+    },
+    {
+      "id": "homunculus_regeneration",
+      "name": "Homunculus Regeneration",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {},
+      "cooldown": 0,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "regeneration:10:0"
+      },
+      "tags": [
+        "category/homunculus",
+        "animecombat:passive"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:lust/trial",
+          "hint": "Complete the quest 'Lust: The Ultimate Spear — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "fma:lust",
+          "hint": "Defeat Lust (/function fma:summon/lust)."
+        },
+        {
+          "craft": "fma:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "hundred_lances",
+      "name": "Hundred Lances",
+      "requirements": {
+        "stamina": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 22,
+        "count": 10,
+        "width": 0.8,
+        "percent": 0.06,
+        "damage": 46.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:lust/hundred_lances",
+      "tags": [
+        "category/homunculus",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:lust/mastery",
+          "hint": "Complete the quest 'Lust: The Ultimate Spear — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Slaughter Demon",
+  "description": "A grade 3 cursed katana: no technique, but made to cut curses.",
+  "icon": "jjk:slaughter_demon",
+  "requirements": {
+    "stamina": 45
+  },
+  "items": [
+    "jjk:slaughter_demon"
+  ],
+  "damage_bonus": 3.0,
+  "synergies": [
+    {
+      "power": "jjk:maki_zenin",
+      "damage_multiplier": 1.2
+    },
+    {
+      "power": "jjk:heavenly_restriction",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:tools/slaughter_demon",
+      "hint": "Complete the quest 'Cursed Tool: Slaughter Demon'."
+    },
+    {
+      "structure": "jjk:ancient_city",
+      "hint": "Discover an Ancient City."
+    },
+    {
+      "craft": "jjk:craft_slaughter_demon",
+      "hint": "Craft Slaughter Demon."
+    }
+  ]
+}

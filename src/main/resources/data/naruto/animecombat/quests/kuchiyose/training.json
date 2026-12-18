@@ -1,0 +1,34 @@
+{
+  "name": "Kuchiyose: Summoning Jutsu — Training",
+  "description": "Drill the basics of Kuchiyose: Summoning Jutsu.",
+  "prerequisites": [
+    "naruto:kuchiyose/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:kuchiyose/summoning_ninken_pack",
+      "count": 10,
+      "description": "Use Summoning: Ninken Pack 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:kuchiyose/summoning_toad_oil_bullet",
+      "count": 6,
+      "description": "Use Summoning: Toad Oil Bullet 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

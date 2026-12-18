@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Aroma Release: Scent Arts",
+  "hint": "A sealed scroll holding all of Aroma Release: Scent Arts. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:aroma_release"
+    ],
+    "abilities": [
+      "naruto:aroma_release/tracking_scent",
+      "naruto:aroma_release/sickening_musk",
+      "naruto:aroma_release/soothing_perfume",
+      "naruto:aroma_release/pollen_burst",
+      "naruto:aroma_release/stench_bolt",
+      "naruto:aroma_release/bouquet_barrage",
+      "naruto:aroma_release/garden_of_sleep",
+      "naruto:aroma_release/ten_thousand_petal_storm"
+    ],
+    "modes": [
+      "naruto:aroma_release/keen_nose",
+      "naruto:aroma_release/blossom_aura",
+      "naruto:aroma_release/perfumer_s_garden"
+    ]
+  }
+}

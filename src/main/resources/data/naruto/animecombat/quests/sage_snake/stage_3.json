@@ -1,0 +1,43 @@
+{
+  "name": "Senjutsu: Ryūchi Cave Snake Sage — Dragon Sage Mode",
+  "description": "Push Senjutsu: Ryūchi Cave Snake Sage's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:sage_snake/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:sage_snake/white_snake_scales",
+      "count": 3,
+      "description": "Enter White Snake Scales 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:sage_snake/eight_headed_serpent",
+      "count": 5,
+      "description": "Use Eight-Headed Serpent 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 58,
+      "description": "Reach 58 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 38,
+      "description": "Reach 38 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 9
+    }
+  ]
+}

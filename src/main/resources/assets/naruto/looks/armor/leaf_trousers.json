@@ -1,0 +1,16 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/armor/leaf_trousers_0.png",
+      "inflate": 0.28,
+      "render": "cutout"
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/armor/leaf_trousers_1",
+      "texture": "naruto:textures/look/armor/leaf_trousers_1.png",
+      "render": "cutout"
+    }
+  ]
+}

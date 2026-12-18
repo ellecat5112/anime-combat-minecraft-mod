@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Divergent Fist",
+  "hint": "Holds all of Divergent Fist. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:yuji_itadori"
+    ],
+    "abilities": [
+      "jjk:yuji_itadori/divergent_fist",
+      "jjk:yuji_itadori/black_flash",
+      "jjk:yuji_itadori/manji_kick",
+      "jjk:yuji_itadori/piercing_blood",
+      "jjk:yuji_itadori/shrine_dismantle",
+      "jjk:yuji_itadori/domain_expansion_itadori_s_domain"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Path of Byakugan",
+  "description": "Every step of Byakugan: All-Seeing White Eye, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:byakugan/trial",
+    "naruto:byakugan/training",
+    "naruto:byakugan/awakening",
+    "naruto:byakugan/stage_2",
+    "naruto:byakugan/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

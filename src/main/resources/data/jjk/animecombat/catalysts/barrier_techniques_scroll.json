@@ -1,0 +1,19 @@
+{
+  "name": "Technique Scroll: Barrier Techniques",
+  "hint": "Holds all of Barrier Techniques. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 5
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:barrier_techniques"
+    ],
+    "abilities": [
+      "jjk:barrier_techniques/curtain",
+      "jjk:barrier_techniques/barrier_wall",
+      "jjk:barrier_techniques/barrier_cage"
+    ],
+    "modes": []
+  }
+}

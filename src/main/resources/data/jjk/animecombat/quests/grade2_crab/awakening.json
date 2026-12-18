@@ -1,0 +1,40 @@
+{
+  "name": "Pincer Grip — Awakening",
+  "description": "Draw out the rest of Pincer Grip.",
+  "prerequisites": [
+    "jjk:grade2_crab/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:grade2_crab/sideways_rush",
+      "count": 5,
+      "description": "Use Sideways Rush 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:grade2_crab/rock_toss",
+      "count": 5,
+      "description": "Use Rock Toss 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

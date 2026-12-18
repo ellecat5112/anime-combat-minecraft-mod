@@ -1,0 +1,16 @@
+{
+  "name": "Path of Angel",
+  "description": "Every step of Angel, from the trial to its mastery.",
+  "steps": [
+    "jjk:hana_kurusu/trial",
+    "jjk:hana_kurusu/training",
+    "jjk:hana_kurusu/awakening",
+    "jjk:hana_kurusu/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

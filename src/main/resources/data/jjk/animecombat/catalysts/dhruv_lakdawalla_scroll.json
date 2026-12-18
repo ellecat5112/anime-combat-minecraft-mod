@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Shikigami Trail",
+  "hint": "Holds all of Shikigami Trail. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:dhruv_lakdawalla"
+    ],
+    "abilities": [
+      "jjk:dhruv_lakdawalla/sky_shikigami",
+      "jjk:dhruv_lakdawalla/ground_shikigami",
+      "jjk:dhruv_lakdawalla/trail_cut",
+      "jjk:dhruv_lakdawalla/swoop",
+      "jjk:dhruv_lakdawalla/watch",
+      "jjk:dhruv_lakdawalla/twin_trail"
+    ],
+    "modes": []
+  }
+}

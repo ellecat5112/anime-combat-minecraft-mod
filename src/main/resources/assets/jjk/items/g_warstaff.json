@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "jjk:item/tool/g_warstaff",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -14013894
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -9803142
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -1521590
+      }
+    ]
+  }
+}

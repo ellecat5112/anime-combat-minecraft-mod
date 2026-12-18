@@ -1,0 +1,206 @@
+{
+  "name": "Merged Beast Agito",
+  "description": "Nue, Great Serpent, Round Deer and Piercing Ox fused into one beast: fast, strong and able to heal.",
+  "icon": "minecraft:black_dye",
+  "requirements": {
+    "stamina": 65
+  },
+  "tags": [
+    "jjk/shikigami",
+    "tier/4",
+    "palette/shadow"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:agito/trial",
+      "hint": "Complete the quest 'Merged Beast Agito — Trial'."
+    },
+    {
+      "structure": "jjk:stronghold",
+      "hint": "Discover a Stronghold."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "fused_charge",
+      "name": "Fused Charge",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {
+        "stamina": 33.6
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:agito/fused_charge",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:agito/trial",
+          "hint": "Complete the quest 'Merged Beast Agito — Trial'."
+        },
+        {
+          "structure": "jjk:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "thunder_claw",
+      "name": "Thunder Claw",
+      "requirements": {
+        "stamina": 69
+      },
+      "costs": {
+        "stamina": 31.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "damage": 17.5,
+        "scale_stamina": 0.012,
+        "effects": "slowness:2:1"
+      },
+      "vfx": "jjk:agito/thunder_claw",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:agito/trial",
+          "hint": "Complete the quest 'Merged Beast Agito — Trial'."
+        },
+        {
+          "structure": "jjk:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "healing_mane",
+      "name": "Healing Mane",
+      "requirements": {
+        "stamina": 75
+      },
+      "costs": {
+        "stamina": 50.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 16
+      },
+      "vfx": "jjk:agito/healing_mane",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:agito/training",
+          "hint": "Complete the quest 'Merged Beast Agito — Training'."
+        }
+      ]
+    },
+    {
+      "id": "serpent_tail",
+      "name": "Serpent Tail",
+      "requirements": {
+        "stamina": 83,
+        "spirit": 44
+      },
+      "costs": {
+        "stamina": 38.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "damage": 10,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:agito/serpent_tail",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:agito/training",
+          "hint": "Complete the quest 'Merged Beast Agito — Training'."
+        }
+      ]
+    },
+    {
+      "id": "wing_burst",
+      "name": "Wing Burst",
+      "requirements": {
+        "stamina": 93,
+        "spirit": 48
+      },
+      "costs": {
+        "stamina": 63.7
+      },
+      "cooldown": 96,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5.3,
+        "knockback": 1.4,
+        "damage": 27.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:agito/wing_burst",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:agito/awakening",
+          "hint": "Complete the quest 'Merged Beast Agito — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "agito_rampage",
+      "name": "Agito Rampage",
+      "requirements": {
+        "stamina": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 32.6,
+        "knockback": 1,
+        "damage": 16.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:agito/agito_rampage",
+      "tags": [
+        "category/shikigami",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:agito/mastery",
+          "hint": "Complete the quest 'Merged Beast Agito — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Flame Alchemy — Awakening",
+  "description": "Draw out the rest of Flame Alchemy.",
+  "prerequisites": [
+    "fma:flame_alchemy/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "fma:flame_alchemy/oxygen_burst",
+      "count": 5,
+      "description": "Use Oxygen Burst 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "fma:flame_alchemy/burning_wall",
+      "count": 5,
+      "description": "Use Burning Wall 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

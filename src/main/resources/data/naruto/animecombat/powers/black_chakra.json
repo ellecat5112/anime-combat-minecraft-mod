@@ -1,0 +1,379 @@
+{
+  "name": "Black Chakra: Corrupted Beast Chakra",
+  "description": "Chakra corrupted by grafting tailed-beast cells. It is far more destructive than normal chakra and eats away at whatever it touches, the user included.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/3",
+    "palette/black"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:black_chakra/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "black_chakra_bolt",
+      "name": "Black Chakra Bolt",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 19.5
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "damage": 18.2,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "naruto:black_chakra/black_chakra_bolt",
+      "tags": [
+        "palette/black",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:black_chakra/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "corrupting_grip",
+      "name": "Corrupting Grip",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 27
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 9,
+        "pull": 1.2,
+        "damage": 6.5,
+        "scale_spirit": 0.012,
+        "effects": "wither:2:0"
+      },
+      "vfx": "naruto:black_chakra/corrupting_grip",
+      "tags": [
+        "palette/black",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:black_chakra/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "dark_shroud",
+      "name": "Dark Shroud",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 43.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 10,
+        "self_effects": "resistance:6:1"
+      },
+      "vfx": "naruto:black_chakra/dark_shroud",
+      "tags": [
+        "palette/black",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:black_chakra/training",
+          "hint": "Complete the quest 'Black Chakra: Corrupted Beast Chakra — Training'."
+        }
+      ]
+    },
+    {
+      "id": "black_wave",
+      "name": "Black Wave",
+      "requirements": {
+        "spirit": 58,
+        "hp": 32
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 9,
+        "angle": 70,
+        "damage": 14.9,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "naruto:black_chakra/black_wave",
+      "tags": [
+        "palette/black",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:black_chakra/training",
+          "hint": "Complete the quest 'Black Chakra: Corrupted Beast Chakra — Training'."
+        }
+      ]
+    },
+    {
+      "id": "ruin_burst",
+      "name": "Ruin Burst",
+      "requirements": {
+        "spirit": 68,
+        "hp": 36
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.6,
+        "explode": 1,
+        "damage": 15.8,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "naruto:black_chakra/ruin_burst",
+      "tags": [
+        "palette/black",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:black_chakra/awakening",
+          "hint": "Complete the quest 'Black Chakra: Corrupted Beast Chakra — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "black_chakra_technique",
+      "name": "Black Chakra Technique",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 10.8
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "explode": 2,
+        "damage": 33.6,
+        "scale_spirit": 0.012,
+        "effects": "wither:6:1"
+      },
+      "vfx": "naruto:black_chakra/black_chakra_technique",
+      "tags": [
+        "palette/black",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:black_chakra/awakening"
+        }
+      ]
+    },
+    {
+      "id": "corruption_field",
+      "name": "Corruption Field",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 14.4
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 8,
+        "duration": 120,
+        "interval": 20,
+        "damage": 9.6,
+        "scale_spirit": 0.012,
+        "effects": "wither:4:1,weakness:6:0"
+      },
+      "vfx": "naruto:black_chakra/corruption_field",
+      "tags": [
+        "palette/black",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:black_chakra/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "black_tailed_beast_ball",
+      "name": "Black Tailed Beast Ball",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 6
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 4,
+        "damage": 50.4,
+        "scale_spirit": 0.012,
+        "effects": "wither:6:1"
+      },
+      "vfx": "naruto:black_chakra/black_tailed_beast_ball",
+      "tags": [
+        "palette/black",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:black_chakra/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "tainted_chakra",
+      "name": "Tainted Chakra",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 11
+        },
+        {
+          "stat": "hp",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 3
+        }
+      ],
+      "aura_vfx": "naruto:black_chakra/mode_1_aura",
+      "enter_vfx": "naruto:black_chakra/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:black_chakra/awakening",
+          "hint": "Complete the quest 'Black Chakra: Corrupted Beast Chakra — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "beast_cell_surge",
+      "name": "Beast-Cell Surge",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "hp",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:black_chakra/mode_2_aura",
+      "enter_vfx": "naruto:black_chakra/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:black_chakra/stage_2",
+          "hint": "Complete the quest 'Black Chakra: Corrupted Beast Chakra — Beast-Cell Surge'."
+        }
+      ]
+    },
+    {
+      "id": "black_chakra_cloak",
+      "name": "Black Chakra Cloak",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 29
+        },
+        {
+          "stat": "hp",
+          "add": 18
+        },
+        {
+          "stat": "defense",
+          "add": 9
+        }
+      ],
+      "aura_vfx": "naruto:black_chakra/mode_3_aura",
+      "enter_vfx": "naruto:black_chakra/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:black_chakra/stage_3",
+          "hint": "Complete the quest 'Black Chakra: Corrupted Beast Chakra — Black Chakra Cloak'."
+        }
+      ]
+    }
+  ]
+}

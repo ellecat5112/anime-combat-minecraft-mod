@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Suiton: Water Release",
+  "hint": "A sealed scroll holding all of Suiton: Water Release. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:suiton"
+    ],
+    "abilities": [
+      "naruto:suiton/water_dragon_bullet",
+      "naruto:suiton/water_bullet",
+      "naruto:suiton/water_prison",
+      "naruto:suiton/water_wall",
+      "naruto:suiton/exploding_water_shockwave",
+      "naruto:suiton/water_shark_bullet",
+      "naruto:suiton/great_waterfall",
+      "naruto:suiton/thousand_feeding_sharks"
+    ],
+    "modes": [
+      "naruto:suiton/water_chakra_flow",
+      "naruto:suiton/tidal_shroud",
+      "naruto:suiton/great_shark_form"
+    ]
+  }
+}

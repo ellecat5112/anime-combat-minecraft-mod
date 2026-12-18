@@ -1,0 +1,29 @@
+{
+  "name": "Love Rendezvous — Trial",
+  "description": "Prove you can wield Love Rendezvous.",
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "jjk:spar/kirara_hoshi",
+      "count": 1,
+      "description": "Spar with Kirara Hoshi until they yield"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

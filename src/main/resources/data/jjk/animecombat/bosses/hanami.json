@@ -1,0 +1,12 @@
+{
+  "name": "Hanami",
+  "description": "Special Grade — Plant Manipulation.",
+  "entity": "jjk:hanami",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

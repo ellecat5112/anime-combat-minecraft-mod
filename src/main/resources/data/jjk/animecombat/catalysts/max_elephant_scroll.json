@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Max Elephant",
+  "hint": "Holds all of Max Elephant. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "hp": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:max_elephant"
+    ],
+    "abilities": [
+      "jjk:max_elephant/water_cannon",
+      "jjk:max_elephant/trunk_slam",
+      "jjk:max_elephant/body_drop",
+      "jjk:max_elephant/trample",
+      "jjk:max_elephant/flood",
+      "jjk:max_elephant/deluge"
+    ],
+    "modes": []
+  }
+}

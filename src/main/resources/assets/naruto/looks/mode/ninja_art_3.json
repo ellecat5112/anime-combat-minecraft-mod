@@ -1,0 +1,44 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/ninja_art_3_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/ninja_art_3_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/ninja_art_3_2.png",
+      "slim_texture": "naruto:textures/look/mode/ninja_art_3_2_slim.png",
+      "inflate": 0.05,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/ninja_art_3_3.png",
+      "inflate": 0.6,
+      "render": "emissive",
+      "pulse": 0.25
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/ninja_art_3_4.png",
+      "inflate": 1.0,
+      "render": "emissive",
+      "pulse": 0.3
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/ninja_art_3_5",
+      "texture": "naruto:textures/look/mode/ninja_art_3_5.png",
+      "render": "emissive",
+      "pulse": 0.25
+    }
+  ]
+}

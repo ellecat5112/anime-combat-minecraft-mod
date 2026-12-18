@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Cursed Corpse: Plushie",
+  "hint": "Holds all of Cursed Corpse: Plushie. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 10
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:cursed_corpse_small"
+    ],
+    "abilities": [
+      "jjk:cursed_corpse_small/nibble",
+      "jjk:cursed_corpse_small/bonk",
+      "jjk:cursed_corpse_small/hop",
+      "jjk:cursed_corpse_small/distract",
+      "jjk:cursed_corpse_small/squeak",
+      "jjk:cursed_corpse_small/plushie_pile"
+    ],
+    "modes": []
+  }
+}

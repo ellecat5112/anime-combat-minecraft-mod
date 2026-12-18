@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "naruto:item/tool/fanon/tempest_shuriken",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -6559568
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -14401492
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -1638416
+      }
+    ]
+  }
+}

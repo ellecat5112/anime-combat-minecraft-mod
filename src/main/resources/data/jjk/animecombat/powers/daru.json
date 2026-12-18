@@ -1,0 +1,208 @@
+{
+  "name": "Simurian Arts: Daru",
+  "description": "A Simurian from Modulo. His technique is the pack's own: crushing alien strength. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:end_crystal",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "jjk/simurian",
+    "tier/3",
+    "palette/alien",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:daru/trial",
+      "hint": "Complete the quest 'Simurian Arts: Daru — Trial'."
+    },
+    {
+      "structure": "jjk:end_city",
+      "hint": "Discover a End City."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "alien_punch",
+      "name": "Alien Punch",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 24
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "knockback": 1.4,
+        "damage": 12,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:daru/alien_punch",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:daru/trial",
+          "hint": "Complete the quest 'Simurian Arts: Daru — Trial'."
+        },
+        {
+          "structure": "jjk:end_city",
+          "hint": "Discover a End City."
+        }
+      ]
+    },
+    {
+      "id": "leap",
+      "name": "Leap",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 33
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 3.5,
+        "launch": 0.8,
+        "damage": 15.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:daru/leap",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:daru/trial",
+          "hint": "Complete the quest 'Simurian Arts: Daru — Trial'."
+        },
+        {
+          "structure": "jjk:end_city",
+          "hint": "Discover a End City."
+        }
+      ]
+    },
+    {
+      "id": "ground_slam",
+      "name": "Ground Slam",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 36
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1.2,
+        "damage": 13.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:daru/ground_slam",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:daru/training",
+          "hint": "Complete the quest 'Simurian Arts: Daru — Training'."
+        }
+      ]
+    },
+    {
+      "id": "grapple",
+      "name": "Grapple",
+      "requirements": {
+        "stamina": 58,
+        "spirit": 32
+      },
+      "costs": {
+        "stamina": 33
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 6,
+        "pull": 1.2,
+        "damage": 7.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:daru/grapple",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:daru/training",
+          "hint": "Complete the quest 'Simurian Arts: Daru — Training'."
+        }
+      ]
+    },
+    {
+      "id": "carapace",
+      "name": "Carapace",
+      "requirements": {
+        "stamina": 68,
+        "spirit": 36
+      },
+      "costs": {
+        "stamina": 49.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "resistance:8:1"
+      },
+      "vfx": "jjk:daru/carapace",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:daru/awakening",
+          "hint": "Complete the quest 'Simurian Arts: Daru — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "daru_crusher",
+      "name": "Daru Crusher",
+      "requirements": {
+        "stamina": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 4.8,
+        "launch": 1,
+        "damage": 40,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:daru/daru_crusher",
+      "tags": [
+        "category/simurian",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:daru/mastery",
+          "hint": "Complete the quest 'Simurian Arts: Daru — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

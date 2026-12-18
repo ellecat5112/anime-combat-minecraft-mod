@@ -1,0 +1,20 @@
+{
+  "name": "Technique Scroll: Puppet Body",
+  "hint": "Holds all of Puppet Body. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 10
+  },
+  "unlocks": {
+    "powers": [
+      "fma:mannequin_soldier"
+    ],
+    "abilities": [
+      "fma:mannequin_soldier/gnash",
+      "fma:mannequin_soldier/lurch",
+      "fma:mannequin_soldier/grab",
+      "fma:mannequin_soldier/feeding_frenzy"
+    ],
+    "modes": []
+  }
+}

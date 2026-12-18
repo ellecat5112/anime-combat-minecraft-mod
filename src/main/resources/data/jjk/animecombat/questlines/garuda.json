@@ -1,0 +1,16 @@
+{
+  "name": "Path of Garuda",
+  "description": "Every step of Garuda, from the trial to its mastery.",
+  "steps": [
+    "jjk:garuda/trial",
+    "jjk:garuda/training",
+    "jjk:garuda/awakening",
+    "jjk:garuda/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

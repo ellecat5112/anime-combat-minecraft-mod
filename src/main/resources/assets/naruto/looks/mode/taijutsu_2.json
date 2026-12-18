@@ -1,0 +1,18 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/taijutsu_2_0.png",
+      "slim_texture": "naruto:textures/look/mode/taijutsu_2_0_slim.png",
+      "inflate": 0.03,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/taijutsu_2_1.png",
+      "slim_texture": "naruto:textures/look/mode/taijutsu_2_1_slim.png",
+      "inflate": 0.015,
+      "render": "translucent"
+    }
+  ]
+}

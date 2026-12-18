@@ -1,0 +1,16 @@
+{
+  "name": "Path of Rika",
+  "description": "Every step of Rika: Yuta's Partner, from the trial to its mastery.",
+  "steps": [
+    "jjk:rika_summon/trial",
+    "jjk:rika_summon/training",
+    "jjk:rika_summon/awakening",
+    "jjk:rika_summon/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

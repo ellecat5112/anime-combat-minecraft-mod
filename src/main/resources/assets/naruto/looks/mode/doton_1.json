@@ -1,0 +1,17 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/doton_1_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/doton_1_1.png",
+      "slim_texture": "naruto:textures/look/mode/doton_1_1_slim.png",
+      "inflate": 0.05,
+      "render": "cutout"
+    }
+  ]
+}

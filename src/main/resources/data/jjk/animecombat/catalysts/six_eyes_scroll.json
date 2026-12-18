@@ -1,0 +1,20 @@
+{
+  "name": "Technique Scroll: Six Eyes",
+  "hint": "Holds all of Six Eyes. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 5
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:six_eyes"
+    ],
+    "abilities": [
+      "jjk:six_eyes/cursed_energy_sight",
+      "jjk:six_eyes/perfect_efficiency",
+      "jjk:six_eyes/infinite_read",
+      "jjk:six_eyes/six_eyes"
+    ],
+    "modes": []
+  }
+}

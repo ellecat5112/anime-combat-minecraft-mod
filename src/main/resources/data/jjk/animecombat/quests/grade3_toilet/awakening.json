@@ -1,0 +1,40 @@
+{
+  "name": "Drain Haunt — Awakening",
+  "description": "Draw out the rest of Drain Haunt.",
+  "prerequisites": [
+    "jjk:grade3_toilet/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:grade3_toilet/drain",
+      "count": 5,
+      "description": "Use Drain 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:grade3_toilet/gurgle",
+      "count": 5,
+      "description": "Use Gurgle 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 14,
+      "description": "Reach 14 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

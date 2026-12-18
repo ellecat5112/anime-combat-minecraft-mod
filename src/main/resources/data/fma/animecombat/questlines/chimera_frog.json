@@ -1,0 +1,15 @@
+{
+  "name": "Path of Frog Synthesis",
+  "description": "Every step of Frog Synthesis, from the trial to its mastery.",
+  "steps": [
+    "fma:chimera_frog/trial",
+    "fma:chimera_frog/training",
+    "fma:chimera_frog/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

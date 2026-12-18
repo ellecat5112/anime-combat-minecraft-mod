@@ -1,0 +1,36 @@
+{
+  "name": "Cursed Spirit Manipulation: Student — Mastery",
+  "description": "Master Cursed Spirit Manipulation: Student and unlock its ultimate technique: Maximum: Cursed Spirit Swarm.",
+  "prerequisites": [
+    "jjk:geto_student/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:geto_student/martial_arts",
+      "count": 5,
+      "description": "Use Martial Arts 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "jjk:spar",
+      "count": 3,
+      "description": "Spar with sorcerers until they yield (3)"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

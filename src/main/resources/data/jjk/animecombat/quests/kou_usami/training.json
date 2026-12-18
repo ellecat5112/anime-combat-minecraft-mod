@@ -1,0 +1,34 @@
+{
+  "name": "Rabbit's Foot — Training",
+  "description": "Drill the basics of Rabbit's Foot.",
+  "prerequisites": [
+    "jjk:kou_usami/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:kou_usami/hop_kick",
+      "count": 10,
+      "description": "Use Hop Kick 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:kou_usami/lucky_charm",
+      "count": 6,
+      "description": "Use Lucky Charm 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

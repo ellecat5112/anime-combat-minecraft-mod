@@ -1,0 +1,34 @@
+{
+  "name": "Black Bird Manipulation — Training",
+  "description": "Drill the basics of Black Bird Manipulation.",
+  "prerequisites": [
+    "jjk:mei_mei/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:mei_mei/crow_swarm",
+      "count": 10,
+      "description": "Use Crow Swarm 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:mei_mei/bird_s_eye",
+      "count": 6,
+      "description": "Use Bird's-Eye 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

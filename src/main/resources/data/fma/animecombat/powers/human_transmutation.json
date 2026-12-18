@@ -1,0 +1,192 @@
+{
+  "name": "Human Transmutation",
+  "description": "The one taboo: trying to make a person. It always fails, the Gate takes its toll in body parts, and what the circle produces should never have been made.",
+  "icon": "minecraft:brewing_stand",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "fma/alchemy",
+    "tier/4",
+    "palette/gate",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:human_transmutation/trial",
+      "hint": "Complete the quest 'Human Transmutation — Trial'."
+    },
+    {
+      "structure": "fma:stronghold",
+      "hint": "Discover a Stronghold."
+    },
+    {
+      "craft": "fma:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "forbidden_circle",
+      "name": "Forbidden Circle",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "damage": 4.1,
+        "scale_spirit": 0.012,
+        "effects": "nausea:4:0"
+      },
+      "vfx": "fma:human_transmutation/forbidden_circle",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:human_transmutation/trial",
+          "hint": "Complete the quest 'Human Transmutation — Trial'."
+        },
+        {
+          "structure": "fma:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "the_toll",
+      "name": "The Toll",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 47.2
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:15:3,wither:6:1"
+      },
+      "vfx": "fma:human_transmutation/the_toll",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:human_transmutation/trial",
+          "hint": "Complete the quest 'Human Transmutation — Trial'."
+        },
+        {
+          "structure": "fma:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "failed_creation",
+      "name": "Failed Creation",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 59.5
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "fma:failed_transmutation",
+        "count": 1,
+        "duration": 400
+      },
+      "vfx": "fma:human_transmutation/failed_creation",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:human_transmutation/training",
+          "hint": "Complete the quest 'Human Transmutation — Training'."
+        }
+      ]
+    },
+    {
+      "id": "glimpse_of_truth",
+      "name": "Glimpse of Truth",
+      "requirements": {
+        "spirit": 83,
+        "hp": 44
+      },
+      "costs": {
+        "spirit": 54.6
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "damage": 26.1,
+        "scale_spirit": 0.012,
+        "effects": "nausea:3:0"
+      },
+      "vfx": "fma:human_transmutation/glimpse_of_truth",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:human_transmutation/training",
+          "hint": "Complete the quest 'Human Transmutation — Training'."
+        }
+      ]
+    },
+    {
+      "id": "through_the_gate",
+      "name": "Through the Gate",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 24,
+        "behind": 1,
+        "radius": 0,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:human_transmutation/through_the_gate",
+      "tags": [
+        "category/alchemy",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:human_transmutation/mastery",
+          "hint": "Complete the quest 'Human Transmutation — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

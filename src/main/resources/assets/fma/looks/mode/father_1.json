@@ -1,0 +1,30 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "fma:textures/look/mode/father_1_0.png",
+      "inflate": 0.8,
+      "render": "translucent"
+    },
+    {
+      "kind": "skin",
+      "texture": "fma:textures/look/mode/father_1_1.png",
+      "inflate": 0.85,
+      "render": "glow",
+      "pulse": 0.3
+    },
+    {
+      "kind": "rig",
+      "rig": "fma:rigs/mode/father_1_2",
+      "texture": "fma:textures/look/mode/father_1_2.png",
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "fma:textures/look/mode/father_1_3.png",
+      "slim_texture": "fma:textures/look/mode/father_1_3_slim.png",
+      "inflate": 0.04,
+      "render": "glow"
+    }
+  ]
+}

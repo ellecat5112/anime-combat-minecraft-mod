@@ -1,0 +1,34 @@
+{
+  "name": "Idle Transfiguration — Training",
+  "description": "Drill the basics of Idle Transfiguration.",
+  "prerequisites": [
+    "jjk:mahito/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:mahito/soul_touch",
+      "count": 10,
+      "description": "Use Soul Touch 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:mahito/polymorphic_soul_isomer",
+      "count": 6,
+      "description": "Use Polymorphic Soul Isomer 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

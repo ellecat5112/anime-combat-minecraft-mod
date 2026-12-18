@@ -1,0 +1,47 @@
+{
+  "name": "Baragan > Shiroikiba Baragan: Rose Eye — Awakening",
+  "description": "Awaken the first stage of Baragan > Shiroikiba Baragan: Rose Eye's Mode.",
+  "prerequisites": [
+    "naruto:baragan/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:baragan/briar_prison",
+      "count": 5,
+      "description": "Use Briar Prison 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:baragan/rose_bloom_burst",
+      "count": 5,
+      "description": "Use Rose Bloom Burst 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:witch",
+      "count": 14,
+      "description": "Defeat 14 witchs"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

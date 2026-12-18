@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Cursed Corpse: Bear",
+  "hint": "Holds all of Cursed Corpse: Bear. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:cursed_corpse_bear"
+    ],
+    "abilities": [
+      "jjk:cursed_corpse_bear/plush_punch",
+      "jjk:cursed_corpse_bear/hug",
+      "jjk:cursed_corpse_bear/tumble",
+      "jjk:cursed_corpse_bear/stuffing_burst",
+      "jjk:cursed_corpse_bear/patch",
+      "jjk:cursed_corpse_bear/berserk_stitching"
+    ],
+    "modes": []
+  }
+}

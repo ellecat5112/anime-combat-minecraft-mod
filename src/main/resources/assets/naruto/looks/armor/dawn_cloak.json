@@ -1,0 +1,16 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/armor/dawn_cloak_0.png",
+      "inflate": 0.62,
+      "render": "cutout"
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/armor/dawn_cloak_1",
+      "texture": "naruto:textures/look/armor/dawn_cloak_1.png",
+      "render": "cutout"
+    }
+  ]
+}

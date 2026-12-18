@@ -1,0 +1,385 @@
+{
+  "name": "Shōton: Crystal Release",
+  "description": "Earth and wind joined into crystal hard enough to seal anything inside.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/kekkei",
+    "tier/2",
+    "palette/crystal"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:shoton/trial"
+    },
+    {
+      "structure": "naruto:ruined_portal",
+      "hint": "Discover a Ruined Portal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "crystal_shards",
+      "name": "Crystal Shards",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "pierce": 1,
+        "damage": 3.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:shoton/crystal_shards",
+      "tags": [
+        "palette/crystal",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:shoton/trial"
+        },
+        {
+          "structure": "naruto:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        }
+      ]
+    },
+    {
+      "id": "crystal_prison",
+      "name": "Crystal Prison",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:amethyst_block",
+        "damage": 4.7,
+        "scale_spirit": 0.012,
+        "effects": "slowness:4:3"
+      },
+      "vfx": "naruto:shoton/crystal_prison",
+      "tags": [
+        "palette/crystal",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:shoton/trial"
+        },
+        {
+          "structure": "naruto:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        }
+      ]
+    },
+    {
+      "id": "crystal_spikes",
+      "name": "Crystal Spikes",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 2,
+        "height": 2,
+        "duration": 50,
+        "block": "minecraft:amethyst_block",
+        "damage": 8.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:shoton/crystal_spikes",
+      "tags": [
+        "palette/crystal",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:shoton/training",
+          "hint": "Complete the quest 'Shōton: Crystal Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "crystal_mirror",
+      "name": "Crystal Mirror",
+      "requirements": {
+        "spirit": 31,
+        "defense": 23
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 3,
+        "duration": 80,
+        "block": "minecraft:amethyst_block"
+      },
+      "vfx": "naruto:shoton/crystal_mirror",
+      "tags": [
+        "palette/crystal",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:shoton/training",
+          "hint": "Complete the quest 'Shōton: Crystal Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "hexagonal_shuriken",
+      "name": "Hexagonal Shuriken",
+      "requirements": {
+        "spirit": 36,
+        "defense": 27
+      },
+      "costs": {
+        "spirit": 29.2
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "pierce": 1,
+        "damage": 17.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:shoton/hexagonal_shuriken",
+      "tags": [
+        "palette/crystal",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:shoton/awakening",
+          "hint": "Complete the quest 'Shōton: Crystal Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "crystal_dragon",
+      "name": "Crystal Dragon",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 9
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 24.4,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "naruto:shoton/crystal_dragon",
+      "tags": [
+        "palette/crystal",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:shoton/awakening"
+        }
+      ]
+    },
+    {
+      "id": "crystal_pentagon_lock",
+      "name": "Crystal Pentagon Lock",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 11
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 21.8,
+        "duration": 60,
+        "block": "minecraft:amethyst_block",
+        "damage": 13.9,
+        "scale_spirit": 0.012,
+        "effects": "wither:4:0"
+      },
+      "vfx": "naruto:shoton/crystal_pentagon_lock",
+      "tags": [
+        "palette/crystal",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:shoton/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "thousand_crystal_spikes",
+      "name": "Thousand Crystal Spikes",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 10
+      },
+      "cooldown": 158,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 21.8,
+        "radius": 5,
+        "height": 4,
+        "duration": 50,
+        "block": "minecraft:amethyst_block",
+        "damage": 26.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:shoton/thousand_crystal_spikes",
+      "tags": [
+        "palette/crystal",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:shoton/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "crystal_chakra",
+      "name": "Crystal Chakra",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 8
+        },
+        {
+          "stat": "defense",
+          "add": 4
+        },
+        {
+          "stat": "defense",
+          "add": 2
+        }
+      ],
+      "aura_vfx": "naruto:shoton/mode_1_aura",
+      "enter_vfx": "naruto:shoton/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:shoton/awakening",
+          "hint": "Complete the quest 'Shōton: Crystal Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "crystal_armour",
+      "name": "Crystal Armour",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 20.0
+        },
+        {
+          "stat": "spirit",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:shoton/mode_2_aura",
+      "enter_vfx": "naruto:shoton/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:shoton/stage_2",
+          "hint": "Complete the quest 'Shōton: Crystal Release — Crystal Armour'."
+        }
+      ]
+    },
+    {
+      "id": "crystal_dragon_form",
+      "name": "Crystal Dragon Form",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "defense",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:shoton/mode_3_aura",
+      "enter_vfx": "naruto:shoton/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:shoton/stage_3",
+          "hint": "Complete the quest 'Shōton: Crystal Release — Crystal Dragon Form'."
+        }
+      ]
+    }
+  ]
+}

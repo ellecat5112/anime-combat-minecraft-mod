@@ -1,0 +1,34 @@
+{
+  "name": "Kōton: Steel Release — Training",
+  "description": "Drill the basics of Kōton: Steel Release.",
+  "prerequisites": [
+    "naruto:koton/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:koton/steel_fist",
+      "count": 10,
+      "description": "Use Steel Fist 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:koton/blade_arm",
+      "count": 6,
+      "description": "Use Blade Arm 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "defense",
+      "amount": 1
+    }
+  ]
+}

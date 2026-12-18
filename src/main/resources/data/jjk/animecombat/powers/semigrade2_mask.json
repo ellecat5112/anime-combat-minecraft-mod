@@ -1,0 +1,200 @@
+{
+  "name": "Grinning Fear",
+  "description": "A semi-grade 2 curse with a mask that never stops smiling.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/2",
+    "palette/comedy"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:semigrade2_mask/trial",
+      "hint": "Complete the quest 'Grinning Fear — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "grin",
+      "name": "Grin",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 70,
+        "damage": 8.7,
+        "scale_spirit": 0.012,
+        "effects": "nausea:3:0"
+      },
+      "vfx": "jjk:semigrade2_mask/grin",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade2_mask/trial",
+          "hint": "Complete the quest 'Grinning Fear — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "mask_toss",
+      "name": "Mask Toss",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 11,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:semigrade2_mask/mask_toss",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade2_mask/trial",
+          "hint": "Complete the quest 'Grinning Fear — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "pounce",
+      "name": "Pounce",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 20,
+        "stamina": 10
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 10.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:semigrade2_mask/pounce",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade2_mask/training",
+          "hint": "Complete the quest 'Grinning Fear — Training'."
+        }
+      ]
+    },
+    {
+      "id": "laugh",
+      "name": "Laugh",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 24.4
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 3.8,
+        "knockback": 0.6,
+        "damage": 8.1,
+        "scale_spirit": 0.012,
+        "effects": "weakness:2:0"
+      },
+      "vfx": "jjk:semigrade2_mask/laugh",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade2_mask/training",
+          "hint": "Complete the quest 'Grinning Fear — Training'."
+        }
+      ]
+    },
+    {
+      "id": "mirror_smile",
+      "name": "Mirror Smile",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 27.5,
+        "stamina": 10
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 7.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:semigrade2_mask/mirror_smile",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade2_mask/awakening",
+          "hint": "Complete the quest 'Grinning Fear — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "endless_grin",
+      "name": "Endless Grin",
+      "requirements": {
+        "spirit": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "damage": 3.9,
+        "scale_spirit": 0.012,
+        "effects": "nausea:3:0,weakness:2:0"
+      },
+      "vfx": "jjk:semigrade2_mask/endless_grin",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade2_mask/mastery",
+          "hint": "Complete the quest 'Grinning Fear — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

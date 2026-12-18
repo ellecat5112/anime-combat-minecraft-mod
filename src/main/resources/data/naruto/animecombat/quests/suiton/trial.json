@@ -1,0 +1,29 @@
+{
+  "name": "Suiton: Water Release — Trial",
+  "description": "Prove you can wield Suiton: Water Release.",
+  "requirements": {
+    "spirit": 6
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 10,
+      "description": "Reach 10 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:drowned",
+      "count": 7,
+      "description": "Defeat 7 drowneds"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

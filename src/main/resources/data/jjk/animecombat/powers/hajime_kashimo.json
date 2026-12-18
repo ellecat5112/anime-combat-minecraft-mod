@@ -1,0 +1,224 @@
+{
+  "name": "Mythical Beast Amber",
+  "description": "Hajime Kashimo, a sorcerer of the Edo period who turns his cursed energy into lightning — and can spend his whole life on one transformation.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/4",
+    "palette/volt"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:hajime_kashimo/trial",
+      "hint": "Complete the quest 'Mythical Beast Amber — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "craft": "jjk:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "lightning_strike",
+      "name": "Lightning Strike",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 41
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "damage": 21.1,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:2"
+      },
+      "vfx": "jjk:hajime_kashimo/lightning_strike",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hajime_kashimo/trial",
+          "hint": "Complete the quest 'Mythical Beast Amber — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "static_charge",
+      "name": "Static Charge",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 47.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:10:1"
+      },
+      "vfx": "jjk:hajime_kashimo/static_charge",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hajime_kashimo/trial",
+          "hint": "Complete the quest 'Mythical Beast Amber — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "thunder_staff",
+      "name": "Thunder Staff",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "damage": 37.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:hajime_kashimo/thunder_staff",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hajime_kashimo/training",
+          "hint": "Complete the quest 'Mythical Beast Amber — Training'."
+        }
+      ]
+    },
+    {
+      "id": "discharge",
+      "name": "Discharge",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 59.1
+      },
+      "cooldown": 96,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5.3,
+        "knockback": 0.6,
+        "damage": 26.1,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "jjk:hajime_kashimo/discharge",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hajime_kashimo/training",
+          "hint": "Complete the quest 'Mythical Beast Amber — Training'."
+        }
+      ]
+    },
+    {
+      "id": "bolt_step",
+      "name": "Bolt Step",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 38.5,
+        "stamina": 14
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 14.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:hajime_kashimo/bolt_step",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hajime_kashimo/awakening",
+          "hint": "Complete the quest 'Mythical Beast Amber — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "mythical_beast_amber",
+      "name": "Mythical Beast Amber",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 7,
+        "duration": 200,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "damage": 46.2,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "jjk:hajime_kashimo/mythical_beast_amber",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hajime_kashimo/mastery",
+          "hint": "Complete the quest 'Mythical Beast Amber — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

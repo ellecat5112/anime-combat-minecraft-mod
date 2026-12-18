@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Senrigan: Clairvoyant Eye",
+  "hint": "A sealed scroll holding all of Senrigan: Clairvoyant Eye. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:senrigan"
+    ],
+    "abilities": [
+      "naruto:senrigan/distant_strike",
+      "naruto:senrigan/foresight_step",
+      "naruto:senrigan/marking_gaze",
+      "naruto:senrigan/precognitive_counter",
+      "naruto:senrigan/thousand_mile_lance",
+      "naruto:senrigan/seeing_eye_barrage",
+      "naruto:senrigan/future_sight",
+      "naruto:senrigan/heavenly_gaze_strike"
+    ],
+    "modes": [
+      "naruto:senrigan/senrigan",
+      "naruto:senrigan/far_sight",
+      "naruto:senrigan/thousand_league_eye"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Taiton: Typhoon Release — Eye of the Storm",
+  "description": "Push Taiton: Typhoon Release's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:taiton/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:taiton/vortex_chakra",
+      "count": 3,
+      "description": "Enter Vortex Chakra 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:taiton/great_consecutive_extreme_winds",
+      "count": 5,
+      "description": "Use Great Consecutive Extreme Winds 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 34,
+      "description": "Reach 34 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    }
+  ]
+}

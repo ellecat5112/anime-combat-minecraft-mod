@@ -1,0 +1,20 @@
+{
+  "name": "Technique Scroll: Twin-Headed Synthesis",
+  "hint": "Holds all of Twin-Headed Synthesis. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "fma:chimera_lion_serpent"
+    ],
+    "abilities": [
+      "fma:chimera_lion_serpent/lion_s_maw",
+      "fma:chimera_lion_serpent/serpent_tail",
+      "fma:chimera_lion_serpent/pounce",
+      "fma:chimera_lion_serpent/two_headed_fury"
+    ],
+    "modes": []
+  }
+}

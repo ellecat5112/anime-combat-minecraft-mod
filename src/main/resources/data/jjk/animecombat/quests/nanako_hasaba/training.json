@@ -1,0 +1,34 @@
+{
+  "name": "Cursed Camera — Training",
+  "description": "Drill the basics of Cursed Camera.",
+  "prerequisites": [
+    "jjk:nanako_hasaba/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:nanako_hasaba/snapshot",
+      "count": 10,
+      "description": "Use Snapshot 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:nanako_hasaba/flash",
+      "count": 6,
+      "description": "Use Flash 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

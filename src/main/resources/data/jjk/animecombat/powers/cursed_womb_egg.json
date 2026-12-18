@@ -1,0 +1,200 @@
+{
+  "name": "Gestation",
+  "description": "A cursed womb, still unhatched. Left alone it will hatch into a special grade curse.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/2",
+    "palette/rot"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:cursed_womb_egg/trial",
+      "hint": "Complete the quest 'Gestation — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "placental_spit",
+      "name": "Placental Spit",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 9.4
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 23.8,
+        "damage": 7.6,
+        "scale_spirit": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "jjk:cursed_womb_egg/placental_spit",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:cursed_womb_egg/trial",
+          "hint": "Complete the quest 'Gestation — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "amniotic_burst",
+      "name": "Amniotic Burst",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 20.6
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 3.8,
+        "knockback": 0.8,
+        "damage": 7,
+        "scale_spirit": 0.012,
+        "effects": "nausea:3:0"
+      },
+      "vfx": "jjk:cursed_womb_egg/amniotic_burst",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:cursed_womb_egg/trial",
+          "hint": "Complete the quest 'Gestation — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "umbilical_lash",
+      "name": "Umbilical Lash",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 25
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 10.1,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:0"
+      },
+      "vfx": "jjk:cursed_womb_egg/umbilical_lash",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:cursed_womb_egg/training",
+          "hint": "Complete the quest 'Gestation — Training'."
+        }
+      ]
+    },
+    {
+      "id": "fetal_pulse",
+      "name": "Fetal Pulse",
+      "requirements": {
+        "spirit": 31,
+        "hp": 23
+      },
+      "costs": {
+        "spirit": 38.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 6,
+        "self_effects": "resistance:4:0"
+      },
+      "vfx": "jjk:cursed_womb_egg/fetal_pulse",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:cursed_womb_egg/training",
+          "hint": "Complete the quest 'Gestation — Training'."
+        }
+      ]
+    },
+    {
+      "id": "birth_pang",
+      "name": "Birth Pang",
+      "requirements": {
+        "spirit": 36,
+        "hp": 27
+      },
+      "costs": {
+        "spirit": 40
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 3,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "damage": 2.9,
+        "scale_spirit": 0.012,
+        "effects": "poison:2:0"
+      },
+      "vfx": "jjk:cursed_womb_egg/birth_pang",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:cursed_womb_egg/awakening",
+          "hint": "Complete the quest 'Gestation — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "premature_hatching",
+      "name": "Premature Hatching",
+      "requirements": {
+        "spirit": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5.3,
+        "knockback": 1.4,
+        "damage": 20.1,
+        "scale_spirit": 0.012,
+        "effects": "nausea:5:0,wither:3:0"
+      },
+      "vfx": "jjk:cursed_womb_egg/premature_hatching",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:cursed_womb_egg/mastery",
+          "hint": "Complete the quest 'Gestation — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

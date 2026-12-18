@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "naruto:item/armor/senju_tide_tassets"
+  }
+}

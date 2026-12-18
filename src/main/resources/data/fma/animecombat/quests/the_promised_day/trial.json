@@ -1,0 +1,39 @@
+{
+  "name": "The Promised Day — Trial",
+  "description": "Prove you can wield The Promised Day.",
+  "prerequisites": [
+    "fma:nationwide_transmutation_circle/trial"
+  ],
+  "requirements": {
+    "spirit": 61
+  },
+  "objectives": [
+    {
+      "id": "o0",
+      "type": "kill_entity",
+      "target": "#fma:enemies",
+      "count": 20,
+      "description": "Defeat 20 homunculi and monsters"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 65,
+      "description": "Reach 65 Spirit"
+    },
+    {
+      "id": "use_nationwide_transmutation_circle",
+      "type": "use_ability",
+      "target": "fma:nationwide_transmutation_circle/blood_crest",
+      "count": 5,
+      "description": "Use Blood Crest 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

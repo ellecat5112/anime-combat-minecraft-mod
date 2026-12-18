@@ -1,0 +1,47 @@
+{
+  "name": "Mokuton: Wood Release — Awakening",
+  "description": "Awaken the first stage of Mokuton: Wood Release's Mode.",
+  "prerequisites": [
+    "naruto:mokuton/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:mokuton/wood_clone_ambush",
+      "count": 5,
+      "description": "Use Wood Clone Ambush 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:mokuton/cutting_branches",
+      "count": 5,
+      "description": "Use Cutting Branches 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:vindicator",
+      "count": 12,
+      "description": "Defeat 12 vindicators"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

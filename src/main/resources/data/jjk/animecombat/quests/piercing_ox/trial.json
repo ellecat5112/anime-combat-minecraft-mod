@@ -1,0 +1,29 @@
+{
+  "name": "Piercing Ox — Trial",
+  "description": "Prove you can wield Piercing Ox.",
+  "requirements": {
+    "stamina": 18
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 22,
+      "description": "Reach 22 Stamina"
+    },
+    {
+      "id": "contract",
+      "type": "trigger",
+      "target": "jjk:contract/piercing_ox",
+      "count": 1,
+      "description": "Bind Piercing Ox with a shikigami contract"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

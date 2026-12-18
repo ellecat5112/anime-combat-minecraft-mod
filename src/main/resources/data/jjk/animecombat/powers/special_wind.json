@@ -1,0 +1,242 @@
+{
+  "name": "Disaster Wind",
+  "description": "A special grade curse born of the fear of typhoons. Where it passes, nothing stays standing.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/4",
+    "palette/wind"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:special_wind/trial",
+      "hint": "Complete the quest 'Disaster Wind — Trial'."
+    },
+    {
+      "structure": "jjk:ruined_portal",
+      "hint": "Discover a Ruined Portal."
+    },
+    {
+      "boss": "jjk:special_wind",
+      "hint": "Exorcise Special Grade Curse: Disaster Wind (/function jjk:summon/special_wind)."
+    },
+    {
+      "craft": "jjk:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "gale_blade",
+      "name": "Gale Blade",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 28
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 30,
+        "range": 24,
+        "damage": 5.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:special_wind/gale_blade",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:special_wind/trial",
+          "hint": "Complete the quest 'Disaster Wind — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        },
+        {
+          "boss": "jjk:special_wind",
+          "hint": "Exorcise Special Grade Curse: Disaster Wind (/function jjk:summon/special_wind)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "tornado",
+      "name": "Tornado",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 45.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "pull": 0.4,
+        "damage": 4.4,
+        "scale_spirit": 0.012,
+        "effects": "levitation:2:0"
+      },
+      "vfx": "jjk:special_wind/tornado",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:special_wind/trial",
+          "hint": "Complete the quest 'Disaster Wind — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        },
+        {
+          "boss": "jjk:special_wind",
+          "hint": "Exorcise Special Grade Curse: Disaster Wind (/function jjk:summon/special_wind)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "downburst",
+      "name": "Downburst",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 54.6
+      },
+      "cooldown": 84,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 26,
+        "radius": 4.1,
+        "launch": -0.8,
+        "damage": 28.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:special_wind/downburst",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:special_wind/training",
+          "hint": "Complete the quest 'Disaster Wind — Training'."
+        }
+      ]
+    },
+    {
+      "id": "cyclone_rush",
+      "name": "Cyclone Rush",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 50.4,
+        "stamina": 14
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 32.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:special_wind/cyclone_rush",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:special_wind/training",
+          "hint": "Complete the quest 'Disaster Wind — Training'."
+        }
+      ]
+    },
+    {
+      "id": "pressure_drop",
+      "name": "Pressure Drop",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 63.7
+      },
+      "cooldown": 96,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5.3,
+        "knockback": 2,
+        "damage": 27.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:special_wind/pressure_drop",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:special_wind/awakening",
+          "hint": "Complete the quest 'Disaster Wind — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "domain_expansion_eye_of_the_storm",
+      "name": "Domain Expansion: Eye of the Storm",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 10,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 400,
+        "block": "minecraft:light_gray_stained_glass",
+        "knockback": 0.8,
+        "damage": 6.7,
+        "scale_spirit": 0.012,
+        "effects": "levitation:2:0"
+      },
+      "vfx": "jjk:special_wind/domain_expansion_eye_of_the_storm",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:special_wind/mastery",
+          "hint": "Complete the quest 'Disaster Wind — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

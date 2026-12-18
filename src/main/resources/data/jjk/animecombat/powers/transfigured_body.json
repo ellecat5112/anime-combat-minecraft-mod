@@ -1,0 +1,130 @@
+{
+  "name": "Transfigured Human",
+  "description": "What Mahito's Idle Transfiguration does to people — here turned around: a body reshaped for battle, and the poor transfigured to fight at your side.",
+  "icon": "minecraft:book",
+  "requirements": {
+    "stamina": 5
+  },
+  "tags": [
+    "jjk/extra",
+    "tier/3",
+    "palette/soul",
+    "animecombat:universal"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:transfigured_body/trial",
+      "hint": "Complete the quest 'Transfigured Human — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "release_transfigured",
+      "name": "Release Transfigured",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 45
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:transfigured_human",
+        "count": 2,
+        "duration": 300
+      },
+      "vfx": "jjk:transfigured_body/release_transfigured",
+      "tags": [
+        "category/extra"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:transfigured_body/trial",
+          "hint": "Complete the quest 'Transfigured Human — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "soul_reshape",
+      "name": "Soul Reshape",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 21
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 13,
+        "scale_stamina": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "jjk:transfigured_body/soul_reshape",
+      "tags": [
+        "category/extra"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:transfigured_body/trial",
+          "hint": "Complete the quest 'Transfigured Human — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "malformed_grip",
+      "name": "Malformed Grip",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 6,
+        "pull": 1.2,
+        "damage": 7,
+        "scale_stamina": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "jjk:transfigured_body/malformed_grip",
+      "tags": [
+        "category/extra"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:transfigured_body/training",
+          "hint": "Complete the quest 'Transfigured Human — Training'."
+        }
+      ]
+    },
+    {
+      "id": "reshaped_body",
+      "name": "Reshaped Body",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {},
+      "cooldown": 0,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:6:0,resistance:6:0"
+      },
+      "tags": [
+        "category/extra",
+        "animecombat:passive"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:transfigured_body/trial",
+          "hint": "Complete the quest 'Transfigured Human — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

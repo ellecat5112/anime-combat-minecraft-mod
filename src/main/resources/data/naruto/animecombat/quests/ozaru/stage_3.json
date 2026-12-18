@@ -1,0 +1,43 @@
+{
+  "name": "Occult Ape Demonic Transformation — Second Form: Sage Ape",
+  "description": "Push Occult Ape Demonic Transformation's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:ozaru/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:ozaru/great_ape_form",
+      "count": 3,
+      "description": "Enter Great Ape Form 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:ozaru/rampage",
+      "count": 5,
+      "description": "Use Rampage 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 58,
+      "description": "Reach 58 Stamina"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 38,
+      "description": "Reach 38 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 9
+    }
+  ]
+}

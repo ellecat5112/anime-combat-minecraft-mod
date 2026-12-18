@@ -1,0 +1,28 @@
+{
+  "name": "Claws & Knuckle Blades (Common)",
+  "description": "Ninja tools of the claws & knuckle blades family, tier 1.",
+  "icon": "naruto:brass_knuckles",
+  "requirements": {
+    "stamina": 10
+  },
+  "items": [
+    "#naruto:weapons/claws_t1"
+  ],
+  "damage_bonus": 0.5,
+  "synergies": [
+    {
+      "power": "naruto:taijutsu",
+      "damage_multiplier": 1.12
+    },
+    {
+      "power": "naruto:raiton",
+      "damage_multiplier": 1.12
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:academy/claws",
+      "hint": "Complete the Academy lesson: Claws & Knuckle Blades."
+    }
+  ]
+}

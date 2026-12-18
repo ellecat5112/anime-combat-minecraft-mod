@@ -1,0 +1,492 @@
+{
+  "name": "Tailed Beast: Saiken the Six-Tails",
+  "description": "The acid slug: corrosive bubbles, alkali and slime that melts through anything.",
+  "icon": "minecraft:dragon_breath",
+  "requirements": {
+    "hp": 40
+  },
+  "tags": [
+    "naruto/beast",
+    "tier/3",
+    "palette/beast6"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:six_tails/trial"
+    },
+    {
+      "structure": "naruto:swamp_hut",
+      "hint": "Discover a Swamp Hut."
+    },
+    {
+      "boss": "naruto:saiken",
+      "hint": "Defeat Saiken the Six-Tails (/function naruto:summon/saiken)."
+    },
+    {
+      "craft": "naruto:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "acid_bubbles",
+      "name": "Acid Bubbles",
+      "requirements": {
+        "hp": 40
+      },
+      "costs": {
+        "stamina": 24
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "damage": 4.4,
+        "scale_hp": 0.012,
+        "effects": "poison:4:0"
+      },
+      "vfx": "naruto:six_tails/acid_bubbles",
+      "tags": [
+        "palette/beast6",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:six_tails/trial"
+        },
+        {
+          "structure": "naruto:swamp_hut",
+          "hint": "Discover a Swamp Hut."
+        },
+        {
+          "boss": "naruto:saiken",
+          "hint": "Defeat Saiken the Six-Tails (/function naruto:summon/saiken)."
+        },
+        {
+          "craft": "naruto:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "corrosive_slime",
+      "name": "Corrosive Slime",
+      "requirements": {
+        "hp": 44
+      },
+      "costs": {
+        "stamina": 39
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "damage": 3.2,
+        "scale_hp": 0.012,
+        "effects": "poison:4:0,slowness:3:0"
+      },
+      "vfx": "naruto:six_tails/corrosive_slime",
+      "tags": [
+        "palette/beast6",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:six_tails/trial"
+        },
+        {
+          "structure": "naruto:swamp_hut",
+          "hint": "Discover a Swamp Hut."
+        },
+        {
+          "boss": "naruto:saiken",
+          "hint": "Defeat Saiken the Six-Tails (/function naruto:summon/saiken)."
+        },
+        {
+          "craft": "naruto:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "alkali_spit",
+      "name": "Alkali Spit",
+      "requirements": {
+        "hp": 50
+      },
+      "costs": {
+        "stamina": 27.3
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "damage": 21.1,
+        "scale_hp": 0.012,
+        "effects": "poison:5:1"
+      },
+      "vfx": "naruto:six_tails/alkali_spit",
+      "tags": [
+        "palette/beast6",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:six_tails/training",
+          "hint": "Complete the quest 'Tailed Beast: Saiken the Six-Tails — Training'."
+        }
+      ]
+    },
+    {
+      "id": "slime_shell",
+      "name": "Slime Shell",
+      "requirements": {
+        "hp": 58,
+        "spirit": 32
+      },
+      "costs": {
+        "stamina": 46.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 12,
+        "self_effects": "resistance:8:1"
+      },
+      "vfx": "naruto:six_tails/slime_shell",
+      "tags": [
+        "palette/beast6",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:six_tails/training",
+          "hint": "Complete the quest 'Tailed Beast: Saiken the Six-Tails — Training'."
+        }
+      ]
+    },
+    {
+      "id": "slug_tackle",
+      "name": "Slug Tackle",
+      "requirements": {
+        "hp": 68,
+        "spirit": 36
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 1.4,
+        "damage": 15.8,
+        "scale_hp": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "naruto:six_tails/slug_tackle",
+      "tags": [
+        "palette/beast6",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:six_tails/awakening",
+          "hint": "Complete the quest 'Tailed Beast: Saiken the Six-Tails — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "bubble_barrage",
+      "name": "Bubble Barrage",
+      "mode_stage": 1,
+      "requirements": {
+        "hp": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "stamina": 9.6
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 12,
+        "spread": 24,
+        "range": 32.6,
+        "damage": 12.3,
+        "scale_hp": 0.012,
+        "effects": "poison:5:1"
+      },
+      "vfx": "naruto:six_tails/bubble_barrage",
+      "tags": [
+        "palette/beast6",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:six_tails/awakening"
+        }
+      ]
+    },
+    {
+      "id": "melting_flood",
+      "name": "Melting Flood",
+      "mode_stage": 2,
+      "requirements": {
+        "hp": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "stamina": 14.4
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 8,
+        "duration": 140,
+        "interval": 20,
+        "damage": 9.6,
+        "scale_hp": 0.012,
+        "effects": "poison:6:1,wither:2:0"
+      },
+      "vfx": "naruto:six_tails/melting_flood",
+      "tags": [
+        "palette/beast6",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:six_tails/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "slime_avalanche",
+      "name": "Slime Avalanche",
+      "mode_stage": 3,
+      "requirements": {
+        "hp": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "stamina": 9.6
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 12,
+        "angle": 70,
+        "damage": 43.2,
+        "scale_hp": 0.012,
+        "effects": "slowness:3:3,poison:5:0"
+      },
+      "vfx": "naruto:six_tails/slime_avalanche",
+      "tags": [
+        "palette/beast6",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:six_tails/stage_3"
+        }
+      ]
+    },
+    {
+      "id": "tailed_beast_ball_acid",
+      "name": "Tailed Beast Ball: Acid",
+      "mode_stage": 4,
+      "requirements": {
+        "hp": 62,
+        "mode": 46
+      },
+      "costs": {
+        "mode": 42,
+        "stamina": 6
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 4,
+        "radius": 6,
+        "damage": 56,
+        "scale_hp": 0.012,
+        "effects": "poison:8:1"
+      },
+      "vfx": "naruto:six_tails/tailed_beast_ball_acid",
+      "tags": [
+        "palette/beast6",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:six_tails/stage_4"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "jinchuriki_cloak",
+      "name": "Jinchūriki Cloak",
+      "requirements": {
+        "mode": 22,
+        "hp": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "hp",
+          "add": 11
+        },
+        {
+          "stat": "spirit",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        },
+        {
+          "stat": "hp",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:six_tails/mode_1_aura",
+      "enter_vfx": "naruto:six_tails/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:six_tails/awakening",
+          "hint": "Complete the quest 'Tailed Beast: Saiken the Six-Tails — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "version_1_slime_cloak",
+      "name": "Version 1: Slime Cloak",
+      "requirements": {
+        "mode": 30,
+        "hp": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "hp",
+          "add": 20
+        },
+        {
+          "stat": "spirit",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 12
+        },
+        {
+          "stat": "hp",
+          "add": 12
+        }
+      ],
+      "aura_vfx": "naruto:six_tails/mode_2_aura",
+      "enter_vfx": "naruto:six_tails/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:six_tails/stage_2",
+          "hint": "Complete the quest 'Tailed Beast: Saiken the Six-Tails — Version 1: Slime Cloak'."
+        }
+      ]
+    },
+    {
+      "id": "version_2",
+      "name": "Version 2",
+      "requirements": {
+        "mode": 38,
+        "hp": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "hp",
+          "add": 29
+        },
+        {
+          "stat": "spirit",
+          "add": 18
+        },
+        {
+          "stat": "defense",
+          "add": 18
+        },
+        {
+          "stat": "hp",
+          "add": 18
+        }
+      ],
+      "aura_vfx": "naruto:six_tails/mode_3_aura",
+      "enter_vfx": "naruto:six_tails/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:six_tails/stage_3",
+          "hint": "Complete the quest 'Tailed Beast: Saiken the Six-Tails — Version 2'."
+        }
+      ]
+    },
+    {
+      "id": "saiken_full_release",
+      "name": "Saiken Full Release",
+      "requirements": {
+        "mode": 46,
+        "hp": 64
+      },
+      "entry_cost": 50,
+      "drain": 7.5,
+      "modifiers": [
+        {
+          "stat": "hp",
+          "add": 38
+        },
+        {
+          "stat": "spirit",
+          "add": 24
+        },
+        {
+          "stat": "defense",
+          "add": 24
+        },
+        {
+          "stat": "hp",
+          "add": 24
+        }
+      ],
+      "aura_vfx": "naruto:six_tails/mode_4_aura",
+      "enter_vfx": "naruto:six_tails/mode_4_enter",
+      "unlock": [
+        {
+          "quest": "naruto:six_tails/stage_4",
+          "hint": "Complete the quest 'Tailed Beast: Saiken the Six-Tails — Saiken Full Release'."
+        },
+        {
+          "boss": "naruto:saiken",
+          "count": 2,
+          "hint": "Defeat Saiken the Six-Tails twice."
+        }
+      ]
+    }
+  ]
+}

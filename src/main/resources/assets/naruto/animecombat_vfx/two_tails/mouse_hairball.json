@@ -1,0 +1,80 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:item.firecharge.use",
+      "volume": 1.0,
+      "pitch": 0.9,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "burst",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.4,
+        0
+      ],
+      "particle": "minecraft:soul_fire_flame",
+      "count": 10,
+      "spread": 0.2,
+      "speed": 0.05
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.4,
+        0
+      ],
+      "speed": 1.8,
+      "lifetime": 19,
+      "head_particle": "minecraft:soul_fire_flame",
+      "trail_particle": "minecraft:soul",
+      "trail_density": 3,
+      "size": 0.45,
+      "color": "#3A6BFF"
+    },
+    {
+      "type": "burst",
+      "anchor": "target",
+      "delay": 4,
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:soul",
+      "count": 15,
+      "spread": 0.4,
+      "speed": 0.2,
+      "color": "#8FD3FF"
+    },
+    {
+      "type": "ring",
+      "anchor": "target",
+      "delay": 4,
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "start_radius": 0.3,
+      "end_radius": 2.34,
+      "duration": 6,
+      "segments": 18,
+      "color": "#8FD3FF",
+      "tilt": 90
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.2,
+      "shake_ticks": 4,
+      "fov_punch": 0.02,
+      "radius": 0
+    }
+  ]
+}

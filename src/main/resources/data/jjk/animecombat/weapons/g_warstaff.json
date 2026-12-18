@@ -1,0 +1,32 @@
+{
+  "name": "G Warstaff",
+  "description": "Charles Bernard's giant pen-nib staff; it draws its cuts through the air.",
+  "icon": "jjk:g_warstaff",
+  "requirements": {
+    "stamina": 45
+  },
+  "items": [
+    "jjk:g_warstaff"
+  ],
+  "damage_bonus": 3.0,
+  "synergies": [
+    {
+      "power": "jjk:charles_bernard",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:tools/g_warstaff",
+      "hint": "Complete the quest 'Cursed Tool: G Warstaff'."
+    },
+    {
+      "structure": "jjk:ancient_city",
+      "hint": "Discover an Ancient City."
+    },
+    {
+      "craft": "jjk:craft_g_warstaff",
+      "hint": "Craft G Warstaff."
+    }
+  ]
+}

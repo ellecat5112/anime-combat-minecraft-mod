@@ -1,0 +1,47 @@
+{
+  "name": "Shikotsumyaku: Dead Bone Pulse — Awakening",
+  "description": "Awaken the first stage of Shikotsumyaku: Dead Bone Pulse's Mode.",
+  "prerequisites": [
+    "naruto:shikotsumyaku/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:shikotsumyaku/dance_of_the_camellia",
+      "count": 5,
+      "description": "Use Dance of the Camellia 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:shikotsumyaku/bone_armour",
+      "count": 5,
+      "description": "Use Bone Armour 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:skeleton",
+      "count": 14,
+      "description": "Defeat 14 skeletons"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

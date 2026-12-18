@@ -1,0 +1,29 @@
+{
+  "name": "Rat King's Plague — Trial",
+  "description": "Prove you can wield Rat King's Plague.",
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "jjk:grade1_rat",
+      "count": 3,
+      "description": "Defeat Grade 1 Curse: Plague Rat King ×3"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Technique Scroll: Ten Shadows Technique",
+  "hint": "Holds all of Ten Shadows Technique. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:ten_shadows"
+    ],
+    "abilities": [
+      "jjk:ten_shadows/divine_dog_white",
+      "jjk:ten_shadows/divine_dog_black",
+      "jjk:ten_shadows/nue",
+      "jjk:ten_shadows/toad",
+      "jjk:ten_shadows/great_serpent",
+      "jjk:ten_shadows/max_elephant",
+      "jjk:ten_shadows/rabbit_escape",
+      "jjk:ten_shadows/round_deer",
+      "jjk:ten_shadows/piercing_ox",
+      "jjk:ten_shadows/tiger_funeral",
+      "jjk:ten_shadows/divine_dog_totality",
+      "jjk:ten_shadows/merged_beast_agito",
+      "jjk:ten_shadows/eight_handled_sword_divergent_sila_divine_general_mahoraga",
+      "jjk:ten_shadows/domain_expansion_chimera_shadow_garden"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Hei Command",
+  "hint": "Holds all of Hei Command. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:chojuro_zenin"
+    ],
+    "abilities": [
+      "jjk:chojuro_zenin/shadow_spear",
+      "jjk:chojuro_zenin/command",
+      "jjk:chojuro_zenin/hei_formation",
+      "jjk:chojuro_zenin/bind",
+      "jjk:chojuro_zenin/elder_s_strike",
+      "jjk:chojuro_zenin/hei_charge"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Buzzing Swarm — Training",
+  "description": "Drill the basics of Buzzing Swarm.",
+  "prerequisites": [
+    "jjk:fly_heads/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:fly_heads/buzz_bite",
+      "count": 10,
+      "description": "Use Buzz Bite 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:fly_heads/swarm_cloud",
+      "count": 6,
+      "description": "Use Swarm Cloud 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

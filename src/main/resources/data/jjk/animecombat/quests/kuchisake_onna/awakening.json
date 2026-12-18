@@ -1,0 +1,40 @@
+{
+  "name": "Am I Pretty? — Awakening",
+  "description": "Draw out the rest of Am I Pretty?.",
+  "prerequisites": [
+    "jjk:kuchisake_onna/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:kuchisake_onna/follow_me_home",
+      "count": 5,
+      "description": "Use Follow Me Home 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:kuchisake_onna/mask_off",
+      "count": 5,
+      "description": "Use Mask Off 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

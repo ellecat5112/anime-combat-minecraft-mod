@@ -1,0 +1,29 @@
+{
+  "name": "Inton: Yin Release — Trial",
+  "description": "Prove you can wield Inton: Yin Release.",
+  "requirements": {
+    "spirit": 6
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 10,
+      "description": "Reach 10 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:enderman",
+      "count": 7,
+      "description": "Defeat 7 endermans"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

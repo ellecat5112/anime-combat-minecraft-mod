@@ -1,0 +1,195 @@
+{
+  "name": "Sunny Fist",
+  "description": "Yu Haibara, Nanami's cheerful classmate. His technique was never shown; this one is the pack's own. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/2",
+    "palette/fist",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:haibara_student/trial",
+      "hint": "Complete the quest 'Sunny Fist — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "big_smile_punch",
+      "name": "Big Smile Punch",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 15
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 8.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:haibara_student/big_smile_punch",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:haibara_student/trial",
+          "hint": "Complete the quest 'Sunny Fist — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "rising_kick",
+      "name": "Rising Kick",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 22.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "launch": 0.6,
+        "damage": 9.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:haibara_student/rising_kick",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:haibara_student/trial",
+          "hint": "Complete the quest 'Sunny Fist — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "can_do_spirit",
+      "name": "Can-Do Spirit",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 36.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:8:0"
+      },
+      "vfx": "jjk:haibara_student/can_do_spirit",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:haibara_student/training",
+          "hint": "Complete the quest 'Sunny Fist — Training'."
+        }
+      ]
+    },
+    {
+      "id": "charge",
+      "name": "Charge!",
+      "requirements": {
+        "stamina": 31,
+        "spirit": 23
+      },
+      "costs": {
+        "stamina": 29.2
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 14,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:haibara_student/charge",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:haibara_student/training",
+          "hint": "Complete the quest 'Sunny Fist — Training'."
+        }
+      ]
+    },
+    {
+      "id": "bright_burst",
+      "name": "Bright Burst",
+      "requirements": {
+        "stamina": 36,
+        "spirit": 27
+      },
+      "costs": {
+        "stamina": 26.2
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 3.8,
+        "knockback": 0.6,
+        "damage": 8.6,
+        "scale_stamina": 0.012,
+        "effects": "blindness:2:0"
+      },
+      "vfx": "jjk:haibara_student/bright_burst",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:haibara_student/awakening",
+          "hint": "Complete the quest 'Sunny Fist — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "never_give_up",
+      "name": "Never Give Up",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 5.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:haibara_student/never_give_up",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:haibara_student/mastery",
+          "hint": "Complete the quest 'Sunny Fist — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

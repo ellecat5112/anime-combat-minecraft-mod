@@ -1,0 +1,34 @@
+{
+  "name": "Kokugan: Black Eye of the Ōtsutsuki — Training",
+  "description": "Drill the basics of Kokugan: Black Eye of the Ōtsutsuki.",
+  "prerequisites": [
+    "naruto:kokugan/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:kokugan/sukunahikona_shrink",
+      "count": 10,
+      "description": "Use Sukunahikona: Shrink 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:kokugan/daikokuten_cube_drop",
+      "count": 6,
+      "description": "Use Daikokuten: Cube Drop 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

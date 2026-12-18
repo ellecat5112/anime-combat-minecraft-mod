@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "naruto:item/tool/fanon/bow_and_arrow",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -4603191
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -11915491
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -7460053
+      }
+    ]
+  }
+}

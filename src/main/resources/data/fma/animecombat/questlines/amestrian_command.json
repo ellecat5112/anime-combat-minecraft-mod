@@ -1,0 +1,15 @@
+{
+  "name": "Path of Amestrian High Command",
+  "description": "Every step of Amestrian High Command, from the trial to its mastery.",
+  "steps": [
+    "fma:amestrian_command/trial",
+    "fma:amestrian_command/training",
+    "fma:amestrian_command/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

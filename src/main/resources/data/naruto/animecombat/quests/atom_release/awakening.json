@@ -1,0 +1,47 @@
+{
+  "name": "Atom Release: Transmutation — Awakening",
+  "description": "Awaken the first stage of Atom Release: Transmutation's Mode.",
+  "prerequisites": [
+    "naruto:atom_release/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:atom_release/fission_spark",
+      "count": 5,
+      "description": "Use Fission Spark 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:atom_release/atomic_lattice",
+      "count": 5,
+      "description": "Use Atomic Lattice 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:enderman",
+      "count": 16,
+      "description": "Defeat 16 endermans"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

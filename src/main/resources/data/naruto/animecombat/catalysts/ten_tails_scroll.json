@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Tailed Beast: The Ten-Tails",
+  "hint": "A sealed scroll holding all of Tailed Beast: The Ten-Tails. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:ten_tails"
+    ],
+    "abilities": [
+      "naruto:ten_tails/wood_release_god_tree_roots",
+      "naruto:ten_tails/truth_seeking_ball_volley",
+      "naruto:ten_tails/ten_tailed_roar",
+      "naruto:ten_tails/chakra_flower",
+      "naruto:ten_tails/tailed_beast_ball_rain",
+      "naruto:ten_tails/truth_seeking_shield_sphere",
+      "naruto:ten_tails/ten_tailed_beast_ball",
+      "naruto:ten_tails/infinite_tsukuyomi_bloom"
+    ],
+    "modes": [
+      "naruto:ten_tails/ten_tails_jinchuriki",
+      "naruto:ten_tails/six_paths_ascension",
+      "naruto:ten_tails/ten_tails_full_release"
+    ]
+  }
+}

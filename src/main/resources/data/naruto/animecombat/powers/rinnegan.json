@@ -1,0 +1,482 @@
+{
+  "name": "Rinnegan: Six Paths Eye",
+  "description": "The ripple-patterned eye of the Sage of Six Paths: the Six Paths, gravity, and the Rinne Sharingan above them.",
+  "icon": "minecraft:ender_eye",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "naruto/dojutsu",
+    "tier/4",
+    "palette/rinnegan"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:rinnegan/trial"
+    },
+    {
+      "structure": "naruto:stronghold",
+      "hint": "Discover a Stronghold."
+    },
+    {
+      "boss": "naruto:otsutsuki_invader",
+      "hint": "Defeat Ōtsutsuki Invader (/function naruto:summon/otsutsuki_invader)."
+    },
+    {
+      "craft": "naruto:craft_end_crystal",
+      "hint": "Craft a end crystal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "deva_path_almighty_push",
+      "name": "Deva Path: Almighty Push",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 45.5
+      },
+      "cooldown": 96,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 6,
+        "knockback": 2.6,
+        "damage": 21.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:rinnegan/deva_path_almighty_push",
+      "tags": [
+        "palette/rinnegan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:rinnegan/trial"
+        },
+        {
+          "structure": "naruto:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "boss": "naruto:otsutsuki_invader",
+          "hint": "Defeat Ōtsutsuki Invader (/function naruto:summon/otsutsuki_invader)."
+        },
+        {
+          "craft": "naruto:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "deva_path_universal_pull",
+      "name": "Deva Path: Universal Pull",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 31.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 12,
+        "pull": 1.2,
+        "damage": 8.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:rinnegan/deva_path_universal_pull",
+      "tags": [
+        "palette/rinnegan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:rinnegan/trial"
+        },
+        {
+          "structure": "naruto:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "boss": "naruto:otsutsuki_invader",
+          "hint": "Defeat Ōtsutsuki Invader (/function naruto:summon/otsutsuki_invader)."
+        },
+        {
+          "craft": "naruto:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "asura_path_missile_barrage",
+      "name": "Asura Path: Missile Barrage",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 7,
+        "spread": 24,
+        "range": 24,
+        "explode": 1,
+        "damage": 6.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:rinnegan/asura_path_missile_barrage",
+      "tags": [
+        "palette/rinnegan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:rinnegan/training",
+          "hint": "Complete the quest 'Rinnegan: Six Paths Eye — Training'."
+        }
+      ]
+    },
+    {
+      "id": "human_path_soul_rip",
+      "name": "Human Path: Soul Rip",
+      "requirements": {
+        "spirit": 83,
+        "mode": 44
+      },
+      "costs": {
+        "spirit": 28
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "lifesteal": 0.5,
+        "damage": 23.4,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "naruto:rinnegan/human_path_soul_rip",
+      "tags": [
+        "palette/rinnegan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:rinnegan/training",
+          "hint": "Complete the quest 'Rinnegan: Six Paths Eye — Training'."
+        }
+      ]
+    },
+    {
+      "id": "preta_path_absorption",
+      "name": "Preta Path: Absorption",
+      "requirements": {
+        "spirit": 93,
+        "mode": 48
+      },
+      "costs": {
+        "spirit": 57.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 14,
+        "self_effects": "resistance:6:1"
+      },
+      "vfx": "naruto:rinnegan/preta_path_absorption",
+      "tags": [
+        "palette/rinnegan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:rinnegan/awakening",
+          "hint": "Complete the quest 'Rinnegan: Six Paths Eye — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "planetary_devastation",
+      "name": "Planetary Devastation",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 77,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 26,
+        "spirit": 15.4
+      },
+      "cooldown": 172,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 27.2,
+        "radius": 8,
+        "duration": 70,
+        "pull": 0.4,
+        "damage": 30.2,
+        "scale_spirit": 0.012,
+        "effects": "levitation:3:0,slowness:3:3"
+      },
+      "vfx": "naruto:rinnegan/planetary_devastation",
+      "tags": [
+        "palette/rinnegan",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:rinnegan/awakening"
+        }
+      ]
+    },
+    {
+      "id": "outer_path_samsara_revival",
+      "name": "Outer Path: Samsara Revival",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 81,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 32,
+        "spirit": 17.5
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 30,
+        "absorption": 20,
+        "self_effects": "regeneration:10:2"
+      },
+      "vfx": "naruto:rinnegan/outer_path_samsara_revival",
+      "tags": [
+        "palette/rinnegan",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:rinnegan/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "shinra_tensei",
+      "name": "Shinra Tensei",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 81,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 32,
+        "spirit": 14
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 10,
+        "knockback": 3,
+        "explode": 2,
+        "damage": 51.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:rinnegan/shinra_tensei",
+      "tags": [
+        "palette/rinnegan",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:rinnegan/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "infinite_tsukuyomi",
+      "name": "Infinite Tsukuyomi",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 85,
+        "mode": 42
+      },
+      "costs": {
+        "mode": 38,
+        "spirit": 16.8
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 12,
+        "duration": 160,
+        "interval": 20,
+        "damage": 14.6,
+        "scale_spirit": 0.012,
+        "effects": "nausea:10:0,slowness:6:3,wither:4:0"
+      },
+      "vfx": "naruto:rinnegan/infinite_tsukuyomi",
+      "tags": [
+        "palette/rinnegan",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:rinnegan/stage_3"
+        }
+      ]
+    },
+    {
+      "id": "limbo_border_jail",
+      "name": "Limbo: Border Jail",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 85,
+        "mode": 42
+      },
+      "costs": {
+        "mode": 38,
+        "spirit": 11.2
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 32.6,
+        "pierce": 1,
+        "damage": 58.3,
+        "scale_spirit": 0.012,
+        "effects": "wither:4:1"
+      },
+      "vfx": "naruto:rinnegan/limbo_border_jail",
+      "tags": [
+        "palette/rinnegan",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:rinnegan/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "rinnegan",
+      "name": "Rinnegan",
+      "requirements": {
+        "mode": 26,
+        "spirit": 71
+      },
+      "entry_cost": 28,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 24.0
+        },
+        {
+          "stat": "mode",
+          "add": 14.0
+        },
+        {
+          "stat": "defense",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:rinnegan/mode_1_aura",
+      "enter_vfx": "naruto:rinnegan/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:rinnegan/awakening",
+          "hint": "Complete the quest 'Rinnegan: Six Paths Eye — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "six_paths",
+      "name": "Six Paths",
+      "requirements": {
+        "mode": 34,
+        "spirit": 77
+      },
+      "entry_cost": 36,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 36.0
+        },
+        {
+          "stat": "mode",
+          "add": 22.0
+        },
+        {
+          "stat": "defense",
+          "add": 16.0
+        },
+        {
+          "stat": "hp",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:rinnegan/mode_2_aura",
+      "enter_vfx": "naruto:rinnegan/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:rinnegan/stage_2",
+          "hint": "Complete the quest 'Rinnegan: Six Paths Eye — Six Paths'."
+        }
+      ]
+    },
+    {
+      "id": "rinne_sharingan",
+      "name": "Rinne Sharingan",
+      "requirements": {
+        "mode": 42,
+        "spirit": 83
+      },
+      "entry_cost": 44,
+      "drain": 7,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 50.0
+        },
+        {
+          "stat": "mode",
+          "add": 32.0
+        },
+        {
+          "stat": "defense",
+          "add": 24.0
+        },
+        {
+          "stat": "hp",
+          "add": 18.0
+        }
+      ],
+      "aura_vfx": "naruto:rinnegan/mode_3_aura",
+      "enter_vfx": "naruto:rinnegan/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:rinnegan/stage_3",
+          "hint": "Complete the quest 'Rinnegan: Six Paths Eye — Rinne Sharingan'."
+        },
+        {
+          "boss": "naruto:otsutsuki_invader",
+          "count": 2,
+          "hint": "Defeat Ōtsutsuki Invader twice."
+        }
+      ]
+    }
+  ]
+}

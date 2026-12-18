@@ -1,0 +1,16 @@
+{
+  "name": "Path of Plant Manipulation",
+  "description": "Every step of Plant Manipulation, from the trial to its mastery.",
+  "steps": [
+    "jjk:hanami/trial",
+    "jjk:hanami/training",
+    "jjk:hanami/awakening",
+    "jjk:hanami/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

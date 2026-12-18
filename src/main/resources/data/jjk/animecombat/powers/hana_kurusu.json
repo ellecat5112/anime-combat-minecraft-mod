@@ -1,0 +1,221 @@
+{
+  "name": "Angel",
+  "description": "Hana Kurusu, host of the Angel — a Heian sorcerer whose technique extinguishes all other techniques.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/4",
+    "palette/star"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:hana_kurusu/trial",
+      "hint": "Complete the quest 'Angel — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "craft": "jjk:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "holy_light",
+      "name": "Holy Light",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 31.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 32,
+        "width": 0.8,
+        "damage": 16.2,
+        "scale_spirit": 0.012,
+        "effects": "weakness:5:0"
+      },
+      "vfx": "jjk:hana_kurusu/holy_light",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hana_kurusu/trial",
+          "hint": "Complete the quest 'Angel — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "wings_of_light",
+      "name": "Wings of Light",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 28,
+        "stamina": 14
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 14,
+        "radius": 2.5,
+        "damage": 11.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:hana_kurusu/wings_of_light",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hana_kurusu/trial",
+          "hint": "Complete the quest 'Angel — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "purify",
+      "name": "Purify",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 70,
+        "damage": 18.8,
+        "scale_spirit": 0.012,
+        "effects": "weakness:4:0"
+      },
+      "vfx": "jjk:hana_kurusu/purify",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hana_kurusu/training",
+          "hint": "Complete the quest 'Angel — Training'."
+        }
+      ]
+    },
+    {
+      "id": "halo",
+      "name": "Halo",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 54.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 14
+      },
+      "vfx": "jjk:hana_kurusu/halo",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hana_kurusu/training",
+          "hint": "Complete the quest 'Angel — Training'."
+        }
+      ]
+    },
+    {
+      "id": "light_lance",
+      "name": "Light Lance",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 31.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "pierce": 1,
+        "damage": 24.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:hana_kurusu/light_lance",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hana_kurusu/awakening",
+          "hint": "Complete the quest 'Angel — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "jacob_s_ladder",
+      "name": "Jacob's Ladder",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 6,
+        "launch": 0.5,
+        "damage": 60,
+        "scale_spirit": 0.012,
+        "effects": "weakness:6:0"
+      },
+      "vfx": "jjk:hana_kurusu/jacob_s_ladder",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hana_kurusu/mastery",
+          "hint": "Complete the quest 'Angel — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

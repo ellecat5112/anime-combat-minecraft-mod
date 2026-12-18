@@ -1,0 +1,27 @@
+{
+  "name": "Technique Scroll: Godhood",
+  "hint": "Holds all of Godhood. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "fma:godhood"
+    ],
+    "abilities": [
+      "fma:godhood/divine_lightning",
+      "fma:godhood/hand_of_god",
+      "fma:godhood/the_earth_obeys",
+      "fma:godhood/will_of_god",
+      "fma:godhood/miniature_sun",
+      "fma:godhood/divine_shield",
+      "fma:godhood/swallow_the_sun",
+      "fma:godhood/one_is_god"
+    ],
+    "modes": [
+      "fma:godhood/vessel_of_god",
+      "fma:godhood/god"
+    ]
+  }
+}

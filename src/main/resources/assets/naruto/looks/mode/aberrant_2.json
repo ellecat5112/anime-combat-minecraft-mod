@@ -1,0 +1,44 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/aberrant_2_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/aberrant_2_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/aberrant_2_2.png",
+      "slim_texture": "naruto:textures/look/mode/aberrant_2_2_slim.png",
+      "inflate": 0.04,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/aberrant_2_3.png",
+      "slim_texture": "naruto:textures/look/mode/aberrant_2_3_slim.png",
+      "inflate": 0.04,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/aberrant_2_4.png",
+      "inflate": 0.8,
+      "render": "glow",
+      "pulse": 0.5
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/aberrant_2_5",
+      "texture": "naruto:textures/look/mode/aberrant_2_5.png",
+      "render": "emissive",
+      "pulse": 0.4
+    }
+  ]
+}

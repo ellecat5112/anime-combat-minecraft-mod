@@ -1,0 +1,200 @@
+{
+  "name": "Mudslide",
+  "description": "A Culling Game player. Their technique is not shown; this mud-and-stone kit is the pack's own. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/2",
+    "palette/earth",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:haba/trial",
+      "hint": "Complete the quest 'Mudslide — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "mud_ball",
+      "name": "Mud Ball",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 12.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 10.2,
+        "scale_stamina": 0.012,
+        "effects": "slowness:2:0"
+      },
+      "vfx": "jjk:haba/mud_ball",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:haba/trial",
+          "hint": "Complete the quest 'Mudslide — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "earth_fist",
+      "name": "Earth Fist",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 22.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "knockback": 1.2,
+        "damage": 9.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:haba/earth_fist",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:haba/trial",
+          "hint": "Complete the quest 'Mudslide — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "quagmire",
+      "name": "Quagmire",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 35
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "damage": 2.5,
+        "scale_stamina": 0.012,
+        "effects": "slowness:2:2"
+      },
+      "vfx": "jjk:haba/quagmire",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:haba/training",
+          "hint": "Complete the quest 'Mudslide — Training'."
+        }
+      ]
+    },
+    {
+      "id": "stone_skin",
+      "name": "Stone Skin",
+      "requirements": {
+        "stamina": 31,
+        "hp": 23
+      },
+      "costs": {
+        "stamina": 38.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "resistance:8:1"
+      },
+      "vfx": "jjk:haba/stone_skin",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:haba/training",
+          "hint": "Complete the quest 'Mudslide — Training'."
+        }
+      ]
+    },
+    {
+      "id": "landslide",
+      "name": "Landslide",
+      "requirements": {
+        "stamina": 36,
+        "hp": 27
+      },
+      "costs": {
+        "stamina": 45.5
+      },
+      "cooldown": 84,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 26,
+        "radius": 4.1,
+        "launch": 0.5,
+        "damage": 17.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:haba/landslide",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:haba/awakening",
+          "hint": "Complete the quest 'Mudslide — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "mudslide",
+      "name": "Mudslide",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 4.8,
+        "launch": 0.8,
+        "damage": 28.9,
+        "scale_stamina": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "jjk:haba/mudslide",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:haba/mastery",
+          "hint": "Complete the quest 'Mudslide — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

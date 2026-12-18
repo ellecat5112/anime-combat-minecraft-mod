@@ -1,0 +1,29 @@
+{
+  "name": "Rot Technique: Eso — Trial",
+  "description": "Prove you can wield Rot Technique: Eso.",
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "jjk:eso",
+      "count": 3,
+      "description": "Defeat Eso ×3"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Ranton: Storm Release — Training",
+  "description": "Drill the basics of Ranton: Storm Release.",
+  "prerequisites": [
+    "naruto:ranton/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:ranton/laser_circus",
+      "count": 10,
+      "description": "Use Laser Circus 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:ranton/storm_beam",
+      "count": 6,
+      "description": "Use Storm Beam 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

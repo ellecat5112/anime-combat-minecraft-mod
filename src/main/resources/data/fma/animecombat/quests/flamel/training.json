@@ -1,0 +1,34 @@
+{
+  "name": "Flamel — Training",
+  "description": "Drill the basics of Flamel.",
+  "prerequisites": [
+    "fma:flamel/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:flamel/serpent_of_the_cross",
+      "count": 10,
+      "description": "Use Serpent of the Cross 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:flamel/coil",
+      "count": 6,
+      "description": "Use Coil 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "name": "Auspicious Beasts",
+  "description": "Takuma Ino pulls on a mask to channel four auspicious beasts: Kaichi, Reiki, Kirin and Ryu.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/wind"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:takuma_ino/trial",
+      "hint": "Complete the quest 'Auspicious Beasts — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "kaichi",
+      "name": "Kaichi",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "pierce": 1,
+        "damage": 14,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:takuma_ino/kaichi",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:takuma_ino/trial",
+          "hint": "Complete the quest 'Auspicious Beasts — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "reiki",
+      "name": "Reiki",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 40.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 10,
+        "self_effects": "resistance:6:0"
+      },
+      "vfx": "jjk:takuma_ino/reiki",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:takuma_ino/trial",
+          "hint": "Complete the quest 'Auspicious Beasts — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "kirin",
+      "name": "Kirin",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 43.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:10:2,strength:10:1"
+      },
+      "vfx": "jjk:takuma_ino/kirin",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:takuma_ino/training",
+          "hint": "Complete the quest 'Auspicious Beasts — Training'."
+        }
+      ]
+    },
+    {
+      "id": "ryu",
+      "name": "Ryu",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 32,
+        "width": 0.8,
+        "damage": 14.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:takuma_ino/ryu",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:takuma_ino/training",
+          "hint": "Complete the quest 'Auspicious Beasts — Training'."
+        }
+      ]
+    },
+    {
+      "id": "mask_on",
+      "name": "Mask On",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 49.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 6
+      },
+      "vfx": "jjk:takuma_ino/mask_on",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:takuma_ino/awakening",
+          "hint": "Complete the quest 'Auspicious Beasts — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "auspicious_beasts_all_four",
+      "name": "Auspicious Beasts: All Four",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:takuma_ino/auspicious_beasts_all_four",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:takuma_ino/mastery",
+          "hint": "Complete the quest 'Auspicious Beasts — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

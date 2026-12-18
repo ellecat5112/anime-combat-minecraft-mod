@@ -1,0 +1,162 @@
+{
+  "name": "Rasayana",
+  "description": "The alchemy of the far east of the old world: mercury, sulphur and elixirs for a longer life. Not shown in Fullmetal Alchemist; the pack's own design.",
+  "icon": "minecraft:brewing_stand",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "fma/alchemy",
+    "tier/2",
+    "palette/mercury",
+    "fma/invented",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:rasayana/trial",
+      "hint": "Complete the quest 'Rasayana — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "mercury_elixir",
+      "name": "Mercury Elixir",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 31.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 12,
+        "self_effects": "regeneration:8:1"
+      },
+      "vfx": "fma:rasayana/mercury_elixir",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:rasayana/trial",
+          "hint": "Complete the quest 'Rasayana — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "quicksilver_lash",
+      "name": "Quicksilver Lash",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 70,
+        "damage": 9.4,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:0"
+      },
+      "vfx": "fma:rasayana/quicksilver_lash",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:rasayana/trial",
+          "hint": "Complete the quest 'Rasayana — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "sulphur_bolt",
+      "name": "Sulphur Bolt",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 17.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 11.8,
+        "scale_spirit": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "fma:rasayana/sulphur_bolt",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:rasayana/training",
+          "hint": "Complete the quest 'Rasayana — Training'."
+        }
+      ]
+    },
+    {
+      "id": "bodily_balance",
+      "name": "Bodily Balance",
+      "requirements": {
+        "spirit": 31,
+        "hp": 23
+      },
+      "costs": {
+        "spirit": 38.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "resistance:8:1,speed:8:0"
+      },
+      "vfx": "fma:rasayana/bodily_balance",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:rasayana/training",
+          "hint": "Complete the quest 'Rasayana — Training'."
+        }
+      ]
+    },
+    {
+      "id": "amrita",
+      "name": "Amrita",
+      "requirements": {
+        "spirit": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40,
+        "self_effects": "resistance:10:2,regeneration:10:2"
+      },
+      "vfx": "fma:rasayana/amrita",
+      "tags": [
+        "category/alchemy",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:rasayana/mastery",
+          "hint": "Complete the quest 'Rasayana — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Path of Senjutsu",
+  "description": "Every step of Senjutsu: Dragon Sage Mode, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:sage_dragon/trial",
+    "naruto:sage_dragon/training",
+    "naruto:sage_dragon/awakening",
+    "naruto:sage_dragon/stage_2",
+    "naruto:sage_dragon/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

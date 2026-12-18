@@ -1,0 +1,21 @@
+{
+  "name": "Technique Scroll: Blood Rune",
+  "hint": "Holds all of Blood Rune. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "fma:blood_rune"
+    ],
+    "abilities": [
+      "fma:blood_rune/blood_seal",
+      "fma:blood_rune/soul_tether",
+      "fma:blood_rune/break_the_seal",
+      "fma:blood_rune/bound_armour",
+      "fma:blood_rune/soul_binding_circle"
+    ],
+    "modes": []
+  }
+}

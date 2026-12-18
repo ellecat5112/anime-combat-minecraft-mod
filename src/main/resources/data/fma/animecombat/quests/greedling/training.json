@@ -1,0 +1,34 @@
+{
+  "name": "Greedling: Shield and Sword — Training",
+  "description": "Drill the basics of Greedling: Shield and Sword.",
+  "prerequisites": [
+    "fma:greedling/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:greedling/dao_cut",
+      "count": 10,
+      "description": "Use Dao Cut 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:greedling/carbon_claws",
+      "count": 6,
+      "description": "Use Carbon Claws 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

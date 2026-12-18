@@ -1,0 +1,34 @@
+{
+  "name": "Greed: The Ultimate Shield — Training",
+  "description": "Drill the basics of Greed: The Ultimate Shield.",
+  "prerequisites": [
+    "fma:greed/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:greed/ultimate_shield",
+      "count": 10,
+      "description": "Use Ultimate Shield 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:greed/carbon_claws",
+      "count": 6,
+      "description": "Use Carbon Claws 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

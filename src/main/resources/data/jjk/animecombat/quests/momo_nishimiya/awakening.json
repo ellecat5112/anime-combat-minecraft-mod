@@ -1,0 +1,40 @@
+{
+  "name": "Broom Flight — Awakening",
+  "description": "Draw out the rest of Broom Flight.",
+  "prerequisites": [
+    "jjk:momo_nishimiya/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:momo_nishimiya/air_dash",
+      "count": 5,
+      "description": "Use Air Dash 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:momo_nishimiya/broom_sweep",
+      "count": 5,
+      "description": "Use Broom Sweep 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

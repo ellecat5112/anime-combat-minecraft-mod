@@ -1,0 +1,17 @@
+{
+  "name": "Path of Senjutsu",
+  "description": "Every step of Senjutsu: Ryūchi Cave Snake Sage, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:sage_snake/trial",
+    "naruto:sage_snake/training",
+    "naruto:sage_snake/awakening",
+    "naruto:sage_snake/stage_2",
+    "naruto:sage_snake/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

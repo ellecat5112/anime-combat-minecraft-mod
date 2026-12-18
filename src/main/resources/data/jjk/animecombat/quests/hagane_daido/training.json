@@ -1,0 +1,34 @@
+{
+  "name": "Daido Swordsmanship — Training",
+  "description": "Drill the basics of Daido Swordsmanship.",
+  "prerequisites": [
+    "jjk:hagane_daido/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:hagane_daido/iai_cut",
+      "count": 10,
+      "description": "Use Iai Cut 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:hagane_daido/lion_s_cut",
+      "count": 6,
+      "description": "Use Lion's Cut 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

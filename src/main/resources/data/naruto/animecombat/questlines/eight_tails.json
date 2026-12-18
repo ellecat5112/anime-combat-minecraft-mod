@@ -1,0 +1,18 @@
+{
+  "name": "Path of Tailed Beast",
+  "description": "Every step of Tailed Beast: Gyūki the Eight-Tails, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:eight_tails/trial",
+    "naruto:eight_tails/training",
+    "naruto:eight_tails/awakening",
+    "naruto:eight_tails/stage_2",
+    "naruto:eight_tails/stage_3",
+    "naruto:eight_tails/stage_4"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

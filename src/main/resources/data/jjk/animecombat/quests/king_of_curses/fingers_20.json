@@ -1,0 +1,22 @@
+{
+  "name": "King of Curses — 20 Fingers",
+  "description": "Consume 20 of Sukuna's twenty fingers.",
+  "prerequisites": [
+    "jjk:king_of_curses/fingers_15"
+  ],
+  "objectives": [
+    {
+      "id": "finger",
+      "type": "trigger",
+      "target": "jjk:sukuna_finger",
+      "count": 5,
+      "description": "Consume 5 more fingers"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 14
+    }
+  ]
+}

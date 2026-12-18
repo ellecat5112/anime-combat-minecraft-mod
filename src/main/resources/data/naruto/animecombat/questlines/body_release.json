@@ -1,0 +1,17 @@
+{
+  "name": "Path of Body Release",
+  "description": "Every step of Body Release: Flesh Shaping, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:body_release/trial",
+    "naruto:body_release/training",
+    "naruto:body_release/awakening",
+    "naruto:body_release/stage_2",
+    "naruto:body_release/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Hyōton: Ice Release",
+  "hint": "A sealed scroll holding all of Hyōton: Ice Release. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:hyoton"
+    ],
+    "abilities": [
+      "naruto:hyoton/ice_senbon",
+      "naruto:hyoton/ice_spear",
+      "naruto:hyoton/frozen_prison",
+      "naruto:hyoton/ice_wall",
+      "naruto:hyoton/black_dragon_blizzard",
+      "naruto:hyoton/demonic_ice_mirrors",
+      "naruto:hyoton/ice_dragon_rush",
+      "naruto:hyoton/absolute_zero"
+    ],
+    "modes": [
+      "naruto:hyoton/frost_chakra",
+      "naruto:hyoton/crystal_ice_mirrors",
+      "naruto:hyoton/glacial_sovereign"
+    ]
+  }
+}

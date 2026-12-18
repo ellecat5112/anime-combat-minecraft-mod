@@ -1,0 +1,140 @@
+{
+  "name": "Hound Synthesis",
+  "description": "A man fused with a dog: a nose that follows any trail and the speed and bite to finish it.",
+  "icon": "minecraft:lead",
+  "requirements": {
+    "stamina": 10
+  },
+  "tags": [
+    "fma/chimera",
+    "tier/1",
+    "palette/chimera"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:chimera_dog/trial",
+      "hint": "Complete the quest 'Hound Synthesis — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "savage_bite",
+      "name": "Savage Bite",
+      "requirements": {
+        "stamina": 10
+      },
+      "costs": {
+        "stamina": 12
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "damage": 7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:chimera_dog/savage_bite",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_dog/trial",
+          "hint": "Complete the quest 'Hound Synthesis — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "follow_the_scent",
+      "name": "Follow the Scent",
+      "requirements": {
+        "stamina": 12
+      },
+      "costs": {
+        "stamina": 12
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:mark",
+      "params": {
+        "range": 28,
+        "duration": 400,
+        "count": 1,
+        "damage": 5.4,
+        "scale_stamina": 0.012,
+        "effects": "glowing:10:0"
+      },
+      "vfx": "fma:chimera_dog/follow_the_scent",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_dog/trial",
+          "hint": "Complete the quest 'Hound Synthesis — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "pounce",
+      "name": "Pounce",
+      "requirements": {
+        "stamina": 15
+      },
+      "costs": {
+        "stamina": 18
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 10,
+        "behind": 1,
+        "radius": 0,
+        "damage": 7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:chimera_dog/pounce",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_dog/training",
+          "hint": "Complete the quest 'Hound Synthesis — Training'."
+        }
+      ]
+    },
+    {
+      "id": "pack_howl",
+      "name": "Pack Howl",
+      "requirements": {
+        "stamina": 25,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 30
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1,
+        "damage": 10.7,
+        "scale_stamina": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "fma:chimera_dog/pack_howl",
+      "tags": [
+        "category/chimera",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_dog/mastery",
+          "hint": "Complete the quest 'Hound Synthesis — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

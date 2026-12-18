@@ -1,0 +1,13 @@
+{
+  "name": "Shukaku the One-Tail",
+  "description": "The sand tanuki.",
+  "entity": "minecraft:husk",
+  "tag": "naruto_shukaku",
+  "min_damage_share": 0.2,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

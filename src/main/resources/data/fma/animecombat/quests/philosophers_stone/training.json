@@ -1,0 +1,34 @@
+{
+  "name": "Philosopher's Stone — Training",
+  "description": "Drill the basics of Philosopher's Stone.",
+  "prerequisites": [
+    "fma:philosophers_stone/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:philosophers_stone/circleless_transmutation",
+      "count": 10,
+      "description": "Use Circleless Transmutation 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:philosophers_stone/red_lightning",
+      "count": 6,
+      "description": "Use Red Lightning 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

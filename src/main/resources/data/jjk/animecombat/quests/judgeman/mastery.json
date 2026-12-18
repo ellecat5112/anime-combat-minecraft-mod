@@ -1,0 +1,29 @@
+{
+  "name": "Judgeman — Mastery",
+  "description": "Master Judgeman and unlock its ultimate technique: Death Penalty.",
+  "prerequisites": [
+    "jjk:judgeman/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:judgeman/order_in_court",
+      "count": 5,
+      "description": "Use Order in Court 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

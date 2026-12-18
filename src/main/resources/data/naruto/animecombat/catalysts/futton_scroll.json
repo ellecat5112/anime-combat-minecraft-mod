@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Futton: Boil Release",
+  "hint": "A sealed scroll holding all of Futton: Boil Release. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:futton"
+    ],
+    "abilities": [
+      "naruto:futton/skilled_mist",
+      "naruto:futton/unrivalled_strength",
+      "naruto:futton/steam_bullet",
+      "naruto:futton/scalding_geyser",
+      "naruto:futton/solid_fog",
+      "naruto:futton/steam_violence",
+      "naruto:futton/boiling_sea",
+      "naruto:futton/steam_imp_overheat"
+    ],
+    "modes": [
+      "naruto:futton/steam_chakra",
+      "naruto:futton/steam_armour",
+      "naruto:futton/steam_imp"
+    ]
+  }
+}

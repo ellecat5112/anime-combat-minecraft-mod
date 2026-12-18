@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SRS",
+    "RNR",
+    "SRS"
+  ],
+  "key": {
+    "S": "fma:red_stone",
+    "R": "minecraft:redstone_block",
+    "N": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "fma:philosophers_stone",
+    "count": 1
+  }
+}

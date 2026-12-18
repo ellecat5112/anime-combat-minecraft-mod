@@ -1,0 +1,16 @@
+{
+  "name": "Path of Paper Wards",
+  "description": "Every step of Paper Wards, from the trial to its mastery.",
+  "steps": [
+    "jjk:chiharu_miyaguni/trial",
+    "jjk:chiharu_miyaguni/training",
+    "jjk:chiharu_miyaguni/awakening",
+    "jjk:chiharu_miyaguni/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

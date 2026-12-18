@@ -1,0 +1,49 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:item.trident.hit",
+      "volume": 1.0,
+      "pitch": 1.1,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "offset": [
+        0,
+        0.3,
+        0
+      ],
+      "start_radius": 11,
+      "end_radius": 0.4,
+      "duration": 10,
+      "segments": 36,
+      "color": "#4A4A5A"
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "delay": 3,
+      "offset": [
+        0,
+        1.2,
+        0
+      ],
+      "start_radius": 8.8,
+      "end_radius": 0.3,
+      "duration": 10,
+      "segments": 30,
+      "color": "#B0B8C8"
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.12,
+      "shake_ticks": 4,
+      "fov_punch": 0.02,
+      "radius": 0
+    }
+  ]
+}

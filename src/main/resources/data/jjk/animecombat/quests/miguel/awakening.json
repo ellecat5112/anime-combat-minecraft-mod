@@ -1,0 +1,40 @@
+{
+  "name": "Black Rope Dance — Awakening",
+  "description": "Draw out the rest of Black Rope Dance.",
+  "prerequisites": [
+    "jjk:miguel/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:miguel/unravel",
+      "count": 5,
+      "description": "Use Unravel 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:miguel/dancer_s_step",
+      "count": 5,
+      "description": "Use Dancer's Step 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

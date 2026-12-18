@@ -1,0 +1,40 @@
+{
+  "name": "Grinning Fear — Awakening",
+  "description": "Draw out the rest of Grinning Fear.",
+  "prerequisites": [
+    "jjk:semigrade2_mask/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:semigrade2_mask/pounce",
+      "count": 5,
+      "description": "Use Pounce 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:semigrade2_mask/laugh",
+      "count": 5,
+      "description": "Use Laugh 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

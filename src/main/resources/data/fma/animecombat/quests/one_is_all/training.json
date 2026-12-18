@@ -1,0 +1,34 @@
+{
+  "name": "One Is All, All Is One — Training",
+  "description": "Drill the basics of One Is All, All Is One.",
+  "prerequisites": [
+    "fma:one_is_all/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:one_is_all/teacher_s_throw",
+      "count": 10,
+      "description": "Use Teacher's Throw 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:one_is_all/all_is_one",
+      "count": 6,
+      "description": "Use All Is One 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

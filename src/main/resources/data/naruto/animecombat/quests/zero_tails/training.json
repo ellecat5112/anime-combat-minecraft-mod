@@ -1,0 +1,34 @@
+{
+  "name": "Tailed Beast: Zero-Tails — Training",
+  "description": "Drill the basics of Tailed Beast: Zero-Tails.",
+  "prerequisites": [
+    "naruto:zero_tails/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:zero_tails/shadow_arms",
+      "count": 10,
+      "description": "Use Shadow Arms 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:zero_tails/despair_feast",
+      "count": 6,
+      "description": "Use Despair Feast 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

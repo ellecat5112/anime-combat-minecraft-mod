@@ -1,0 +1,213 @@
+{
+  "name": "Am I Pretty?",
+  "description": "The slit-mouthed woman, a curse of the old urban legend. Answer her question wrong and her scissors answer for you.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/3",
+    "palette/blood"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:kuchisake_onna/trial",
+      "hint": "Complete the quest 'Am I Pretty? — Trial'."
+    },
+    {
+      "structure": "jjk:ruined_portal",
+      "hint": "Discover a Ruined Portal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "scissor_snip",
+      "name": "Scissor Snip",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 16,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:kuchisake_onna/scissor_snip",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kuchisake_onna/trial",
+          "hint": "Complete the quest 'Am I Pretty? — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        }
+      ]
+    },
+    {
+      "id": "mouth_splitter",
+      "name": "Mouth-Splitter",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 21,
+        "stamina": 12
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 13,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:kuchisake_onna/mouth_splitter",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kuchisake_onna/trial",
+          "hint": "Complete the quest 'Am I Pretty? — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        }
+      ]
+    },
+    {
+      "id": "follow_me_home",
+      "name": "Follow Me Home",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 27,
+        "stamina": 12
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 9.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:kuchisake_onna/follow_me_home",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kuchisake_onna/training",
+          "hint": "Complete the quest 'Am I Pretty? — Training'."
+        }
+      ]
+    },
+    {
+      "id": "mask_off",
+      "name": "Mask Off",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 70,
+        "damage": 14.9,
+        "scale_spirit": 0.012,
+        "effects": "nausea:4:0"
+      },
+      "vfx": "jjk:kuchisake_onna/mask_off",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kuchisake_onna/training",
+          "hint": "Complete the quest 'Am I Pretty? — Training'."
+        }
+      ]
+    },
+    {
+      "id": "thrown_shears",
+      "name": "Thrown Shears",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 27
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "pierce": 1,
+        "damage": 18.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:kuchisake_onna/thrown_shears",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kuchisake_onna/awakening",
+          "hint": "Complete the quest 'Am I Pretty? — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "am_i_pretty",
+      "name": "Am I Pretty?",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 7,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 400,
+        "block": "minecraft:red_stained_glass",
+        "damage": 5.5,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:3"
+      },
+      "vfx": "jjk:kuchisake_onna/am_i_pretty",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kuchisake_onna/mastery",
+          "hint": "Complete the quest 'Am I Pretty? — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

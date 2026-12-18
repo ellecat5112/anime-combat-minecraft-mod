@@ -1,0 +1,13 @@
+{
+  "name": "Gyūki the Eight-Tails",
+  "description": "The ox-octopus.",
+  "entity": "minecraft:hoglin",
+  "tag": "naruto_gyuki",
+  "min_damage_share": 0.2,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

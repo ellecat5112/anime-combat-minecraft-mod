@@ -1,0 +1,209 @@
+{
+  "name": "Cursed Guitar",
+  "description": "Principal Yoshinobu Gakuganji turns his own guitar solo into waves of cursed energy.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/sound"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:yoshinobu_gakuganji/trial",
+      "hint": "Complete the quest 'Cursed Guitar — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "power_chord",
+      "name": "Power Chord",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 9,
+        "angle": 70,
+        "knockback": 1.4,
+        "damage": 12,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:yoshinobu_gakuganji/power_chord",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yoshinobu_gakuganji/trial",
+          "hint": "Complete the quest 'Cursed Guitar — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "feedback",
+      "name": "Feedback",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1.2,
+        "damage": 13,
+        "scale_spirit": 0.012,
+        "effects": "nausea:3:0"
+      },
+      "vfx": "jjk:yoshinobu_gakuganji/feedback",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yoshinobu_gakuganji/trial",
+          "hint": "Complete the quest 'Cursed Guitar — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "riff_barrage",
+      "name": "Riff Barrage",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "damage": 5.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:yoshinobu_gakuganji/riff_barrage",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yoshinobu_gakuganji/training",
+          "hint": "Complete the quest 'Cursed Guitar — Training'."
+        }
+      ]
+    },
+    {
+      "id": "amp_overload",
+      "name": "Amp Overload",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 50.7
+      },
+      "cooldown": 84,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 26,
+        "radius": 4.1,
+        "launch": 0.5,
+        "damage": 22.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:yoshinobu_gakuganji/amp_overload",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yoshinobu_gakuganji/training",
+          "hint": "Complete the quest 'Cursed Guitar — Training'."
+        }
+      ]
+    },
+    {
+      "id": "encore",
+      "name": "Encore",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 49.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:8:1"
+      },
+      "vfx": "jjk:yoshinobu_gakuganji/encore",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yoshinobu_gakuganji/awakening",
+          "hint": "Complete the quest 'Cursed Guitar — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "guitar_solo_grand_finale",
+      "name": "Guitar Solo: Grand Finale",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 6.1,
+        "knockback": 2,
+        "damage": 34.2,
+        "scale_spirit": 0.012,
+        "effects": "nausea:4:0"
+      },
+      "vfx": "jjk:yoshinobu_gakuganji/guitar_solo_grand_finale",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yoshinobu_gakuganji/mastery",
+          "hint": "Complete the quest 'Cursed Guitar — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Path of Rabbit Escape",
+  "description": "Every step of Rabbit Escape, from the trial to its mastery.",
+  "steps": [
+    "jjk:rabbit_escape/trial",
+    "jjk:rabbit_escape/training",
+    "jjk:rabbit_escape/awakening",
+    "jjk:rabbit_escape/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

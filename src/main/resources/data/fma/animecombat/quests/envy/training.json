@@ -1,0 +1,34 @@
+{
+  "name": "Envy: The Shapeshifter — Training",
+  "description": "Drill the basics of Envy: The Shapeshifter.",
+  "prerequisites": [
+    "fma:envy/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:envy/borrowed_face",
+      "count": 10,
+      "description": "Use Borrowed Face 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:envy/shifting_kick",
+      "count": 6,
+      "description": "Use Shifting Kick 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

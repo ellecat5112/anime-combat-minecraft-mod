@@ -1,0 +1,34 @@
+{
+  "name": "Crimson Alchemy — Training",
+  "description": "Drill the basics of Crimson Alchemy.",
+  "prerequisites": [
+    "fma:crimson_alchemy/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:crimson_alchemy/crimson_touch",
+      "count": 10,
+      "description": "Use Crimson Touch 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:crimson_alchemy/transmuted_bomb",
+      "count": 6,
+      "description": "Use Transmuted Bomb 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

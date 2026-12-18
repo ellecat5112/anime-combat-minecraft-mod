@@ -1,0 +1,36 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "fma:textures/look/mode/envy_1_0.png",
+      "slim_texture": "fma:textures/look/mode/envy_1_0_slim.png",
+      "inflate": 0.06,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "fma:textures/look/mode/envy_1_1.png",
+      "slim_texture": "fma:textures/look/mode/envy_1_1_slim.png",
+      "inflate": 0.08,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "fma:textures/look/mode/envy_1_2.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "fma:textures/look/mode/envy_1_3.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "rig",
+      "rig": "fma:rigs/mode/envy_1_4",
+      "texture": "fma:textures/look/mode/envy_1_4.png",
+      "render": "cutout"
+    }
+  ]
+}

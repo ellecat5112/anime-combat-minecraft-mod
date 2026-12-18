@@ -1,0 +1,34 @@
+{
+  "name": "Cursed Guitar — Training",
+  "description": "Drill the basics of Cursed Guitar.",
+  "prerequisites": [
+    "jjk:yoshinobu_gakuganji/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:yoshinobu_gakuganji/power_chord",
+      "count": 10,
+      "description": "Use Power Chord 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:yoshinobu_gakuganji/feedback",
+      "count": 6,
+      "description": "Use Feedback 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

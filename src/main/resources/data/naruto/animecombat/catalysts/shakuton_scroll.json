@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Shakuton: Scorch Release",
+  "hint": "A sealed scroll holding all of Shakuton: Scorch Release. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:shakuton"
+    ],
+    "abilities": [
+      "naruto:shakuton/extreme_steaming_murder",
+      "naruto:shakuton/scorch_orb",
+      "naruto:shakuton/desiccation",
+      "naruto:shakuton/solar_ring",
+      "naruto:shakuton/burning_wheel",
+      "naruto:shakuton/great_steaming_murder",
+      "naruto:shakuton/mummification",
+      "naruto:shakuton/scorching_sun"
+    ],
+    "modes": [
+      "naruto:shakuton/heat_orb_formation",
+      "naruto:shakuton/solar_corona",
+      "naruto:shakuton/sun_incarnate"
+    ]
+  }
+}

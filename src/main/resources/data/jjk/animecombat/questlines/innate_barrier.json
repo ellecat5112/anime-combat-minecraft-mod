@@ -1,0 +1,14 @@
+{
+  "name": "Path of Innate Barrier",
+  "description": "Every step of Innate Barrier, from the trial to its mastery.",
+  "steps": [
+    "jjk:innate_barrier/trial",
+    "jjk:innate_barrier/training"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

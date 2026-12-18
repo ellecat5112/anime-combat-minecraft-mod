@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Immortality: Barrier Arts",
+  "hint": "Holds all of Immortality: Barrier Arts. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:master_tengen"
+    ],
+    "abilities": [
+      "jjk:master_tengen/barrier_wall",
+      "jjk:master_tengen/barrier_cage",
+      "jjk:master_tengen/barrier_dome",
+      "jjk:master_tengen/barrier_burst",
+      "jjk:master_tengen/thousand_year_ward",
+      "jjk:master_tengen/barrier_thousand_layers"
+    ],
+    "modes": []
+  }
+}

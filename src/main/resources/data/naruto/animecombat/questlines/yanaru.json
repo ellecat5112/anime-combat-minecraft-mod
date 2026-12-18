@@ -1,0 +1,17 @@
+{
+  "name": "Path of Yanaru Clan",
+  "description": "Every step of Yanaru Clan: Shared Consciousness, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:yanaru/trial",
+    "naruto:yanaru/training",
+    "naruto:yanaru/awakening",
+    "naruto:yanaru/stage_2",
+    "naruto:yanaru/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Path of Wrath",
+  "description": "Every step of Wrath: The Ultimate Eye, from the trial to its mastery.",
+  "steps": [
+    "fma:wrath/trial",
+    "fma:wrath/training",
+    "fma:wrath/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

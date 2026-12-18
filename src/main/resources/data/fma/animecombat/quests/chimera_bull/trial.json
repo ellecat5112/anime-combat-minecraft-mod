@@ -1,0 +1,29 @@
+{
+  "name": "Bull Synthesis — Trial",
+  "description": "Prove you can wield Bull Synthesis.",
+  "requirements": {
+    "stamina": 18
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 22,
+      "description": "Reach 22 Stamina"
+    },
+    {
+      "id": "contract",
+      "type": "trigger",
+      "target": "fma:contract/chimera_bull",
+      "count": 1,
+      "description": "Bind Bull Chimera through its transmutation circle"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

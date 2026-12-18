@@ -1,0 +1,34 @@
+{
+  "name": "Godhood — Training",
+  "description": "Drill the basics of Godhood.",
+  "prerequisites": [
+    "fma:godhood/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:godhood/divine_lightning",
+      "count": 10,
+      "description": "Use Divine Lightning 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:godhood/hand_of_god",
+      "count": 6,
+      "description": "Use Hand of God 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

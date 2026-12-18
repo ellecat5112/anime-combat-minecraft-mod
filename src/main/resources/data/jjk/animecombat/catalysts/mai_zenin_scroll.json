@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Construction",
+  "hint": "Holds all of Construction. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:mai_zenin"
+    ],
+    "abilities": [
+      "jjk:mai_zenin/revolver_shot",
+      "jjk:mai_zenin/fan_the_hammer",
+      "jjk:mai_zenin/constructed_bullet",
+      "jjk:mai_zenin/pistol_whip",
+      "jjk:mai_zenin/cover_fire",
+      "jjk:mai_zenin/construction_final_creation"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sage_toad_3_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sage_toad_3_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sage_toad_3_2.png",
+      "inflate": 0.025,
+      "render": "cutout"
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/sage_toad_3_3",
+      "texture": "naruto:textures/look/mode/sage_toad_3_3.png",
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sage_toad_3_4.png",
+      "inflate": 0.8,
+      "render": "emissive",
+      "pulse": 0.3
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sage_toad_3_5.png",
+      "slim_texture": "naruto:textures/look/mode/sage_toad_3_5_slim.png",
+      "inflate": 0.015,
+      "render": "translucent"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sage_toad_3_6.png",
+      "slim_texture": "naruto:textures/look/mode/sage_toad_3_6_slim.png",
+      "inflate": 0.03,
+      "render": "cutout"
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/sage_toad_3_7",
+      "texture": "naruto:textures/look/mode/sage_toad_3_7.png",
+      "render": "cutout"
+    }
+  ]
+}

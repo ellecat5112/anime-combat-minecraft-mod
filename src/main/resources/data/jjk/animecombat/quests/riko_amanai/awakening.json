@@ -1,0 +1,40 @@
+{
+  "name": "Star Plasma Vessel — Awakening",
+  "description": "Draw out the rest of Star Plasma Vessel.",
+  "prerequisites": [
+    "jjk:riko_amanai/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:riko_amanai/starlight",
+      "count": 5,
+      "description": "Use Starlight 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:riko_amanai/tengen_s_favour",
+      "count": 5,
+      "description": "Use Tengen's Favour 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 14,
+      "description": "Reach 14 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

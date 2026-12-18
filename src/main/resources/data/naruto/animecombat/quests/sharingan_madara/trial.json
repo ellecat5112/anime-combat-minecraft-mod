@@ -1,0 +1,39 @@
+{
+  "name": "Sharingan (Madara's Lineage): Eternal Mangekyō of the Founder — Trial",
+  "description": "Prove you can wield Sharingan (Madara's Lineage): Eternal Mangekyō of the Founder.",
+  "prerequisites": [
+    "naruto:katon/trial"
+  ],
+  "requirements": {
+    "spirit": 61
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 65,
+      "description": "Reach 65 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:wither_skeleton",
+      "count": 16,
+      "description": "Defeat 16 wither skeletons"
+    },
+    {
+      "id": "use_katon",
+      "type": "use_ability",
+      "target": "naruto:katon/great_fireball_technique",
+      "count": 5,
+      "description": "Use Great Fireball Technique 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

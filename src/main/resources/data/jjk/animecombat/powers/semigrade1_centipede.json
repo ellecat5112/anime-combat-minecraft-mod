@@ -1,0 +1,216 @@
+{
+  "name": "Hundred Legs",
+  "description": "A semi-grade 1 curse: a centipede as long as a bus, with venom to match.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/3",
+    "palette/bug"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:semigrade1_centipede/trial",
+      "hint": "Complete the quest 'Hundred Legs — Trial'."
+    },
+    {
+      "structure": "jjk:ruined_portal",
+      "hint": "Discover a Ruined Portal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "venom_bite",
+      "name": "Venom Bite",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 18
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 12,
+        "scale_stamina": 0.012,
+        "effects": "poison:4:0"
+      },
+      "vfx": "jjk:semigrade1_centipede/venom_bite",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade1_centipede/trial",
+          "hint": "Complete the quest 'Hundred Legs — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        }
+      ]
+    },
+    {
+      "id": "coil",
+      "name": "Coil",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 36
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:brown_concrete",
+        "damage": 6.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:semigrade1_centipede/coil",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade1_centipede/trial",
+          "hint": "Complete the quest 'Hundred Legs — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        }
+      ]
+    },
+    {
+      "id": "leg_barrage",
+      "name": "Leg Barrage",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "damage": 5.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:semigrade1_centipede/leg_barrage",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade1_centipede/training",
+          "hint": "Complete the quest 'Hundred Legs — Training'."
+        }
+      ]
+    },
+    {
+      "id": "acid_spray",
+      "name": "Acid Spray",
+      "requirements": {
+        "stamina": 58,
+        "spirit": 32
+      },
+      "costs": {
+        "stamina": 33
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 70,
+        "damage": 14.9,
+        "scale_stamina": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "jjk:semigrade1_centipede/acid_spray",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade1_centipede/training",
+          "hint": "Complete the quest 'Hundred Legs — Training'."
+        }
+      ]
+    },
+    {
+      "id": "burrow",
+      "name": "Burrow",
+      "requirements": {
+        "stamina": 68,
+        "spirit": 36
+      },
+      "costs": {
+        "stamina": 33
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 10.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:semigrade1_centipede/burrow",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade1_centipede/awakening",
+          "hint": "Complete the quest 'Hundred Legs — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "swarming_legs",
+      "name": "Swarming Legs",
+      "requirements": {
+        "stamina": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "damage": 5.4,
+        "scale_stamina": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "jjk:semigrade1_centipede/swarming_legs",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade1_centipede/mastery",
+          "hint": "Complete the quest 'Hundred Legs — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

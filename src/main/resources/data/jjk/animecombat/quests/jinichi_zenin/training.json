@@ -1,0 +1,34 @@
+{
+  "name": "Ponderous Palms — Training",
+  "description": "Drill the basics of Ponderous Palms.",
+  "prerequisites": [
+    "jjk:jinichi_zenin/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:jinichi_zenin/giant_palm",
+      "count": 10,
+      "description": "Use Giant Palm 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:jinichi_zenin/pressing_hand",
+      "count": 6,
+      "description": "Use Pressing Hand 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

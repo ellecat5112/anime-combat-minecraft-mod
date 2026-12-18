@@ -1,0 +1,17 @@
+{
+  "name": "Path of Jiton",
+  "description": "Every step of Jiton: Magnet Release, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:jiton/trial",
+    "naruto:jiton/training",
+    "naruto:jiton/awakening",
+    "naruto:jiton/stage_2",
+    "naruto:jiton/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

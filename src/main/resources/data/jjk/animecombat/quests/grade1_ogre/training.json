@@ -1,0 +1,34 @@
+{
+  "name": "Oni's Strength — Training",
+  "description": "Drill the basics of Oni's Strength.",
+  "prerequisites": [
+    "jjk:grade1_ogre/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:grade1_ogre/club_smash",
+      "count": 10,
+      "description": "Use Club Smash 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:grade1_ogre/oni_roar",
+      "count": 6,
+      "description": "Use Oni Roar 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

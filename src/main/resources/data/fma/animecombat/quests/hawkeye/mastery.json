@@ -1,0 +1,36 @@
+{
+  "name": "Hawk's Eye — Mastery",
+  "description": "Master Hawk's Eye and unlock its ultimate technique: Perfect Aim.",
+  "prerequisites": [
+    "fma:hawkeye/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:hawkeye/take_aim",
+      "count": 5,
+      "description": "Use Take Aim 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "fma:spar",
+      "count": 3,
+      "description": "Spar with alchemists or soldiers until they yield (3)"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

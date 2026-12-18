@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "naruto:item/tool/fanon/five_element_swords",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -42465
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -14734780
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -16051
+      }
+    ]
+  }
+}

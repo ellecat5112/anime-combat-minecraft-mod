@@ -1,0 +1,34 @@
+{
+  "name": "Byakugan: All-Seeing White Eye — Training",
+  "description": "Drill the basics of Byakugan: All-Seeing White Eye.",
+  "prerequisites": [
+    "naruto:byakugan/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:byakugan/gentle_fist",
+      "count": 10,
+      "description": "Use Gentle Fist 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:byakugan/eight_trigrams_palm_rotation",
+      "count": 6,
+      "description": "Use Eight Trigrams Palm Rotation 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

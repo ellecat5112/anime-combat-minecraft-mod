@@ -1,0 +1,399 @@
+{
+  "name": "Senjutsu: Ryūchi Cave Snake Sage",
+  "description": "Natural energy from the white snakes of Ryūchi Cave: scales, regeneration and serpents.",
+  "icon": "minecraft:verdant_froglight",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/sage",
+    "tier/3",
+    "palette/snake"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:sage_snake/trial"
+    },
+    {
+      "structure": "naruto:jungle_pyramid",
+      "hint": "Discover a Jungle Pyramid."
+    },
+    {
+      "boss": "naruto:rogue_sage",
+      "hint": "Defeat Rogue Sage (/function naruto:summon/rogue_sage)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hidden_shadow_snake_hands",
+      "name": "Hidden Shadow Snake Hands",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 5,
+        "spread": 24,
+        "range": 24,
+        "damage": 4.4,
+        "scale_spirit": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "naruto:sage_snake/hidden_shadow_snake_hands",
+      "tags": [
+        "palette/snake",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_snake/trial"
+        },
+        {
+          "structure": "naruto:jungle_pyramid",
+          "hint": "Discover a Jungle Pyramid."
+        },
+        {
+          "boss": "naruto:rogue_sage",
+          "hint": "Defeat Rogue Sage (/function naruto:summon/rogue_sage)."
+        }
+      ]
+    },
+    {
+      "id": "sage_art_white_rage",
+      "name": "Sage Art: White Rage",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 6,
+        "knockback": 0.6,
+        "damage": 13,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2,nausea:3:0"
+      },
+      "vfx": "naruto:sage_snake/sage_art_white_rage",
+      "tags": [
+        "palette/snake",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_snake/trial"
+        },
+        {
+          "structure": "naruto:jungle_pyramid",
+          "hint": "Discover a Jungle Pyramid."
+        },
+        {
+          "boss": "naruto:rogue_sage",
+          "hint": "Defeat Rogue Sage (/function naruto:summon/rogue_sage)."
+        }
+      ]
+    },
+    {
+      "id": "snake_shedding",
+      "name": "Snake Shedding",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 43.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 10,
+        "self_effects": "regeneration:8:1"
+      },
+      "vfx": "naruto:sage_snake/snake_shedding",
+      "tags": [
+        "palette/snake",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_snake/training",
+          "hint": "Complete the quest 'Senjutsu: Ryūchi Cave Snake Sage — Training'."
+        }
+      ]
+    },
+    {
+      "id": "serpent_coil",
+      "name": "Serpent Coil",
+      "requirements": {
+        "spirit": 58,
+        "hp": 32
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:white_terracotta",
+        "damage": 7.4,
+        "scale_spirit": 0.012,
+        "effects": "poison:4:0"
+      },
+      "vfx": "naruto:sage_snake/serpent_coil",
+      "tags": [
+        "palette/snake",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_snake/training",
+          "hint": "Complete the quest 'Senjutsu: Ryūchi Cave Snake Sage — Training'."
+        }
+      ]
+    },
+    {
+      "id": "venom_spit",
+      "name": "Venom Spit",
+      "requirements": {
+        "spirit": 68,
+        "hp": 36
+      },
+      "costs": {
+        "spirit": 35.1
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "damage": 24,
+        "scale_spirit": 0.012,
+        "effects": "poison:5:1"
+      },
+      "vfx": "naruto:sage_snake/venom_spit",
+      "tags": [
+        "palette/snake",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_snake/awakening",
+          "hint": "Complete the quest 'Senjutsu: Ryūchi Cave Snake Sage — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "sage_art_inorganic_reanimation",
+      "name": "Sage Art: Inorganic Reanimation",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 12
+      },
+      "cooldown": 158,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 21.8,
+        "radius": 4,
+        "height": 3,
+        "duration": 50,
+        "block": "minecraft:white_terracotta",
+        "damage": 28,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sage_snake/sage_art_inorganic_reanimation",
+      "tags": [
+        "palette/snake",
+        "category/sage",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_snake/awakening"
+        }
+      ]
+    },
+    {
+      "id": "eight_headed_serpent",
+      "name": "Eight-Headed Serpent",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 9.6
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 32.6,
+        "lifesteal": 0.2,
+        "damage": 14.1,
+        "scale_spirit": 0.012,
+        "effects": "poison:4:1"
+      },
+      "vfx": "naruto:sage_snake/eight_headed_serpent",
+      "tags": [
+        "palette/snake",
+        "category/sage",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_snake/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "great_white_snake_summon",
+      "name": "Great White Snake Summon",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 18
+      },
+      "cooldown": 720,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:iron_golem",
+        "count": 2,
+        "duration": 500,
+        "health": 100
+      },
+      "vfx": "naruto:sage_snake/great_white_snake_summon",
+      "tags": [
+        "palette/snake",
+        "category/sage",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_snake/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "snake_sage_mode",
+      "name": "Snake Sage Mode",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20.0
+        },
+        {
+          "stat": "hp",
+          "add": 16.0
+        },
+        {
+          "stat": "defense",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:sage_snake/mode_1_aura",
+      "enter_vfx": "naruto:sage_snake/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sage_snake/awakening",
+          "hint": "Complete the quest 'Senjutsu: Ryūchi Cave Snake Sage — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "white_snake_scales",
+      "name": "White Snake Scales",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 28.0
+        },
+        {
+          "stat": "hp",
+          "add": 24.0
+        },
+        {
+          "stat": "defense",
+          "add": 14.0
+        }
+      ],
+      "aura_vfx": "naruto:sage_snake/mode_2_aura",
+      "enter_vfx": "naruto:sage_snake/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sage_snake/stage_2",
+          "hint": "Complete the quest 'Senjutsu: Ryūchi Cave Snake Sage — White Snake Scales'."
+        }
+      ]
+    },
+    {
+      "id": "dragon_sage_mode",
+      "name": "Dragon Sage Mode",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 38.0
+        },
+        {
+          "stat": "hp",
+          "add": 32.0
+        },
+        {
+          "stat": "defense",
+          "add": 18.0
+        }
+      ],
+      "aura_vfx": "naruto:sage_snake/mode_3_aura",
+      "enter_vfx": "naruto:sage_snake/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sage_snake/stage_3",
+          "hint": "Complete the quest 'Senjutsu: Ryūchi Cave Snake Sage — Dragon Sage Mode'."
+        },
+        {
+          "boss": "naruto:rogue_sage",
+          "count": 2,
+          "hint": "Defeat Rogue Sage twice."
+        }
+      ]
+    }
+  ]
+}

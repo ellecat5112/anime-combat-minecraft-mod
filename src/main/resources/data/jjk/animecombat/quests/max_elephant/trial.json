@@ -1,0 +1,29 @@
+{
+  "name": "Max Elephant — Trial",
+  "description": "Prove you can wield Max Elephant.",
+  "requirements": {
+    "hp": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:hp",
+      "count": 40,
+      "description": "Reach 40 Hp"
+    },
+    {
+      "id": "contract",
+      "type": "trigger",
+      "target": "jjk:contract/max_elephant",
+      "count": 1,
+      "description": "Bind Max Elephant with a shikigami contract"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

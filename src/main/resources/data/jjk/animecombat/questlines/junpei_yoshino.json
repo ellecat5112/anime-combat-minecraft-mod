@@ -1,0 +1,16 @@
+{
+  "name": "Path of Moon Dregs",
+  "description": "Every step of Moon Dregs, from the trial to its mastery.",
+  "steps": [
+    "jjk:junpei_yoshino/trial",
+    "jjk:junpei_yoshino/training",
+    "jjk:junpei_yoshino/awakening",
+    "jjk:junpei_yoshino/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

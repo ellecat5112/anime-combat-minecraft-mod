@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Finger's Hunger",
+  "hint": "Holds all of Finger's Hunger. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:finger_bearer"
+    ],
+    "abilities": [
+      "jjk:finger_bearer/gnashing_charge",
+      "jjk:finger_bearer/finger_fed_blast",
+      "jjk:finger_bearer/scattering_hands",
+      "jjk:finger_bearer/bone_crush",
+      "jjk:finger_bearer/grasping_flesh",
+      "jjk:finger_bearer/domain_expansion_flesh_chapel"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Leto's Radiance — Awakening",
+  "description": "Draw out the rest of Leto's Radiance.",
+  "prerequisites": [
+    "fma:leto/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "fma:leto/holy_flame",
+      "count": 5,
+      "description": "Use Holy Flame 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "fma:leto/blinding_halo",
+      "count": 5,
+      "description": "Use Blinding Halo 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Path of Needlework",
+  "description": "Every step of Needlework, from the trial to its mastery.",
+  "steps": [
+    "jjk:chizuru_hari/trial",
+    "jjk:chizuru_hari/training",
+    "jjk:chizuru_hari/awakening",
+    "jjk:chizuru_hari/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

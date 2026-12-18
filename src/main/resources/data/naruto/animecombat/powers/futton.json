@@ -1,0 +1,381 @@
+{
+  "name": "Futton: Boil Release",
+  "description": "Fire and water joined into corrosive steam that melts flesh and metal.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/kekkei",
+    "tier/2",
+    "palette/boil"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:futton/trial"
+    },
+    {
+      "structure": "naruto:ruined_portal",
+      "hint": "Discover a Ruined Portal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "skilled_mist",
+      "name": "Skilled Mist",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "damage": 2.2,
+        "scale_spirit": 0.012,
+        "effects": "poison:3:0,weakness:3:0"
+      },
+      "vfx": "naruto:futton/skilled_mist",
+      "tags": [
+        "palette/boil",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:futton/trial"
+        },
+        {
+          "structure": "naruto:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        }
+      ]
+    },
+    {
+      "id": "unrivalled_strength",
+      "name": "Unrivalled Strength",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 33.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,speed:12:0"
+      },
+      "vfx": "naruto:futton/unrivalled_strength",
+      "tags": [
+        "palette/boil",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:futton/trial"
+        },
+        {
+          "structure": "naruto:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        }
+      ]
+    },
+    {
+      "id": "steam_bullet",
+      "name": "Steam Bullet",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 22.8
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "damage": 15.3,
+        "scale_spirit": 0.012,
+        "effects": "weakness:4:0"
+      },
+      "vfx": "naruto:futton/steam_bullet",
+      "tags": [
+        "palette/boil",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:futton/training",
+          "hint": "Complete the quest 'Futton: Boil Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "scalding_geyser",
+      "name": "Scalding Geyser",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 32.5
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 3.5,
+        "launch": 0.5,
+        "fire_seconds": 2,
+        "damage": 12.6,
+        "scale_spirit": 0.012,
+        "effects": "weakness:3:0"
+      },
+      "vfx": "naruto:futton/scalding_geyser",
+      "tags": [
+        "palette/boil",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:futton/training",
+          "hint": "Complete the quest 'Futton: Boil Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "solid_fog",
+      "name": "Solid Fog",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 70,
+        "damage": 11.5,
+        "scale_spirit": 0.012,
+        "effects": "poison:4:0,slowness:3:0"
+      },
+      "vfx": "naruto:futton/solid_fog",
+      "tags": [
+        "palette/boil",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:futton/awakening",
+          "hint": "Complete the quest 'Futton: Boil Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "steam_violence",
+      "name": "Steam Violence",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 6
+      },
+      "cooldown": 57,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "explode": 1.5,
+        "knockback": 1.4,
+        "damage": 24.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:futton/steam_violence",
+      "tags": [
+        "palette/boil",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:futton/awakening"
+        }
+      ]
+    },
+    {
+      "id": "boiling_sea",
+      "name": "Boiling Sea",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 12
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 7,
+        "duration": 100,
+        "interval": 20,
+        "damage": 7,
+        "scale_spirit": 0.012,
+        "effects": "poison:4:1,weakness:3:0"
+      },
+      "vfx": "naruto:futton/boiling_sea",
+      "tags": [
+        "palette/boil",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:futton/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "steam_imp_overheat",
+      "name": "Steam Imp: Overheat",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 10
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 7,
+        "knockback": 0.6,
+        "explode": 2.5,
+        "damage": 31.3,
+        "scale_spirit": 0.012,
+        "effects": "weakness:6:0"
+      },
+      "vfx": "naruto:futton/steam_imp_overheat",
+      "tags": [
+        "palette/boil",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:futton/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "steam_chakra",
+      "name": "Steam Chakra",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 8
+        },
+        {
+          "stat": "stamina",
+          "add": 4
+        },
+        {
+          "stat": "defense",
+          "add": 2
+        }
+      ],
+      "aura_vfx": "naruto:futton/mode_1_aura",
+      "enter_vfx": "naruto:futton/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:futton/awakening",
+          "hint": "Complete the quest 'Futton: Boil Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "steam_armour",
+      "name": "Steam Armour",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 14.0
+        },
+        {
+          "stat": "defense",
+          "add": 10.0
+        },
+        {
+          "stat": "spirit",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:futton/mode_2_aura",
+      "enter_vfx": "naruto:futton/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:futton/stage_2",
+          "hint": "Complete the quest 'Futton: Boil Release — Steam Armour'."
+        }
+      ]
+    },
+    {
+      "id": "steam_imp",
+      "name": "Steam Imp",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "stamina",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:futton/mode_3_aura",
+      "enter_vfx": "naruto:futton/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:futton/stage_3",
+          "hint": "Complete the quest 'Futton: Boil Release — Steam Imp'."
+        }
+      ]
+    }
+  ]
+}

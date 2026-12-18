@@ -1,0 +1,29 @@
+{
+  "name": "Ketsuryūgan: Blood Dragon Eye — Trial",
+  "description": "Prove you can wield Ketsuryūgan: Blood Dragon Eye.",
+  "requirements": {
+    "spirit": 18
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 22,
+      "description": "Reach 22 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:witch",
+      "count": 10,
+      "description": "Defeat 10 witchs"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

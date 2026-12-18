@@ -1,0 +1,17 @@
+{
+  "name": "Path of Bukijutsu",
+  "description": "Every step of Bukijutsu: Weapon Techniques, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:bukijutsu/trial",
+    "naruto:bukijutsu/training",
+    "naruto:bukijutsu/awakening",
+    "naruto:bukijutsu/stage_2",
+    "naruto:bukijutsu/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

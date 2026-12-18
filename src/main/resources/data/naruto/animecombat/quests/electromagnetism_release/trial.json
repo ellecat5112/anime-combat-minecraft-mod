@@ -1,0 +1,47 @@
+{
+  "name": "Electromagnetism Release: Lodestone Storm — Trial",
+  "description": "Prove you can wield Electromagnetism Release: Lodestone Storm.",
+  "prerequisites": [
+    "naruto:jiton/trial",
+    "naruto:raiton/trial"
+  ],
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:iron_golem",
+      "count": 13,
+      "description": "Defeat 13 iron golems"
+    },
+    {
+      "id": "use_jiton",
+      "type": "use_ability",
+      "target": "naruto:jiton/iron_sand_drizzle",
+      "count": 5,
+      "description": "Use Iron Sand Drizzle 5 times"
+    },
+    {
+      "id": "use_raiton",
+      "type": "use_ability",
+      "target": "naruto:raiton/chidori_stream",
+      "count": 5,
+      "description": "Use Chidori Stream 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

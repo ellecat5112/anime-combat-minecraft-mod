@@ -1,0 +1,16 @@
+{
+  "name": "Path of Limitless",
+  "description": "Every step of Limitless, from the trial to its mastery.",
+  "steps": [
+    "jjk:satoru_gojo/trial",
+    "jjk:satoru_gojo/training",
+    "jjk:satoru_gojo/awakening",
+    "jjk:satoru_gojo/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

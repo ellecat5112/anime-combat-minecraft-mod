@@ -1,0 +1,12 @@
+{
+  "name": "Smallpox Deity",
+  "description": "Special Grade — Pestilence.",
+  "entity": "jjk:smallpox_deity",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

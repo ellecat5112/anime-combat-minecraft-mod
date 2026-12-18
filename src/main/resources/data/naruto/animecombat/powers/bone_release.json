@@ -1,0 +1,399 @@
+{
+  "name": "Bone Release: Calcium Forge",
+  "description": "A rare kekkei tōta that infuses Yang, Earth and Water chakra to grow and shape bone-like material.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/3",
+    "palette/bone"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:bone_release/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "bone_battle_spear",
+      "name": "Bone Battle Spear",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 23.4
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "pierce": 1,
+        "damage": 15.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:bone_release/bone_battle_spear",
+      "tags": [
+        "palette/bone",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bone_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "root_spikes",
+      "name": "Root Spikes",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 33
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 2,
+        "height": 2,
+        "duration": 50,
+        "block": "minecraft:bone_block",
+        "damage": 10.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:bone_release/root_spikes",
+      "tags": [
+        "palette/bone",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bone_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "solid_bone_wall",
+      "name": "Solid Bone Wall",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 33
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 5,
+        "height": 3,
+        "duration": 100,
+        "block": "minecraft:bone_block",
+        "damage": 4.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:bone_release/solid_bone_wall",
+      "tags": [
+        "palette/bone",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bone_release/training",
+          "hint": "Complete the quest 'Bone Release: Calcium Forge — Training'."
+        }
+      ]
+    },
+    {
+      "id": "bone_shards",
+      "name": "Bone Shards",
+      "requirements": {
+        "stamina": 58,
+        "defense": 32
+      },
+      "costs": {
+        "stamina": 33
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 7,
+        "spread": 24,
+        "range": 24,
+        "damage": 5.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:bone_release/bone_shards",
+      "tags": [
+        "palette/bone",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bone_release/training",
+          "hint": "Complete the quest 'Bone Release: Calcium Forge — Training'."
+        }
+      ]
+    },
+    {
+      "id": "full_body_absolute_armour",
+      "name": "Full-Body Absolute Armour",
+      "requirements": {
+        "stamina": 68,
+        "defense": 36
+      },
+      "costs": {
+        "stamina": 49.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 14,
+        "self_effects": "resistance:8:1"
+      },
+      "vfx": "naruto:bone_release/full_body_absolute_armour",
+      "tags": [
+        "palette/bone",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bone_release/awakening",
+          "hint": "Complete the quest 'Bone Release: Calcium Forge — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "underworld_totem",
+      "name": "Underworld Totem",
+      "mode_stage": 1,
+      "requirements": {
+        "stamina": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "stamina": 10.8
+      },
+      "cooldown": 129,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "pillar",
+        "range": 24.5,
+        "height": 5,
+        "duration": 60,
+        "launch": 1.4,
+        "block": "minecraft:bone_block",
+        "damage": 28,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:bone_release/underworld_totem",
+      "tags": [
+        "palette/bone",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bone_release/awakening"
+        }
+      ]
+    },
+    {
+      "id": "bone_forest",
+      "name": "Bone Forest",
+      "mode_stage": 2,
+      "requirements": {
+        "stamina": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "stamina": 12
+      },
+      "cooldown": 158,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 21.8,
+        "radius": 6,
+        "height": 4,
+        "duration": 50,
+        "block": "minecraft:bone_block",
+        "damage": 32,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:bone_release/bone_forest",
+      "tags": [
+        "palette/bone",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bone_release/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "calcium_cataclysm",
+      "name": "Calcium Cataclysm",
+      "mode_stage": 3,
+      "requirements": {
+        "stamina": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "stamina": 12
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 7,
+        "launch": 0.5,
+        "explode": 2,
+        "damage": 50.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:bone_release/calcium_cataclysm",
+      "tags": [
+        "palette/bone",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bone_release/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "bone_growth",
+      "name": "Bone Growth",
+      "requirements": {
+        "mode": 22,
+        "stamina": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 11
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        },
+        {
+          "stat": "hp",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:bone_release/mode_1_aura",
+      "enter_vfx": "naruto:bone_release/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:bone_release/awakening",
+          "hint": "Complete the quest 'Bone Release: Calcium Forge — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "ossified_body",
+      "name": "Ossified Body",
+      "requirements": {
+        "mode": 30,
+        "stamina": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 20
+        },
+        {
+          "stat": "defense",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 12
+        },
+        {
+          "stat": "hp",
+          "add": 12
+        }
+      ],
+      "aura_vfx": "naruto:bone_release/mode_2_aura",
+      "enter_vfx": "naruto:bone_release/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:bone_release/stage_2",
+          "hint": "Complete the quest 'Bone Release: Calcium Forge — Ossified Body'."
+        }
+      ]
+    },
+    {
+      "id": "underworld_totem_mode",
+      "name": "Underworld Totem",
+      "requirements": {
+        "mode": 38,
+        "stamina": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 29
+        },
+        {
+          "stat": "defense",
+          "add": 18
+        },
+        {
+          "stat": "defense",
+          "add": 18
+        },
+        {
+          "stat": "hp",
+          "add": 18
+        }
+      ],
+      "aura_vfx": "naruto:bone_release/mode_3_aura",
+      "enter_vfx": "naruto:bone_release/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:bone_release/stage_3",
+          "hint": "Complete the quest 'Bone Release: Calcium Forge — Underworld Totem'."
+        }
+      ]
+    }
+  ]
+}

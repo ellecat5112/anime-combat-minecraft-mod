@@ -1,0 +1,223 @@
+{
+  "name": "Granite Blast",
+  "description": "Ryu Ishigori, an Edo-era sorcerer whose cursed energy output is the greatest of all — and who fires it as Granite Blast.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/4",
+    "palette/granite"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:ryu_ishigori/trial",
+      "hint": "Complete the quest 'Granite Blast — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "craft": "jjk:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "granite_blast",
+      "name": "Granite Blast",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 50.4
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "pierce": 1,
+        "explode": 2,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:ryu_ishigori/granite_blast",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ryu_ishigori/trial",
+          "hint": "Complete the quest 'Granite Blast — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "cannon_fist",
+      "name": "Cannon Fist",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 31.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "knockback": 2,
+        "damage": 17.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:ryu_ishigori/cannon_fist",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ryu_ishigori/trial",
+          "hint": "Complete the quest 'Granite Blast — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "output_surge",
+      "name": "Output Surge",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 50.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:20:1"
+      },
+      "vfx": "jjk:ryu_ishigori/output_surge",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ryu_ishigori/training",
+          "hint": "Complete the quest 'Granite Blast — Training'."
+        }
+      ]
+    },
+    {
+      "id": "scatter_blast",
+      "name": "Scatter Blast",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 38.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "explode": 0.8,
+        "damage": 7.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:ryu_ishigori/scatter_blast",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ryu_ishigori/training",
+          "hint": "Complete the quest 'Granite Blast — Training'."
+        }
+      ]
+    },
+    {
+      "id": "pompadour_charge",
+      "name": "Pompadour Charge",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 45.5,
+        "stamina": 14
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 27.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:ryu_ishigori/pompadour_charge",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ryu_ishigori/awakening",
+          "hint": "Complete the quest 'Granite Blast — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "granite_blast_maximum_output",
+      "name": "Granite Blast: Maximum Output",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "pierce": 1,
+        "explode": 3,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:ryu_ishigori/granite_blast_maximum_output",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ryu_ishigori/mastery",
+          "hint": "Complete the quest 'Granite Blast — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

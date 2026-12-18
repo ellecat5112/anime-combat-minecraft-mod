@@ -1,0 +1,17 @@
+{
+  "name": "Path of the King of Curses",
+  "description": "Twenty fingers, twenty fractions of Ryomen Sukuna. Each brings back more of his technique.",
+  "steps": [
+    "jjk:king_of_curses/trial",
+    "jjk:king_of_curses/fingers_5",
+    "jjk:king_of_curses/fingers_10",
+    "jjk:king_of_curses/fingers_15",
+    "jjk:king_of_curses/fingers_20"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 20
+    }
+  ]
+}

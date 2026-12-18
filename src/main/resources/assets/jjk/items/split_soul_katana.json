@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "jjk:item/tool/split_soul_katana",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -5326652
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -15066582
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -9815414
+      }
+    ]
+  }
+}

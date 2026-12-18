@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Aberrant Release: Yin–Yang Distortion",
+  "hint": "A sealed scroll holding all of Aberrant Release: Yin–Yang Distortion. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:aberrant"
+    ],
+    "abilities": [
+      "naruto:aberrant/distortion_bolt",
+      "naruto:aberrant/warped_flesh",
+      "naruto:aberrant/aberrant_burst",
+      "naruto:aberrant/twisting_coil",
+      "naruto:aberrant/wrong_shape",
+      "naruto:aberrant/malformation_wave",
+      "naruto:aberrant/chimera_spawn",
+      "naruto:aberrant/yinyang_collapse"
+    ],
+    "modes": [
+      "naruto:aberrant/aberrant_flow",
+      "naruto:aberrant/unbound_form",
+      "naruto:aberrant/abomination"
+    ]
+  }
+}

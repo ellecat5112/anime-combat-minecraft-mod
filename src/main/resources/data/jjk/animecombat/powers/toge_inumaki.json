@@ -1,0 +1,225 @@
+{
+  "name": "Cursed Speech",
+  "description": "Toge Inumaki's every word is a curse; he only speaks in rice-ball fillings to keep from hurting anyone.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/speech"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:toge_inumaki/trial",
+      "hint": "Complete the quest 'Cursed Speech — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "don_t_move",
+      "name": "\"Don't Move\"",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 27
+      },
+      "cooldown": 90,
+      "behavior": "animecombat:command",
+      "params": {
+        "range": 12,
+        "angle": 80,
+        "duration": 50,
+        "recoil": 1,
+        "word": "stop",
+        "damage": 8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:toge_inumaki/don_t_move",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:toge_inumaki/trial",
+          "hint": "Complete the quest 'Cursed Speech — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "blast_away",
+      "name": "\"Blast Away\"",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 90,
+      "behavior": "animecombat:command",
+      "params": {
+        "range": 10,
+        "angle": 80,
+        "duration": 50,
+        "recoil": 1,
+        "word": "blast",
+        "damage": 8.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:toge_inumaki/blast_away",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:toge_inumaki/trial",
+          "hint": "Complete the quest 'Cursed Speech — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "crush",
+      "name": "\"Crush\"",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 90,
+      "behavior": "animecombat:command",
+      "params": {
+        "range": 10,
+        "angle": 80,
+        "duration": 50,
+        "recoil": 1,
+        "word": "crush",
+        "damage": 9.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:toge_inumaki/crush",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:toge_inumaki/training",
+          "hint": "Complete the quest 'Cursed Speech — Training'."
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "name": "\"Twist\"",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 90,
+      "behavior": "animecombat:command",
+      "params": {
+        "range": 10,
+        "angle": 80,
+        "duration": 50,
+        "recoil": 1,
+        "word": "twist",
+        "damage": 9.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:toge_inumaki/twist",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:toge_inumaki/training",
+          "hint": "Complete the quest 'Cursed Speech — Training'."
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "name": "\"Sleep\"",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 39
+      },
+      "cooldown": 90,
+      "behavior": "animecombat:command",
+      "params": {
+        "range": 10,
+        "angle": 80,
+        "duration": 50,
+        "recoil": 1,
+        "word": "sleep",
+        "damage": 10.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:toge_inumaki/sleep",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:toge_inumaki/awakening",
+          "hint": "Complete the quest 'Cursed Speech — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "die",
+      "name": "\"Die\"",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:command",
+      "params": {
+        "range": 12,
+        "angle": 80,
+        "duration": 50,
+        "recoil": 1,
+        "word": "die",
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:toge_inumaki/die",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:toge_inumaki/mastery",
+          "hint": "Complete the quest 'Cursed Speech — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

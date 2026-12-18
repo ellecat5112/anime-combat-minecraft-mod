@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Unbreakable Coil",
+  "hint": "Holds all of Unbreakable Coil. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "hp": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:rainbow_dragon"
+    ],
+    "abilities": [
+      "jjk:rainbow_dragon/coiling_charge",
+      "jjk:rainbow_dragon/prism_breath",
+      "jjk:rainbow_dragon/tail_lash",
+      "jjk:rainbow_dragon/scale_barrage",
+      "jjk:rainbow_dragon/diamond_hide",
+      "jjk:rainbow_dragon/rainbow_rampage"
+    ],
+    "modes": []
+  }
+}

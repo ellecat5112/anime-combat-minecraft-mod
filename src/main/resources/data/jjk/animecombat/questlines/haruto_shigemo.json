@@ -1,0 +1,16 @@
+{
+  "name": "Path of Miracles",
+  "description": "Every step of Miracles, from the trial to its mastery.",
+  "steps": [
+    "jjk:haruto_shigemo/trial",
+    "jjk:haruto_shigemo/training",
+    "jjk:haruto_shigemo/awakening",
+    "jjk:haruto_shigemo/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

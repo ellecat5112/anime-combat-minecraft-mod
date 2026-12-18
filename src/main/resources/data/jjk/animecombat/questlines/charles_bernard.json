@@ -1,0 +1,16 @@
+{
+  "name": "Path of G Warstaff",
+  "description": "Every step of G Warstaff, from the trial to its mastery.",
+  "steps": [
+    "jjk:charles_bernard/trial",
+    "jjk:charles_bernard/training",
+    "jjk:charles_bernard/awakening",
+    "jjk:charles_bernard/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

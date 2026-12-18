@@ -1,0 +1,15 @@
+{
+  "name": "Path of One Is All, All Is One",
+  "description": "Every step of One Is All, All Is One, from the trial to its mastery.",
+  "steps": [
+    "fma:one_is_all/trial",
+    "fma:one_is_all/training",
+    "fma:one_is_all/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

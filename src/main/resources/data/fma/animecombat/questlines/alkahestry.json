@@ -1,0 +1,15 @@
+{
+  "name": "Path of Alkahestry",
+  "description": "Every step of Alkahestry, from the trial to its mastery.",
+  "steps": [
+    "fma:alkahestry/trial",
+    "fma:alkahestry/training",
+    "fma:alkahestry/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

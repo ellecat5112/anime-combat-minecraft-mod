@@ -1,0 +1,16 @@
+{
+  "name": "Path of Rot Tongue",
+  "description": "Every step of Rot Tongue, from the trial to its mastery.",
+  "steps": [
+    "jjk:rozetsu/trial",
+    "jjk:rozetsu/training",
+    "jjk:rozetsu/awakening",
+    "jjk:rozetsu/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

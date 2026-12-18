@@ -1,0 +1,34 @@
+{
+  "name": "Ice Formation — Training",
+  "description": "Drill the basics of Ice Formation.",
+  "prerequisites": [
+    "jjk:uraume/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:uraume/icefall",
+      "count": 10,
+      "description": "Use Icefall 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:uraume/frost_calm",
+      "count": 6,
+      "description": "Use Frost Calm 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

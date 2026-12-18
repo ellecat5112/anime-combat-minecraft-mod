@@ -1,0 +1,16 @@
+{
+  "name": "Path of Father",
+  "description": "Every step of Father: The Dwarf in the Flask, from the trial to its mastery.",
+  "steps": [
+    "fma:father/trial",
+    "fma:father/training",
+    "fma:father/awakening",
+    "fma:father/stage_2"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

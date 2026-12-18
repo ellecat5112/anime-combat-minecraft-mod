@@ -1,0 +1,19 @@
+{
+  "name": "Technique Scroll: Binding Vow",
+  "hint": "Holds all of Binding Vow. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 5
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:binding_vow"
+    ],
+    "abilities": [
+      "jjk:binding_vow/vow_reveal_the_technique",
+      "jjk:binding_vow/vow_restriction",
+      "jjk:binding_vow/vow_life_on_the_line"
+    ],
+    "modes": []
+  }
+}

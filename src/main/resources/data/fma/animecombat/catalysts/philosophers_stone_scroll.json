@@ -1,0 +1,21 @@
+{
+  "name": "Technique Scroll: Philosopher's Stone",
+  "hint": "Holds all of Philosopher's Stone. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "fma:philosophers_stone"
+    ],
+    "abilities": [
+      "fma:philosophers_stone/circleless_transmutation",
+      "fma:philosophers_stone/red_lightning",
+      "fma:philosophers_stone/soul_fuel",
+      "fma:philosophers_stone/red_water",
+      "fma:philosophers_stone/unlimited_transmutation"
+    ],
+    "modes": []
+  }
+}

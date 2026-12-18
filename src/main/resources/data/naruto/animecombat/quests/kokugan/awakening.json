@@ -1,0 +1,47 @@
+{
+  "name": "Kokugan: Black Eye of the Ōtsutsuki — Awakening",
+  "description": "Awaken the first stage of Kokugan: Black Eye of the Ōtsutsuki's Mode.",
+  "prerequisites": [
+    "naruto:kokugan/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:kokugan/black_rod_volley",
+      "count": 5,
+      "description": "Use Black Rod Volley 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:kokugan/daikokuten_rod_prison",
+      "count": 5,
+      "description": "Use Daikokuten: Rod Prison 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:enderman",
+      "count": 16,
+      "description": "Defeat 16 endermans"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

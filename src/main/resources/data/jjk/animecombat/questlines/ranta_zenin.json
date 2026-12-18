@@ -1,0 +1,16 @@
+{
+  "name": "Path of Gaze Binding",
+  "description": "Every step of Gaze Binding, from the trial to its mastery.",
+  "steps": [
+    "jjk:ranta_zenin/trial",
+    "jjk:ranta_zenin/training",
+    "jjk:ranta_zenin/awakening",
+    "jjk:ranta_zenin/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

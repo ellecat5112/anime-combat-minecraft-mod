@@ -1,0 +1,13 @@
+{
+  "name": "Matatabi the Two-Tails",
+  "description": "The cat of blue flames.",
+  "entity": "minecraft:blaze",
+  "tag": "naruto_matatabi",
+  "min_damage_share": 0.2,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

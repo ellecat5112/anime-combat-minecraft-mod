@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Sumo",
+  "hint": "Holds all of Sumo. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:rokujushi_miyo"
+    ],
+    "abilities": [
+      "jjk:rokujushi_miyo/tachiai",
+      "jjk:rokujushi_miyo/harite",
+      "jjk:rokujushi_miyo/push_out",
+      "jjk:rokujushi_miyo/shiko_stomp",
+      "jjk:rokujushi_miyo/bracing",
+      "jjk:rokujushi_miyo/sumo_ring"
+    ],
+    "modes": []
+  }
+}

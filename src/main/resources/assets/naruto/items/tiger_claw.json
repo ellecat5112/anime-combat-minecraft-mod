@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "naruto:item/tool/fanon/tiger_claw",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -1526480
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -14401492
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -3416
+      }
+    ]
+  }
+}

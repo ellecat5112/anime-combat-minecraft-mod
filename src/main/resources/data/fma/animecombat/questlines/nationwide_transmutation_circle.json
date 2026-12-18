@@ -1,0 +1,15 @@
+{
+  "name": "Path of Nationwide Transmutation Circle",
+  "description": "Every step of Nationwide Transmutation Circle, from the trial to its mastery.",
+  "steps": [
+    "fma:nationwide_transmutation_circle/trial",
+    "fma:nationwide_transmutation_circle/training",
+    "fma:nationwide_transmutation_circle/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Senjutsu: Six Paths Sage Mode — Training",
+  "description": "Drill the basics of Senjutsu: Six Paths Sage Mode.",
+  "prerequisites": [
+    "naruto:sage_sixpaths/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:sage_sixpaths/truth_seeking_ball",
+      "count": 10,
+      "description": "Use Truth-Seeking Ball 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:sage_sixpaths/six_paths_flight",
+      "count": 6,
+      "description": "Use Six Paths Flight 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

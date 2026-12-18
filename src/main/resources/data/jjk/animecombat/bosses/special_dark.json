@@ -1,0 +1,12 @@
+{
+  "name": "Special Grade Curse: Fear of the Dark",
+  "description": "Special Grade — Endless Night.",
+  "entity": "jjk:special_dark",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

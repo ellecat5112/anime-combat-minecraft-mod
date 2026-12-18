@@ -1,0 +1,206 @@
+{
+  "name": "Divine General Mahoraga",
+  "description": "The strongest shikigami of the Ten Shadows. Its wheel turns and it adapts to every phenomenon that hurts it. No one has ever tamed it — beat it in the ritual and you will be the first.",
+  "icon": "minecraft:black_dye",
+  "requirements": {
+    "stamina": 65
+  },
+  "tags": [
+    "jjk/shikigami",
+    "tier/4",
+    "palette/shadow"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:mahoraga/trial",
+      "hint": "Complete the quest 'Divine General Mahoraga — Trial'."
+    },
+    {
+      "structure": "jjk:stronghold",
+      "hint": "Discover a Stronghold."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sword_of_extermination",
+      "name": "Sword of Extermination",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {
+        "stamina": 28
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "damage": 48.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:mahoraga/sword_of_extermination",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mahoraga/trial",
+          "hint": "Complete the quest 'Divine General Mahoraga — Trial'."
+        },
+        {
+          "structure": "jjk:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "adaptation",
+      "name": "Adaptation",
+      "requirements": {
+        "stamina": 69
+      },
+      "costs": {
+        "stamina": 47.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 30,
+        "self_effects": "resistance:10:2"
+      },
+      "vfx": "jjk:mahoraga/adaptation",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mahoraga/trial",
+          "hint": "Complete the quest 'Divine General Mahoraga — Trial'."
+        },
+        {
+          "structure": "jjk:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "wheel_turn",
+      "name": "Wheel Turn",
+      "requirements": {
+        "stamina": 75
+      },
+      "costs": {
+        "stamina": 54.6
+      },
+      "cooldown": 96,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5.3,
+        "knockback": 1.6,
+        "damage": 24.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:mahoraga/wheel_turn",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mahoraga/training",
+          "hint": "Complete the quest 'Divine General Mahoraga — Training'."
+        }
+      ]
+    },
+    {
+      "id": "divine_fist",
+      "name": "Divine Fist",
+      "requirements": {
+        "stamina": 83,
+        "hp": 44
+      },
+      "costs": {
+        "stamina": 50.4
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:mahoraga/divine_fist",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mahoraga/training",
+          "hint": "Complete the quest 'Divine General Mahoraga — Training'."
+        }
+      ]
+    },
+    {
+      "id": "positive_energy_strike",
+      "name": "Positive Energy Strike",
+      "requirements": {
+        "stamina": 93,
+        "hp": 48
+      },
+      "costs": {
+        "stamina": 59.1
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "damage": 27.8,
+        "scale_stamina": 0.012,
+        "effects": "wither:4:0"
+      },
+      "vfx": "jjk:mahoraga/positive_energy_strike",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mahoraga/awakening",
+          "hint": "Complete the quest 'Divine General Mahoraga — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "exorcism_ritual",
+      "name": "Exorcism Ritual",
+      "requirements": {
+        "stamina": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 4.8,
+        "launch": 1,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:mahoraga/exorcism_ritual",
+      "tags": [
+        "category/shikigami",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mahoraga/mastery",
+          "hint": "Complete the quest 'Divine General Mahoraga — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

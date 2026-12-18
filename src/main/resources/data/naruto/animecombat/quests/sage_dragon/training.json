@@ -1,0 +1,34 @@
+{
+  "name": "Senjutsu: Dragon Sage Mode — Training",
+  "description": "Drill the basics of Senjutsu: Dragon Sage Mode.",
+  "prerequisites": [
+    "naruto:sage_dragon/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:sage_dragon/sage_art_sound_wave_blast",
+      "count": 10,
+      "description": "Use Sage Art: Sound Wave Blast 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:sage_dragon/sage_art_mirror_barrier",
+      "count": 6,
+      "description": "Use Sage Art: Mirror Barrier 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

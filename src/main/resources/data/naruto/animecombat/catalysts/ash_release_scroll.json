@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Ash Release: Ashen Wood",
+  "hint": "A sealed scroll holding all of Ash Release: Ashen Wood. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:ash_release"
+    ],
+    "abilities": [
+      "naruto:ash_release/ash_pile_burning",
+      "naruto:ash_release/cinder_rain",
+      "naruto:ash_release/ash_cloud",
+      "naruto:ash_release/ashen_spear",
+      "naruto:ash_release/ash_wall",
+      "naruto:ash_release/ash_pile_inferno",
+      "naruto:ash_release/ashen_desert",
+      "naruto:ash_release/remnant_ash_dragon"
+    ],
+    "modes": [
+      "naruto:ash_release/smouldering_body",
+      "naruto:ash_release/grey_ember_mode",
+      "naruto:ash_release/living_ash"
+    ]
+  }
+}

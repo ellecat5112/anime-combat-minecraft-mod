@@ -1,0 +1,16 @@
+{
+  "name": "Path of New Shadow Style",
+  "description": "Every step of New Shadow Style: Miwa, from the trial to its mastery.",
+  "steps": [
+    "jjk:kasumi_miwa/trial",
+    "jjk:kasumi_miwa/training",
+    "jjk:kasumi_miwa/awakening",
+    "jjk:kasumi_miwa/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

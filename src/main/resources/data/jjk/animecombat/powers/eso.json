@@ -1,0 +1,215 @@
+{
+  "name": "Rot Technique: Eso",
+  "description": "Eso, the second of the Death Painting wombs. His blood rots whatever it touches — and the more of it they lose, the faster.",
+  "icon": "minecraft:painting",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/death_painting",
+    "tier/3",
+    "palette/rot"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:eso/trial",
+      "hint": "Complete the quest 'Rot Technique: Eso — Trial'."
+    },
+    {
+      "structure": "jjk:desert_pyramid",
+      "hint": "Discover a Desert Pyramid."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "wing_king_blood",
+      "name": "Wing King Blood",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 5,
+        "spread": 24,
+        "range": 24,
+        "damage": 4.4,
+        "scale_spirit": 0.012,
+        "effects": "poison:4:0"
+      },
+      "vfx": "jjk:eso/wing_king_blood",
+      "tags": [
+        "category/death_painting"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:eso/trial",
+          "hint": "Complete the quest 'Rot Technique: Eso — Trial'."
+        },
+        {
+          "structure": "jjk:desert_pyramid",
+          "hint": "Discover a Desert Pyramid."
+        }
+      ]
+    },
+    {
+      "id": "decay",
+      "name": "Decay",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 27
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "damage": 13,
+        "scale_spirit": 0.012,
+        "effects": "wither:4:0"
+      },
+      "vfx": "jjk:eso/decay",
+      "tags": [
+        "category/death_painting"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:eso/trial",
+          "hint": "Complete the quest 'Rot Technique: Eso — Trial'."
+        },
+        {
+          "structure": "jjk:desert_pyramid",
+          "hint": "Discover a Desert Pyramid."
+        }
+      ]
+    },
+    {
+      "id": "blood_lash",
+      "name": "Blood Lash",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 21
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 16.2,
+        "scale_spirit": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "jjk:eso/blood_lash",
+      "tags": [
+        "category/death_painting"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:eso/training",
+          "hint": "Complete the quest 'Rot Technique: Eso — Training'."
+        }
+      ]
+    },
+    {
+      "id": "backward_wings",
+      "name": "Backward Wings",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 27,
+        "stamina": 12
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 14.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:eso/backward_wings",
+      "tags": [
+        "category/death_painting"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:eso/training",
+          "hint": "Complete the quest 'Rot Technique: Eso — Training'."
+        }
+      ]
+    },
+    {
+      "id": "corrosive_spray",
+      "name": "Corrosive Spray",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 48
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "damage": 4,
+        "scale_spirit": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "jjk:eso/corrosive_spray",
+      "tags": [
+        "category/death_painting"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:eso/awakening",
+          "hint": "Complete the quest 'Rot Technique: Eso — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "wing_king",
+      "name": "Wing King",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 50,
+        "range": 32.6,
+        "damage": 12.6,
+        "scale_spirit": 0.012,
+        "effects": "wither:5:0,poison:5:0"
+      },
+      "vfx": "jjk:eso/wing_king",
+      "tags": [
+        "category/death_painting",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:eso/mastery",
+          "hint": "Complete the quest 'Rot Technique: Eso — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

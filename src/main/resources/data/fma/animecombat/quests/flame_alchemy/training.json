@@ -1,0 +1,34 @@
+{
+  "name": "Flame Alchemy — Training",
+  "description": "Drill the basics of Flame Alchemy.",
+  "prerequisites": [
+    "fma:flame_alchemy/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:flame_alchemy/snap",
+      "count": 10,
+      "description": "Use Snap 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:flame_alchemy/flame_lance",
+      "count": 6,
+      "description": "Use Flame Lance 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Path of Great Serpent",
+  "description": "Every step of Great Serpent, from the trial to its mastery.",
+  "steps": [
+    "jjk:great_serpent/trial",
+    "jjk:great_serpent/training",
+    "jjk:great_serpent/awakening",
+    "jjk:great_serpent/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Cockroach Brood — Awakening",
+  "description": "Draw out the rest of Cockroach Brood.",
+  "prerequisites": [
+    "jjk:kurourushi/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:kurourushi/devour",
+      "count": 5,
+      "description": "Use Devour 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:kurourushi/infest",
+      "count": 5,
+      "description": "Use Infest 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

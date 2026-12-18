@@ -1,0 +1,29 @@
+{
+  "name": "Tailed Beast: Shukaku the One-Tail — Trial",
+  "description": "Prove you can wield Tailed Beast: Shukaku the One-Tail.",
+  "requirements": {
+    "defense": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:defense",
+      "count": 40,
+      "description": "Reach 40 Defense"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:husk",
+      "count": 13,
+      "description": "Defeat 13 husks"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

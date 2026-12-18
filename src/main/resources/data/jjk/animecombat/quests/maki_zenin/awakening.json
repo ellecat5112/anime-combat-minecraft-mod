@@ -1,0 +1,40 @@
+{
+  "name": "Heavenly Restriction: Maki — Awakening",
+  "description": "Draw out the rest of Heavenly Restriction: Maki.",
+  "prerequisites": [
+    "jjk:maki_zenin/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:maki_zenin/playful_cloud",
+      "count": 5,
+      "description": "Use Playful Cloud 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:maki_zenin/slaughter_demon",
+      "count": 5,
+      "description": "Use Slaughter Demon 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

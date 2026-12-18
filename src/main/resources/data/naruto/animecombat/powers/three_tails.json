@@ -1,0 +1,484 @@
+{
+  "name": "Tailed Beast: Isobu the Three-Tails",
+  "description": "The coral turtle: an unbreakable shell, coral spikes and mists that hide it.",
+  "icon": "minecraft:dragon_breath",
+  "requirements": {
+    "defense": 40
+  },
+  "tags": [
+    "naruto/beast",
+    "tier/3",
+    "palette/beast3"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:three_tails/trial"
+    },
+    {
+      "structure": "naruto:monument",
+      "hint": "Discover a Monument."
+    },
+    {
+      "boss": "naruto:isobu",
+      "hint": "Defeat Isobu the Three-Tails (/function naruto:summon/isobu)."
+    },
+    {
+      "craft": "naruto:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "coral_palm",
+      "name": "Coral Palm",
+      "requirements": {
+        "defense": 40
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 2,
+        "height": 2,
+        "duration": 50,
+        "block": "minecraft:prismarine",
+        "damage": 10,
+        "scale_defense": 0.012
+      },
+      "vfx": "naruto:three_tails/coral_palm",
+      "tags": [
+        "palette/beast3",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:three_tails/trial"
+        },
+        {
+          "structure": "naruto:monument",
+          "hint": "Discover a Monument."
+        },
+        {
+          "boss": "naruto:isobu",
+          "hint": "Defeat Isobu the Three-Tails (/function naruto:summon/isobu)."
+        },
+        {
+          "craft": "naruto:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "shell_spin",
+      "name": "Shell Spin",
+      "requirements": {
+        "defense": 44
+      },
+      "costs": {
+        "stamina": 27.3
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 1.8,
+        "damage": 16.8,
+        "scale_defense": 0.012
+      },
+      "vfx": "naruto:three_tails/shell_spin",
+      "tags": [
+        "palette/beast3",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:three_tails/trial"
+        },
+        {
+          "structure": "naruto:monument",
+          "hint": "Discover a Monument."
+        },
+        {
+          "boss": "naruto:isobu",
+          "hint": "Defeat Isobu the Three-Tails (/function naruto:summon/isobu)."
+        },
+        {
+          "craft": "naruto:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "water_release_mist",
+      "name": "Water Release: Mist",
+      "requirements": {
+        "defense": 50
+      },
+      "costs": {
+        "stamina": 42
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 6,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "blindness:3:0"
+      },
+      "vfx": "naruto:three_tails/water_release_mist",
+      "tags": [
+        "palette/beast3",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:three_tails/training",
+          "hint": "Complete the quest 'Tailed Beast: Isobu the Three-Tails — Training'."
+        }
+      ]
+    },
+    {
+      "id": "coral_prison",
+      "name": "Coral Prison",
+      "requirements": {
+        "defense": 58,
+        "spirit": 32
+      },
+      "costs": {
+        "stamina": 42
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:prismarine",
+        "damage": 7.4,
+        "scale_defense": 0.012,
+        "effects": "slowness:4:3"
+      },
+      "vfx": "naruto:three_tails/coral_prison",
+      "tags": [
+        "palette/beast3",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:three_tails/training",
+          "hint": "Complete the quest 'Tailed Beast: Isobu the Three-Tails — Training'."
+        }
+      ]
+    },
+    {
+      "id": "tidal_wave",
+      "name": "Tidal Wave",
+      "requirements": {
+        "defense": 68,
+        "spirit": 36
+      },
+      "costs": {
+        "stamina": 36
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 10,
+        "angle": 70,
+        "knockback": 1.6,
+        "damage": 15.8,
+        "scale_defense": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "naruto:three_tails/tidal_wave",
+      "tags": [
+        "palette/beast3",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:three_tails/awakening",
+          "hint": "Complete the quest 'Tailed Beast: Isobu the Three-Tails — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "coral_forest",
+      "name": "Coral Forest",
+      "mode_stage": 1,
+      "requirements": {
+        "defense": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "stamina": 12
+      },
+      "cooldown": 158,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 21.8,
+        "radius": 5,
+        "height": 3,
+        "duration": 50,
+        "block": "minecraft:prismarine",
+        "damage": 28,
+        "scale_defense": 0.012
+      },
+      "vfx": "naruto:three_tails/coral_forest",
+      "tags": [
+        "palette/beast3",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:three_tails/awakening"
+        }
+      ]
+    },
+    {
+      "id": "rolling_fortress",
+      "name": "Rolling Fortress",
+      "mode_stage": 2,
+      "requirements": {
+        "defense": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "stamina": 7.2
+      },
+      "cooldown": 57,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 16,
+        "knockback": 2.4,
+        "damage": 38.4,
+        "scale_defense": 0.012
+      },
+      "vfx": "naruto:three_tails/rolling_fortress",
+      "tags": [
+        "palette/beast3",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:three_tails/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "great_mist_hunt",
+      "name": "Great Mist Hunt",
+      "mode_stage": 3,
+      "requirements": {
+        "defense": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "stamina": 14.4
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 9,
+        "duration": 140,
+        "interval": 20,
+        "damage": 10.8,
+        "scale_defense": 0.012,
+        "effects": "blindness:5:0,slowness:3:2"
+      },
+      "vfx": "naruto:three_tails/great_mist_hunt",
+      "tags": [
+        "palette/beast3",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:three_tails/stage_3"
+        }
+      ]
+    },
+    {
+      "id": "tailed_beast_ball_tide",
+      "name": "Tailed Beast Ball: Tide",
+      "mode_stage": 4,
+      "requirements": {
+        "defense": 62,
+        "mode": 46
+      },
+      "costs": {
+        "mode": 42,
+        "stamina": 6
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 4,
+        "knockback": 2,
+        "damage": 56,
+        "scale_defense": 0.012
+      },
+      "vfx": "naruto:three_tails/tailed_beast_ball_tide",
+      "tags": [
+        "palette/beast3",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:three_tails/stage_4"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "jinchuriki_cloak",
+      "name": "Jinchūriki Cloak",
+      "requirements": {
+        "mode": 22,
+        "defense": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 20.0
+        },
+        {
+          "stat": "hp",
+          "add": 16.0
+        },
+        {
+          "stat": "spirit",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:three_tails/mode_1_aura",
+      "enter_vfx": "naruto:three_tails/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:three_tails/awakening",
+          "hint": "Complete the quest 'Tailed Beast: Isobu the Three-Tails — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "version_1_shell_armour",
+      "name": "Version 1: Shell Armour",
+      "requirements": {
+        "mode": 30,
+        "defense": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 30.0
+        },
+        {
+          "stat": "hp",
+          "add": 22.0
+        },
+        {
+          "stat": "spirit",
+          "add": 14.0
+        }
+      ],
+      "aura_vfx": "naruto:three_tails/mode_2_aura",
+      "enter_vfx": "naruto:three_tails/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:three_tails/stage_2",
+          "hint": "Complete the quest 'Tailed Beast: Isobu the Three-Tails — Version 1: Shell Armour'."
+        }
+      ]
+    },
+    {
+      "id": "version_2",
+      "name": "Version 2",
+      "requirements": {
+        "mode": 38,
+        "defense": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 42.0
+        },
+        {
+          "stat": "hp",
+          "add": 30.0
+        },
+        {
+          "stat": "spirit",
+          "add": 20.0
+        }
+      ],
+      "aura_vfx": "naruto:three_tails/mode_3_aura",
+      "enter_vfx": "naruto:three_tails/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:three_tails/stage_3",
+          "hint": "Complete the quest 'Tailed Beast: Isobu the Three-Tails — Version 2'."
+        }
+      ]
+    },
+    {
+      "id": "isobu_full_release",
+      "name": "Isobu Full Release",
+      "requirements": {
+        "mode": 46,
+        "defense": 64
+      },
+      "entry_cost": 50,
+      "drain": 7.5,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 56.0
+        },
+        {
+          "stat": "hp",
+          "add": 40.0
+        },
+        {
+          "stat": "spirit",
+          "add": 28.0
+        }
+      ],
+      "aura_vfx": "naruto:three_tails/mode_4_aura",
+      "enter_vfx": "naruto:three_tails/mode_4_enter",
+      "unlock": [
+        {
+          "quest": "naruto:three_tails/stage_4",
+          "hint": "Complete the quest 'Tailed Beast: Isobu the Three-Tails — Isobu Full Release'."
+        },
+        {
+          "boss": "naruto:isobu",
+          "count": 2,
+          "hint": "Defeat Isobu the Three-Tails twice."
+        }
+      ]
+    }
+  ]
+}

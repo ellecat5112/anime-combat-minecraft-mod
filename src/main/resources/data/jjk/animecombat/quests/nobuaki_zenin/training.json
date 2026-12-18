@@ -1,0 +1,34 @@
+{
+  "name": "Hei Drill — Training",
+  "description": "Drill the basics of Hei Drill.",
+  "prerequisites": [
+    "jjk:nobuaki_zenin/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:nobuaki_zenin/spear_thrust",
+      "count": 10,
+      "description": "Use Spear Thrust 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:nobuaki_zenin/drill_step",
+      "count": 6,
+      "description": "Use Drill Step 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

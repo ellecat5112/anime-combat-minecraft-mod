@@ -1,0 +1,29 @@
+{
+  "name": "Cursed Tool: Inverted Spear of Heaven",
+  "description": "Learn to wield Inverted Spear of Heaven.",
+  "requirements": {
+    "stamina": 25
+  },
+  "objectives": [
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#jjk:curses",
+      "count": 18,
+      "description": "Exorcise 18 cursed spirits"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 45,
+      "description": "Reach 45 Stamina"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

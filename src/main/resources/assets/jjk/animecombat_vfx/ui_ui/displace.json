@@ -1,0 +1,122 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.player.attack.strong",
+      "volume": 1.2,
+      "pitch": 1.6,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "sound",
+      "anchor": "origin",
+      "delay": 1,
+      "sound": "minecraft:entity.enderman.teleport",
+      "volume": 1.0,
+      "pitch": 1.3,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.2,
+        0
+      ],
+      "start_radius": 0.2,
+      "end_radius": 1.6,
+      "duration": 5,
+      "segments": 20,
+      "color": "#C9A3FF",
+      "tilt": 90
+    },
+    {
+      "type": "burst",
+      "anchor": "origin",
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:poof",
+      "count": 18,
+      "spread": 0.4,
+      "speed": 0.08
+    },
+    {
+      "type": "burst",
+      "anchor": "origin",
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:reverse_portal",
+      "count": 10,
+      "spread": 0.5,
+      "speed": 0.15
+    },
+    {
+      "type": "burst",
+      "anchor": "source",
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:poof",
+      "count": 18,
+      "spread": 0.4,
+      "speed": 0.08
+    },
+    {
+      "type": "burst",
+      "anchor": "source",
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:reverse_portal",
+      "count": 10,
+      "spread": 0.5,
+      "speed": 0.15
+    },
+    {
+      "type": "burst",
+      "anchor": "target",
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:poof",
+      "count": 18,
+      "spread": 0.4,
+      "speed": 0.08
+    },
+    {
+      "type": "burst",
+      "anchor": "target",
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:reverse_portal",
+      "count": 10,
+      "spread": 0.5,
+      "speed": 0.15
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.1,
+      "shake_ticks": 6,
+      "fov_punch": 0.025,
+      "radius": 10
+    }
+  ]
+}

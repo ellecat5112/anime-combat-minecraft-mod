@@ -1,0 +1,82 @@
+{
+  "name": "Wind Dance",
+  "description": "Light, evasive footwork: cheaper, longer dashes, an air dash and an extra double jump.",
+  "icon": "minecraft:feather",
+  "requirements": {
+    "stamina": 12
+  },
+  "mobility": {
+    "dash_distance": 1.4,
+    "dash_cooldown": 0.8,
+    "dash_cost": 0.6,
+    "air_dashes": 1,
+    "double_jumps": 1,
+    "guard_reduction": 0.35,
+    "guard_move_speed": 0.8
+  },
+  "passives": [
+    {
+      "stat": "stamina",
+      "add": 3
+    }
+  ],
+  "combos": [
+    {
+      "id": "gale_chain",
+      "steps": [
+        {
+          "input": "light",
+          "damage": 1.0,
+          "window": 12,
+          "vfx": "animecombat:combo/light_slash"
+        },
+        {
+          "input": "light",
+          "damage": 1.1,
+          "window": 12,
+          "vfx": "animecombat:combo/light_slash_mirror"
+        },
+        {
+          "input": "heavy",
+          "damage": 1.6,
+          "window": 16,
+          "vfx": "animecombat:combo/heavy_slash"
+        }
+      ],
+      "finisher_vfx": "animecombat:combo/gale_finisher"
+    },
+    {
+      "id": "cyclone",
+      "requirements": {
+        "stamina": 20,
+        "defense": 12
+      },
+      "steps": [
+        {
+          "input": "dash",
+          "damage": 0.8,
+          "window": 10
+        },
+        {
+          "input": "light",
+          "damage": 1.2,
+          "window": 10,
+          "vfx": "animecombat:combo/light_slash"
+        },
+        {
+          "input": "light",
+          "damage": 1.2,
+          "window": 10,
+          "vfx": "animecombat:combo/light_slash_mirror"
+        },
+        {
+          "input": "heavy",
+          "damage": 2.0,
+          "window": 14,
+          "vfx": "animecombat:combo/heavy_slash"
+        }
+      ],
+      "finisher_vfx": "animecombat:combo/gale_finisher"
+    }
+  ]
+}

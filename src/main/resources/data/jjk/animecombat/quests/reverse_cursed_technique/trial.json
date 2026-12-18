@@ -1,0 +1,29 @@
+{
+  "name": "Reverse Cursed Technique — Trial",
+  "description": "Prove you can wield Reverse Cursed Technique.",
+  "requirements": {
+    "spirit": 1
+  },
+  "objectives": [
+    {
+      "id": "o0",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 60,
+      "description": "Reach 60 Spirit"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

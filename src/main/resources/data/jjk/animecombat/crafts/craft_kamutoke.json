@@ -1,0 +1,10 @@
+{
+  "name": "Craft Kamutoke",
+  "item": "jjk:kamutoke",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 1
+    }
+  ]
+}

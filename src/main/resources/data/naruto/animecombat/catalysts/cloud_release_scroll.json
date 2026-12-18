@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Cloud Release: Thunderheads",
+  "hint": "A sealed scroll holding all of Cloud Release: Thunderheads. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:cloud_release"
+    ],
+    "abilities": [
+      "naruto:cloud_release/cloud_bolt",
+      "naruto:cloud_release/fog_bank",
+      "naruto:cloud_release/cloud_step",
+      "naruto:cloud_release/downpour",
+      "naruto:cloud_release/thunderhead_wall",
+      "naruto:cloud_release/cumulonimbus_crash",
+      "naruto:cloud_release/sea_of_clouds",
+      "naruto:cloud_release/lightning_cloud_barrage"
+    ],
+    "modes": [
+      "naruto:cloud_release/cloud_release",
+      "naruto:cloud_release/storm_cloud",
+      "naruto:cloud_release/sky_fortress"
+    ]
+  }
+}

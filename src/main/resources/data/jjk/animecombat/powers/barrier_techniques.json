@@ -1,0 +1,112 @@
+{
+  "name": "Barrier Techniques",
+  "description": "The basics every sorcerer's support staff knows: curtains, walls and cages of barrier.",
+  "icon": "minecraft:book",
+  "requirements": {
+    "spirit": 5
+  },
+  "tags": [
+    "jjk/extra",
+    "tier/2",
+    "palette/barrier",
+    "animecombat:universal"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:barrier_techniques/trial",
+      "hint": "Complete the quest 'Barrier Techniques — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "curtain",
+      "name": "Curtain",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 27.5
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 5,
+        "duration": 120,
+        "block": "minecraft:white_stained_glass"
+      },
+      "vfx": "jjk:barrier_techniques/curtain",
+      "tags": [
+        "category/extra"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:barrier_techniques/trial",
+          "hint": "Complete the quest 'Barrier Techniques — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "barrier_wall",
+      "name": "Barrier Wall",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 25
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 7,
+        "height": 4,
+        "duration": 100,
+        "block": "minecraft:white_stained_glass",
+        "damage": 3.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:barrier_techniques/barrier_wall",
+      "tags": [
+        "category/extra"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:barrier_techniques/trial",
+          "hint": "Complete the quest 'Barrier Techniques — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "barrier_cage",
+      "name": "Barrier Cage",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 32.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:white_stained_glass",
+        "damage": 5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:barrier_techniques/barrier_cage",
+      "tags": [
+        "category/extra"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:barrier_techniques/training",
+          "hint": "Complete the quest 'Barrier Techniques — Training'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

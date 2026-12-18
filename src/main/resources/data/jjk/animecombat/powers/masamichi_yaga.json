@@ -1,0 +1,202 @@
+{
+  "name": "Cursed Corpse Creation",
+  "description": "Principal Masamichi Yaga sews cursed corpses — puppets with a cursed core — and sends them into battle.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/puppet"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:masamichi_yaga/trial",
+      "hint": "Complete the quest 'Cursed Corpse Creation — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "cursed_corpse_bear",
+      "name": "Cursed Corpse: Bear",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 45
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:cursed_corpse_bear",
+        "count": 1,
+        "duration": 500
+      },
+      "vfx": "jjk:masamichi_yaga/cursed_corpse_bear",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:masamichi_yaga/trial",
+          "hint": "Complete the quest 'Cursed Corpse Creation — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "cursed_corpse_swarm",
+      "name": "Cursed Corpse: Swarm",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 48
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:cursed_corpse_small",
+        "count": 3,
+        "duration": 400
+      },
+      "vfx": "jjk:masamichi_yaga/cursed_corpse_swarm",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:masamichi_yaga/trial",
+          "hint": "Complete the quest 'Cursed Corpse Creation — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "stitch_strike",
+      "name": "Stitch Strike",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 24,
+        "stamina": 12
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 13.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:masamichi_yaga/stitch_strike",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:masamichi_yaga/training",
+          "hint": "Complete the quest 'Cursed Corpse Creation — Training'."
+        }
+      ]
+    },
+    {
+      "id": "glove_punch",
+      "name": "Glove Punch",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "knockback": 1.2,
+        "damage": 14.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:masamichi_yaga/glove_punch",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:masamichi_yaga/training",
+          "hint": "Complete the quest 'Cursed Corpse Creation — Training'."
+        }
+      ]
+    },
+    {
+      "id": "stuffing_guard",
+      "name": "Stuffing Guard",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 49.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 12
+      },
+      "vfx": "jjk:masamichi_yaga/stuffing_guard",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:masamichi_yaga/awakening",
+          "hint": "Complete the quest 'Cursed Corpse Creation — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "cursed_corpse_army",
+      "name": "Cursed Corpse Army",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:cursed_corpse_bear",
+        "count": 3,
+        "duration": 600
+      },
+      "vfx": "jjk:masamichi_yaga/cursed_corpse_army",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:masamichi_yaga/mastery",
+          "hint": "Complete the quest 'Cursed Corpse Creation — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

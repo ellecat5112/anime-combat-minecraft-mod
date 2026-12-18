@@ -1,0 +1,15 @@
+{
+  "name": "Path of Alchemy",
+  "description": "Every step of Alchemy: Understanding, Deconstruction, Reconstruction, from the trial to its mastery.",
+  "steps": [
+    "fma:alchemy/trial",
+    "fma:alchemy/training",
+    "fma:alchemy/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

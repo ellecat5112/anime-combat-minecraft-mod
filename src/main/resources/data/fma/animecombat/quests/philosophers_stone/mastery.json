@@ -1,0 +1,29 @@
+{
+  "name": "Philosopher's Stone — Mastery",
+  "description": "Master Philosopher's Stone and unlock its ultimate technique: Unlimited Transmutation.",
+  "prerequisites": [
+    "fma:philosophers_stone/training"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:philosophers_stone/red_water",
+      "count": 5,
+      "description": "Use Red Water 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

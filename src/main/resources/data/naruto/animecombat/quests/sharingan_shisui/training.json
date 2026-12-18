@@ -1,0 +1,34 @@
+{
+  "name": "Sharingan (Shisui's Lineage): Kotoamatsukami — Training",
+  "description": "Drill the basics of Sharingan (Shisui's Lineage): Kotoamatsukami.",
+  "prerequisites": [
+    "naruto:sharingan_shisui/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:sharingan_shisui/body_flicker_strike",
+      "count": 10,
+      "description": "Use Body Flicker Strike 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:sharingan_shisui/afterimage_clones",
+      "count": 6,
+      "description": "Use Afterimage Clones 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

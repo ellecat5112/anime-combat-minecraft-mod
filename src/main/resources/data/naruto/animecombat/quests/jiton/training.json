@@ -1,0 +1,34 @@
+{
+  "name": "Jiton: Magnet Release — Training",
+  "description": "Drill the basics of Jiton: Magnet Release.",
+  "prerequisites": [
+    "naruto:jiton/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:jiton/iron_sand_drizzle",
+      "count": 10,
+      "description": "Use Iron Sand Drizzle 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:jiton/iron_sand_spikes",
+      "count": 6,
+      "description": "Use Iron Sand Spikes 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

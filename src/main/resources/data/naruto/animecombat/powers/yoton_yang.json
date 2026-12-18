@@ -1,0 +1,353 @@
+{
+  "name": "Yōton: Yang Release",
+  "description": "The physical nature. Vitality given form: healing, growth and giant strength.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "tags": [
+    "naruto/nature",
+    "tier/1",
+    "palette/yang"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:yoton_yang/trial"
+    }
+  ],
+  "abilities": [
+    {
+      "id": "vital_pulse",
+      "name": "Vital Pulse",
+      "requirements": {
+        "spirit": 10
+      },
+      "costs": {
+        "spirit": 25
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 6,
+        "self_effects": "regeneration:5:0"
+      },
+      "vfx": "naruto:yoton_yang/vital_pulse",
+      "tags": [
+        "palette/yang",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yoton_yang/trial"
+        }
+      ]
+    },
+    {
+      "id": "giant_fist",
+      "name": "Giant Fist",
+      "requirements": {
+        "spirit": 12
+      },
+      "costs": {
+        "spirit": 22
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4,
+        "knockback": 1.6,
+        "damage": 6.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:yoton_yang/giant_fist",
+      "tags": [
+        "palette/yang",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yoton_yang/trial"
+        }
+      ]
+    },
+    {
+      "id": "life_spark",
+      "name": "Life Spark",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 8.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:yoton_yang/life_spark",
+      "tags": [
+        "palette/yang",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yoton_yang/training",
+          "hint": "Complete the quest 'Yōton: Yang Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "body_enlargement",
+      "name": "Body Enlargement",
+      "requirements": {
+        "spirit": 19,
+        "hp": 17
+      },
+      "costs": {
+        "spirit": 31
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:10:1,resistance:10:0"
+      },
+      "vfx": "naruto:yoton_yang/body_enlargement",
+      "tags": [
+        "palette/yang",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yoton_yang/training",
+          "hint": "Complete the quest 'Yōton: Yang Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "radiant_push",
+      "name": "Radiant Push",
+      "requirements": {
+        "spirit": 24,
+        "hp": 21
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 7,
+        "angle": 70,
+        "knockback": 1.2,
+        "damage": 7.9,
+        "scale_spirit": 0.012,
+        "effects": "glowing:5:0"
+      },
+      "vfx": "naruto:yoton_yang/radiant_push",
+      "tags": [
+        "palette/yang",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yoton_yang/awakening",
+          "hint": "Complete the quest 'Yōton: Yang Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "creation_rebirth",
+      "name": "Creation Rebirth",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 16,
+        "mode": 14
+      },
+      "costs": {
+        "mode": 20,
+        "spirit": 10
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 12,
+        "absorption": 8,
+        "self_effects": "regeneration:8:1"
+      },
+      "vfx": "naruto:yoton_yang/creation_rebirth",
+      "tags": [
+        "palette/yang",
+        "category/nature",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yoton_yang/awakening"
+        }
+      ]
+    },
+    {
+      "id": "great_radiant_palm",
+      "name": "Great Radiant Palm",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 20,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 26,
+        "spirit": 7.2
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "knockback": 1,
+        "damage": 15.6,
+        "scale_spirit": 0.012,
+        "effects": "glowing:6:0"
+      },
+      "vfx": "naruto:yoton_yang/great_radiant_palm",
+      "tags": [
+        "palette/yang",
+        "category/nature",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yoton_yang/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "sun_of_life",
+      "name": "Sun of Life",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 24,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 32,
+        "spirit": 8
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 7,
+        "knockback": 1.2,
+        "damage": 21.6,
+        "scale_spirit": 0.012,
+        "self_effects": "regeneration:6:1"
+      },
+      "vfx": "naruto:yoton_yang/sun_of_life",
+      "tags": [
+        "palette/yang",
+        "category/nature",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yoton_yang/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "vitality_surge",
+      "name": "Vitality Surge",
+      "requirements": {
+        "mode": 14,
+        "spirit": 16
+      },
+      "entry_cost": 22,
+      "drain": 3.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 5
+        },
+        {
+          "stat": "hp",
+          "add": 2
+        },
+        {
+          "stat": "defense",
+          "add": 1
+        }
+      ],
+      "aura_vfx": "naruto:yoton_yang/mode_1_aura",
+      "enter_vfx": "naruto:yoton_yang/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:yoton_yang/awakening",
+          "hint": "Complete the quest 'Yōton: Yang Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "radiant_body",
+      "name": "Radiant Body",
+      "requirements": {
+        "mode": 22,
+        "spirit": 22
+      },
+      "entry_cost": 30,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "hp",
+          "add": 12.0
+        },
+        {
+          "stat": "stamina",
+          "add": 6.0
+        }
+      ],
+      "aura_vfx": "naruto:yoton_yang/mode_2_aura",
+      "enter_vfx": "naruto:yoton_yang/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:yoton_yang/stage_2",
+          "hint": "Complete the quest 'Yōton: Yang Release — Radiant Body'."
+        }
+      ]
+    },
+    {
+      "id": "creation_form",
+      "name": "Creation Form",
+      "requirements": {
+        "mode": 30,
+        "spirit": 28
+      },
+      "entry_cost": 38,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 11
+        },
+        {
+          "stat": "hp",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 3
+        }
+      ],
+      "aura_vfx": "naruto:yoton_yang/mode_3_aura",
+      "enter_vfx": "naruto:yoton_yang/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:yoton_yang/stage_3",
+          "hint": "Complete the quest 'Yōton: Yang Release — Creation Form'."
+        }
+      ]
+    }
+  ]
+}

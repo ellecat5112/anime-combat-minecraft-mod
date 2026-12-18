@@ -1,0 +1,34 @@
+{
+  "name": "Séance — Training",
+  "description": "Drill the basics of Séance.",
+  "prerequisites": [
+    "jjk:ogami/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:ogami/spirit_wail",
+      "count": 10,
+      "description": "Use Spirit Wail 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:ogami/ancestral_hand",
+      "count": 6,
+      "description": "Use Ancestral Hand 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

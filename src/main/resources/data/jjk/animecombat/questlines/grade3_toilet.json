@@ -1,0 +1,16 @@
+{
+  "name": "Path of Drain Haunt",
+  "description": "Every step of Drain Haunt, from the trial to its mastery.",
+  "steps": [
+    "jjk:grade3_toilet/trial",
+    "jjk:grade3_toilet/training",
+    "jjk:grade3_toilet/awakening",
+    "jjk:grade3_toilet/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

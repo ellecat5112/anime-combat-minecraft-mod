@@ -1,0 +1,21 @@
+{
+  "name": "Technique Scroll: Bio-Alchemy: Synthesis",
+  "hint": "Holds all of Bio-Alchemy: Synthesis. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "fma:bio_alchemy"
+    ],
+    "abilities": [
+      "fma:bio_alchemy/synthesis_lion_serpent",
+      "fma:bio_alchemy/synthesis_hounds",
+      "fma:bio_alchemy/binding_circle",
+      "fma:bio_alchemy/fusion_grasp",
+      "fma:bio_alchemy/grand_synthesis"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Greed: The Ultimate Shield — Mastery",
+  "description": "Master Greed: The Ultimate Shield and unlock its ultimate technique: Total Carbon Armor.",
+  "prerequisites": [
+    "fma:greed/training"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:greed/hardened_uppercut",
+      "count": 5,
+      "description": "Use Hardened Uppercut 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "again",
+      "type": "kill_entity",
+      "target": "#fma:enemies",
+      "count": 22,
+      "description": "Defeat 22 homunculi or monsters"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

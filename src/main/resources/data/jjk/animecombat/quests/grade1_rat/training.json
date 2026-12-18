@@ -1,0 +1,34 @@
+{
+  "name": "Rat King's Plague — Training",
+  "description": "Drill the basics of Rat King's Plague.",
+  "prerequisites": [
+    "jjk:grade1_rat/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:grade1_rat/plague_bite",
+      "count": 10,
+      "description": "Use Plague Bite 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:grade1_rat/rat_swarm",
+      "count": 6,
+      "description": "Use Rat Swarm 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

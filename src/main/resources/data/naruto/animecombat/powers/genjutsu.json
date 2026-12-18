@@ -1,0 +1,366 @@
+{
+  "name": "Genjutsu: Illusions",
+  "description": "Illusions cast through sight and sound: the target's own mind turns against them.",
+  "icon": "minecraft:book",
+  "requirements": {
+    "spirit": 10
+  },
+  "tags": [
+    "naruto/jutsu",
+    "tier/1",
+    "palette/genjutsu"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:genjutsu/trial"
+    }
+  ],
+  "abilities": [
+    {
+      "id": "demonic_illusion_tree_binding",
+      "name": "Demonic Illusion: Tree Binding",
+      "requirements": {
+        "spirit": 10
+      },
+      "costs": {
+        "spirit": 22
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:oak_leaves",
+        "damage": 3,
+        "scale_spirit": 0.012,
+        "effects": "slowness:4:3"
+      },
+      "vfx": "naruto:genjutsu/demonic_illusion_tree_binding",
+      "tags": [
+        "palette/genjutsu",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:genjutsu/trial"
+        }
+      ]
+    },
+    {
+      "id": "hell_viewing",
+      "name": "Hell Viewing",
+      "requirements": {
+        "spirit": 12
+      },
+      "costs": {
+        "spirit": 12
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 7.6,
+        "scale_spirit": 0.012,
+        "effects": "nausea:6:0,weakness:4:0"
+      },
+      "vfx": "naruto:genjutsu/hell_viewing",
+      "tags": [
+        "palette/genjutsu",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:genjutsu/trial"
+        }
+      ]
+    },
+    {
+      "id": "temple_of_nirvana",
+      "name": "Temple of Nirvana",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 28
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 6,
+        "duration": 100,
+        "interval": 20,
+        "damage": 0.6,
+        "scale_spirit": 0.012,
+        "effects": "darkness:3:0,slowness:3:1"
+      },
+      "vfx": "naruto:genjutsu/temple_of_nirvana",
+      "tags": [
+        "palette/genjutsu",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:genjutsu/training",
+          "hint": "Complete the quest 'Genjutsu: Illusions — Training'."
+        }
+      ]
+    },
+    {
+      "id": "false_surroundings",
+      "name": "False Surroundings",
+      "requirements": {
+        "spirit": 19,
+        "mode": 17
+      },
+      "costs": {
+        "spirit": 22
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 9,
+        "angle": 70,
+        "damage": 7.4,
+        "scale_spirit": 0.012,
+        "effects": "blindness:4:0,nausea:4:0"
+      },
+      "vfx": "naruto:genjutsu/false_surroundings",
+      "tags": [
+        "palette/genjutsu",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:genjutsu/training",
+          "hint": "Complete the quest 'Genjutsu: Illusions — Training'."
+        }
+      ]
+    },
+    {
+      "id": "mirror_heaven_and_earth_change",
+      "name": "Mirror Heaven and Earth Change",
+      "requirements": {
+        "spirit": 24,
+        "mode": 21
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "invisibility:6:0,resistance:6:0"
+      },
+      "vfx": "naruto:genjutsu/mirror_heaven_and_earth_change",
+      "tags": [
+        "palette/genjutsu",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:genjutsu/awakening",
+          "hint": "Complete the quest 'Genjutsu: Illusions — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "bringer_of_darkness",
+      "name": "Bringer of Darkness",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 16,
+        "mode": 14
+      },
+      "costs": {
+        "mode": 20,
+        "spirit": 8
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 7,
+        "knockback": 0.6,
+        "damage": 16.8,
+        "scale_spirit": 0.012,
+        "effects": "blindness:6:0,darkness:6:0"
+      },
+      "vfx": "naruto:genjutsu/bringer_of_darkness",
+      "tags": [
+        "palette/genjutsu",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:genjutsu/awakening"
+        }
+      ]
+    },
+    {
+      "id": "shackling_stakes",
+      "name": "Shackling Stakes",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 20,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 26,
+        "spirit": 8.8
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 21.8,
+        "duration": 60,
+        "block": "minecraft:crying_obsidian",
+        "damage": 9.6,
+        "scale_spirit": 0.012,
+        "effects": "wither:4:0"
+      },
+      "vfx": "naruto:genjutsu/shackling_stakes",
+      "tags": [
+        "palette/genjutsu",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:genjutsu/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "infinite_nightmare",
+      "name": "Infinite Nightmare",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 24,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 32,
+        "spirit": 9.6
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 8,
+        "duration": 140,
+        "interval": 20,
+        "damage": 5.4,
+        "scale_spirit": 0.012,
+        "effects": "nausea:6:0,wither:3:0"
+      },
+      "vfx": "naruto:genjutsu/infinite_nightmare",
+      "tags": [
+        "palette/genjutsu",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:genjutsu/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "illusory_focus",
+      "name": "Illusory Focus",
+      "requirements": {
+        "mode": 14,
+        "spirit": 16
+      },
+      "entry_cost": 22,
+      "drain": 3.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 5
+        },
+        {
+          "stat": "mode",
+          "add": 2
+        },
+        {
+          "stat": "defense",
+          "add": 1
+        }
+      ],
+      "aura_vfx": "naruto:genjutsu/mode_1_aura",
+      "enter_vfx": "naruto:genjutsu/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:genjutsu/awakening",
+          "hint": "Complete the quest 'Genjutsu: Illusions — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "dream_weaver",
+      "name": "Dream Weaver",
+      "requirements": {
+        "mode": 22,
+        "spirit": 22
+      },
+      "entry_cost": 30,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 12.0
+        },
+        {
+          "stat": "mode",
+          "add": 6.0
+        }
+      ],
+      "aura_vfx": "naruto:genjutsu/mode_2_aura",
+      "enter_vfx": "naruto:genjutsu/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:genjutsu/stage_2",
+          "hint": "Complete the quest 'Genjutsu: Illusions — Dream Weaver'."
+        }
+      ]
+    },
+    {
+      "id": "lord_of_illusions",
+      "name": "Lord of Illusions",
+      "requirements": {
+        "mode": 30,
+        "spirit": 28
+      },
+      "entry_cost": 38,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 11
+        },
+        {
+          "stat": "mode",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 3
+        }
+      ],
+      "aura_vfx": "naruto:genjutsu/mode_3_aura",
+      "enter_vfx": "naruto:genjutsu/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:genjutsu/stage_3",
+          "hint": "Complete the quest 'Genjutsu: Illusions — Lord of Illusions'."
+        }
+      ]
+    }
+  ]
+}

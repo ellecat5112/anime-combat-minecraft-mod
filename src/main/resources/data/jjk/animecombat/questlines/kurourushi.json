@@ -1,0 +1,16 @@
+{
+  "name": "Path of Cockroach Brood",
+  "description": "Every step of Cockroach Brood, from the trial to its mastery.",
+  "steps": [
+    "jjk:kurourushi/trial",
+    "jjk:kurourushi/training",
+    "jjk:kurourushi/awakening",
+    "jjk:kurourushi/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

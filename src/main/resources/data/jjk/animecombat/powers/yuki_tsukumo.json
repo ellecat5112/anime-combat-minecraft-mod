@@ -1,0 +1,217 @@
+{
+  "name": "Star Rage",
+  "description": "Yuki Tsukumo, special grade, gives herself and her shikigami Garuda virtual mass — enough, in the end, to make a black hole.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 65
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/4",
+    "palette/star"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:yuki_tsukumo/trial",
+      "hint": "Complete the quest 'Star Rage — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "craft": "jjk:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "massive_punch",
+      "name": "Massive Punch",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {
+        "stamina": 21
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "knockback": 2.4,
+        "damage": 43.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:yuki_tsukumo/massive_punch",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuki_tsukumo/trial",
+          "hint": "Complete the quest 'Star Rage — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "garuda",
+      "name": "Garuda",
+      "requirements": {
+        "stamina": 69
+      },
+      "costs": {
+        "stamina": 56
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:garuda",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "jjk:yuki_tsukumo/garuda",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuki_tsukumo/trial",
+          "hint": "Complete the quest 'Star Rage — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "star_kick",
+      "name": "Star Kick",
+      "requirements": {
+        "stamina": 75
+      },
+      "costs": {
+        "stamina": 50.1
+      },
+      "cooldown": 96,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 10,
+        "radius": 5,
+        "damage": 32.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:yuki_tsukumo/star_kick",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuki_tsukumo/training",
+          "hint": "Complete the quest 'Star Rage — Training'."
+        }
+      ]
+    },
+    {
+      "id": "bonbaye",
+      "name": "Bonbaye",
+      "requirements": {
+        "stamina": 83,
+        "spirit": 44
+      },
+      "costs": {
+        "stamina": 50.4
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 1.8,
+        "damage": 32.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:yuki_tsukumo/bonbaye",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuki_tsukumo/training",
+          "hint": "Complete the quest 'Star Rage — Training'."
+        }
+      ]
+    },
+    {
+      "id": "virtual_mass",
+      "name": "Virtual Mass",
+      "requirements": {
+        "stamina": 93,
+        "spirit": 48
+      },
+      "costs": {
+        "stamina": 57.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "resistance:10:2"
+      },
+      "vfx": "jjk:yuki_tsukumo/virtual_mass",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuki_tsukumo/awakening",
+          "hint": "Complete the quest 'Star Rage — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "star_rage_black_hole",
+      "name": "Star Rage: Black Hole",
+      "requirements": {
+        "stamina": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 24,
+        "radius": 10,
+        "duration": 80,
+        "pull": 0.7,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:yuki_tsukumo/star_rage_black_hole",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuki_tsukumo/mastery",
+          "hint": "Complete the quest 'Star Rage — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

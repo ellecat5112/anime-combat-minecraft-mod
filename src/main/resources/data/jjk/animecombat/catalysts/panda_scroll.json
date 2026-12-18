@@ -1,0 +1,26 @@
+{
+  "name": "Technique Scroll: Cursed Corpse: Panda",
+  "hint": "Holds all of Cursed Corpse: Panda. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:panda"
+    ],
+    "abilities": [
+      "jjk:panda/panda_punch",
+      "jjk:panda/bear_hug",
+      "jjk:panda/roll",
+      "jjk:panda/belly_bounce",
+      "jjk:panda/cub_toss",
+      "jjk:panda/drumming_beat",
+      "jjk:panda/sister_s_embrace"
+    ],
+    "modes": [
+      "jjk:panda/gorilla_core",
+      "jjk:panda/sister_core"
+    ]
+  }
+}

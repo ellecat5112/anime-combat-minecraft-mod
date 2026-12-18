@@ -1,0 +1,47 @@
+{
+  "name": "Hyōton: Ice Release — Awakening",
+  "description": "Awaken the first stage of Hyōton: Ice Release's Mode.",
+  "prerequisites": [
+    "naruto:hyoton/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:hyoton/frozen_prison",
+      "count": 5,
+      "description": "Use Frozen Prison 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:hyoton/ice_wall",
+      "count": 5,
+      "description": "Use Ice Wall 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:stray",
+      "count": 12,
+      "description": "Defeat 12 strays"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

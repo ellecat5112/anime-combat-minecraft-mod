@@ -1,0 +1,43 @@
+{
+  "name": "Jinton: Swift Release — Godspeed",
+  "description": "Push Jinton: Swift Release's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:jinton_swift/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:jinton_swift/swift_chakra",
+      "count": 3,
+      "description": "Enter Swift Chakra 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:jinton_swift/flash_massacre",
+      "count": 5,
+      "description": "Use Flash Massacre 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 34,
+      "description": "Reach 34 Stamina"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    }
+  ]
+}

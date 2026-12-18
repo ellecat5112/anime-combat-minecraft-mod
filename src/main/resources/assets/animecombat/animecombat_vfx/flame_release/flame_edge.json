@@ -1,0 +1,17 @@
+{
+  "parts": [
+    {
+      "type": "burst",
+      "anchor": "target",
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:flame",
+      "count": 8,
+      "spread": 0.3,
+      "speed": 0.08
+    }
+  ]
+}

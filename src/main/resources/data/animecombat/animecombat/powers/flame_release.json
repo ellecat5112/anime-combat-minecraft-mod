@@ -1,0 +1,197 @@
+{
+  "name": "Flame Release",
+  "description": "Shape Spirit into fire. Two Mode stages: Blaze and Inferno Form.",
+  "icon": "minecraft:blaze_powder",
+  "requirements": {
+    "spirit": 12
+  },
+  "tags": [
+    "element/fire"
+  ],
+  "abilities": [
+    {
+      "id": "fireball",
+      "name": "Fireball",
+      "description": "Launch a blazing sphere.",
+      "requirements": {
+        "spirit": 12
+      },
+      "costs": {
+        "spirit": 10
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "damage": 6.0,
+        "range": 32.0,
+        "fire_seconds": 3.0,
+        "scale_spirit": 0.02
+      },
+      "vfx": "animecombat:flame_release/fireball"
+    },
+    {
+      "id": "ember_dash",
+      "name": "Ember Dash",
+      "requirements": {
+        "stamina": 14,
+        "spirit": 12
+      },
+      "costs": {
+        "stamina": 15,
+        "spirit": 5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 6.0,
+        "damage": 3.0
+      },
+      "vfx": "animecombat:flame_release/ember_dash"
+    },
+    {
+      "id": "inferno_burst",
+      "name": "Inferno Burst",
+      "requirements": {
+        "spirit": 20,
+        "hp": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "damage": 12.0,
+        "radius": 5.0,
+        "knockback": 1.2
+      },
+      "vfx": "animecombat:flame_release/inferno_burst"
+    },
+    {
+      "id": "phoenix_dive",
+      "name": "Phoenix Dive",
+      "description": "Mode Skill (Blaze): a burning dive.",
+      "mode_stage": 1,
+      "costs": {
+        "mode": 15,
+        "stamina": 5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9.0,
+        "damage": 8.0,
+        "scale_mode": 0.02
+      },
+      "vfx": "animecombat:flame_release/phoenix_dive",
+      "unlock": [
+        {
+          "quest": "trial_of_flame",
+          "hint": "Pass the Trial of Flame."
+        }
+      ]
+    },
+    {
+      "id": "solar_flare",
+      "name": "Solar Flare",
+      "description": "Mode Skill (Inferno Form): a blinding sun.",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 25
+      },
+      "costs": {
+        "mode": 35
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "damage": 20.0,
+        "radius": 7.0,
+        "knockback": 1.6
+      },
+      "vfx": "animecombat:flame_release/solar_flare",
+      "unlock": [
+        {
+          "craft": "phoenix_sigil",
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "blaze",
+      "name": "Blaze",
+      "description": "Stage 1: wreathed in flame.",
+      "requirements": {
+        "mode": 12
+      },
+      "entry_cost": 25,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 5
+        },
+        {
+          "stat": "defense",
+          "add": 3
+        }
+      ],
+      "aura_vfx": "animecombat:flame_release/blaze_aura",
+      "enter_vfx": "animecombat:flame_release/mode_enter",
+      "unlock": [
+        {
+          "quest": "trial_of_flame",
+          "hint": "Pass the Trial of Flame."
+        }
+      ]
+    },
+    {
+      "id": "inferno_form",
+      "name": "Inferno Form",
+      "description": "Stage 2: a living inferno.",
+      "requirements": {
+        "mode": 25,
+        "spirit": 25
+      },
+      "entry_cost": 40,
+      "drain": 8,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 10
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        },
+        {
+          "stat": "hp",
+          "add": 10
+        }
+      ],
+      "aura_vfx": "animecombat:flame_release/inferno_aura",
+      "enter_vfx": "animecombat:flame_release/mode_enter_2",
+      "unlock": [
+        {
+          "questline": "path_of_embers",
+          "hint": "Finish the Path of Embers questline."
+        },
+        {
+          "boss": "ember_warden",
+          "hint": "Defeat a blaze tagged animecombat_boss."
+        },
+        {
+          "structure": "nether_fortress",
+          "hint": "Find a Nether fortress."
+        },
+        {
+          "craft": "phoenix_sigil",
+          "count": 2,
+          "hint": "Craft two fire charges at a crafting table."
+        }
+      ]
+    }
+  ]
+}

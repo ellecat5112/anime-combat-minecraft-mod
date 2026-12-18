@@ -1,0 +1,16 @@
+{
+  "name": "Path of Daido Swordsmanship",
+  "description": "Every step of Daido Swordsmanship, from the trial to its mastery.",
+  "steps": [
+    "jjk:hagane_daido/trial",
+    "jjk:hagane_daido/training",
+    "jjk:hagane_daido/awakening",
+    "jjk:hagane_daido/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

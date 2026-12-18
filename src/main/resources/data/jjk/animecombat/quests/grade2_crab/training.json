@@ -1,0 +1,34 @@
+{
+  "name": "Pincer Grip — Training",
+  "description": "Drill the basics of Pincer Grip.",
+  "prerequisites": [
+    "jjk:grade2_crab/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:grade2_crab/pincer",
+      "count": 10,
+      "description": "Use Pincer 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:grade2_crab/shell_spin",
+      "count": 6,
+      "description": "Use Shell Spin 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "hp",
+      "amount": 1
+    }
+  ]
+}

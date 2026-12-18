@@ -1,0 +1,231 @@
+{
+  "name": "Fullmetal: Hand-Clap Alchemy",
+  "description": "The Fullmetal Alchemist. Having seen the Gate, he transmutes by clapping his hands to close the circle in his own body, turning walls into cannons, floors into fists and his automail arm into a blade.",
+  "icon": "minecraft:blaze_powder",
+  "requirements": {
+    "stamina": 65
+  },
+  "tags": [
+    "fma/alchemist",
+    "tier/4",
+    "palette/alchemy",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:edward/trial",
+      "hint": "Complete the quest 'Fullmetal: Hand-Clap Alchemy — Trial'."
+    },
+    {
+      "structure": "fma:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "craft": "fma:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "automail_blade",
+      "name": "Automail Blade",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {
+        "stamina": 21
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "damage": 27,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:edward/automail_blade",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:edward/trial",
+          "hint": "Complete the quest 'Fullmetal: Hand-Clap Alchemy — Trial'."
+        },
+        {
+          "structure": "fma:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "spear_field",
+      "name": "Spear Field",
+      "requirements": {
+        "stamina": 69
+      },
+      "costs": {
+        "stamina": 38.5
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 2,
+        "height": 3,
+        "duration": 50,
+        "block": "minecraft:stone",
+        "damage": 14.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:edward/spear_field",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:edward/trial",
+          "hint": "Complete the quest 'Fullmetal: Hand-Clap Alchemy — Trial'."
+        },
+        {
+          "structure": "fma:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "stone_fist",
+      "name": "Stone Fist",
+      "requirements": {
+        "stamina": 75
+      },
+      "costs": {
+        "stamina": 38.5
+      },
+      "cooldown": 90,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "pillar",
+        "range": 18,
+        "height": 3,
+        "duration": 60,
+        "launch": 1.3,
+        "block": "minecraft:cobblestone",
+        "damage": 15.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:edward/stone_fist",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:edward/training",
+          "hint": "Complete the quest 'Fullmetal: Hand-Clap Alchemy — Training'."
+        }
+      ]
+    },
+    {
+      "id": "transmuted_cannon",
+      "name": "Transmuted Cannon",
+      "requirements": {
+        "stamina": 83,
+        "spirit": 44
+      },
+      "costs": {
+        "stamina": 36.4
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "explode": 1,
+        "damage": 30.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:edward/transmuted_cannon",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:edward/training",
+          "hint": "Complete the quest 'Fullmetal: Hand-Clap Alchemy — Training'."
+        }
+      ]
+    },
+    {
+      "id": "clap_wall",
+      "name": "Clap Wall",
+      "requirements": {
+        "stamina": 93,
+        "spirit": 48
+      },
+      "costs": {
+        "stamina": 45.5
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 7,
+        "height": 4,
+        "duration": 100,
+        "block": "minecraft:stone_bricks",
+        "damage": 7.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:edward/clap_wall",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:edward/awakening",
+          "hint": "Complete the quest 'Fullmetal: Hand-Clap Alchemy — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "grand_earth_upheaval",
+      "name": "Grand Earth Upheaval",
+      "requirements": {
+        "stamina": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 7,
+        "launch": 1.4,
+        "damage": 53.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:edward/grand_earth_upheaval",
+      "tags": [
+        "category/alchemist",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:edward/mastery",
+          "hint": "Complete the quest 'Fullmetal: Hand-Clap Alchemy — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

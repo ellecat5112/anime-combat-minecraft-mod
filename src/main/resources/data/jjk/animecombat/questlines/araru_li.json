@@ -1,0 +1,16 @@
+{
+  "name": "Path of Iron Palm",
+  "description": "Every step of Iron Palm, from the trial to its mastery.",
+  "steps": [
+    "jjk:araru_li/trial",
+    "jjk:araru_li/training",
+    "jjk:araru_li/awakening",
+    "jjk:araru_li/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

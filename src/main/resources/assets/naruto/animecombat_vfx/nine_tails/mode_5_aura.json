@@ -1,0 +1,40 @@
+{
+  "loop": true,
+  "parts": [
+    {
+      "type": "aura",
+      "anchor": "source",
+      "radius": 1.2,
+      "height": 2.85,
+      "duration": 20,
+      "particle": "minecraft:flame",
+      "density": 7,
+      "follow": true
+    },
+    {
+      "type": "aura",
+      "anchor": "source",
+      "radius": 1.55,
+      "height": 3.3,
+      "duration": 20,
+      "particle": "minecraft:crimson_spore",
+      "density": 3,
+      "follow": true,
+      "color": "#FFE066"
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "offset": [
+        0,
+        0.05,
+        0
+      ],
+      "start_radius": 1.3,
+      "end_radius": 2.1,
+      "duration": 20,
+      "segments": 16,
+      "color": "#FFD166"
+    }
+  ]
+}

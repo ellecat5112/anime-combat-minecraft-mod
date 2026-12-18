@@ -1,0 +1,16 @@
+{
+  "name": "Path of Feather Edge",
+  "description": "Every step of Feather Edge, from the trial to its mastery.",
+  "steps": [
+    "jjk:hanyu/trial",
+    "jjk:hanyu/training",
+    "jjk:hanyu/awakening",
+    "jjk:hanyu/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

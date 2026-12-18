@@ -1,0 +1,34 @@
+{
+  "name": "Ishvala's Judgement — Training",
+  "description": "Drill the basics of Ishvala's Judgement.",
+  "prerequisites": [
+    "fma:ishvala/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:ishvala/hand_of_destruction",
+      "count": 10,
+      "description": "Use Hand of Destruction 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:ishvala/sandstorm",
+      "count": 6,
+      "description": "Use Sandstorm 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

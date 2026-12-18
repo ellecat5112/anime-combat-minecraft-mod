@@ -1,0 +1,34 @@
+{
+  "name": "Ashi Release: Reeds & Roots — Training",
+  "description": "Drill the basics of Ashi Release: Reeds & Roots.",
+  "prerequisites": [
+    "naruto:ashi_release/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:ashi_release/reed_lash",
+      "count": 10,
+      "description": "Use Reed Lash 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:ashi_release/root_snare",
+      "count": 6,
+      "description": "Use Root Snare 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

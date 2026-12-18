@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Shōton: Crystal Release",
+  "hint": "A sealed scroll holding all of Shōton: Crystal Release. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:shoton"
+    ],
+    "abilities": [
+      "naruto:shoton/crystal_shards",
+      "naruto:shoton/crystal_prison",
+      "naruto:shoton/crystal_spikes",
+      "naruto:shoton/crystal_mirror",
+      "naruto:shoton/hexagonal_shuriken",
+      "naruto:shoton/crystal_dragon",
+      "naruto:shoton/crystal_pentagon_lock",
+      "naruto:shoton/thousand_crystal_spikes"
+    ],
+    "modes": [
+      "naruto:shoton/crystal_chakra",
+      "naruto:shoton/crystal_armour",
+      "naruto:shoton/crystal_dragon_form"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Plant Manipulation — Training",
+  "description": "Drill the basics of Plant Manipulation.",
+  "prerequisites": [
+    "jjk:hanami/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:hanami/cursed_buds",
+      "count": 10,
+      "description": "Use Cursed Buds 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:hanami/root_lance",
+      "count": 6,
+      "description": "Use Root Lance 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

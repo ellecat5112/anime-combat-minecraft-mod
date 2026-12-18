@@ -1,0 +1,16 @@
+{
+  "name": "Path of Solo Forbidden Area",
+  "description": "Every step of Solo Forbidden Area, from the trial to its mastery.",
+  "steps": [
+    "jjk:utahime_iori/trial",
+    "jjk:utahime_iori/training",
+    "jjk:utahime_iori/awakening",
+    "jjk:utahime_iori/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

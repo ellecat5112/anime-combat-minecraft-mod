@@ -1,0 +1,10 @@
+{
+  "name": "Trial Chambers",
+  "structure": "minecraft:trial_chambers",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 2
+    }
+  ]
+}

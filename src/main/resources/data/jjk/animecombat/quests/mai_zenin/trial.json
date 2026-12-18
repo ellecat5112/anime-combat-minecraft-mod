@@ -1,0 +1,29 @@
+{
+  "name": "Construction — Trial",
+  "description": "Prove you can wield Construction.",
+  "requirements": {
+    "spirit": 18
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 22,
+      "description": "Reach 22 Spirit"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "jjk:spar/mai_zenin",
+      "count": 1,
+      "description": "Spar with Mai Zen'in until they yield"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

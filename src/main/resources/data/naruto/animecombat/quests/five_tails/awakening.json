@@ -1,0 +1,47 @@
+{
+  "name": "Tailed Beast: Kokuō the Five-Tails — Awakening",
+  "description": "Awaken the first stage of Tailed Beast: Kokuō the Five-Tails's Mode.",
+  "prerequisites": [
+    "naruto:five_tails/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:five_tails/steam_burst",
+      "count": 5,
+      "description": "Use Steam Burst 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:five_tails/boiling_mist",
+      "count": 5,
+      "description": "Use Boiling Mist 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:ravager",
+      "count": 14,
+      "description": "Defeat 14 ravagers"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

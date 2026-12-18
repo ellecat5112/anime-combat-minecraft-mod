@@ -1,0 +1,16 @@
+{
+  "name": "Path of Private Pure Love Train",
+  "description": "Every step of Private Pure Love Train, from the trial to its mastery.",
+  "steps": [
+    "jjk:kinji_hakari/trial",
+    "jjk:kinji_hakari/training",
+    "jjk:kinji_hakari/awakening",
+    "jjk:kinji_hakari/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

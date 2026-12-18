@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Senjutsu: Dragon Sage Mode",
+  "hint": "A sealed scroll holding all of Senjutsu: Dragon Sage Mode. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:sage_dragon"
+    ],
+    "abilities": [
+      "naruto:sage_dragon/sage_art_sound_wave_blast",
+      "naruto:sage_dragon/sage_art_mirror_barrier",
+      "naruto:sage_dragon/sage_art_white_rage_pulse",
+      "naruto:sage_dragon/dragon_scale_volley",
+      "naruto:sage_dragon/sage_art_inorganic_spikes",
+      "naruto:sage_dragon/sage_art_izanami_loop",
+      "naruto:sage_dragon/sage_art_dragon_roar",
+      "naruto:sage_dragon/sage_dragon_descent"
+    ],
+    "modes": [
+      "naruto:sage_dragon/dragon_sage_mode",
+      "naruto:sage_dragon/horned_sage_form",
+      "naruto:sage_dragon/sage_dragon_ascension"
+    ]
+  }
+}

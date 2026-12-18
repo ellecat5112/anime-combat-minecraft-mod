@@ -1,0 +1,40 @@
+{
+  "name": "Waterlogged — Awakening",
+  "description": "Draw out the rest of Waterlogged.",
+  "prerequisites": [
+    "jjk:semigrade2_drowned/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:semigrade2_drowned/undertow",
+      "count": 5,
+      "description": "Use Undertow 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:semigrade2_drowned/bloat_burst",
+      "count": 5,
+      "description": "Use Bloat Burst 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

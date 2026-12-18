@@ -1,0 +1,29 @@
+{
+  "name": "Am I Pretty? — Trial",
+  "description": "Prove you can wield Am I Pretty?.",
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "jjk:kuchisake_onna",
+      "count": 3,
+      "description": "Defeat Kuchisake-onna ×3"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

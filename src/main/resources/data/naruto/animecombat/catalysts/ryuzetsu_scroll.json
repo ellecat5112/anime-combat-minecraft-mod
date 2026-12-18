@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Ryūzetsu Clan: Dragon Life Reincarnation",
+  "hint": "A sealed scroll holding all of Ryūzetsu Clan: Dragon Life Reincarnation. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "hp": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:ryuzetsu"
+    ],
+    "abilities": [
+      "naruto:ryuzetsu/water_release_water_dragon_bullet",
+      "naruto:ryuzetsu/life_transfer",
+      "naruto:ryuzetsu/water_release_dragon_tail",
+      "naruto:ryuzetsu/tidal_bind",
+      "naruto:ryuzetsu/water_shield",
+      "naruto:ryuzetsu/dragon_torrent",
+      "naruto:ryuzetsu/rebirth_bloom",
+      "naruto:ryuzetsu/ryuzetsu_final_gift"
+    ],
+    "modes": [
+      "naruto:ryuzetsu/life_flow",
+      "naruto:ryuzetsu/dragon_vein",
+      "naruto:ryuzetsu/dragon_life_reincarnation"
+    ]
+  }
+}

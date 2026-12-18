@@ -1,0 +1,16 @@
+{
+  "name": "Path of Okkotsu Swordsmanship",
+  "description": "Every step of Okkotsu Swordsmanship, from the trial to its mastery.",
+  "steps": [
+    "jjk:tsurugi_okkotsu/trial",
+    "jjk:tsurugi_okkotsu/training",
+    "jjk:tsurugi_okkotsu/awakening",
+    "jjk:tsurugi_okkotsu/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

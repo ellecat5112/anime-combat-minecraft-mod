@@ -1,0 +1,16 @@
+{
+  "name": "Path of Unbreakable Coil",
+  "description": "Every step of Unbreakable Coil, from the trial to its mastery.",
+  "steps": [
+    "jjk:rainbow_dragon/trial",
+    "jjk:rainbow_dragon/training",
+    "jjk:rainbow_dragon/awakening",
+    "jjk:rainbow_dragon/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

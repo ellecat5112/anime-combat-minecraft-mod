@@ -1,0 +1,369 @@
+{
+  "name": "Bukijutsu: Weapon Techniques",
+  "description": "Mastery of ninja tools: kunai storms, sealed weapons and chakra flowing through blades.",
+  "icon": "minecraft:book",
+  "requirements": {
+    "stamina": 10
+  },
+  "tags": [
+    "naruto/jutsu",
+    "tier/1",
+    "palette/weapon"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:bukijutsu/trial"
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shuriken_shadow_clone",
+      "name": "Shuriken Shadow Clone",
+      "requirements": {
+        "stamina": 10
+      },
+      "costs": {
+        "stamina": 16
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 30,
+        "range": 24,
+        "damage": 2.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:bukijutsu/shuriken_shadow_clone",
+      "tags": [
+        "palette/weapon",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bukijutsu/trial"
+        }
+      ]
+    },
+    {
+      "id": "kunai_rain",
+      "name": "Kunai Rain",
+      "requirements": {
+        "stamina": 12
+      },
+      "costs": {
+        "stamina": 22
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 4,
+        "launch": 0.5,
+        "damage": 7.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:bukijutsu/kunai_rain",
+      "tags": [
+        "palette/weapon",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bukijutsu/trial"
+        }
+      ]
+    },
+    {
+      "id": "twin_rising_dragons",
+      "name": "Twin Rising Dragons",
+      "requirements": {
+        "stamina": 15
+      },
+      "costs": {
+        "stamina": 26
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 50,
+        "range": 28.3,
+        "damage": 3.3,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:bukijutsu/twin_rising_dragons",
+      "tags": [
+        "palette/weapon",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bukijutsu/training",
+          "hint": "Complete the quest 'Bukijutsu: Weapon Techniques — Training'."
+        }
+      ]
+    },
+    {
+      "id": "chakra_flow_blade",
+      "name": "Chakra Flow Blade",
+      "requirements": {
+        "stamina": 19,
+        "spirit": 17
+      },
+      "costs": {
+        "stamina": 18
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 0.6,
+        "damage": 7.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:bukijutsu/chakra_flow_blade",
+      "tags": [
+        "palette/weapon",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bukijutsu/training",
+          "hint": "Complete the quest 'Bukijutsu: Weapon Techniques — Training'."
+        }
+      ]
+    },
+    {
+      "id": "exploding_tag_kunai",
+      "name": "Exploding Tag Kunai",
+      "requirements": {
+        "stamina": 24,
+        "spirit": 21
+      },
+      "costs": {
+        "stamina": 18
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "explode": 1.5,
+        "damage": 9.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:bukijutsu/exploding_tag_kunai",
+      "tags": [
+        "palette/weapon",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bukijutsu/awakening",
+          "hint": "Complete the quest 'Bukijutsu: Weapon Techniques — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "manipulated_tools_chain_shot",
+      "name": "Manipulated Tools: Chain Shot",
+      "mode_stage": 1,
+      "requirements": {
+        "stamina": 16,
+        "mode": 14
+      },
+      "costs": {
+        "mode": 20,
+        "stamina": 6.4
+      },
+      "cooldown": 96,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 10,
+        "pull": 1.2,
+        "damage": 5.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:bukijutsu/manipulated_tools_chain_shot",
+      "tags": [
+        "palette/weapon",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bukijutsu/awakening"
+        }
+      ]
+    },
+    {
+      "id": "rising_twin_dragons_barrage",
+      "name": "Rising Twin Dragons Barrage",
+      "mode_stage": 2,
+      "requirements": {
+        "stamina": 20,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 26,
+        "stamina": 6.4
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 14,
+        "spread": 60,
+        "range": 32.6,
+        "damage": 7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:bukijutsu/rising_twin_dragons_barrage",
+      "tags": [
+        "palette/weapon",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bukijutsu/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "ultimate_weapon_storm",
+      "name": "Ultimate Weapon Storm",
+      "mode_stage": 3,
+      "requirements": {
+        "stamina": 24,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 32,
+        "stamina": 9.6
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 7,
+        "duration": 100,
+        "interval": 10,
+        "damage": 5.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:bukijutsu/ultimate_weapon_storm",
+      "tags": [
+        "palette/weapon",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bukijutsu/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "weapon_focus",
+      "name": "Weapon Focus",
+      "requirements": {
+        "mode": 14,
+        "stamina": 16
+      },
+      "entry_cost": 22,
+      "drain": 3.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 5
+        },
+        {
+          "stat": "spirit",
+          "add": 2
+        },
+        {
+          "stat": "defense",
+          "add": 2
+        },
+        {
+          "stat": "hp",
+          "add": 2
+        }
+      ],
+      "aura_vfx": "naruto:bukijutsu/mode_1_aura",
+      "enter_vfx": "naruto:bukijutsu/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:bukijutsu/awakening",
+          "hint": "Complete the quest 'Bukijutsu: Weapon Techniques — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "blade_dancer",
+      "name": "Blade Dancer",
+      "requirements": {
+        "mode": 22,
+        "stamina": 22
+      },
+      "entry_cost": 30,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 12.0
+        },
+        {
+          "stat": "spirit",
+          "add": 6.0
+        }
+      ],
+      "aura_vfx": "naruto:bukijutsu/mode_2_aura",
+      "enter_vfx": "naruto:bukijutsu/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:bukijutsu/stage_2",
+          "hint": "Complete the quest 'Bukijutsu: Weapon Techniques — Blade Dancer'."
+        }
+      ]
+    },
+    {
+      "id": "thousand_weapons",
+      "name": "Thousand Weapons",
+      "requirements": {
+        "mode": 30,
+        "stamina": 28
+      },
+      "entry_cost": 38,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 11
+        },
+        {
+          "stat": "spirit",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        },
+        {
+          "stat": "hp",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:bukijutsu/mode_3_aura",
+      "enter_vfx": "naruto:bukijutsu/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:bukijutsu/stage_3",
+          "hint": "Complete the quest 'Bukijutsu: Weapon Techniques — Thousand Weapons'."
+        }
+      ]
+    }
+  ]
+}

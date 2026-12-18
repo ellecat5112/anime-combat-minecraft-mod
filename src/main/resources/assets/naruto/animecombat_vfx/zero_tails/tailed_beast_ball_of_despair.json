@@ -1,0 +1,81 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.ravager.roar",
+      "volume": 1.0,
+      "pitch": 0.6,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "burst",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.4,
+        0
+      ],
+      "particle": "minecraft:sculk_soul",
+      "count": 18,
+      "spread": 0.2,
+      "speed": 0.05
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.4,
+        0
+      ],
+      "speed": 1.8,
+      "lifetime": 22,
+      "head_particle": "minecraft:sculk_soul",
+      "trail_particle": "minecraft:squid_ink",
+      "trail_density": 3,
+      "size": 0.81,
+      "color": "#4A1A6A"
+    },
+    {
+      "type": "burst",
+      "anchor": "target",
+      "delay": 4,
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:squid_ink",
+      "count": 27,
+      "spread": 0.4,
+      "speed": 0.2,
+      "color": "#9A4ABF"
+    },
+    {
+      "type": "ring",
+      "anchor": "target",
+      "delay": 4,
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "start_radius": 0.3,
+      "end_radius": 4.18,
+      "duration": 6,
+      "segments": 18,
+      "color": "#9A4ABF",
+      "tilt": 90
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.35,
+      "shake_ticks": 10,
+      "fov_punch": 0.065,
+      "hitstop": 1,
+      "radius": 12
+    }
+  ]
+}

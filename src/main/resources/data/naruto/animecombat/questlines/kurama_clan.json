@@ -1,0 +1,17 @@
+{
+  "name": "Path of Kurama Clan",
+  "description": "Every step of Kurama Clan: Illusions Made Real, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:kurama_clan/trial",
+    "naruto:kurama_clan/training",
+    "naruto:kurama_clan/awakening",
+    "naruto:kurama_clan/stage_2",
+    "naruto:kurama_clan/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

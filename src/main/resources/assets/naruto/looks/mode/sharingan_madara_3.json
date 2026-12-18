@@ -1,0 +1,24 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sharingan_madara_3_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sharingan_madara_3_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/sharingan_madara_3_2",
+      "texture": "naruto:textures/look/mode/sharingan_madara_3_2.png",
+      "render": "emissive",
+      "color": "#B29A5AFF",
+      "pulse": 0.35
+    }
+  ]
+}

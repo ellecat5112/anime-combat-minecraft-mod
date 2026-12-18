@@ -1,0 +1,16 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sharingan_kamui_1_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sharingan_kamui_1_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    }
+  ]
+}

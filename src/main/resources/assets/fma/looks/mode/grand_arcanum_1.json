@@ -1,0 +1,44 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "fma:textures/look/mode/grand_arcanum_1_0.png",
+      "slim_texture": "fma:textures/look/mode/grand_arcanum_1_0_slim.png",
+      "inflate": 0.04,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "fma:textures/look/mode/grand_arcanum_1_1.png",
+      "slim_texture": "fma:textures/look/mode/grand_arcanum_1_1_slim.png",
+      "inflate": 0.04,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "fma:textures/look/mode/grand_arcanum_1_2.png",
+      "inflate": 0.04,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "fma:textures/look/mode/grand_arcanum_1_3.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "rig",
+      "rig": "fma:rigs/mode/grand_arcanum_1_4",
+      "texture": "fma:textures/look/mode/grand_arcanum_1_4.png",
+      "render": "cutout",
+      "pulse": 0.2
+    },
+    {
+      "kind": "skin",
+      "texture": "fma:textures/look/mode/grand_arcanum_1_5.png",
+      "slim_texture": "fma:textures/look/mode/grand_arcanum_1_5_slim.png",
+      "inflate": 0.015,
+      "render": "translucent"
+    }
+  ]
+}

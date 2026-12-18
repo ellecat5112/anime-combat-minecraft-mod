@@ -1,0 +1,17 @@
+{
+  "name": "Path of Iburi Clan",
+  "description": "Every step of Iburi Clan: Smoke Body, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:iburi/trial",
+    "naruto:iburi/training",
+    "naruto:iburi/awakening",
+    "naruto:iburi/stage_2",
+    "naruto:iburi/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

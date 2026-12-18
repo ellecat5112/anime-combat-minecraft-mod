@@ -1,0 +1,371 @@
+{
+  "name": "Aberrant Release: Yin–Yang Distortion",
+  "description": "An advanced nature unique to its clan that twists Yin–Yang chakra into something unnatural: form without order, life without rule.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/3",
+    "palette/aberrant"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:aberrant/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "distortion_bolt",
+      "name": "Distortion Bolt",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 14,
+        "scale_spirit": 0.012,
+        "effects": "weakness:4:0,nausea:3:0"
+      },
+      "vfx": "naruto:aberrant/distortion_bolt",
+      "tags": [
+        "palette/aberrant",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aberrant/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "warped_flesh",
+      "name": "Warped Flesh",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 40.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 10,
+        "self_effects": "regeneration:6:1"
+      },
+      "vfx": "naruto:aberrant/warped_flesh",
+      "tags": [
+        "palette/aberrant",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aberrant/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "aberrant_burst",
+      "name": "Aberrant Burst",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.6,
+        "damage": 13.9,
+        "scale_spirit": 0.012,
+        "effects": "wither:2:0"
+      },
+      "vfx": "naruto:aberrant/aberrant_burst",
+      "tags": [
+        "palette/aberrant",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aberrant/training",
+          "hint": "Complete the quest 'Aberrant Release: Yin–Yang Distortion — Training'."
+        }
+      ]
+    },
+    {
+      "id": "twisting_coil",
+      "name": "Twisting Coil",
+      "requirements": {
+        "spirit": 58,
+        "hp": 32
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 9,
+        "pull": 1.2,
+        "damage": 7.4,
+        "scale_spirit": 0.012,
+        "effects": "nausea:3:0"
+      },
+      "vfx": "naruto:aberrant/twisting_coil",
+      "tags": [
+        "palette/aberrant",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aberrant/training",
+          "hint": "Complete the quest 'Aberrant Release: Yin–Yang Distortion — Training'."
+        }
+      ]
+    },
+    {
+      "id": "wrong_shape",
+      "name": "Wrong Shape",
+      "requirements": {
+        "spirit": 68,
+        "hp": 36
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 70,
+        "damage": 15.8,
+        "scale_spirit": 0.012,
+        "effects": "weakness:4:0,slowness:3:1"
+      },
+      "vfx": "naruto:aberrant/wrong_shape",
+      "tags": [
+        "palette/aberrant",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aberrant/awakening",
+          "hint": "Complete the quest 'Aberrant Release: Yin–Yang Distortion — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "malformation_wave",
+      "name": "Malformation Wave",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 9.6
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 12,
+        "angle": 70,
+        "damage": 33.6,
+        "scale_spirit": 0.012,
+        "effects": "wither:4:0,weakness:6:0"
+      },
+      "vfx": "naruto:aberrant/malformation_wave",
+      "tags": [
+        "palette/aberrant",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aberrant/awakening"
+        }
+      ]
+    },
+    {
+      "id": "chimera_spawn",
+      "name": "Chimera Spawn",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 18
+      },
+      "cooldown": 720,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:zombie",
+        "count": 3,
+        "duration": 400
+      },
+      "vfx": "naruto:aberrant/chimera_spawn",
+      "tags": [
+        "palette/aberrant",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aberrant/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "yinyang_collapse",
+      "name": "Yin–Yang Collapse",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 12
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 8,
+        "launch": 0.5,
+        "explode": 3,
+        "damage": 50.4,
+        "scale_spirit": 0.012,
+        "effects": "wither:5:1"
+      },
+      "vfx": "naruto:aberrant/yinyang_collapse",
+      "tags": [
+        "palette/aberrant",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aberrant/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "aberrant_flow",
+      "name": "Aberrant Flow",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 16.0
+        },
+        {
+          "stat": "hp",
+          "add": 12.0
+        }
+      ],
+      "aura_vfx": "naruto:aberrant/mode_1_aura",
+      "enter_vfx": "naruto:aberrant/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:aberrant/awakening",
+          "hint": "Complete the quest 'Aberrant Release: Yin–Yang Distortion — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "unbound_form",
+      "name": "Unbound Form",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 26.0
+        },
+        {
+          "stat": "hp",
+          "add": 20.0
+        },
+        {
+          "stat": "defense",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:aberrant/mode_2_aura",
+      "enter_vfx": "naruto:aberrant/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:aberrant/stage_2",
+          "hint": "Complete the quest 'Aberrant Release: Yin–Yang Distortion — Unbound Form'."
+        }
+      ]
+    },
+    {
+      "id": "abomination",
+      "name": "Abomination",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 38.0
+        },
+        {
+          "stat": "hp",
+          "add": 28.0
+        },
+        {
+          "stat": "defense",
+          "add": 16.0
+        }
+      ],
+      "aura_vfx": "naruto:aberrant/mode_3_aura",
+      "enter_vfx": "naruto:aberrant/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:aberrant/stage_3",
+          "hint": "Complete the quest 'Aberrant Release: Yin–Yang Distortion — Abomination'."
+        }
+      ]
+    }
+  ]
+}

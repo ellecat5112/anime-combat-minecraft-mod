@@ -1,0 +1,29 @@
+{
+  "name": "Gnawing Hunger — Trial",
+  "description": "Prove you can wield Gnawing Hunger.",
+  "requirements": {
+    "stamina": 6
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 10,
+      "description": "Reach 10 Stamina"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "jjk:grade4_mouth",
+      "count": 8,
+      "description": "Defeat Grade 4 Curse: Gaping Mouth ×8"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

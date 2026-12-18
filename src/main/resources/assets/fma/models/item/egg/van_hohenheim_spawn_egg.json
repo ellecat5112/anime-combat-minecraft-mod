@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "fma:item/egg/van_hohenheim_spawn_egg"
+  }
+}

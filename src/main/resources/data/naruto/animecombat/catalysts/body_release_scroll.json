@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Body Release: Flesh Shaping",
+  "hint": "A sealed scroll holding all of Body Release: Flesh Shaping. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:body_release"
+    ],
+    "abilities": [
+      "naruto:body_release/stretch_punch",
+      "naruto:body_release/hardened_skin",
+      "naruto:body_release/limb_whip",
+      "naruto:body_release/elastic_slam",
+      "naruto:body_release/body_bullet",
+      "naruto:body_release/thousand_fists",
+      "naruto:body_release/giant_body",
+      "naruto:body_release/reformation"
+    ],
+    "modes": [
+      "naruto:body_release/shaped_body",
+      "naruto:body_release/fluid_form",
+      "naruto:body_release/perfect_body"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Séance",
+  "hint": "Holds all of Séance. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:ogami"
+    ],
+    "abilities": [
+      "jjk:ogami/spirit_wail",
+      "jjk:ogami/ancestral_hand",
+      "jjk:ogami/grave_chant",
+      "jjk:ogami/possession",
+      "jjk:ogami/medium_s_ward",
+      "jjk:ogami/seance_toji_fushiguro"
+    ],
+    "modes": []
+  }
+}

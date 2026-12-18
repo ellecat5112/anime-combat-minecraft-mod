@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/armor/village_head_trousers_0.png",
+      "inflate": 0.28,
+      "render": "cutout"
+    }
+  ]
+}

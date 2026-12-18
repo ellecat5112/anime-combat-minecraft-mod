@@ -1,0 +1,47 @@
+{
+  "name": "Shakuton: Scorch Release — Awakening",
+  "description": "Awaken the first stage of Shakuton: Scorch Release's Mode.",
+  "prerequisites": [
+    "naruto:shakuton/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:shakuton/desiccation",
+      "count": 5,
+      "description": "Use Desiccation 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:shakuton/solar_ring",
+      "count": 5,
+      "description": "Use Solar Ring 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:husk",
+      "count": 12,
+      "description": "Defeat 12 husks"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "name": "Deadly Sentencing",
+  "description": "Hiromi Higuruma, a lawyer whose domain puts the accused on trial before Judgeman. Guilty: confiscation, or the Sword of Extermination.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/4",
+    "palette/judge"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:hiromi_higuruma/trial",
+      "hint": "Complete the quest 'Deadly Sentencing — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "craft": "jjk:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "gavel_strike",
+      "name": "Gavel Strike",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 28
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "knockback": 1.2,
+        "damage": 16.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:hiromi_higuruma/gavel_strike",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hiromi_higuruma/trial",
+          "hint": "Complete the quest 'Deadly Sentencing — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "gavel_swing",
+      "name": "Gavel Swing",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 24.5,
+        "stamina": 14
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 17.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:hiromi_higuruma/gavel_swing",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hiromi_higuruma/trial",
+          "hint": "Complete the quest 'Deadly Sentencing — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "confiscation",
+      "name": "Confiscation",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 24.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 21.9,
+        "scale_spirit": 0.012,
+        "effects": "weakness:6:0,slowness:3:1"
+      },
+      "vfx": "jjk:hiromi_higuruma/confiscation",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hiromi_higuruma/training",
+          "hint": "Complete the quest 'Deadly Sentencing — Training'."
+        }
+      ]
+    },
+    {
+      "id": "objection",
+      "name": "Objection!",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 45.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1.4,
+        "damage": 20.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:hiromi_higuruma/objection",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hiromi_higuruma/training",
+          "hint": "Complete the quest 'Deadly Sentencing — Training'."
+        }
+      ]
+    },
+    {
+      "id": "executioner_s_sword",
+      "name": "Executioner's Sword",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:hiromi_higuruma/executioner_s_sword",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hiromi_higuruma/awakening",
+          "hint": "Complete the quest 'Deadly Sentencing — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "domain_expansion_deadly_sentencing",
+      "name": "Domain Expansion: Deadly Sentencing",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 9,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 400,
+        "block": "minecraft:brown_concrete",
+        "damage": 5.9,
+        "scale_spirit": 0.012,
+        "effects": "weakness:5:0,slowness:3:1",
+        "scatter": "minecraft:dark_oak_planks",
+        "summon": "jjk:judgeman"
+      },
+      "vfx": "jjk:hiromi_higuruma/domain_expansion_deadly_sentencing",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hiromi_higuruma/mastery",
+          "hint": "Complete the quest 'Deadly Sentencing — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

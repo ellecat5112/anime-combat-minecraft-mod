@@ -1,0 +1,43 @@
+{
+  "name": "Yōton: Yang Release — Radiant Body",
+  "description": "Push Yōton: Yang Release's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:yoton_yang/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:yoton_yang/vitality_surge",
+      "count": 3,
+      "description": "Enter Vitality Surge 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:yoton_yang/creation_rebirth",
+      "count": 5,
+      "description": "Use Creation Rebirth 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 22,
+      "description": "Reach 22 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Path of Explosive Teeth",
+  "description": "Every step of Explosive Teeth, from the trial to its mastery.",
+  "steps": [
+    "jjk:iori_hazenoki/trial",
+    "jjk:iori_hazenoki/training",
+    "jjk:iori_hazenoki/awakening",
+    "jjk:iori_hazenoki/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

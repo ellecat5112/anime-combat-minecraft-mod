@@ -1,0 +1,424 @@
+{
+  "name": "Tailed Beast: Zero-Tails",
+  "description": "The spirit born of despair. Feeds on dark emotions and attacks with shadow arms.",
+  "icon": "minecraft:dragon_breath",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/beast",
+    "tier/3",
+    "palette/beast0"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:zero_tails/trial"
+    },
+    {
+      "structure": "naruto:ancient_city",
+      "hint": "Discover a Ancient City."
+    },
+    {
+      "boss": "naruto:zero_tails",
+      "hint": "Defeat Zero-Tails (/function naruto:summon/zero_tails)."
+    },
+    {
+      "craft": "naruto:craft_sculk_catalyst",
+      "hint": "Craft a sculk catalyst."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shadow_arms",
+      "name": "Shadow Arms",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "damage": 4.4,
+        "scale_spirit": 0.012,
+        "effects": "wither:2:0"
+      },
+      "vfx": "naruto:zero_tails/shadow_arms",
+      "tags": [
+        "palette/beast0",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:zero_tails/trial"
+        },
+        {
+          "structure": "naruto:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "naruto:zero_tails",
+          "hint": "Defeat Zero-Tails (/function naruto:summon/zero_tails)."
+        },
+        {
+          "craft": "naruto:craft_sculk_catalyst",
+          "hint": "Craft a sculk catalyst."
+        }
+      ]
+    },
+    {
+      "id": "despair_feast",
+      "name": "Despair Feast",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 27
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 10,
+        "pull": 1.2,
+        "lifesteal": 0.5,
+        "damage": 6.5,
+        "scale_spirit": 0.012,
+        "effects": "weakness:4:0"
+      },
+      "vfx": "naruto:zero_tails/despair_feast",
+      "tags": [
+        "palette/beast0",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:zero_tails/trial"
+        },
+        {
+          "structure": "naruto:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "naruto:zero_tails",
+          "hint": "Defeat Zero-Tails (/function naruto:summon/zero_tails)."
+        },
+        {
+          "craft": "naruto:craft_sculk_catalyst",
+          "hint": "Craft a sculk catalyst."
+        }
+      ]
+    },
+    {
+      "id": "dark_sphere",
+      "name": "Dark Sphere",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 27.3
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "damage": 21.1,
+        "scale_spirit": 0.012,
+        "effects": "darkness:5:0,wither:3:0"
+      },
+      "vfx": "naruto:zero_tails/dark_sphere",
+      "tags": [
+        "palette/beast0",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:zero_tails/training",
+          "hint": "Complete the quest 'Tailed Beast: Zero-Tails — Training'."
+        }
+      ]
+    },
+    {
+      "id": "shade_coil",
+      "name": "Shade Coil",
+      "requirements": {
+        "spirit": 58,
+        "hp": 32
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:black_concrete",
+        "damage": 7.4,
+        "scale_spirit": 0.012,
+        "effects": "darkness:5:0"
+      },
+      "vfx": "naruto:zero_tails/shade_coil",
+      "tags": [
+        "palette/beast0",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:zero_tails/training",
+          "hint": "Complete the quest 'Tailed Beast: Zero-Tails — Training'."
+        }
+      ]
+    },
+    {
+      "id": "grudge_wave",
+      "name": "Grudge Wave",
+      "requirements": {
+        "spirit": 68,
+        "hp": 36
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 9,
+        "angle": 70,
+        "damage": 15.8,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0,darkness:4:0"
+      },
+      "vfx": "naruto:zero_tails/grudge_wave",
+      "tags": [
+        "palette/beast0",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:zero_tails/awakening",
+          "hint": "Complete the quest 'Tailed Beast: Zero-Tails — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "shadow_arms_barrage",
+      "name": "Shadow Arms Barrage",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 9.6
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 12,
+        "spread": 24,
+        "range": 32.6,
+        "damage": 12.3,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:1"
+      },
+      "vfx": "naruto:zero_tails/shadow_arms_barrage",
+      "tags": [
+        "palette/beast0",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:zero_tails/awakening"
+        }
+      ]
+    },
+    {
+      "id": "darkness_feast",
+      "name": "Darkness Feast",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 14.4
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 8,
+        "duration": 100,
+        "interval": 20,
+        "lifesteal": 0.4,
+        "damage": 9.6,
+        "scale_spirit": 0.012,
+        "effects": "darkness:5:0,wither:3:0"
+      },
+      "vfx": "naruto:zero_tails/darkness_feast",
+      "tags": [
+        "palette/beast0",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:zero_tails/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "tailed_beast_ball_of_despair",
+      "name": "Tailed Beast Ball of Despair",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 6
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 4,
+        "radius": 6,
+        "damage": 50.4,
+        "scale_spirit": 0.012,
+        "effects": "wither:6:1"
+      },
+      "vfx": "naruto:zero_tails/tailed_beast_ball_of_despair",
+      "tags": [
+        "palette/beast0",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:zero_tails/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "jinchuriki_cloak",
+      "name": "Jinchūriki Cloak",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 11
+        },
+        {
+          "stat": "hp",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        },
+        {
+          "stat": "hp",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:zero_tails/mode_1_aura",
+      "enter_vfx": "naruto:zero_tails/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:zero_tails/awakening",
+          "hint": "Complete the quest 'Tailed Beast: Zero-Tails — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "shadow_hunger",
+      "name": "Shadow Hunger",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 26.0
+        },
+        {
+          "stat": "hp",
+          "add": 22.0
+        },
+        {
+          "stat": "defense",
+          "add": 14.0
+        }
+      ],
+      "aura_vfx": "naruto:zero_tails/mode_2_aura",
+      "enter_vfx": "naruto:zero_tails/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:zero_tails/stage_2",
+          "hint": "Complete the quest 'Tailed Beast: Zero-Tails — Shadow Hunger'."
+        }
+      ]
+    },
+    {
+      "id": "zero_tails_unleashed",
+      "name": "Zero-Tails Unleashed",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 29
+        },
+        {
+          "stat": "hp",
+          "add": 18
+        },
+        {
+          "stat": "defense",
+          "add": 18
+        },
+        {
+          "stat": "hp",
+          "add": 18
+        }
+      ],
+      "aura_vfx": "naruto:zero_tails/mode_3_aura",
+      "enter_vfx": "naruto:zero_tails/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:zero_tails/stage_3",
+          "hint": "Complete the quest 'Tailed Beast: Zero-Tails — Zero-Tails Unleashed'."
+        },
+        {
+          "boss": "naruto:zero_tails",
+          "count": 2,
+          "hint": "Defeat Zero-Tails twice."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Shurikenjutsu Tools (Rare)",
+  "description": "Ninja tools of the shurikenjutsu tools family, tier 2.",
+  "icon": "naruto:fuma_shuriken",
+  "requirements": {
+    "stamina": 25,
+    "spirit": 15
+  },
+  "items": [
+    "#naruto:weapons/shurikenjutsu_t2"
+  ],
+  "damage_bonus": 1.0,
+  "synergies": [
+    {
+      "power": "naruto:bukijutsu",
+      "damage_multiplier": 1.16
+    },
+    {
+      "power": "naruto:bakuton",
+      "damage_multiplier": 1.16
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:academy/shurikenjutsu",
+      "hint": "Complete the Academy lesson: Shurikenjutsu Tools."
+    },
+    {
+      "structure": "naruto:pillager_outpost",
+      "hint": "Discover a Pillager Outpost."
+    }
+  ]
+}

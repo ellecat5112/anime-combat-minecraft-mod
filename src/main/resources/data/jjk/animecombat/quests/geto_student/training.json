@@ -1,0 +1,34 @@
+{
+  "name": "Cursed Spirit Manipulation: Student — Training",
+  "description": "Drill the basics of Cursed Spirit Manipulation: Student.",
+  "prerequisites": [
+    "jjk:geto_student/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:geto_student/release_grade_2_curse",
+      "count": 10,
+      "description": "Use Release: Grade 2 Curse 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:geto_student/release_wormy_curse",
+      "count": 6,
+      "description": "Use Release: Wormy Curse 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

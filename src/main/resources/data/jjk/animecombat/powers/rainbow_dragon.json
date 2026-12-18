@@ -1,0 +1,206 @@
+{
+  "name": "Unbreakable Coil",
+  "description": "A dragon-shaped curse once kept by Suguru Geto, prized for being harder than anything else in his collection.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "hp": 40
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/3",
+    "palette/star"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:rainbow_dragon/trial",
+      "hint": "Complete the quest 'Unbreakable Coil — Trial'."
+    },
+    {
+      "structure": "jjk:ruined_portal",
+      "hint": "Discover a Ruined Portal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "coiling_charge",
+      "name": "Coiling Charge",
+      "requirements": {
+        "hp": 40
+      },
+      "costs": {
+        "stamina": 28.8
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 19.2,
+        "scale_hp": 0.012
+      },
+      "vfx": "jjk:rainbow_dragon/coiling_charge",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rainbow_dragon/trial",
+          "hint": "Complete the quest 'Unbreakable Coil — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        }
+      ]
+    },
+    {
+      "id": "prism_breath",
+      "name": "Prism Breath",
+      "requirements": {
+        "hp": 44
+      },
+      "costs": {
+        "stamina": 39
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "damage": 16.8,
+        "scale_hp": 0.012
+      },
+      "vfx": "jjk:rainbow_dragon/prism_breath",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rainbow_dragon/trial",
+          "hint": "Complete the quest 'Unbreakable Coil — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        }
+      ]
+    },
+    {
+      "id": "tail_lash",
+      "name": "Tail Lash",
+      "requirements": {
+        "hp": 50
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 7,
+        "angle": 70,
+        "knockback": 1.5,
+        "damage": 13.9,
+        "scale_hp": 0.012
+      },
+      "vfx": "jjk:rainbow_dragon/tail_lash",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rainbow_dragon/training",
+          "hint": "Complete the quest 'Unbreakable Coil — Training'."
+        }
+      ]
+    },
+    {
+      "id": "scale_barrage",
+      "name": "Scale Barrage",
+      "requirements": {
+        "hp": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "stamina": 33
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "damage": 5.5,
+        "scale_hp": 0.012
+      },
+      "vfx": "jjk:rainbow_dragon/scale_barrage",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rainbow_dragon/training",
+          "hint": "Complete the quest 'Unbreakable Coil — Training'."
+        }
+      ]
+    },
+    {
+      "id": "diamond_hide",
+      "name": "Diamond Hide",
+      "requirements": {
+        "hp": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "stamina": 49.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "resistance:10:2"
+      },
+      "vfx": "jjk:rainbow_dragon/diamond_hide",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rainbow_dragon/awakening",
+          "hint": "Complete the quest 'Unbreakable Coil — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "rainbow_rampage",
+      "name": "Rainbow Rampage",
+      "requirements": {
+        "hp": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 6.1,
+        "knockback": 2,
+        "launch": 0.8,
+        "damage": 34.2,
+        "scale_hp": 0.012
+      },
+      "vfx": "jjk:rainbow_dragon/rainbow_rampage",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rainbow_dragon/mastery",
+          "hint": "Complete the quest 'Unbreakable Coil — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

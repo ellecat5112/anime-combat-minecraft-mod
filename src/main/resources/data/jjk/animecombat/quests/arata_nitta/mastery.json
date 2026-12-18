@@ -1,0 +1,36 @@
+{
+  "name": "Wound Lock — Mastery",
+  "description": "Master Wound Lock and unlock its ultimate technique: Triage Ward.",
+  "prerequisites": [
+    "jjk:arata_nitta/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:arata_nitta/fall_back",
+      "count": 5,
+      "description": "Use Fall Back 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "jjk:spar",
+      "count": 3,
+      "description": "Spar with sorcerers until they yield (3)"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

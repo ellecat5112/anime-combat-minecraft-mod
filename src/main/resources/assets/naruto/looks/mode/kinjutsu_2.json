@@ -1,0 +1,37 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/kinjutsu_2_0.png",
+      "slim_texture": "naruto:textures/look/mode/kinjutsu_2_0_slim.png",
+      "inflate": 0.03,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/kinjutsu_2_1.png",
+      "slim_texture": "naruto:textures/look/mode/kinjutsu_2_1_slim.png",
+      "inflate": 0.015,
+      "render": "translucent"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/kinjutsu_2_2.png",
+      "slim_texture": "naruto:textures/look/mode/kinjutsu_2_2_slim.png",
+      "inflate": 0.04,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/kinjutsu_2_3.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/kinjutsu_2_4.png",
+      "inflate": 0.03,
+      "render": "glow"
+    }
+  ]
+}

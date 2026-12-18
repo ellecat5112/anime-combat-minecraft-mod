@@ -1,0 +1,43 @@
+{
+  "name": "Rinha Clan: Chakra Leech — Borrowed Strength",
+  "description": "Push Rinha Clan: Chakra Leech's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:rinha/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:rinha/rinha_hunger",
+      "count": 3,
+      "description": "Enter Rinha Hunger 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:rinha/total_siphon",
+      "count": 5,
+      "description": "Use Total Siphon 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 34,
+      "description": "Reach 34 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    }
+  ]
+}

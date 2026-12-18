@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Rot Tongue",
+  "hint": "Holds all of Rot Tongue. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:rozetsu"
+    ],
+    "abilities": [
+      "jjk:rozetsu/tongue_lash",
+      "jjk:rozetsu/spoil",
+      "jjk:rozetsu/bile_pool",
+      "jjk:rozetsu/rotten_hold",
+      "jjk:rozetsu/decay_burst",
+      "jjk:rozetsu/total_rot"
+    ],
+    "modes": []
+  }
+}

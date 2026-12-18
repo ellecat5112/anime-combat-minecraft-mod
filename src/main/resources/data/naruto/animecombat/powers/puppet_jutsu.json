@@ -1,0 +1,381 @@
+{
+  "name": "Kugutsu no Jutsu: Puppet Jutsu",
+  "description": "Chakra threads controlling armed puppets packed with blades, poison and traps.",
+  "icon": "minecraft:book",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/jutsu",
+    "tier/2",
+    "palette/puppet"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:puppet_jutsu/trial"
+    },
+    {
+      "structure": "naruto:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "puppet_blade_barrage",
+      "name": "Puppet Blade Barrage",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "damage": 3.2,
+        "scale_spirit": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "naruto:puppet_jutsu/puppet_blade_barrage",
+      "tags": [
+        "palette/puppet",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:puppet_jutsu/trial"
+        },
+        {
+          "structure": "naruto:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "chakra_threads",
+      "name": "Chakra Threads",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 10,
+        "pull": 1.2,
+        "damage": 4.7,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:1"
+      },
+      "vfx": "naruto:puppet_jutsu/chakra_threads",
+      "tags": [
+        "palette/puppet",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:puppet_jutsu/trial"
+        },
+        {
+          "structure": "naruto:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "puppet_guard",
+      "name": "Puppet Guard",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 42.5
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:iron_golem",
+        "count": 1,
+        "duration": 300,
+        "health": 50
+      },
+      "vfx": "naruto:puppet_jutsu/puppet_guard",
+      "tags": [
+        "palette/puppet",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:puppet_jutsu/training",
+          "hint": "Complete the quest 'Kugutsu no Jutsu: Puppet Jutsu — Training'."
+        }
+      ]
+    },
+    {
+      "id": "poison_fog_puppet",
+      "name": "Poison Fog Puppet",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 37.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "damage": 2.7,
+        "scale_spirit": 0.012,
+        "effects": "poison:4:0"
+      },
+      "vfx": "naruto:puppet_jutsu/poison_fog_puppet",
+      "tags": [
+        "palette/puppet",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:puppet_jutsu/training",
+          "hint": "Complete the quest 'Kugutsu no Jutsu: Puppet Jutsu — Training'."
+        }
+      ]
+    },
+    {
+      "id": "iron_maiden",
+      "name": "Iron Maiden",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 37.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:oak_planks",
+        "damage": 11.5,
+        "scale_spirit": 0.012,
+        "effects": "wither:2:0"
+      },
+      "vfx": "naruto:puppet_jutsu/iron_maiden",
+      "tags": [
+        "palette/puppet",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:puppet_jutsu/awakening",
+          "hint": "Complete the quest 'Kugutsu no Jutsu: Puppet Jutsu — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "red_secret_technique_puppet_pair",
+      "name": "Red Secret Technique: Puppet Pair",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 15
+      },
+      "cooldown": 720,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:iron_golem",
+        "count": 2,
+        "duration": 500,
+        "health": 70
+      },
+      "vfx": "naruto:puppet_jutsu/red_secret_technique_puppet_pair",
+      "tags": [
+        "palette/puppet",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:puppet_jutsu/awakening"
+        }
+      ]
+    },
+    {
+      "id": "black_secret_technique_machine",
+      "name": "Black Secret Technique: Machine",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 8
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 12,
+        "spread": 24,
+        "range": 32.6,
+        "damage": 10.2,
+        "scale_spirit": 0.012,
+        "effects": "poison:4:0"
+      },
+      "vfx": "naruto:puppet_jutsu/black_secret_technique_machine",
+      "tags": [
+        "palette/puppet",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:puppet_jutsu/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "hundred_puppet_performance",
+      "name": "Hundred Puppet Performance",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 12
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 8,
+        "duration": 120,
+        "interval": 10,
+        "damage": 7.8,
+        "scale_spirit": 0.012,
+        "effects": "poison:4:1"
+      },
+      "vfx": "naruto:puppet_jutsu/hundred_puppet_performance",
+      "tags": [
+        "palette/puppet",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:puppet_jutsu/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "puppet_master",
+      "name": "Puppet Master",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 8
+        },
+        {
+          "stat": "stamina",
+          "add": 4
+        },
+        {
+          "stat": "defense",
+          "add": 2
+        }
+      ],
+      "aura_vfx": "naruto:puppet_jutsu/mode_1_aura",
+      "enter_vfx": "naruto:puppet_jutsu/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:puppet_jutsu/awakening",
+          "hint": "Complete the quest 'Kugutsu no Jutsu: Puppet Jutsu — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "human_puppet_body",
+      "name": "Human Puppet Body",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 16.0
+        },
+        {
+          "stat": "spirit",
+          "add": 12.0
+        }
+      ],
+      "aura_vfx": "naruto:puppet_jutsu/mode_2_aura",
+      "enter_vfx": "naruto:puppet_jutsu/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:puppet_jutsu/stage_2",
+          "hint": "Complete the quest 'Kugutsu no Jutsu: Puppet Jutsu — Human Puppet Body'."
+        }
+      ]
+    },
+    {
+      "id": "hundred_puppet_army",
+      "name": "Hundred Puppet Army",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "stamina",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:puppet_jutsu/mode_3_aura",
+      "enter_vfx": "naruto:puppet_jutsu/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:puppet_jutsu/stage_3",
+          "hint": "Complete the quest 'Kugutsu no Jutsu: Puppet Jutsu — Hundred Puppet Army'."
+        }
+      ]
+    }
+  ]
+}

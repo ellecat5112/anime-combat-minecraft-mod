@@ -1,0 +1,110 @@
+{
+  "name": "Divergent Fist › Black Flash",
+  "description": "Cursed energy that lags a beat behind the fist, hitting twice. Land it within a millionth of a second of the blow and space warps: Black Flash, 2.5 times the power, and you enter the zone.",
+  "icon": "minecraft:book",
+  "requirements": {
+    "stamina": 5
+  },
+  "tags": [
+    "jjk/extra",
+    "tier/2",
+    "palette/blackflash",
+    "animecombat:universal"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:divergent_fist/trial",
+      "hint": "Complete the quest 'Divergent Fist › Black Flash — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "divergent_fist",
+      "name": "Divergent Fist",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 10.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:divergent_fist/divergent_fist",
+      "tags": [
+        "category/extra"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:divergent_fist/trial",
+          "hint": "Complete the quest 'Divergent Fist › Black Flash — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "black_flash",
+      "name": "Black Flash",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 22.5
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "knockback": 1.6,
+        "damage": 31.3,
+        "scale_stamina": 0.012,
+        "self_effects": "strength:12:1"
+      },
+      "vfx": "jjk:divergent_fist/black_flash",
+      "tags": [
+        "category/extra"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:divergent_fist/trial",
+          "hint": "Complete the quest 'Divergent Fist › Black Flash — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "consecutive_black_flash",
+      "name": "Consecutive Black Flash",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 25
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 4,
+        "spread": 10,
+        "range": 5,
+        "damage": 6.7,
+        "scale_stamina": 0.012,
+        "self_effects": "strength:15:2"
+      },
+      "vfx": "jjk:divergent_fist/consecutive_black_flash",
+      "tags": [
+        "category/extra"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:divergent_fist/training",
+          "hint": "Complete the quest 'Divergent Fist › Black Flash — Training'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

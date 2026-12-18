@@ -1,0 +1,199 @@
+{
+  "name": "Paper Wards",
+  "description": "A jujutsu sorcerer whose technique the series has not shown; these paper talismans are the pack's own. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/2",
+    "palette/barrier",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:chiharu_miyaguni/trial",
+      "hint": "Complete the quest 'Paper Wards — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "talisman_throw",
+      "name": "Talisman Throw",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 4,
+        "spread": 24,
+        "range": 24,
+        "damage": 3.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:chiharu_miyaguni/talisman_throw",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:chiharu_miyaguni/trial",
+          "hint": "Complete the quest 'Paper Wards — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "ward_wall",
+      "name": "Ward Wall",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 25
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 5,
+        "height": 3,
+        "duration": 100,
+        "block": "minecraft:white_concrete",
+        "damage": 3.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:chiharu_miyaguni/ward_wall",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:chiharu_miyaguni/trial",
+          "hint": "Complete the quest 'Paper Wards — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "binding_tag",
+      "name": "Binding Tag",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 17.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 11.8,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "jjk:chiharu_miyaguni/binding_tag",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:chiharu_miyaguni/training",
+          "hint": "Complete the quest 'Paper Wards — Training'."
+        }
+      ]
+    },
+    {
+      "id": "paper_shield",
+      "name": "Paper Shield",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 38.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 8
+      },
+      "vfx": "jjk:chiharu_miyaguni/paper_shield",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:chiharu_miyaguni/training",
+          "hint": "Complete the quest 'Paper Wards — Training'."
+        }
+      ]
+    },
+    {
+      "id": "exorcise",
+      "name": "Exorcise",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "damage": 11.5,
+        "scale_spirit": 0.012,
+        "effects": "weakness:3:0"
+      },
+      "vfx": "jjk:chiharu_miyaguni/exorcise",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:chiharu_miyaguni/awakening",
+          "hint": "Complete the quest 'Paper Wards — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "thousand_talismans",
+      "name": "Thousand Talismans",
+      "requirements": {
+        "spirit": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 50,
+        "range": 32.6,
+        "damage": 9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:chiharu_miyaguni/thousand_talismans",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:chiharu_miyaguni/mastery",
+          "hint": "Complete the quest 'Paper Wards — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

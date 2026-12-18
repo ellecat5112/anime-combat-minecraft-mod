@@ -1,0 +1,43 @@
+{
+  "name": "Ranmaru's Clan: Penetrating Sight — Chakra Map",
+  "description": "Push Ranmaru's Clan: Penetrating Sight's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:ranmaru/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:ranmaru/sensory_sight",
+      "count": 3,
+      "description": "Enter Sensory Sight 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:ranmaru/weak_point_volley",
+      "count": 5,
+      "description": "Use Weak Point Volley 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 34,
+      "description": "Reach 34 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Religion — Awakening",
+  "description": "Draw out the rest of Religion.",
+  "prerequisites": [
+    "fma:religion/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "fma:religion/divine_light",
+      "count": 5,
+      "description": "Use Divine Light 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "fma:religion/zealot_s_fervour",
+      "count": 5,
+      "description": "Use Zealot's Fervour 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

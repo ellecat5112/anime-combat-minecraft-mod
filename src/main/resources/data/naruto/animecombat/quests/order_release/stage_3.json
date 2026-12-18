@@ -1,0 +1,43 @@
+{
+  "name": "Order Release: Pure Law — Absolute Order",
+  "description": "Push Order Release: Pure Law's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:order_release/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:order_release/golden_law",
+      "count": 3,
+      "description": "Enter Golden Law 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:order_release/sanctuary",
+      "count": 5,
+      "description": "Use Sanctuary 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:defense",
+      "count": 83,
+      "description": "Reach 83 Defense"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 42,
+      "description": "Reach 42 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

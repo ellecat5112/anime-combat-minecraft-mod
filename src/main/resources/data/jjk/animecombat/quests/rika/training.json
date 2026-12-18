@@ -1,0 +1,34 @@
+{
+  "name": "Queen of Curses — Training",
+  "description": "Drill the basics of Queen of Curses.",
+  "prerequisites": [
+    "jjk:rika/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:rika/rika_s_grasp",
+      "count": 10,
+      "description": "Use Rika's Grasp 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:rika/cursed_energy_ray",
+      "count": 6,
+      "description": "Use Cursed Energy Ray 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Toad — Awakening",
+  "description": "Draw out the rest of Toad.",
+  "prerequisites": [
+    "jjk:toad/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:toad/croak",
+      "count": 5,
+      "description": "Use Croak 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:toad/swallow",
+      "count": 5,
+      "description": "Use Swallow 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 14,
+      "description": "Reach 14 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

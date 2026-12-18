@@ -1,0 +1,15 @@
+{
+  "name": "Path of Hound Synthesis",
+  "description": "Every step of Hound Synthesis, from the trial to its mastery.",
+  "steps": [
+    "fma:chimera_dog/trial",
+    "fma:chimera_dog/training",
+    "fma:chimera_dog/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

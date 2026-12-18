@@ -1,0 +1,40 @@
+{
+  "name": "Rat King's Plague — Awakening",
+  "description": "Draw out the rest of Rat King's Plague.",
+  "prerequisites": [
+    "jjk:grade1_rat/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:grade1_rat/miasma",
+      "count": 5,
+      "description": "Use Miasma 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:grade1_rat/gnaw",
+      "count": 5,
+      "description": "Use Gnaw 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

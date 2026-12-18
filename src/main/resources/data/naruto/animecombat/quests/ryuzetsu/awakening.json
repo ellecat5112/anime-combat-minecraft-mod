@@ -1,0 +1,47 @@
+{
+  "name": "Ryūzetsu Clan: Dragon Life Reincarnation — Awakening",
+  "description": "Awaken the first stage of Ryūzetsu Clan: Dragon Life Reincarnation's Mode.",
+  "prerequisites": [
+    "naruto:ryuzetsu/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:ryuzetsu/water_release_dragon_tail",
+      "count": 5,
+      "description": "Use Water Release: Dragon Tail 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:ryuzetsu/tidal_bind",
+      "count": 5,
+      "description": "Use Tidal Bind 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:drowned",
+      "count": 14,
+      "description": "Defeat 14 drowneds"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

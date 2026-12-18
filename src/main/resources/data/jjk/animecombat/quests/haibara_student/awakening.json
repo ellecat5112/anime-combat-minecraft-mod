@@ -1,0 +1,40 @@
+{
+  "name": "Sunny Fist — Awakening",
+  "description": "Draw out the rest of Sunny Fist.",
+  "prerequisites": [
+    "jjk:haibara_student/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:haibara_student/can_do_spirit",
+      "count": 5,
+      "description": "Use Can-Do Spirit 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:haibara_student/charge",
+      "count": 5,
+      "description": "Use Charge! 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

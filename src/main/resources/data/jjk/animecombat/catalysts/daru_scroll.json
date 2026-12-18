@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Simurian Arts: Daru",
+  "hint": "Holds all of Simurian Arts: Daru. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:daru"
+    ],
+    "abilities": [
+      "jjk:daru/alien_punch",
+      "jjk:daru/leap",
+      "jjk:daru/ground_slam",
+      "jjk:daru/grapple",
+      "jjk:daru/carapace",
+      "jjk:daru/daru_crusher"
+    ],
+    "modes": []
+  }
+}

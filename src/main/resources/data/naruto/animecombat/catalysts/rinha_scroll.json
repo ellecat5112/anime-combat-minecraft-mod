@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Rinha Clan: Chakra Leech",
+  "hint": "A sealed scroll holding all of Rinha Clan: Chakra Leech. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:rinha"
+    ],
+    "abilities": [
+      "naruto:rinha/chakra_draining_touch",
+      "naruto:rinha/leech_field",
+      "naruto:rinha/stolen_face",
+      "naruto:rinha/drain_lash",
+      "naruto:rinha/siphon_bolt",
+      "naruto:rinha/total_siphon",
+      "naruto:rinha/copied_technique",
+      "naruto:rinha/chakra_famine"
+    ],
+    "modes": [
+      "naruto:rinha/rinha_hunger",
+      "naruto:rinha/borrowed_strength",
+      "naruto:rinha/perfect_mimic"
+    ]
+  }
+}

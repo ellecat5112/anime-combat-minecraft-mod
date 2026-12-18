@@ -1,0 +1,16 @@
+{
+  "name": "Path of Sky Manipulation",
+  "description": "Every step of Sky Manipulation, from the trial to its mastery.",
+  "steps": [
+    "jjk:takako_uro/trial",
+    "jjk:takako_uro/training",
+    "jjk:takako_uro/awakening",
+    "jjk:takako_uro/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

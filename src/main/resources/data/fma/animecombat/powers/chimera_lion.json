@@ -1,0 +1,138 @@
+{
+  "name": "Lion Synthesis",
+  "description": "A soldier fused with a lion. The beast takes over when he lets it, and he heals fast.",
+  "icon": "minecraft:lead",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "fma/chimera",
+    "tier/2",
+    "palette/chimera"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:chimera_lion/trial",
+      "hint": "Complete the quest 'Lion Synthesis — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "rending_claw",
+      "name": "Rending Claw",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 15
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "damage": 13,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:chimera_lion/rending_claw",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_lion/trial",
+          "hint": "Complete the quest 'Lion Synthesis — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "roar",
+      "name": "Roar",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 27.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1.2,
+        "damage": 9.4,
+        "scale_stamina": 0.012,
+        "effects": "weakness:3:0"
+      },
+      "vfx": "fma:chimera_lion/roar",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_lion/trial",
+          "hint": "Complete the quest 'Lion Synthesis — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "leaping_strike",
+      "name": "Leaping Strike",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 27.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 8,
+        "radius": 3,
+        "damage": 13.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:chimera_lion/leaping_strike",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_lion/training",
+          "hint": "Complete the quest 'Lion Synthesis — Training'."
+        }
+      ]
+    },
+    {
+      "id": "king_of_beasts",
+      "name": "King of Beasts",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 20,
+        "range": 6,
+        "damage": 7.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:chimera_lion/king_of_beasts",
+      "tags": [
+        "category/chimera",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_lion/mastery",
+          "hint": "Complete the quest 'Lion Synthesis — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

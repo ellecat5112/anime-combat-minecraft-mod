@@ -1,0 +1,21 @@
+{
+  "name": "Technique Scroll: Alchemy: Understanding, Deconstruction, Reconstruction",
+  "hint": "Holds all of Alchemy: Understanding, Deconstruction, Reconstruction. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "unlocks": {
+    "powers": [
+      "fma:alchemy"
+    ],
+    "abilities": [
+      "fma:alchemy/earth_spike",
+      "fma:alchemy/stone_wall",
+      "fma:alchemy/transmuted_spear",
+      "fma:alchemy/pit",
+      "fma:alchemy/grand_transmutation"
+    ],
+    "modes": []
+  }
+}

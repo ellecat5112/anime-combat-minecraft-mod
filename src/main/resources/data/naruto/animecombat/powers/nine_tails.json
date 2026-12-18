@@ -1,0 +1,558 @@
+{
+  "name": "Tailed Beast: Kurama the Nine-Tails",
+  "description": "The nine-tailed fox: overwhelming chakra, chakra arms and the strongest tailed beast ball.",
+  "icon": "minecraft:dragon_breath",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/beast",
+    "tier/3",
+    "palette/beast9"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:nine_tails/trial"
+    },
+    {
+      "structure": "naruto:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "boss": "naruto:kurama",
+      "hint": "Defeat Kurama the Nine-Tails (/function naruto:summon/kurama)."
+    },
+    {
+      "craft": "naruto:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "chakra_arm_swipe",
+      "name": "Chakra Arm Swipe",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 7,
+        "angle": 70,
+        "knockback": 1.6,
+        "damage": 12,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:nine_tails/chakra_arm_swipe",
+      "tags": [
+        "palette/beast9",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:nine_tails/trial"
+        },
+        {
+          "structure": "naruto:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "boss": "naruto:kurama",
+          "hint": "Defeat Kurama the Nine-Tails (/function naruto:summon/kurama)."
+        },
+        {
+          "craft": "naruto:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "fox_fire_claws",
+      "name": "Fox Fire Claws",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 21,
+        "stamina": 12
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "fire_seconds": 3,
+        "knockback": 1.2,
+        "damage": 13,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:nine_tails/fox_fire_claws",
+      "tags": [
+        "palette/beast9",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:nine_tails/trial"
+        },
+        {
+          "structure": "naruto:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "boss": "naruto:kurama",
+          "hint": "Defeat Kurama the Nine-Tails (/function naruto:summon/kurama)."
+        },
+        {
+          "craft": "naruto:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "chakra_shroud_roar",
+      "name": "Chakra Shroud Roar",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 6,
+        "knockback": 2,
+        "damage": 13.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:nine_tails/chakra_shroud_roar",
+      "tags": [
+        "palette/beast9",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:nine_tails/training",
+          "hint": "Complete the quest 'Tailed Beast: Kurama the Nine-Tails — Training'."
+        }
+      ]
+    },
+    {
+      "id": "tailed_beast_bullet",
+      "name": "Tailed Beast Bullet",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 31.2
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "explode": 2,
+        "damage": 22.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:nine_tails/tailed_beast_bullet",
+      "tags": [
+        "palette/beast9",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:nine_tails/training",
+          "hint": "Complete the quest 'Tailed Beast: Kurama the Nine-Tails — Training'."
+        }
+      ]
+    },
+    {
+      "id": "nine_tailed_grasp",
+      "name": "Nine-Tailed Grasp",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 12,
+        "pull": 1.2,
+        "damage": 7.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:nine_tails/nine_tailed_grasp",
+      "tags": [
+        "palette/beast9",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:nine_tails/awakening",
+          "hint": "Complete the quest 'Tailed Beast: Kurama the Nine-Tails — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "rasengan_chakra_arms",
+      "name": "Rasengan: Chakra Arms",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 9.6
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 32.6,
+        "knockback": 1.2,
+        "damage": 12.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:nine_tails/rasengan_chakra_arms",
+      "tags": [
+        "palette/beast9",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:nine_tails/awakening"
+        }
+      ]
+    },
+    {
+      "id": "mini_tailed_beast_ball",
+      "name": "Mini Tailed Beast Ball",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 6
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 3,
+        "damage": 44.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:nine_tails/mini_tailed_beast_ball",
+      "tags": [
+        "palette/beast9",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:nine_tails/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "tailed_beast_rasengan",
+      "name": "Tailed Beast Rasengan",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 12
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 7,
+        "launch": 0.5,
+        "explode": 3,
+        "damage": 50.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:nine_tails/tailed_beast_rasengan",
+      "tags": [
+        "palette/beast9",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:nine_tails/stage_3"
+        }
+      ]
+    },
+    {
+      "id": "super_tailed_beast_rasenshuriken",
+      "name": "Super Tailed Beast Rasenshuriken",
+      "mode_stage": 4,
+      "requirements": {
+        "spirit": 62,
+        "mode": 46
+      },
+      "costs": {
+        "mode": 42,
+        "spirit": 6
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 4,
+        "radius": 7,
+        "damage": 56,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "naruto:nine_tails/super_tailed_beast_rasenshuriken",
+      "tags": [
+        "palette/beast9",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:nine_tails/stage_4"
+        }
+      ]
+    },
+    {
+      "id": "kurama_link_baryon_strike",
+      "name": "Kurama Link: Baryon Strike",
+      "mode_stage": 5,
+      "requirements": {
+        "spirit": 66,
+        "mode": 54
+      },
+      "costs": {
+        "mode": 48,
+        "spirit": 7.2
+      },
+      "cooldown": 57,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 18,
+        "lifesteal": 0.5,
+        "damage": 60,
+        "scale_spirit": 0.012,
+        "effects": "wither:4:1"
+      },
+      "vfx": "naruto:nine_tails/kurama_link_baryon_strike",
+      "tags": [
+        "palette/beast9",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:nine_tails/stage_5"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "jinchuriki_cloak",
+      "name": "Jinchūriki Cloak",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 11
+        },
+        {
+          "stat": "stamina",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        },
+        {
+          "stat": "hp",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:nine_tails/mode_1_aura",
+      "enter_vfx": "naruto:nine_tails/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:nine_tails/awakening",
+          "hint": "Complete the quest 'Tailed Beast: Kurama the Nine-Tails — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "version_1_one_tail",
+      "name": "Version 1: One Tail",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "stamina",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 12
+        },
+        {
+          "stat": "hp",
+          "add": 12
+        }
+      ],
+      "aura_vfx": "naruto:nine_tails/mode_2_aura",
+      "enter_vfx": "naruto:nine_tails/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:nine_tails/stage_2",
+          "hint": "Complete the quest 'Tailed Beast: Kurama the Nine-Tails — Version 1: One Tail'."
+        }
+      ]
+    },
+    {
+      "id": "version_2_four_tails",
+      "name": "Version 2: Four Tails",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 29
+        },
+        {
+          "stat": "stamina",
+          "add": 18
+        },
+        {
+          "stat": "defense",
+          "add": 18
+        },
+        {
+          "stat": "hp",
+          "add": 18
+        }
+      ],
+      "aura_vfx": "naruto:nine_tails/mode_3_aura",
+      "enter_vfx": "naruto:nine_tails/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:nine_tails/stage_3",
+          "hint": "Complete the quest 'Tailed Beast: Kurama the Nine-Tails — Version 2: Four Tails'."
+        }
+      ]
+    },
+    {
+      "id": "nine_tails_chakra_mode",
+      "name": "Nine-Tails Chakra Mode",
+      "requirements": {
+        "mode": 46,
+        "spirit": 64
+      },
+      "entry_cost": 50,
+      "drain": 7.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 38
+        },
+        {
+          "stat": "stamina",
+          "add": 24
+        },
+        {
+          "stat": "defense",
+          "add": 24
+        },
+        {
+          "stat": "hp",
+          "add": 24
+        }
+      ],
+      "aura_vfx": "naruto:nine_tails/mode_4_aura",
+      "enter_vfx": "naruto:nine_tails/mode_4_enter",
+      "unlock": [
+        {
+          "quest": "naruto:nine_tails/stage_4",
+          "hint": "Complete the quest 'Tailed Beast: Kurama the Nine-Tails — Nine-Tails Chakra Mode'."
+        }
+      ]
+    },
+    {
+      "id": "kurama_link_mode",
+      "name": "Kurama Link Mode",
+      "requirements": {
+        "mode": 54,
+        "spirit": 70
+      },
+      "entry_cost": 58,
+      "drain": 8.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 47
+        },
+        {
+          "stat": "stamina",
+          "add": 30
+        },
+        {
+          "stat": "defense",
+          "add": 30
+        },
+        {
+          "stat": "hp",
+          "add": 30
+        }
+      ],
+      "aura_vfx": "naruto:nine_tails/mode_5_aura",
+      "enter_vfx": "naruto:nine_tails/mode_5_enter",
+      "unlock": [
+        {
+          "quest": "naruto:nine_tails/stage_5",
+          "hint": "Complete the quest 'Tailed Beast: Kurama the Nine-Tails — Kurama Link Mode'."
+        },
+        {
+          "boss": "naruto:kurama",
+          "count": 2,
+          "hint": "Defeat Kurama the Nine-Tails twice."
+        }
+      ]
+    }
+  ]
+}

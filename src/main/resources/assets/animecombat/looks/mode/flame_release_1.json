@@ -1,0 +1,37 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "animecombat:textures/look/mode/flame_release_1_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "animecombat:textures/look/mode/flame_release_1_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "animecombat:textures/look/mode/flame_release_1_2.png",
+      "slim_texture": "animecombat:textures/look/mode/flame_release_1_2_slim.png",
+      "inflate": 0.04,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "animecombat:textures/look/mode/flame_release_1_3.png",
+      "inflate": 0.6,
+      "render": "emissive",
+      "pulse": 0.25
+    },
+    {
+      "kind": "rig",
+      "rig": "animecombat:rigs/mode/flame_release_1_4",
+      "texture": "animecombat:textures/look/mode/flame_release_1_4.png",
+      "render": "emissive",
+      "pulse": 0.25
+    }
+  ]
+}

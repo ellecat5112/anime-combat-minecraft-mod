@@ -1,0 +1,9 @@
+{
+  "name": "Blade Oath",
+  "hint": "Reward for 'Way of the Wind'.",
+  "unlocks": {
+    "weapons": [
+      "katana"
+    ]
+  }
+}

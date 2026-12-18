@@ -1,0 +1,16 @@
+{
+  "name": "Path of Oni's Strength",
+  "description": "Every step of Oni's Strength, from the trial to its mastery.",
+  "steps": [
+    "jjk:grade1_ogre/trial",
+    "jjk:grade1_ogre/training",
+    "jjk:grade1_ogre/awakening",
+    "jjk:grade1_ogre/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

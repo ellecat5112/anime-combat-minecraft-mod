@@ -1,0 +1,33 @@
+{
+  "name": "Polearms (Rare)",
+  "description": "Ninja tools of the polearms family, tier 2.",
+  "icon": "naruto:black_reaper",
+  "requirements": {
+    "stamina": 25,
+    "defense": 15
+  },
+  "items": [
+    "#naruto:weapons/polearm_t2"
+  ],
+  "damage_bonus": 1.0,
+  "synergies": [
+    {
+      "power": "naruto:bukijutsu",
+      "damage_multiplier": 1.16
+    },
+    {
+      "power": "naruto:taijutsu",
+      "damage_multiplier": 1.16
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:academy/polearm",
+      "hint": "Complete the Academy lesson: Polearms."
+    },
+    {
+      "structure": "naruto:pillager_outpost",
+      "hint": "Discover a Pillager Outpost."
+    }
+  ]
+}

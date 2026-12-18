@@ -1,0 +1,43 @@
+{
+  "name": "Inton: Yin Release — Yin Seal Release",
+  "description": "Push Inton: Yin Release's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:inton/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:inton/shade_form",
+      "count": 3,
+      "description": "Enter Shade Form 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:inton/dreamscape",
+      "count": 5,
+      "description": "Use Dreamscape 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 28,
+      "description": "Reach 28 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 30,
+      "description": "Reach 30 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    }
+  ]
+}

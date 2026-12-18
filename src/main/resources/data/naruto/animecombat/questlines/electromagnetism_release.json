@@ -1,0 +1,17 @@
+{
+  "name": "Path of Electromagnetism Release",
+  "description": "Every step of Electromagnetism Release: Lodestone Storm, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:electromagnetism_release/trial",
+    "naruto:electromagnetism_release/training",
+    "naruto:electromagnetism_release/awakening",
+    "naruto:electromagnetism_release/stage_2",
+    "naruto:electromagnetism_release/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

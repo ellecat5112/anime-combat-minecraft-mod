@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Senjutsu: Mount Myōboku Toad Sage",
+  "hint": "A sealed scroll holding all of Senjutsu: Mount Myōboku Toad Sage. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:sage_toad"
+    ],
+    "abilities": [
+      "naruto:sage_toad/frog_kata",
+      "naruto:sage_toad/sage_art_rasengan",
+      "naruto:sage_toad/toad_oil_flame_bullet",
+      "naruto:sage_toad/frog_call",
+      "naruto:sage_toad/sage_art_gate_of_the_great_god",
+      "naruto:sage_toad/sage_art_rasenshuriken",
+      "naruto:sage_toad/sage_art_massive_rasengan_barrage",
+      "naruto:sage_toad/sage_art_toad_song_genjutsu"
+    ],
+    "modes": [
+      "naruto:sage_toad/sage_mode",
+      "naruto:sage_toad/perfect_sage_mode",
+      "naruto:sage_toad/toad_sage_fusion"
+    ]
+  }
+}

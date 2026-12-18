@@ -1,0 +1,47 @@
+{
+  "name": "Senjutsu: Wood Sage Mode — Awakening",
+  "description": "Awaken the first stage of Senjutsu: Wood Sage Mode's Mode.",
+  "prerequisites": [
+    "naruto:sage_wood/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:sage_wood/sage_art_hand_spikes",
+      "count": 5,
+      "description": "Use Sage Art: Hand Spikes 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:sage_wood/sage_art_wood_golem_strike",
+      "count": 5,
+      "description": "Use Sage Art: Wood Golem Strike 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:vindicator",
+      "count": 14,
+      "description": "Defeat 14 vindicators"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

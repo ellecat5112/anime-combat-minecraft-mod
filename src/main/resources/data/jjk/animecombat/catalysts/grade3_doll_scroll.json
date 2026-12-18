@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Needle Grudge",
+  "hint": "Holds all of Needle Grudge. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:grade3_doll"
+    ],
+    "abilities": [
+      "jjk:grade3_doll/pin_throw",
+      "jjk:grade3_doll/thread_snare",
+      "jjk:grade3_doll/stitch",
+      "jjk:grade3_doll/button_eyes",
+      "jjk:grade3_doll/unravel",
+      "jjk:grade3_doll/pincushion"
+    ],
+    "modes": []
+  }
+}

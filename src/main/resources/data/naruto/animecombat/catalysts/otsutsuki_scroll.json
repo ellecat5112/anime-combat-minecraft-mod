@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Ōtsutsuki Clan: Kekkei Mōra",
+  "hint": "A sealed scroll holding all of Ōtsutsuki Clan: Kekkei Mōra. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:otsutsuki"
+    ],
+    "abilities": [
+      "naruto:otsutsuki/all_killing_ash_bones",
+      "naruto:otsutsuki/yomotsu_hirasaka",
+      "naruto:otsutsuki/hair_needle_senbon",
+      "naruto:otsutsuki/eight_hand_grasp",
+      "naruto:otsutsuki/rabbit_goddess_s_palm",
+      "naruto:otsutsuki/dimension_shift_ice_world",
+      "naruto:otsutsuki/dimension_shift_lava_world",
+      "naruto:otsutsuki/expansive_truth_seeking_ball"
+    ],
+    "modes": [
+      "naruto:otsutsuki/byakugan_mora",
+      "naruto:otsutsuki/rabbit_goddess",
+      "naruto:otsutsuki/progenitor_of_chakra"
+    ]
+  }
+}

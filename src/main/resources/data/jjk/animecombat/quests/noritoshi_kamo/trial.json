@@ -1,0 +1,29 @@
+{
+  "name": "Blood Manipulation: Kamo — Trial",
+  "description": "Prove you can wield Blood Manipulation: Kamo.",
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "jjk:spar/noritoshi_kamo",
+      "count": 1,
+      "description": "Spar with Noritoshi Kamo until they yield"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

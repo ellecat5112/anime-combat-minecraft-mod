@@ -1,0 +1,34 @@
+{
+  "name": "Okkotsu Swordsmanship — Training",
+  "description": "Drill the basics of Okkotsu Swordsmanship.",
+  "prerequisites": [
+    "jjk:tsurugi_okkotsu/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:tsurugi_okkotsu/severing_cut",
+      "count": 10,
+      "description": "Use Severing Cut 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:tsurugi_okkotsu/lunge",
+      "count": 6,
+      "description": "Use Lunge 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

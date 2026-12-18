@@ -1,0 +1,12 @@
+{
+  "name": "Wrath (King Bradley)",
+  "description": "Divine — Wrath: The Ultimate Eye.",
+  "entity": "fma:wrath",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

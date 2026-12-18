@@ -1,0 +1,16 @@
+{
+  "name": "Path of Supervisor's Instinct",
+  "description": "Every step of Supervisor's Instinct, from the trial to its mastery.",
+  "steps": [
+    "jjk:osada/trial",
+    "jjk:osada/training",
+    "jjk:osada/awakening",
+    "jjk:osada/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

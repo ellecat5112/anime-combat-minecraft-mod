@@ -1,0 +1,16 @@
+{
+  "name": "Path of Heavenly Restriction",
+  "description": "Every step of Heavenly Restriction: Sorcerer Killer, from the trial to its mastery.",
+  "steps": [
+    "jjk:toji_fushiguro/trial",
+    "jjk:toji_fushiguro/training",
+    "jjk:toji_fushiguro/awakening",
+    "jjk:toji_fushiguro/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Hundred Legs",
+  "hint": "Holds all of Hundred Legs. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:semigrade1_centipede"
+    ],
+    "abilities": [
+      "jjk:semigrade1_centipede/venom_bite",
+      "jjk:semigrade1_centipede/coil",
+      "jjk:semigrade1_centipede/leg_barrage",
+      "jjk:semigrade1_centipede/acid_spray",
+      "jjk:semigrade1_centipede/burrow",
+      "jjk:semigrade1_centipede/swarming_legs"
+    ],
+    "modes": []
+  }
+}

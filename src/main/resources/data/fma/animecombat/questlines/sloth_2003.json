@@ -1,0 +1,15 @@
+{
+  "name": "Path of Sloth (2003)",
+  "description": "Every step of Sloth (2003): Liquid Body, from the trial to its mastery.",
+  "steps": [
+    "fma:sloth_2003/trial",
+    "fma:sloth_2003/training",
+    "fma:sloth_2003/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

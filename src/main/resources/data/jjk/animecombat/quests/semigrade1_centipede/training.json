@@ -1,0 +1,34 @@
+{
+  "name": "Hundred Legs — Training",
+  "description": "Drill the basics of Hundred Legs.",
+  "prerequisites": [
+    "jjk:semigrade1_centipede/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:semigrade1_centipede/venom_bite",
+      "count": 10,
+      "description": "Use Venom Bite 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:semigrade1_centipede/coil",
+      "count": 6,
+      "description": "Use Coil 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

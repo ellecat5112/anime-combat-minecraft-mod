@@ -1,0 +1,34 @@
+{
+  "name": "Bio-Alchemy: Synthesis — Training",
+  "description": "Drill the basics of Bio-Alchemy: Synthesis.",
+  "prerequisites": [
+    "fma:bio_alchemy/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:bio_alchemy/synthesis_lion_serpent",
+      "count": 10,
+      "description": "Use Synthesis: Lion-Serpent 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:bio_alchemy/synthesis_hounds",
+      "count": 6,
+      "description": "Use Synthesis: Hounds 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

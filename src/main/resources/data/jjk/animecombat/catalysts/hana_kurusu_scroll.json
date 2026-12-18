@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Angel",
+  "hint": "Holds all of Angel. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:hana_kurusu"
+    ],
+    "abilities": [
+      "jjk:hana_kurusu/holy_light",
+      "jjk:hana_kurusu/wings_of_light",
+      "jjk:hana_kurusu/purify",
+      "jjk:hana_kurusu/halo",
+      "jjk:hana_kurusu/light_lance",
+      "jjk:hana_kurusu/jacob_s_ladder"
+    ],
+    "modes": []
+  }
+}

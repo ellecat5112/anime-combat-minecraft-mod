@@ -1,0 +1,43 @@
+{
+  "name": "Tailed Beast: Saiken the Six-Tails — Saiken Full Release",
+  "description": "Push Tailed Beast: Saiken the Six-Tails's Mode to stage 4.",
+  "prerequisites": [
+    "naruto:six_tails/stage_3"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:six_tails/version_2",
+      "count": 3,
+      "description": "Enter Version 2 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:six_tails/slime_avalanche",
+      "count": 5,
+      "description": "Use Slime Avalanche 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:hp",
+      "count": 64,
+      "description": "Reach 64 Hp"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 46,
+      "description": "Reach 46 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

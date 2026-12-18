@@ -1,0 +1,29 @@
+{
+  "parts": [
+    {
+      "type": "slash",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.1,
+        0
+      ],
+      "radius": 2.1,
+      "arc": 120,
+      "roll": 200,
+      "duration": 3,
+      "segments": 24,
+      "thickness": 0.12,
+      "color": "#FFFFFF",
+      "glow_color": "#8FD3FF",
+      "edge_color": "#1B2A4A"
+    },
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.player.attack.sweep",
+      "pitch": 1.45,
+      "pitch_variance": 0.15
+    }
+  ]
+}

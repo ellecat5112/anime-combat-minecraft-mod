@@ -1,0 +1,34 @@
+{
+  "name": "Strong Arm Alchemy — Training",
+  "description": "Drill the basics of Strong Arm Alchemy.",
+  "prerequisites": [
+    "fma:armstrong/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:armstrong/strong_arm_punch",
+      "count": 10,
+      "description": "Use Strong Arm Punch 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:armstrong/stone_spear_barrage",
+      "count": 6,
+      "description": "Use Stone Spear Barrage 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

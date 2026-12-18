@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Cursed Spirit Manipulation",
+  "hint": "Holds all of Cursed Spirit Manipulation. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:suguru_geto"
+    ],
+    "abilities": [
+      "jjk:suguru_geto/release_grade_1_curse",
+      "jjk:suguru_geto/release_rainbow_dragon",
+      "jjk:suguru_geto/curse_volley",
+      "jjk:suguru_geto/kyoto_curse_parade",
+      "jjk:suguru_geto/cursed_wall",
+      "jjk:suguru_geto/maximum_uzumaki"
+    ],
+    "modes": []
+  }
+}

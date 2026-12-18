@@ -1,0 +1,4 @@
+Character skins supplied by their creators (from tools/jjk/skins_in/credits.json).
+Characters not listed use skins drawn for this mod.
+
+(none yet)

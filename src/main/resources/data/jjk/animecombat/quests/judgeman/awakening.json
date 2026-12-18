@@ -1,0 +1,40 @@
+{
+  "name": "Judgeman — Awakening",
+  "description": "Draw out the rest of Judgeman.",
+  "prerequisites": [
+    "jjk:judgeman/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:judgeman/evidence",
+      "count": 5,
+      "description": "Use Evidence 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:judgeman/gavel",
+      "count": 5,
+      "description": "Use Gavel 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

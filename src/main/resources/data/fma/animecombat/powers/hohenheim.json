@@ -1,0 +1,231 @@
+{
+  "name": "Hohenheim: Living Philosopher's Stone",
+  "description": "Once a slave in Xerxes, now a walking philosopher's stone of half a million souls, each of whom he has come to know by name. His alchemy needs no circle, and in the end he spent those souls to turn Father's great circle back on itself.",
+  "icon": "minecraft:blaze_powder",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "fma/alchemist",
+    "tier/4",
+    "palette/redstone",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:hohenheim/trial",
+      "hint": "Complete the quest 'Hohenheim: Living Philosopher's Stone — Trial'."
+    },
+    {
+      "structure": "fma:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "craft": "fma:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "instant_transmutation",
+      "name": "Instant Transmutation",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 2,
+        "height": 3,
+        "duration": 50,
+        "block": "minecraft:stone",
+        "damage": 13.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:hohenheim/instant_transmutation",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:hohenheim/trial",
+          "hint": "Complete the quest 'Hohenheim: Living Philosopher's Stone — Trial'."
+        },
+        {
+          "structure": "fma:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "earth_lance",
+      "name": "Earth Lance",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 90,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "pillar",
+        "range": 18,
+        "height": 3,
+        "duration": 60,
+        "launch": 1.2,
+        "block": "minecraft:stone_bricks",
+        "damage": 14.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:hohenheim/earth_lance",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:hohenheim/trial",
+          "hint": "Complete the quest 'Hohenheim: Living Philosopher's Stone — Trial'."
+        },
+        {
+          "structure": "fma:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "stone_fuelled_beam",
+      "name": "Stone-Fuelled Beam",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 50.1
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "explode": 1,
+        "damage": 24.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:hohenheim/stone_fuelled_beam",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:hohenheim/training",
+          "hint": "Complete the quest 'Hohenheim: Living Philosopher's Stone — Training'."
+        }
+      ]
+    },
+    {
+      "id": "talking_to_the_souls",
+      "name": "Talking to the Souls",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 54.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 14,
+        "self_effects": "regeneration:8:1"
+      },
+      "vfx": "fma:hohenheim/talking_to_the_souls",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:hohenheim/training",
+          "hint": "Complete the quest 'Hohenheim: Living Philosopher's Stone — Training'."
+        }
+      ]
+    },
+    {
+      "id": "countercircle",
+      "name": "Countercircle",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 56
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 6,
+        "duration": 100,
+        "interval": 20,
+        "damage": 5.3,
+        "scale_spirit": 0.012,
+        "effects": "weakness:3:0,mining_fatigue:3:0"
+      },
+      "vfx": "fma:hohenheim/countercircle",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:hohenheim/awakening",
+          "hint": "Complete the quest 'Hohenheim: Living Philosopher's Stone — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "counter_transmutation_of_amestris",
+      "name": "Counter-Transmutation of Amestris",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 10,
+        "knockback": 2.2,
+        "damage": 46.2,
+        "scale_spirit": 0.012,
+        "self_effects": "regeneration:10:2"
+      },
+      "vfx": "fma:hohenheim/counter_transmutation_of_amestris",
+      "tags": [
+        "category/alchemist",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:hohenheim/mastery",
+          "hint": "Complete the quest 'Hohenheim: Living Philosopher's Stone — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

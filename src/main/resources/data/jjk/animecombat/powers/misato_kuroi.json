@@ -1,0 +1,186 @@
+{
+  "name": "Maid Service",
+  "description": "Misato Kuroi, Riko's maid and guardian. She has no technique; this kit is the pack's own. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 10
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/1",
+    "palette/heal",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:misato_kuroi/trial",
+      "hint": "Complete the quest 'Maid Service — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "tea_tray_strike",
+      "name": "Tea Tray Strike",
+      "requirements": {
+        "stamina": 10
+      },
+      "costs": {
+        "stamina": 16
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 3,
+        "angle": 70,
+        "damage": 6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:misato_kuroi/tea_tray_strike",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:misato_kuroi/trial",
+          "hint": "Complete the quest 'Maid Service — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "hurry",
+      "name": "Hurry",
+      "requirements": {
+        "stamina": 12
+      },
+      "costs": {
+        "stamina": 27
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:10:1"
+      },
+      "vfx": "jjk:misato_kuroi/hurry",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:misato_kuroi/trial",
+          "hint": "Complete the quest 'Maid Service — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "bandages",
+      "name": "Bandages",
+      "requirements": {
+        "stamina": 15
+      },
+      "costs": {
+        "stamina": 29
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 8
+      },
+      "vfx": "jjk:misato_kuroi/bandages",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:misato_kuroi/training",
+          "hint": "Complete the quest 'Maid Service — Training'."
+        }
+      ]
+    },
+    {
+      "id": "shield_riko",
+      "name": "Shield Riko",
+      "requirements": {
+        "stamina": 19,
+        "spirit": 17
+      },
+      "costs": {
+        "stamina": 31
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 10
+      },
+      "vfx": "jjk:misato_kuroi/shield_riko",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:misato_kuroi/training",
+          "hint": "Complete the quest 'Maid Service — Training'."
+        }
+      ]
+    },
+    {
+      "id": "thrown_cutlery",
+      "name": "Thrown Cutlery",
+      "requirements": {
+        "stamina": 24,
+        "spirit": 21
+      },
+      "costs": {
+        "stamina": 24
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 4,
+        "spread": 24,
+        "range": 24,
+        "damage": 2.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:misato_kuroi/thrown_cutlery",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:misato_kuroi/awakening",
+          "hint": "Complete the quest 'Maid Service — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "devoted_guard",
+      "name": "Devoted Guard",
+      "requirements": {
+        "stamina": 25,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 30
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 20,
+        "self_effects": "resistance:10:1"
+      },
+      "vfx": "jjk:misato_kuroi/devoted_guard",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:misato_kuroi/mastery",
+          "hint": "Complete the quest 'Maid Service — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

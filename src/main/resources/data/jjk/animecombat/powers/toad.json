@@ -1,0 +1,199 @@
+{
+  "name": "Toad",
+  "description": "A Ten Shadows shikigami whose long tongue snatches enemies — or allies out of harm's way.",
+  "icon": "minecraft:black_dye",
+  "requirements": {
+    "stamina": 10
+  },
+  "tags": [
+    "jjk/shikigami",
+    "tier/1",
+    "palette/tide"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:toad/trial",
+      "hint": "Complete the quest 'Toad — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "tongue_grab",
+      "name": "Tongue Grab",
+      "requirements": {
+        "stamina": 10
+      },
+      "costs": {
+        "stamina": 16
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 10,
+        "pull": 1.2,
+        "damage": 3,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:toad/tongue_grab",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:toad/trial",
+          "hint": "Complete the quest 'Toad — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "hop",
+      "name": "Hop",
+      "requirements": {
+        "stamina": 12
+      },
+      "costs": {
+        "stamina": 22
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 3.5,
+        "launch": 0.6,
+        "damage": 7.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:toad/hop",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:toad/trial",
+          "hint": "Complete the quest 'Toad — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "croak",
+      "name": "Croak",
+      "requirements": {
+        "stamina": 15
+      },
+      "costs": {
+        "stamina": 20
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "damage": 7,
+        "scale_stamina": 0.012,
+        "effects": "nausea:2:0"
+      },
+      "vfx": "jjk:toad/croak",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:toad/training",
+          "hint": "Complete the quest 'Toad — Training'."
+        }
+      ]
+    },
+    {
+      "id": "swallow",
+      "name": "Swallow",
+      "requirements": {
+        "stamina": 19,
+        "hp": 17
+      },
+      "costs": {
+        "stamina": 28
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:lime_terracotta",
+        "damage": 3.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:toad/swallow",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:toad/training",
+          "hint": "Complete the quest 'Toad — Training'."
+        }
+      ]
+    },
+    {
+      "id": "slime",
+      "name": "Slime",
+      "requirements": {
+        "stamina": 24,
+        "hp": 21
+      },
+      "costs": {
+        "stamina": 18
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 9.2,
+        "scale_stamina": 0.012,
+        "effects": "slowness:2:1"
+      },
+      "vfx": "jjk:toad/slime",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:toad/awakening",
+          "hint": "Complete the quest 'Toad — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "big_gulp",
+      "name": "Big Gulp",
+      "requirements": {
+        "stamina": 25,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 30
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 14,
+        "pull": 1.2,
+        "damage": 5.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:toad/big_gulp",
+      "tags": [
+        "category/shikigami",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:toad/mastery",
+          "hint": "Complete the quest 'Toad — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

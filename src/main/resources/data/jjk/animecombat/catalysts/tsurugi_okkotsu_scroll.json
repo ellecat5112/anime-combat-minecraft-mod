@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Okkotsu Swordsmanship",
+  "hint": "Holds all of Okkotsu Swordsmanship. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:tsurugi_okkotsu"
+    ],
+    "abilities": [
+      "jjk:tsurugi_okkotsu/severing_cut",
+      "jjk:tsurugi_okkotsu/lunge",
+      "jjk:tsurugi_okkotsu/flying_edge",
+      "jjk:tsurugi_okkotsu/parry",
+      "jjk:tsurugi_okkotsu/cross_cut",
+      "jjk:tsurugi_okkotsu/sword_of_the_okkotsu"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " I ",
+    "INI",
+    " I "
+  ],
+  "key": {
+    "I": "minecraft:iron_nugget",
+    "N": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "naruto:shuriken",
+    "count": 8
+  }
+}

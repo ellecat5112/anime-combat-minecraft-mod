@@ -1,0 +1,40 @@
+{
+  "name": "Projection Sorcery — Awakening",
+  "description": "Draw out the rest of Projection Sorcery.",
+  "prerequisites": [
+    "jjk:naobito_zenin/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:naobito_zenin/gourd_swig",
+      "count": 5,
+      "description": "Use Gourd Swig 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:naobito_zenin/sonic_barrage",
+      "count": 5,
+      "description": "Use Sonic Barrage 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

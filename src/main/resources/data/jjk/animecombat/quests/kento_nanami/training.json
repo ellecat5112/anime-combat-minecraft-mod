@@ -1,0 +1,34 @@
+{
+  "name": "Ratio Technique — Training",
+  "description": "Drill the basics of Ratio Technique.",
+  "prerequisites": [
+    "jjk:kento_nanami/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:kento_nanami/7_3_ratio",
+      "count": 10,
+      "description": "Use 7:3 Ratio 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:kento_nanami/collapse",
+      "count": 6,
+      "description": "Use Collapse 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Path of Bull Synthesis",
+  "description": "Every step of Bull Synthesis, from the trial to its mastery.",
+  "steps": [
+    "fma:chimera_bull/trial",
+    "fma:chimera_bull/training",
+    "fma:chimera_bull/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

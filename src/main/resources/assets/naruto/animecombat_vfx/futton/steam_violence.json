@@ -1,0 +1,63 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:item.bucket.empty",
+      "volume": 1.0,
+      "pitch": 0.8,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "slash",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.0,
+        0
+      ],
+      "radius": 2.2,
+      "arc": 150,
+      "roll": 20,
+      "duration": 4,
+      "segments": 28,
+      "thickness": 0.33,
+      "color": "#E8F0F0",
+      "glow_color": "#FFB0A0",
+      "edge_color": "#5A2A2A"
+    },
+    {
+      "type": "burst",
+      "anchor": "source",
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:white_smoke",
+      "count": 36,
+      "spread": 0.6,
+      "speed": 0.2
+    },
+    {
+      "type": "aura",
+      "anchor": "source",
+      "radius": 0.5,
+      "height": 2.0,
+      "duration": 8,
+      "particle": "minecraft:bubble_pop",
+      "density": 3,
+      "follow": true,
+      "color": "#FFB0A0"
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.25,
+      "shake_ticks": 6,
+      "fov_punch": 0.035,
+      "hitstop": 1,
+      "radius": 12
+    }
+  ]
+}

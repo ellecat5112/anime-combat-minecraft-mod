@@ -1,0 +1,34 @@
+{
+  "name": "Doll Curse — Training",
+  "description": "Drill the basics of Doll Curse.",
+  "prerequisites": [
+    "jjk:mimiko_hasaba/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:mimiko_hasaba/doll_strike",
+      "count": 10,
+      "description": "Use Doll Strike 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:mimiko_hasaba/hanging_doll",
+      "count": 6,
+      "description": "Use Hanging Doll 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

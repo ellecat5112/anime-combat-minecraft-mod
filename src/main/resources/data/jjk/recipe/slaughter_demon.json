@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  I",
+    " E ",
+    "S  "
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "E": "minecraft:echo_shard",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "jjk:slaughter_demon",
+    "count": 1
+  }
+}

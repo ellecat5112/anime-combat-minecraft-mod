@@ -1,0 +1,50 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/bakuton_3_0.png",
+      "slim_texture": "naruto:textures/look/mode/bakuton_3_0_slim.png",
+      "inflate": 0.04,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/bakuton_3_1.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/bakuton_3_2.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/bakuton_3_3",
+      "texture": "naruto:textures/look/mode/bakuton_3_3.png",
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/bakuton_3_4.png",
+      "slim_texture": "naruto:textures/look/mode/bakuton_3_4_slim.png",
+      "inflate": 0.03,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/bakuton_3_5.png",
+      "slim_texture": "naruto:textures/look/mode/bakuton_3_5_slim.png",
+      "inflate": 0.04,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/bakuton_3_6.png",
+      "inflate": 1.0,
+      "render": "emissive",
+      "pulse": 0.6
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Moon Dregs — Awakening",
+  "description": "Draw out the rest of Moon Dregs.",
+  "prerequisites": [
+    "jjk:junpei_yoshino/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:junpei_yoshino/tentacle_lash",
+      "count": 5,
+      "description": "Use Tentacle Lash 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:junpei_yoshino/jellyfish_shield",
+      "count": 5,
+      "description": "Use Jellyfish Shield 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

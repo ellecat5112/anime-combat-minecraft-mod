@@ -1,0 +1,200 @@
+{
+  "name": "Grasping Crowd",
+  "description": "A semi-grade 2 curse made of arms reaching out of a single trunk.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/2",
+    "palette/cursed"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:semigrade2_arms/trial",
+      "hint": "Complete the quest 'Grasping Crowd — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "many_fists",
+      "name": "Many Fists",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 20
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 5,
+        "spread": 25,
+        "range": 24,
+        "damage": 3.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:semigrade2_arms/many_fists",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade2_arms/trial",
+          "hint": "Complete the quest 'Grasping Crowd — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "grapple",
+      "name": "Grapple",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 22.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 6,
+        "pull": 1.2,
+        "damage": 4.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:semigrade2_arms/grapple",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade2_arms/trial",
+          "hint": "Complete the quest 'Grasping Crowd — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "slam",
+      "name": "Slam",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 25
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "knockback": 1,
+        "damage": 10.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:semigrade2_arms/slam",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade2_arms/training",
+          "hint": "Complete the quest 'Grasping Crowd — Training'."
+        }
+      ]
+    },
+    {
+      "id": "clutch",
+      "name": "Clutch",
+      "requirements": {
+        "stamina": 31,
+        "spirit": 23
+      },
+      "costs": {
+        "stamina": 35
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:mud_bricks",
+        "damage": 5.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:semigrade2_arms/clutch",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade2_arms/training",
+          "hint": "Complete the quest 'Grasping Crowd — Training'."
+        }
+      ]
+    },
+    {
+      "id": "arm_spin",
+      "name": "Arm Spin",
+      "requirements": {
+        "stamina": 36,
+        "spirit": 27
+      },
+      "costs": {
+        "stamina": 35
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1,
+        "damage": 11.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:semigrade2_arms/arm_spin",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade2_arms/awakening",
+          "hint": "Complete the quest 'Grasping Crowd — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "thousand_hands",
+      "name": "Thousand Hands",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 50,
+        "range": 24,
+        "damage": 5.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:semigrade2_arms/thousand_hands",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade2_arms/mastery",
+          "hint": "Complete the quest 'Grasping Crowd — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

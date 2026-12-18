@@ -1,0 +1,37 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/yoton_yang_2_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/yoton_yang_2_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/yoton_yang_2_2.png",
+      "slim_texture": "naruto:textures/look/mode/yoton_yang_2_2_slim.png",
+      "inflate": 0.05,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/yoton_yang_2_3.png",
+      "inflate": 0.8,
+      "render": "emissive",
+      "pulse": 0.25
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/yoton_yang_2_4",
+      "texture": "naruto:textures/look/mode/yoton_yang_2_4.png",
+      "render": "emissive",
+      "pulse": 0.2
+    }
+  ]
+}

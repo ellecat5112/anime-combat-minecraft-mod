@@ -1,0 +1,40 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/zero_tails_3_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/zero_tails_3_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/zero_tails_3_2.png",
+      "inflate": 1.8,
+      "render": "emissive"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/zero_tails_3_3.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/zero_tails_3_4.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/zero_tails_3_5",
+      "texture": "naruto:textures/look/mode/zero_tails_3_5.png",
+      "render": "cutout"
+    }
+  ]
+}

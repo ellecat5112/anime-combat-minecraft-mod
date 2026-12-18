@@ -1,0 +1,13 @@
+{
+  "name": "Reanimated Shinobi",
+  "description": "A dead ninja brought back by forbidden jutsu.",
+  "entity": "minecraft:wither_skeleton",
+  "tag": "naruto_reanimated_shinobi",
+  "min_damage_share": 0.2,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Disaster Wind",
+  "hint": "Holds all of Disaster Wind. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:special_wind"
+    ],
+    "abilities": [
+      "jjk:special_wind/gale_blade",
+      "jjk:special_wind/tornado",
+      "jjk:special_wind/downburst",
+      "jjk:special_wind/cyclone_rush",
+      "jjk:special_wind/pressure_drop",
+      "jjk:special_wind/domain_expansion_eye_of_the_storm"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Âge Release: Sealed Motion",
+  "hint": "A sealed scroll holding all of Âge Release: Sealed Motion. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:age_release"
+    ],
+    "abilities": [
+      "naruto:age_release/halt",
+      "naruto:age_release/stilled_moment",
+      "naruto:age_release/frozen_step",
+      "naruto:age_release/sealed_ground",
+      "naruto:age_release/clock_stop_prison",
+      "naruto:age_release/freeze_frame",
+      "naruto:age_release/sealed_era",
+      "naruto:age_release/end_of_time"
+    ],
+    "modes": [
+      "naruto:age_release/still_breath",
+      "naruto:age_release/age_seal",
+      "naruto:age_release/world_without_motion"
+    ]
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "name": "Body Swap: Kenjaku",
+  "description": "Kenjaku, a sorcerer who has jumped from body to body for a thousand years, taking each host's technique: Geto's cursed spirits and Kaori's anti-gravity.",
+  "icon": "minecraft:nether_star",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/vessel",
+    "tier/4",
+    "palette/gravity"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:kenjaku/trial",
+      "hint": "Complete the quest 'Body Swap: Kenjaku — Trial'."
+    },
+    {
+      "structure": "jjk:ancient_city",
+      "hint": "Discover a Ancient City."
+    },
+    {
+      "boss": "jjk:kenjaku",
+      "hint": "Exorcise Kenjaku (/function jjk:summon/kenjaku)."
+    },
+    {
+      "craft": "jjk:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "anti_gravity_system",
+      "name": "Anti-Gravity System",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 28
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 9,
+        "pull": 1.2,
+        "damage": 8.1,
+        "scale_spirit": 0.012,
+        "effects": "levitation:2:0"
+      },
+      "vfx": "jjk:kenjaku/anti_gravity_system",
+      "tags": [
+        "category/vessel"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kenjaku/trial",
+          "hint": "Complete the quest 'Body Swap: Kenjaku — Trial'."
+        },
+        {
+          "structure": "jjk:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "jjk:kenjaku",
+          "hint": "Exorcise Kenjaku (/function jjk:summon/kenjaku)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "gravity_crush",
+      "name": "Gravity Crush",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 50.1
+      },
+      "cooldown": 84,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 26,
+        "radius": 4.1,
+        "launch": -0.8,
+        "damage": 26.5,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "jjk:kenjaku/gravity_crush",
+      "tags": [
+        "category/vessel"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kenjaku/trial",
+          "hint": "Complete the quest 'Body Swap: Kenjaku — Trial'."
+        },
+        {
+          "structure": "jjk:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "jjk:kenjaku",
+          "hint": "Exorcise Kenjaku (/function jjk:summon/kenjaku)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "uzumaki_fragment",
+      "name": "Uzumaki: Fragment",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 50.1
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 24.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:kenjaku/uzumaki_fragment",
+      "tags": [
+        "category/vessel"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kenjaku/training",
+          "hint": "Complete the quest 'Body Swap: Kenjaku — Training'."
+        }
+      ]
+    },
+    {
+      "id": "release_cursed_spirit",
+      "name": "Release: Cursed Spirit",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 63
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:special_long_neck",
+        "count": 1,
+        "duration": 400
+      },
+      "vfx": "jjk:kenjaku/release_cursed_spirit",
+      "tags": [
+        "category/vessel"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kenjaku/training",
+          "hint": "Complete the quest 'Body Swap: Kenjaku — Training'."
+        }
+      ]
+    },
+    {
+      "id": "stitch_seal",
+      "name": "Stitch Seal",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 52.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:crying_obsidian",
+        "damage": 10.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:kenjaku/stitch_seal",
+      "tags": [
+        "category/vessel"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kenjaku/awakening",
+          "hint": "Complete the quest 'Body Swap: Kenjaku — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "domain_expansion_womb_profusion",
+      "name": "Domain Expansion: Womb Profusion",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 10,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 400,
+        "block": "minecraft:crying_obsidian",
+        "damage": 7.4,
+        "scale_spirit": 0.012,
+        "effects": "levitation:2:0,slowness:3:1"
+      },
+      "vfx": "jjk:kenjaku/domain_expansion_womb_profusion",
+      "tags": [
+        "category/vessel",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kenjaku/mastery",
+          "hint": "Complete the quest 'Body Swap: Kenjaku — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

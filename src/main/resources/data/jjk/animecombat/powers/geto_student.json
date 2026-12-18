@@ -1,0 +1,208 @@
+{
+  "name": "Cursed Spirit Manipulation: Student",
+  "description": "Suguru Geto in his student days, Gojo's best friend, already commanding the cursed spirits he swallowed.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/cursed"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:geto_student/trial",
+      "hint": "Complete the quest 'Cursed Spirit Manipulation: Student — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "release_grade_2_curse",
+      "name": "Release: Grade 2 Curse",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 45
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:grade2_bridge",
+        "count": 1,
+        "duration": 400
+      },
+      "vfx": "jjk:geto_student/release_grade_2_curse",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:geto_student/trial",
+          "hint": "Complete the quest 'Cursed Spirit Manipulation: Student — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "release_wormy_curse",
+      "name": "Release: Wormy Curse",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 48
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:semigrade1_centipede",
+        "count": 1,
+        "duration": 300
+      },
+      "vfx": "jjk:geto_student/release_wormy_curse",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:geto_student/trial",
+          "hint": "Complete the quest 'Cursed Spirit Manipulation: Student — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "curse_volley",
+      "name": "Curse Volley",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 5,
+        "spread": 24,
+        "range": 24,
+        "damage": 5.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:geto_student/curse_volley",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:geto_student/training",
+          "hint": "Complete the quest 'Cursed Spirit Manipulation: Student — Training'."
+        }
+      ]
+    },
+    {
+      "id": "cursed_shield",
+      "name": "Cursed Shield",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 5,
+        "height": 3,
+        "duration": 100,
+        "block": "minecraft:black_concrete",
+        "damage": 5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:geto_student/cursed_shield",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:geto_student/training",
+          "hint": "Complete the quest 'Cursed Spirit Manipulation: Student — Training'."
+        }
+      ]
+    },
+    {
+      "id": "martial_arts",
+      "name": "Martial Arts",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 30,
+        "stamina": 12
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 15.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:geto_student/martial_arts",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:geto_student/awakening",
+          "hint": "Complete the quest 'Cursed Spirit Manipulation: Student — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "maximum_cursed_spirit_swarm",
+      "name": "Maximum: Cursed Spirit Swarm",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:grade3_hallway",
+        "count": 4,
+        "duration": 500
+      },
+      "vfx": "jjk:geto_student/maximum_cursed_spirit_swarm",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:geto_student/mastery",
+          "hint": "Complete the quest 'Cursed Spirit Manipulation: Student — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,190 @@
+{
+  "name": "Round Deer",
+  "description": "A Ten Shadows shikigami that can use Reverse Cursed Technique to heal — and to cancel techniques.",
+  "icon": "minecraft:black_dye",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "jjk/shikigami",
+    "tier/2",
+    "palette/heal"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:round_deer/trial",
+      "hint": "Complete the quest 'Round Deer — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "healing_light",
+      "name": "Healing Light",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 31.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 12,
+        "self_effects": "regeneration:6:1"
+      },
+      "vfx": "jjk:round_deer/healing_light",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:round_deer/trial",
+          "hint": "Complete the quest 'Round Deer — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "antler_toss",
+      "name": "Antler Toss",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "launch": 0.6,
+        "damage": 9.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:round_deer/antler_toss",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:round_deer/trial",
+          "hint": "Complete the quest 'Round Deer — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "negate",
+      "name": "Negate",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 25
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 70,
+        "damage": 10.1,
+        "scale_spirit": 0.012,
+        "effects": "weakness:4:0"
+      },
+      "vfx": "jjk:round_deer/negate",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:round_deer/training",
+          "hint": "Complete the quest 'Round Deer — Training'."
+        }
+      ]
+    },
+    {
+      "id": "gallop",
+      "name": "Gallop",
+      "requirements": {
+        "spirit": 31,
+        "hp": 23
+      },
+      "costs": {
+        "spirit": 22.5,
+        "stamina": 10
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 10.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:round_deer/gallop",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:round_deer/training",
+          "hint": "Complete the quest 'Round Deer — Training'."
+        }
+      ]
+    },
+    {
+      "id": "ward",
+      "name": "Ward",
+      "requirements": {
+        "spirit": 36,
+        "hp": 27
+      },
+      "costs": {
+        "spirit": 41.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 10
+      },
+      "vfx": "jjk:round_deer/ward",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:round_deer/awakening",
+          "hint": "Complete the quest 'Round Deer — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "reverse_cursed_glow",
+      "name": "Reverse Cursed Glow",
+      "requirements": {
+        "spirit": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 30,
+        "self_effects": "regeneration:10:2"
+      },
+      "vfx": "jjk:round_deer/reverse_cursed_glow",
+      "tags": [
+        "category/shikigami",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:round_deer/mastery",
+          "hint": "Complete the quest 'Round Deer — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

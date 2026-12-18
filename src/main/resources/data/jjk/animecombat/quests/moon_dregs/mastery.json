@@ -1,0 +1,29 @@
+{
+  "name": "Moon Dregs — Mastery",
+  "description": "Master Moon Dregs and unlock its ultimate technique: Venom Bloom.",
+  "prerequisites": [
+    "jjk:moon_dregs/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:moon_dregs/jelly_shield",
+      "count": 5,
+      "description": "Use Jelly Shield 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

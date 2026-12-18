@@ -1,0 +1,30 @@
+{
+  "name": "Scroll: Tailed Beast: Son Gokū the Four-Tails",
+  "hint": "A sealed scroll holding all of Tailed Beast: Son Gokū the Four-Tails. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:four_tails"
+    ],
+    "abilities": [
+      "naruto:four_tails/lava_fist",
+      "naruto:four_tails/magma_rain",
+      "naruto:four_tails/lava_globule",
+      "naruto:four_tails/volcanic_ground",
+      "naruto:four_tails/ape_roar",
+      "naruto:four_tails/lava_release_rubber_wall",
+      "naruto:four_tails/lava_release_volcano",
+      "naruto:four_tails/great_ape_rampage",
+      "naruto:four_tails/tailed_beast_ball_lava"
+    ],
+    "modes": [
+      "naruto:four_tails/jinchuriki_cloak",
+      "naruto:four_tails/version_1_lava_cloak",
+      "naruto:four_tails/version_2",
+      "naruto:four_tails/son_goku_full_release"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Path of Toll Keeper",
+  "description": "Every step of Toll Keeper, from the trial to its mastery.",
+  "steps": [
+    "jjk:grade2_bridge/trial",
+    "jjk:grade2_bridge/training",
+    "jjk:grade2_bridge/awakening",
+    "jjk:grade2_bridge/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

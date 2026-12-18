@@ -1,0 +1,39 @@
+{
+  "name": "Nationwide Transmutation Circle — Trial",
+  "description": "Prove you can wield Nationwide Transmutation Circle.",
+  "prerequisites": [
+    "fma:human_sacrifice/trial"
+  ],
+  "requirements": {
+    "spirit": 61
+  },
+  "objectives": [
+    {
+      "id": "o0",
+      "type": "kill_entity",
+      "target": "#fma:enemies",
+      "count": 15,
+      "description": "Defeat 15 homunculi and monsters"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 65,
+      "description": "Reach 65 Spirit"
+    },
+    {
+      "id": "use_human_sacrifice",
+      "type": "use_ability",
+      "target": "fma:human_sacrifice/blood_tribute",
+      "count": 5,
+      "description": "Use Blood Tribute 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

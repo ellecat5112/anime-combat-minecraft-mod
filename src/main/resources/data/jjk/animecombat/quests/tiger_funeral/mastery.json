@@ -1,0 +1,29 @@
+{
+  "name": "Tiger Funeral — Mastery",
+  "description": "Master Tiger Funeral and unlock its ultimate technique: Funeral Rites.",
+  "prerequisites": [
+    "jjk:tiger_funeral/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:tiger_funeral/maul",
+      "count": 5,
+      "description": "Use Maul 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

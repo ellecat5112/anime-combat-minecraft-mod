@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Kuchiyose: Summoning Jutsu",
+  "hint": "A sealed scroll holding all of Kuchiyose: Summoning Jutsu. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:kuchiyose"
+    ],
+    "abilities": [
+      "naruto:kuchiyose/summoning_ninken_pack",
+      "naruto:kuchiyose/summoning_toad_oil_bullet",
+      "naruto:kuchiyose/summoning_rashomon",
+      "naruto:kuchiyose/summoning_hawk_strike",
+      "naruto:kuchiyose/summoning_slug_split",
+      "naruto:kuchiyose/summoning_toad_chief",
+      "naruto:kuchiyose/summoning_triple_rashomon",
+      "naruto:kuchiyose/summoning_great_beast_stampede"
+    ],
+    "modes": [
+      "naruto:kuchiyose/contract_bond",
+      "naruto:kuchiyose/boss_summoner",
+      "naruto:kuchiyose/clan_elder_s_pact"
+    ]
+  }
+}

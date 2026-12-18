@@ -1,0 +1,29 @@
+{
+  "name": "Nationwide Transmutation Circle — Mastery",
+  "description": "Master Nationwide Transmutation Circle and unlock its ultimate technique: Nationwide Transmutation.",
+  "prerequisites": [
+    "fma:nationwide_transmutation_circle/training"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:nationwide_transmutation_circle/kingdom_underfoot",
+      "count": 5,
+      "description": "Use Kingdom Underfoot 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

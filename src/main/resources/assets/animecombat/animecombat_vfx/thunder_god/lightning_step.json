@@ -1,0 +1,30 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.lightning_bolt.thunder",
+      "volume": 0.4,
+      "pitch": 1.8
+    },
+    {
+      "type": "burst",
+      "anchor": "source",
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:electric_spark",
+      "count": 30,
+      "spread": 0.6,
+      "speed": 0.3
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "fov_punch": 0.18,
+      "radius": 0
+    }
+  ]
+}

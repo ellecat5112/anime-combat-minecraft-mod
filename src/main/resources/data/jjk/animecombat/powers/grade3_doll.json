@@ -1,0 +1,199 @@
+{
+  "name": "Needle Grudge",
+  "description": "A grade 3 curse living in a discarded doll, still full of its owner's pins.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "spirit": 10
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/1",
+    "palette/puppet"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:grade3_doll/trial",
+      "hint": "Complete the quest 'Needle Grudge — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "pin_throw",
+      "name": "Pin Throw",
+      "requirements": {
+        "spirit": 10
+      },
+      "costs": {
+        "spirit": 16
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 3,
+        "spread": 24,
+        "range": 24,
+        "damage": 2.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:grade3_doll/pin_throw",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade3_doll/trial",
+          "hint": "Complete the quest 'Needle Grudge — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "thread_snare",
+      "name": "Thread Snare",
+      "requirements": {
+        "spirit": 12
+      },
+      "costs": {
+        "spirit": 18
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 5,
+        "pull": 1.2,
+        "damage": 3.2,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:0"
+      },
+      "vfx": "jjk:grade3_doll/thread_snare",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade3_doll/trial",
+          "hint": "Complete the quest 'Needle Grudge — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "stitch",
+      "name": "Stitch",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 3,
+        "angle": 70,
+        "damage": 7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:grade3_doll/stitch",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade3_doll/training",
+          "hint": "Complete the quest 'Needle Grudge — Training'."
+        }
+      ]
+    },
+    {
+      "id": "button_eyes",
+      "name": "Button Eyes",
+      "requirements": {
+        "spirit": 19,
+        "stamina": 17
+      },
+      "costs": {
+        "spirit": 16
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 8.7,
+        "scale_spirit": 0.012,
+        "effects": "blindness:2:0"
+      },
+      "vfx": "jjk:grade3_doll/button_eyes",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade3_doll/training",
+          "hint": "Complete the quest 'Needle Grudge — Training'."
+        }
+      ]
+    },
+    {
+      "id": "unravel",
+      "name": "Unravel",
+      "requirements": {
+        "spirit": 24,
+        "stamina": 21
+      },
+      "costs": {
+        "spirit": 22,
+        "stamina": 8
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 5.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:grade3_doll/unravel",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade3_doll/awakening",
+          "hint": "Complete the quest 'Needle Grudge — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "pincushion",
+      "name": "Pincushion",
+      "requirements": {
+        "spirit": 25,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 30
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 7,
+        "spread": 35,
+        "range": 24,
+        "damage": 3.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:grade3_doll/pincushion",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade3_doll/mastery",
+          "hint": "Complete the quest 'Needle Grudge — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

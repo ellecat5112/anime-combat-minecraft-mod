@@ -1,0 +1,12 @@
+{
+  "name": "Gluttony (False Gate)",
+  "description": "Divine — Gluttony: The Devourer.",
+  "entity": "fma:gluttony_false_gate",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

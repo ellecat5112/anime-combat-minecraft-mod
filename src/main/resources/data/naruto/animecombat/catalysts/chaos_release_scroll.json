@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Chaos Release: Dark Scorch",
+  "hint": "A sealed scroll holding all of Chaos Release: Dark Scorch. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:chaos_release"
+    ],
+    "abilities": [
+      "naruto:chaos_release/chaos_sphere",
+      "naruto:chaos_release/dark_scorch_wave",
+      "naruto:chaos_release/entropy_field",
+      "naruto:chaos_release/chaos_flare",
+      "naruto:chaos_release/unmaking_beam",
+      "naruto:chaos_release/chaos_meteor",
+      "naruto:chaos_release/disorder_field",
+      "naruto:chaos_release/end_of_order"
+    ],
+    "modes": [
+      "naruto:chaos_release/chaos_release",
+      "naruto:chaos_release/red_black_chakra",
+      "naruto:chaos_release/primordial_chaos"
+    ]
+  }
+}

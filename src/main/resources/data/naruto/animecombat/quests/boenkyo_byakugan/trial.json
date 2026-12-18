@@ -1,0 +1,39 @@
+{
+  "name": "Bōenkyō Byakugan: Telescope White Eye — Trial",
+  "description": "Prove you can wield Bōenkyō Byakugan: Telescope White Eye.",
+  "prerequisites": [
+    "naruto:byakugan/trial"
+  ],
+  "requirements": {
+    "stamina": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 40,
+      "description": "Reach 40 Stamina"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:vindicator",
+      "count": 13,
+      "description": "Defeat 13 vindicators"
+    },
+    {
+      "id": "use_byakugan",
+      "type": "use_ability",
+      "target": "naruto:byakugan/gentle_fist",
+      "count": 5,
+      "description": "Use Gentle Fist 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

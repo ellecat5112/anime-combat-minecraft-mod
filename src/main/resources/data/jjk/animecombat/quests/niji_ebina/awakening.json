@@ -1,0 +1,40 @@
+{
+  "name": "Lure Bloom — Awakening",
+  "description": "Draw out the rest of Lure Bloom.",
+  "prerequisites": [
+    "jjk:niji_ebina/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:niji_ebina/bloom_trap",
+      "count": 5,
+      "description": "Use Bloom Trap 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:niji_ebina/choking_spores",
+      "count": 5,
+      "description": "Use Choking Spores 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

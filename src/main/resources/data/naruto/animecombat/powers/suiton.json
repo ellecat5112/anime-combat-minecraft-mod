@@ -1,0 +1,367 @@
+{
+  "name": "Suiton: Water Release",
+  "description": "The water nature. Flowing and adaptable: water dragons, prisons, waves and sharks.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "tags": [
+    "naruto/nature",
+    "tier/1",
+    "palette/water"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:suiton/trial"
+    }
+  ],
+  "abilities": [
+    {
+      "id": "water_dragon_bullet",
+      "name": "Water Dragon Bullet",
+      "requirements": {
+        "spirit": 10
+      },
+      "costs": {
+        "spirit": 13
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "knockback": 1,
+        "damage": 9.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:suiton/water_dragon_bullet",
+      "tags": [
+        "palette/water",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:suiton/trial"
+        }
+      ]
+    },
+    {
+      "id": "water_bullet",
+      "name": "Water Bullet",
+      "requirements": {
+        "spirit": 12
+      },
+      "costs": {
+        "spirit": 18
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 4,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.4,
+        "damage": 2.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:suiton/water_bullet",
+      "tags": [
+        "palette/water",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:suiton/trial"
+        }
+      ]
+    },
+    {
+      "id": "water_prison",
+      "name": "Water Prison",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 26
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:blue_stained_glass",
+        "damage": 3.5,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "naruto:suiton/water_prison",
+      "tags": [
+        "palette/water",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:suiton/training",
+          "hint": "Complete the quest 'Suiton: Water Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "water_wall",
+      "name": "Water Wall",
+      "requirements": {
+        "spirit": 19,
+        "stamina": 17
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 5,
+        "height": 3,
+        "duration": 100,
+        "block": "minecraft:blue_stained_glass",
+        "damage": 2.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:suiton/water_wall",
+      "tags": [
+        "palette/water",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:suiton/training",
+          "hint": "Complete the quest 'Suiton: Water Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "exploding_water_shockwave",
+      "name": "Exploding Water Shockwave",
+      "requirements": {
+        "spirit": 24,
+        "stamina": 21
+      },
+      "costs": {
+        "spirit": 28
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 6,
+        "knockback": 1.4,
+        "damage": 7.9,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:0"
+      },
+      "vfx": "naruto:suiton/exploding_water_shockwave",
+      "tags": [
+        "palette/water",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:suiton/awakening",
+          "hint": "Complete the quest 'Suiton: Water Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "water_shark_bullet",
+      "name": "Water Shark Bullet",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 16,
+        "mode": 14
+      },
+      "costs": {
+        "mode": 20,
+        "spirit": 4
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "lifesteal": 0.2,
+        "damage": 19.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:suiton/water_shark_bullet",
+      "tags": [
+        "palette/water",
+        "category/nature",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:suiton/awakening"
+        }
+      ]
+    },
+    {
+      "id": "great_waterfall",
+      "name": "Great Waterfall",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 20,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 26,
+        "spirit": 8
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 6,
+        "launch": 0.5,
+        "knockback": 1,
+        "damage": 22.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:suiton/great_waterfall",
+      "tags": [
+        "palette/water",
+        "category/nature",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:suiton/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "thousand_feeding_sharks",
+      "name": "Thousand Feeding Sharks",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 24,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 32,
+        "spirit": 6.4
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 40,
+        "range": 24,
+        "damage": 5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:suiton/thousand_feeding_sharks",
+      "tags": [
+        "palette/water",
+        "category/nature",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:suiton/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "water_chakra_flow",
+      "name": "Water Chakra Flow",
+      "requirements": {
+        "mode": 14,
+        "spirit": 16
+      },
+      "entry_cost": 22,
+      "drain": 3.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 5
+        },
+        {
+          "stat": "stamina",
+          "add": 2
+        },
+        {
+          "stat": "defense",
+          "add": 1
+        }
+      ],
+      "aura_vfx": "naruto:suiton/mode_1_aura",
+      "enter_vfx": "naruto:suiton/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:suiton/awakening",
+          "hint": "Complete the quest 'Suiton: Water Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "tidal_shroud",
+      "name": "Tidal Shroud",
+      "requirements": {
+        "mode": 22,
+        "spirit": 22
+      },
+      "entry_cost": 30,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 10.0
+        },
+        {
+          "stat": "hp",
+          "add": 4.0
+        }
+      ],
+      "aura_vfx": "naruto:suiton/mode_2_aura",
+      "enter_vfx": "naruto:suiton/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:suiton/stage_2",
+          "hint": "Complete the quest 'Suiton: Water Release — Tidal Shroud'."
+        }
+      ]
+    },
+    {
+      "id": "great_shark_form",
+      "name": "Great Shark Form",
+      "requirements": {
+        "mode": 30,
+        "spirit": 28
+      },
+      "entry_cost": 38,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 11
+        },
+        {
+          "stat": "stamina",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 3
+        }
+      ],
+      "aura_vfx": "naruto:suiton/mode_3_aura",
+      "enter_vfx": "naruto:suiton/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:suiton/stage_3",
+          "hint": "Complete the quest 'Suiton: Water Release — Great Shark Form'."
+        }
+      ]
+    }
+  ]
+}

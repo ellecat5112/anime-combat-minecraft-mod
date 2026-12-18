@@ -1,0 +1,34 @@
+{
+  "name": "Sloth (2003): Liquid Body — Training",
+  "description": "Drill the basics of Sloth (2003): Liquid Body.",
+  "prerequisites": [
+    "fma:sloth_2003/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:sloth_2003/drowning_embrace",
+      "count": 10,
+      "description": "Use Drowning Embrace 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:sloth_2003/tide_lash",
+      "count": 6,
+      "description": "Use Tide Lash 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

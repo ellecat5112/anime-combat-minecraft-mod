@@ -1,0 +1,21 @@
+{
+  "name": "Technique Scroll: Human Sacrifice",
+  "hint": "Holds all of Human Sacrifice. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "fma:human_sacrifice"
+    ],
+    "abilities": [
+      "fma:human_sacrifice/blood_tribute",
+      "fma:human_sacrifice/soul_harvest",
+      "fma:human_sacrifice/red_circle",
+      "fma:human_sacrifice/offering",
+      "fma:human_sacrifice/sacrificial_array"
+    ],
+    "modes": []
+  }
+}

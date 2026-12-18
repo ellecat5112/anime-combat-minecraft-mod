@@ -1,0 +1,191 @@
+{
+  "name": "Reverse Cursed Technique: Student",
+  "description": "Shoko as a student, the only one of her year who can heal others — explaining it is another matter.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/2",
+    "palette/heal"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:shoko_student/trial",
+      "hint": "Complete the quest 'Reverse Cursed Technique: Student — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "patch_up",
+      "name": "Patch Up",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 31.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 10
+      },
+      "vfx": "jjk:shoko_student/patch_up",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:shoko_student/trial",
+          "hint": "Complete the quest 'Reverse Cursed Technique: Student — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "quick_fix",
+      "name": "Quick Fix",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 33.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "regeneration:5:1"
+      },
+      "vfx": "jjk:shoko_student/quick_fix",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:shoko_student/trial",
+          "hint": "Complete the quest 'Reverse Cursed Technique: Student — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "run_for_it",
+      "name": "Run for It",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 22.5,
+        "stamina": 10
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 6.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:shoko_student/run_for_it",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:shoko_student/training",
+          "hint": "Complete the quest 'Reverse Cursed Technique: Student — Training'."
+        }
+      ]
+    },
+    {
+      "id": "smoke_break",
+      "name": "Smoke Break",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 37.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "damage": 2.7,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:0"
+      },
+      "vfx": "jjk:shoko_student/smoke_break",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:shoko_student/training",
+          "hint": "Complete the quest 'Reverse Cursed Technique: Student — Training'."
+        }
+      ]
+    },
+    {
+      "id": "scalpel_flick",
+      "name": "Scalpel Flick",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 16.9
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 23.8,
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:shoko_student/scalpel_flick",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:shoko_student/awakening",
+          "hint": "Complete the quest 'Reverse Cursed Technique: Student — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "full_patch",
+      "name": "Full Patch",
+      "requirements": {
+        "spirit": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 30,
+        "absorption": 10
+      },
+      "vfx": "jjk:shoko_student/full_patch",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:shoko_student/mastery",
+          "hint": "Complete the quest 'Reverse Cursed Technique: Student — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

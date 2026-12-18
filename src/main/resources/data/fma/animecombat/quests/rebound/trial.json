@@ -1,0 +1,39 @@
+{
+  "name": "Rebound — Trial",
+  "description": "Prove you can wield Rebound.",
+  "prerequisites": [
+    "fma:alchemy/trial"
+  ],
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "o0",
+      "type": "kill_entity",
+      "target": "fma:failed_transmutation",
+      "count": 2,
+      "description": "Defeat 2 failed transmutation"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "use_alchemy",
+      "type": "use_ability",
+      "target": "fma:alchemy/earth_spike",
+      "count": 5,
+      "description": "Use Earth Spike 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

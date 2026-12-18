@@ -1,0 +1,29 @@
+{
+  "name": "Rika: Yuta's Partner — Trial",
+  "description": "Prove you can wield Rika: Yuta's Partner.",
+  "requirements": {
+    "spirit": 61
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 65,
+      "description": "Reach 65 Spirit"
+    },
+    {
+      "id": "summon",
+      "type": "use_ability",
+      "target": "jjk:yuta_okkotsu/rika",
+      "count": 5,
+      "description": "Call Rika (Summoned) into battle 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

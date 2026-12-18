@@ -1,0 +1,100 @@
+{
+  "name": "Reverse Cursed Technique",
+  "description": "Multiplying negative energy by negative energy to make positive energy: healing for yourself, and a weapon against curses.",
+  "icon": "minecraft:book",
+  "requirements": {
+    "spirit": 5
+  },
+  "tags": [
+    "jjk/extra",
+    "tier/3",
+    "palette/heal",
+    "animecombat:universal"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:reverse_cursed_technique/trial",
+      "hint": "Complete the quest 'Reverse Cursed Technique — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "reverse_cursed_technique",
+      "name": "Reverse Cursed Technique",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 37.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 16
+      },
+      "vfx": "jjk:reverse_cursed_technique/reverse_cursed_technique",
+      "tags": [
+        "category/extra"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:reverse_cursed_technique/trial",
+          "hint": "Complete the quest 'Reverse Cursed Technique — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "output_positive_energy",
+      "name": "Output: Positive Energy",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 32,
+        "width": 0.8,
+        "damage": 21.6,
+        "scale_spirit": 0.012,
+        "effects": "glowing:4:0"
+      },
+      "vfx": "jjk:reverse_cursed_technique/output_positive_energy",
+      "tags": [
+        "category/extra"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:reverse_cursed_technique/trial",
+          "hint": "Complete the quest 'Reverse Cursed Technique — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "steady_regeneration",
+      "name": "Steady Regeneration",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {},
+      "cooldown": 0,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "regeneration:6:0"
+      },
+      "tags": [
+        "category/extra",
+        "animecombat:passive"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:reverse_cursed_technique/trial",
+          "hint": "Complete the quest 'Reverse Cursed Technique — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

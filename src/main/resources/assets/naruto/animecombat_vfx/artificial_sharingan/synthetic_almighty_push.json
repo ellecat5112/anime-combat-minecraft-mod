@@ -1,0 +1,63 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.elder_guardian.curse",
+      "volume": 1.0,
+      "pitch": 0.6,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "offset": [
+        0,
+        0.2,
+        0
+      ],
+      "start_radius": 0.5,
+      "end_radius": 9.5,
+      "duration": 8,
+      "segments": 40,
+      "color": "#C21B2C"
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "delay": 2,
+      "offset": [
+        0,
+        1.0,
+        0
+      ],
+      "start_radius": 0.3,
+      "end_radius": 9,
+      "duration": 8,
+      "segments": 32,
+      "color": "#FF5A5A"
+    },
+    {
+      "type": "burst",
+      "anchor": "source",
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:crimson_spore",
+      "count": 69,
+      "spread": 1.0,
+      "speed": 0.4
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.35,
+      "shake_ticks": 10,
+      "fov_punch": 0.065,
+      "hitstop": 1,
+      "radius": 12
+    }
+  ]
+}

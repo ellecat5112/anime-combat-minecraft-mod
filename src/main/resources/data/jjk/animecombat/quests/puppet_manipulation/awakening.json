@@ -1,0 +1,40 @@
+{
+  "name": "Puppet Manipulation — Awakening",
+  "description": "Draw out the rest of Puppet Manipulation.",
+  "prerequisites": [
+    "jjk:puppet_manipulation/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:puppet_manipulation/remote_cannon",
+      "count": 5,
+      "description": "Use Remote Cannon 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:puppet_manipulation/drone_volley",
+      "count": 5,
+      "description": "Use Drone Volley 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

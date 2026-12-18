@@ -1,0 +1,16 @@
+{
+  "name": "Path of School Ghost",
+  "description": "Every step of School Ghost, from the trial to its mastery.",
+  "steps": [
+    "jjk:grade3_hallway/trial",
+    "jjk:grade3_hallway/training",
+    "jjk:grade3_hallway/awakening",
+    "jjk:grade3_hallway/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

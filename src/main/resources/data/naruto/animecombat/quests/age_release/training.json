@@ -1,0 +1,34 @@
+{
+  "name": "Âge Release: Sealed Motion — Training",
+  "description": "Drill the basics of Âge Release: Sealed Motion.",
+  "prerequisites": [
+    "naruto:age_release/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:age_release/halt",
+      "count": 10,
+      "description": "Use Halt 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:age_release/stilled_moment",
+      "count": 6,
+      "description": "Use Stilled Moment 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

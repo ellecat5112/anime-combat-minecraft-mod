@@ -1,0 +1,34 @@
+{
+  "name": "Senjutsu: Ryūchi Cave Snake Sage — Training",
+  "description": "Drill the basics of Senjutsu: Ryūchi Cave Snake Sage.",
+  "prerequisites": [
+    "naruto:sage_snake/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:sage_snake/hidden_shadow_snake_hands",
+      "count": 10,
+      "description": "Use Hidden Shadow Snake Hands 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:sage_snake/sage_art_white_rage",
+      "count": 6,
+      "description": "Use Sage Art: White Rage 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "name": "Ponderous Palms",
+  "description": "Jinichi Zen'in, Maki's uncle. His technique is not shown; these crushing giant palms are the pack's own. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/earth",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:jinichi_zenin/trial",
+      "hint": "Complete the quest 'Ponderous Palms — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "giant_palm",
+      "name": "Giant Palm",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 24
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "knockback": 1.4,
+        "damage": 12,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:jinichi_zenin/giant_palm",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:jinichi_zenin/trial",
+          "hint": "Complete the quest 'Ponderous Palms — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "pressing_hand",
+      "name": "Pressing Hand",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 33
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 3.5,
+        "launch": -0.6,
+        "damage": 15.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:jinichi_zenin/pressing_hand",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:jinichi_zenin/trial",
+          "hint": "Complete the quest 'Ponderous Palms — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "clap",
+      "name": "Clap",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 36
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1.2,
+        "damage": 13.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:jinichi_zenin/clap",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:jinichi_zenin/training",
+          "hint": "Complete the quest 'Ponderous Palms — Training'."
+        }
+      ]
+    },
+    {
+      "id": "grip",
+      "name": "Grip",
+      "requirements": {
+        "stamina": 58,
+        "hp": 32
+      },
+      "costs": {
+        "stamina": 33
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 6,
+        "pull": 1.2,
+        "damage": 7.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:jinichi_zenin/grip",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:jinichi_zenin/training",
+          "hint": "Complete the quest 'Ponderous Palms — Training'."
+        }
+      ]
+    },
+    {
+      "id": "brace",
+      "name": "Brace",
+      "requirements": {
+        "stamina": 68,
+        "hp": 36
+      },
+      "costs": {
+        "stamina": 49.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "resistance:8:1"
+      },
+      "vfx": "jjk:jinichi_zenin/brace",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:jinichi_zenin/awakening",
+          "hint": "Complete the quest 'Ponderous Palms — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "heaven_pressing_palms",
+      "name": "Heaven-Pressing Palms",
+      "requirements": {
+        "stamina": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 4.8,
+        "launch": -1,
+        "damage": 40,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:jinichi_zenin/heaven_pressing_palms",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:jinichi_zenin/mastery",
+          "hint": "Complete the quest 'Ponderous Palms — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

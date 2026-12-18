@@ -1,0 +1,16 @@
+{
+  "name": "Path of Reverse Cursed Technique",
+  "description": "Every step of Reverse Cursed Technique: Student, from the trial to its mastery.",
+  "steps": [
+    "jjk:shoko_student/trial",
+    "jjk:shoko_student/training",
+    "jjk:shoko_student/awakening",
+    "jjk:shoko_student/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

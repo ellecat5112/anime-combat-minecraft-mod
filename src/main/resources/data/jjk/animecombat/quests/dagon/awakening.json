@@ -1,0 +1,40 @@
+{
+  "name": "Disaster Tides — Awakening",
+  "description": "Draw out the rest of Disaster Tides.",
+  "prerequisites": [
+    "jjk:dagon/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:dagon/abyssal_wave",
+      "count": 5,
+      "description": "Use Abyssal Wave 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:dagon/water_prison",
+      "count": 5,
+      "description": "Use Water Prison 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

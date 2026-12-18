@@ -1,0 +1,210 @@
+{
+  "name": "Sumo",
+  "description": "Rokujushi Miyo, a sumo wrestler at heart, whose technique turns any fight into a sumo bout.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/fist"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:rokujushi_miyo/trial",
+      "hint": "Complete the quest 'Sumo — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "tachiai",
+      "name": "Tachiai",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 23.4
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 1.8,
+        "damage": 15.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:rokujushi_miyo/tachiai",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rokujushi_miyo/trial",
+          "hint": "Complete the quest 'Sumo — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "harite",
+      "name": "Harite",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 27
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "knockback": 1.4,
+        "damage": 13,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:rokujushi_miyo/harite",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rokujushi_miyo/trial",
+          "hint": "Complete the quest 'Sumo — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "push_out",
+      "name": "Push Out",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 36
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 2,
+        "damage": 13.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:rokujushi_miyo/push_out",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rokujushi_miyo/training",
+          "hint": "Complete the quest 'Sumo — Training'."
+        }
+      ]
+    },
+    {
+      "id": "shiko_stomp",
+      "name": "Shiko Stomp",
+      "requirements": {
+        "stamina": 58,
+        "hp": 32
+      },
+      "costs": {
+        "stamina": 36
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 10,
+        "radius": 5,
+        "damage": 19.8,
+        "scale_stamina": 0.012,
+        "effects": "slowness:2:1"
+      },
+      "vfx": "jjk:rokujushi_miyo/shiko_stomp",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rokujushi_miyo/training",
+          "hint": "Complete the quest 'Sumo — Training'."
+        }
+      ]
+    },
+    {
+      "id": "bracing",
+      "name": "Bracing",
+      "requirements": {
+        "stamina": 68,
+        "hp": 36
+      },
+      "costs": {
+        "stamina": 49.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "resistance:10:1"
+      },
+      "vfx": "jjk:rokujushi_miyo/bracing",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rokujushi_miyo/awakening",
+          "hint": "Complete the quest 'Sumo — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "sumo_ring",
+      "name": "Sumo Ring",
+      "requirements": {
+        "stamina": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 45
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 6,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 200,
+        "block": "minecraft:sandstone",
+        "knockback": 0.8,
+        "damage": 3.3,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:rokujushi_miyo/sumo_ring",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rokujushi_miyo/mastery",
+          "hint": "Complete the quest 'Sumo — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

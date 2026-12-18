@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Rope's End",
+  "hint": "Holds all of Rope's End. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:grade2_hanging"
+    ],
+    "abilities": [
+      "jjk:grade2_hanging/noose",
+      "jjk:grade2_hanging/swing",
+      "jjk:grade2_hanging/choke",
+      "jjk:grade2_hanging/creak",
+      "jjk:grade2_hanging/drop",
+      "jjk:grade2_hanging/gallows"
+    ],
+    "modes": []
+  }
+}

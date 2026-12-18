@@ -1,0 +1,223 @@
+{
+  "name": "Simurian Arts: Dabura",
+  "description": "The strongest Simurian warrior of Modulo. His technique is the pack's own: overwhelming alien force. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:end_crystal",
+  "requirements": {
+    "stamina": 65
+  },
+  "tags": [
+    "jjk/simurian",
+    "tier/4",
+    "palette/alien",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:dabura/trial",
+      "hint": "Complete the quest 'Simurian Arts: Dabura — Trial'."
+    },
+    {
+      "structure": "jjk:end_city",
+      "hint": "Discover a End City."
+    },
+    {
+      "craft": "jjk:craft_end_crystal",
+      "hint": "Craft a end crystal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "warrior_s_fist",
+      "name": "Warrior's Fist",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {
+        "stamina": 28
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "knockback": 1.8,
+        "damage": 43.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:dabura/warrior_s_fist",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:dabura/trial",
+          "hint": "Complete the quest 'Simurian Arts: Dabura — Trial'."
+        },
+        {
+          "structure": "jjk:end_city",
+          "hint": "Discover a End City."
+        },
+        {
+          "craft": "jjk:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "meteor_drop",
+      "name": "Meteor Drop",
+      "requirements": {
+        "stamina": 69
+      },
+      "costs": {
+        "stamina": 61.6
+      },
+      "cooldown": 84,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 4.8,
+        "launch": 1,
+        "damage": 32.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:dabura/meteor_drop",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:dabura/trial",
+          "hint": "Complete the quest 'Simurian Arts: Dabura — Trial'."
+        },
+        {
+          "structure": "jjk:end_city",
+          "hint": "Discover a End City."
+        },
+        {
+          "craft": "jjk:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "alien_cannon",
+      "name": "Alien Cannon",
+      "requirements": {
+        "stamina": 75
+      },
+      "costs": {
+        "stamina": 50.1
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "explode": 1.5,
+        "damage": 24.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:dabura/alien_cannon",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:dabura/training",
+          "hint": "Complete the quest 'Simurian Arts: Dabura — Training'."
+        }
+      ]
+    },
+    {
+      "id": "ferocity",
+      "name": "Ferocity",
+      "requirements": {
+        "stamina": 83,
+        "spirit": 44
+      },
+      "costs": {
+        "stamina": 54.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:15:2"
+      },
+      "vfx": "jjk:dabura/ferocity",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:dabura/training",
+          "hint": "Complete the quest 'Simurian Arts: Dabura — Training'."
+        }
+      ]
+    },
+    {
+      "id": "charge",
+      "name": "Charge",
+      "requirements": {
+        "stamina": 93,
+        "spirit": 48
+      },
+      "costs": {
+        "stamina": 56
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 34.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:dabura/charge",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:dabura/awakening",
+          "hint": "Complete the quest 'Simurian Arts: Dabura — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "domain_expansion_simurian_horizon",
+      "name": "Domain Expansion: Simurian Horizon",
+      "requirements": {
+        "stamina": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 52.5
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 10,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 400,
+        "block": "minecraft:green_concrete",
+        "damage": 8.9,
+        "scale_stamina": 0.012,
+        "scatter": "minecraft:end_stone"
+      },
+      "vfx": "jjk:dabura/domain_expansion_simurian_horizon",
+      "tags": [
+        "category/simurian",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:dabura/mastery",
+          "hint": "Complete the quest 'Simurian Arts: Dabura — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

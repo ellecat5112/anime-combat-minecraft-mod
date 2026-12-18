@@ -1,0 +1,55 @@
+{
+  "name": "Cloud Release: Thunderheads — Trial",
+  "description": "Prove you can wield Cloud Release: Thunderheads.",
+  "prerequisites": [
+    "naruto:suiton/trial",
+    "naruto:katon/trial",
+    "naruto:futon/trial"
+  ],
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:phantom",
+      "count": 13,
+      "description": "Defeat 13 phantoms"
+    },
+    {
+      "id": "use_suiton",
+      "type": "use_ability",
+      "target": "naruto:suiton/water_dragon_bullet",
+      "count": 5,
+      "description": "Use Water Dragon Bullet 5 times"
+    },
+    {
+      "id": "use_katon",
+      "type": "use_ability",
+      "target": "naruto:katon/great_fireball_technique",
+      "count": 5,
+      "description": "Use Great Fireball Technique 5 times"
+    },
+    {
+      "id": "use_futon",
+      "type": "use_ability",
+      "target": "naruto:futon/vacuum_wave",
+      "count": 5,
+      "description": "Use Vacuum Wave 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

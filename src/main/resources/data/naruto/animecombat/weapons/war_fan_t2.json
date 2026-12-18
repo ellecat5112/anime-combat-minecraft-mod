@@ -1,0 +1,33 @@
+{
+  "name": "War Fans (Rare)",
+  "description": "Ninja tools of the war fans family, tier 2.",
+  "icon": "naruto:bashosen",
+  "requirements": {
+    "spirit": 25,
+    "stamina": 15
+  },
+  "items": [
+    "#naruto:weapons/war_fan_t2"
+  ],
+  "damage_bonus": 1.0,
+  "synergies": [
+    {
+      "power": "naruto:futon",
+      "damage_multiplier": 1.16
+    },
+    {
+      "power": "naruto:bukijutsu",
+      "damage_multiplier": 1.16
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:academy/war_fan",
+      "hint": "Complete the Academy lesson: War Fans."
+    },
+    {
+      "structure": "naruto:pillager_outpost",
+      "hint": "Discover a Pillager Outpost."
+    }
+  ]
+}

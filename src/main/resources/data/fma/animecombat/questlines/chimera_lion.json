@@ -1,0 +1,15 @@
+{
+  "name": "Path of Lion Synthesis",
+  "description": "Every step of Lion Synthesis, from the trial to its mastery.",
+  "steps": [
+    "fma:chimera_lion/trial",
+    "fma:chimera_lion/training",
+    "fma:chimera_lion/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

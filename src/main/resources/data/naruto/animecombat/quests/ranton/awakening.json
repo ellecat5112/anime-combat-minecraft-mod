@@ -1,0 +1,47 @@
+{
+  "name": "Ranton: Storm Release — Awakening",
+  "description": "Awaken the first stage of Ranton: Storm Release's Mode.",
+  "prerequisites": [
+    "naruto:ranton/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:ranton/black_panther",
+      "count": 5,
+      "description": "Use Black Panther 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:ranton/thunder_cloud",
+      "count": 5,
+      "description": "Use Thunder Cloud 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:drowned",
+      "count": 12,
+      "description": "Defeat 12 drowneds"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

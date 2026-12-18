@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "naruto:item/tool/fanon/bone_handled_katana",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -1515064
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -12961222
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -7570598
+      }
+    ]
+  }
+}

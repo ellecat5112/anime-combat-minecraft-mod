@@ -1,0 +1,35 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sakon_ukon_3_0.png",
+      "slim_texture": "naruto:textures/look/mode/sakon_ukon_3_0_slim.png",
+      "inflate": 0.015,
+      "render": "translucent"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sakon_ukon_3_1.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sakon_ukon_3_2.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/sakon_ukon_3_3",
+      "texture": "naruto:textures/look/mode/sakon_ukon_3_3.png",
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sakon_ukon_3_4.png",
+      "inflate": 1.0,
+      "render": "emissive"
+    }
+  ]
+}

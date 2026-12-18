@@ -1,0 +1,34 @@
+{
+  "name": "Gluttony: The Devourer — Training",
+  "description": "Drill the basics of Gluttony: The Devourer.",
+  "prerequisites": [
+    "fma:gluttony/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:gluttony/devour",
+      "count": 10,
+      "description": "Use Devour 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:gluttony/scent_lock",
+      "count": 6,
+      "description": "Use Scent Lock 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

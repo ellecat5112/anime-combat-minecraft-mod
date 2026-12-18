@@ -1,0 +1,47 @@
+{
+  "name": "Kinjutsu: Forbidden Techniques — Awakening",
+  "description": "Awaken the first stage of Kinjutsu: Forbidden Techniques's Mode.",
+  "prerequisites": [
+    "naruto:kinjutsu/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:kinjutsu/lightning_cutter_kamui_variant",
+      "count": 5,
+      "description": "Use Lightning Cutter: Kamui Variant 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:kinjutsu/flying_thunder_god_slash",
+      "count": 5,
+      "description": "Use Flying Thunder God Slash 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:wither_skeleton",
+      "count": 14,
+      "description": "Defeat 14 wither skeletons"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

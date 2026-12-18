@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/armor/village_head_sandals_0",
+      "texture": "naruto:textures/look/armor/village_head_sandals_0.png",
+      "render": "cutout"
+    }
+  ]
+}

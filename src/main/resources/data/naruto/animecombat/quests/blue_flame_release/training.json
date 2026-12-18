@@ -1,0 +1,34 @@
+{
+  "name": "Blue Flame Release: Azure Fire — Training",
+  "description": "Drill the basics of Blue Flame Release: Azure Fire.",
+  "prerequisites": [
+    "naruto:blue_flame_release/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:blue_flame_release/aodama",
+      "count": 10,
+      "description": "Use Aōdama 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:blue_flame_release/blue_dragon_claws",
+      "count": 6,
+      "description": "Use Blue Dragon Claws 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

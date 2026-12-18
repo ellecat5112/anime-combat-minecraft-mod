@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Doton: Earth Release",
+  "hint": "A sealed scroll holding all of Doton: Earth Release. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:doton"
+    ],
+    "abilities": [
+      "naruto:doton/earth_style_wall",
+      "naruto:doton/earth_spikes",
+      "naruto:doton/mud_river",
+      "naruto:doton/rock_shelter",
+      "naruto:doton/earth_dragon_bullet",
+      "naruto:doton/earth_flow_spear",
+      "naruto:doton/light_weight_rock",
+      "naruto:doton/earth_splitting_fist"
+    ],
+    "modes": [
+      "naruto:doton/stone_skin",
+      "naruto:doton/earth_golem_armour",
+      "naruto:doton/mountain_form"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Waterlogged — Trial",
+  "description": "Prove you can wield Waterlogged.",
+  "requirements": {
+    "hp": 18
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:hp",
+      "count": 22,
+      "description": "Reach 22 Hp"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "jjk:semigrade2_drowned",
+      "count": 6,
+      "description": "Defeat Semi-Grade 2 Curse: Drowned One ×6"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

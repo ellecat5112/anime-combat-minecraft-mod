@@ -1,0 +1,40 @@
+{
+  "name": "Pride: Shadow — Awakening",
+  "description": "Draw out the rest of Pride: Shadow.",
+  "prerequisites": [
+    "fma:pride/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "fma:pride/swallowing_shade",
+      "count": 5,
+      "description": "Use Swallowing Shade 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "fma:pride/shadow_lattice",
+      "count": 5,
+      "description": "Use Shadow Lattice 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

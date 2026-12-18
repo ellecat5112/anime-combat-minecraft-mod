@@ -1,0 +1,32 @@
+{
+  "name": "Honoyagi",
+  "description": "Ogi Zen'in's katana. His technique wraps its blade in flame.",
+  "icon": "jjk:honoyagi",
+  "requirements": {
+    "stamina": 45
+  },
+  "items": [
+    "jjk:honoyagi"
+  ],
+  "damage_bonus": 3.0,
+  "synergies": [
+    {
+      "power": "jjk:ogi_zenin",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:tools/honoyagi",
+      "hint": "Complete the quest 'Cursed Tool: Honoyagi'."
+    },
+    {
+      "structure": "jjk:ancient_city",
+      "hint": "Discover an Ancient City."
+    },
+    {
+      "craft": "jjk:craft_honoyagi",
+      "hint": "Craft Honoyagi."
+    }
+  ]
+}

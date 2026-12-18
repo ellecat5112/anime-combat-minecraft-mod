@@ -1,0 +1,29 @@
+{
+  "name": "Storm Caller",
+  "description": "The first step on the Storm path.",
+  "requirements": {
+    "stamina": 15
+  },
+  "objectives": [
+    {
+      "id": "creepers",
+      "type": "kill_entity",
+      "target": "minecraft:creeper",
+      "count": 5,
+      "description": "Defeat 5 creepers"
+    },
+    {
+      "id": "cyclone",
+      "type": "complete_combo",
+      "target": "animecombat:wind_dance/cyclone",
+      "count": 1,
+      "description": "Land a Cyclone finisher"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 2
+    }
+  ]
+}

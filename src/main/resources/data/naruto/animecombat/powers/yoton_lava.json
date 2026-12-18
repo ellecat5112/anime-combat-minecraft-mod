@@ -1,0 +1,390 @@
+{
+  "name": "Yōton: Lava Release",
+  "description": "Fire and earth joined into molten rock and quicklime.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/kekkei",
+    "tier/2",
+    "palette/lava"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:yoton_lava/trial"
+    },
+    {
+      "structure": "naruto:ruined_portal",
+      "hint": "Discover a Ruined Portal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "melting_apparition",
+      "name": "Melting Apparition",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 16.2
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "fire_seconds": 5,
+        "explode": 1,
+        "damage": 13.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:yoton_lava/melting_apparition",
+      "tags": [
+        "palette/lava",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yoton_lava/trial"
+        },
+        {
+          "structure": "naruto:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        }
+      ]
+    },
+    {
+      "id": "quicklime_congealing",
+      "name": "Quicklime Congealing",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:magma_block",
+        "damage": 4.7,
+        "scale_spirit": 0.012,
+        "effects": "slowness:4:2"
+      },
+      "vfx": "naruto:yoton_lava/quicklime_congealing",
+      "tags": [
+        "palette/lava",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yoton_lava/trial"
+        },
+        {
+          "structure": "naruto:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        }
+      ]
+    },
+    {
+      "id": "lava_globs",
+      "name": "Lava Globs",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 25
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 5,
+        "spread": 24,
+        "range": 24,
+        "fire_seconds": 4,
+        "damage": 3.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:yoton_lava/lava_globs",
+      "tags": [
+        "palette/lava",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yoton_lava/training",
+          "hint": "Complete the quest 'Yōton: Lava Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "scorching_stream_rock",
+      "name": "Scorching Stream Rock",
+      "requirements": {
+        "spirit": 31,
+        "hp": 23
+      },
+      "costs": {
+        "spirit": 32.5
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 12.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:yoton_lava/scorching_stream_rock",
+      "tags": [
+        "palette/lava",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yoton_lava/training",
+          "hint": "Complete the quest 'Yōton: Lava Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "lava_monster",
+      "name": "Lava Monster",
+      "requirements": {
+        "spirit": 36,
+        "hp": 27
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 70,
+        "fire_seconds": 6,
+        "damage": 11.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:yoton_lava/lava_monster",
+      "tags": [
+        "palette/lava",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yoton_lava/awakening",
+          "hint": "Complete the quest 'Yōton: Lava Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "rubber_wall",
+      "name": "Rubber Wall",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 9
+      },
+      "cooldown": 168,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 5,
+        "height": 4,
+        "duration": 100,
+        "block": "minecraft:magma_block",
+        "fire_seconds": 3,
+        "damage": 5.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:yoton_lava/rubber_wall",
+      "tags": [
+        "palette/lava",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yoton_lava/awakening"
+        }
+      ]
+    },
+    {
+      "id": "lava_flood",
+      "name": "Lava Flood",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 12
+      },
+      "cooldown": 192,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 6,
+        "duration": 120,
+        "interval": 20,
+        "fire_seconds": 6,
+        "damage": 4.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:yoton_lava/lava_flood",
+      "tags": [
+        "palette/lava",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yoton_lava/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "volcanic_eruption",
+      "name": "Volcanic Eruption",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 10
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 7,
+        "launch": 0.5,
+        "fire_seconds": 8,
+        "explode": 2,
+        "damage": 36.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:yoton_lava/volcanic_eruption",
+      "tags": [
+        "palette/lava",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yoton_lava/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "molten_chakra",
+      "name": "Molten Chakra",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 8
+        },
+        {
+          "stat": "hp",
+          "add": 4
+        },
+        {
+          "stat": "defense",
+          "add": 2
+        }
+      ],
+      "aura_vfx": "naruto:yoton_lava/mode_1_aura",
+      "enter_vfx": "naruto:yoton_lava/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:yoton_lava/awakening",
+          "hint": "Complete the quest 'Yōton: Lava Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "magma_mantle",
+      "name": "Magma Mantle",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "hp",
+          "add": 14.0
+        },
+        {
+          "stat": "spirit",
+          "add": 12.0
+        },
+        {
+          "stat": "defense",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:yoton_lava/mode_2_aura",
+      "enter_vfx": "naruto:yoton_lava/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:yoton_lava/stage_2",
+          "hint": "Complete the quest 'Yōton: Lava Release — Magma Mantle'."
+        }
+      ]
+    },
+    {
+      "id": "volcanic_titan",
+      "name": "Volcanic Titan",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "hp",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:yoton_lava/mode_3_aura",
+      "enter_vfx": "naruto:yoton_lava/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:yoton_lava/stage_3",
+          "hint": "Complete the quest 'Yōton: Lava Release — Volcanic Titan'."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Path of Maid Service",
+  "description": "Every step of Maid Service, from the trial to its mastery.",
+  "steps": [
+    "jjk:misato_kuroi/trial",
+    "jjk:misato_kuroi/training",
+    "jjk:misato_kuroi/awakening",
+    "jjk:misato_kuroi/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

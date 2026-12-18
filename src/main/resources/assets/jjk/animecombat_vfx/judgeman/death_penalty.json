@@ -1,0 +1,84 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.evoker.cast_spell",
+      "volume": 1.0,
+      "pitch": 0.7,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.4,
+        0
+      ],
+      "start_radius": 0.2,
+      "end_radius": 2.37,
+      "duration": 5,
+      "segments": 16,
+      "color": "#F2E6C8",
+      "tilt": 90
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.4,
+        0
+      ],
+      "speed": 4.0,
+      "lifetime": 10,
+      "head_particle": "minecraft:enchant",
+      "trail_particle": "minecraft:enchant",
+      "trail_density": 6,
+      "size": 0.85,
+      "color": "#2B2B33"
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.4,
+        0
+      ],
+      "delay": 1,
+      "speed": 4.0,
+      "lifetime": 10,
+      "head_particle": "minecraft:ash",
+      "trail_particle": "minecraft:ash",
+      "trail_density": 4,
+      "size": 1.35,
+      "color": "#F2E6C8"
+    },
+    {
+      "type": "burst",
+      "anchor": "target",
+      "delay": 2,
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:ash",
+      "count": 27,
+      "spread": 0.5,
+      "speed": 0.3,
+      "color": "#000000"
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.3,
+      "shake_ticks": 8,
+      "fov_punch": 0.05,
+      "hitstop": 1,
+      "radius": 12
+    }
+  ]
+}

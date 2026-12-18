@@ -1,0 +1,12 @@
+{
+  "name": "Toji Fushiguro",
+  "description": "Special Grade — Heavenly Restriction: Sorcerer Killer.",
+  "entity": "jjk:toji_fushiguro",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

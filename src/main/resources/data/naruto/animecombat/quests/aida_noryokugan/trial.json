@@ -1,0 +1,29 @@
+{
+  "name": "Aida Noryokugan: Span Ability Eye — Trial",
+  "description": "Prove you can wield Aida Noryokugan: Span Ability Eye.",
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:enderman",
+      "count": 13,
+      "description": "Defeat 13 endermans"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:beetroot",
+    "minecraft:glistering_melon_slice"
+  ],
+  "result": {
+    "id": "naruto:blood_increasing_pill",
+    "count": 2
+  }
+}

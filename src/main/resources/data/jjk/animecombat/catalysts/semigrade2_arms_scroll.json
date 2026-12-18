@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Grasping Crowd",
+  "hint": "Holds all of Grasping Crowd. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:semigrade2_arms"
+    ],
+    "abilities": [
+      "jjk:semigrade2_arms/many_fists",
+      "jjk:semigrade2_arms/grapple",
+      "jjk:semigrade2_arms/slam",
+      "jjk:semigrade2_arms/clutch",
+      "jjk:semigrade2_arms/arm_spin",
+      "jjk:semigrade2_arms/thousand_hands"
+    ],
+    "modes": []
+  }
+}

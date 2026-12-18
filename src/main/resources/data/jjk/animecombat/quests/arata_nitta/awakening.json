@@ -1,0 +1,40 @@
+{
+  "name": "Wound Lock — Awakening",
+  "description": "Draw out the rest of Wound Lock.",
+  "prerequisites": [
+    "jjk:arata_nitta/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:arata_nitta/field_dressing",
+      "count": 5,
+      "description": "Use Field Dressing 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:arata_nitta/needle",
+      "count": 5,
+      "description": "Use Needle 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

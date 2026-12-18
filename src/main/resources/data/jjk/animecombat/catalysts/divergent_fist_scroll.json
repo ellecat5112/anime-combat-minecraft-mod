@@ -1,0 +1,19 @@
+{
+  "name": "Technique Scroll: Divergent Fist › Black Flash",
+  "hint": "Holds all of Divergent Fist › Black Flash. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 5
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:divergent_fist"
+    ],
+    "abilities": [
+      "jjk:divergent_fist/divergent_fist",
+      "jjk:divergent_fist/black_flash",
+      "jjk:divergent_fist/consecutive_black_flash"
+    ],
+    "modes": []
+  }
+}

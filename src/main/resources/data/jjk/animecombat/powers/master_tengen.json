@@ -1,0 +1,221 @@
+{
+  "name": "Immortality: Barrier Arts",
+  "description": "Master Tengen, the immortal who maintains the barriers protecting all of Japan's jujutsu sites.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/4",
+    "palette/barrier"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:master_tengen/trial",
+      "hint": "Complete the quest 'Immortality: Barrier Arts — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "craft": "jjk:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "barrier_wall",
+      "name": "Barrier: Wall",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 31.5
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 9,
+        "height": 5,
+        "duration": 100,
+        "block": "minecraft:white_stained_glass",
+        "damage": 5.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:master_tengen/barrier_wall",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:master_tengen/trial",
+          "hint": "Complete the quest 'Immortality: Barrier Arts — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "barrier_cage",
+      "name": "Barrier: Cage",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:white_stained_glass",
+        "damage": 8.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:master_tengen/barrier_cage",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:master_tengen/trial",
+          "hint": "Complete the quest 'Immortality: Barrier Arts — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "barrier_dome",
+      "name": "Barrier: Dome",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 45.5
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 5,
+        "duration": 120,
+        "block": "minecraft:white_stained_glass"
+      },
+      "vfx": "jjk:master_tengen/barrier_dome",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:master_tengen/training",
+          "hint": "Complete the quest 'Immortality: Barrier Arts — Training'."
+        }
+      ]
+    },
+    {
+      "id": "barrier_burst",
+      "name": "Barrier Burst",
+      "requirements": {
+        "spirit": 83,
+        "hp": 44
+      },
+      "costs": {
+        "spirit": 45.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1.6,
+        "damage": 20.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:master_tengen/barrier_burst",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:master_tengen/training",
+          "hint": "Complete the quest 'Immortality: Barrier Arts — Training'."
+        }
+      ]
+    },
+    {
+      "id": "thousand_year_ward",
+      "name": "Thousand-Year Ward",
+      "requirements": {
+        "spirit": 93,
+        "hp": 48
+      },
+      "costs": {
+        "spirit": 57.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 30
+      },
+      "vfx": "jjk:master_tengen/thousand_year_ward",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:master_tengen/awakening",
+          "hint": "Complete the quest 'Immortality: Barrier Arts — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "barrier_thousand_layers",
+      "name": "Barrier: Thousand Layers",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 9,
+        "duration": 200,
+        "block": "minecraft:white_stained_glass"
+      },
+      "vfx": "jjk:master_tengen/barrier_thousand_layers",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:master_tengen/mastery",
+          "hint": "Complete the quest 'Immortality: Barrier Arts — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

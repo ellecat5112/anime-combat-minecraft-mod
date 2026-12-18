@@ -1,0 +1,43 @@
+{
+  "name": "Ōtsutsuki Clan: Kekkei Mōra — Progenitor of Chakra",
+  "description": "Push Ōtsutsuki Clan: Kekkei Mōra's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:otsutsuki/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:otsutsuki/rabbit_goddess",
+      "count": 3,
+      "description": "Enter Rabbit Goddess 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:otsutsuki/dimension_shift_lava_world",
+      "count": 5,
+      "description": "Use Dimension Shift: Lava World 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 83,
+      "description": "Reach 83 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 42,
+      "description": "Reach 42 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

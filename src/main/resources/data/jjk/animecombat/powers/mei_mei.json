@@ -1,0 +1,209 @@
+{
+  "name": "Black Bird Manipulation",
+  "description": "Mei Mei, grade 1 sorcerer for hire, sees through her crows' eyes — and can send one to its death at unstoppable speed.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/bird"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:mei_mei/trial",
+      "hint": "Complete the quest 'Black Bird Manipulation — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "crow_swarm",
+      "name": "Crow Swarm",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "damage": 4.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:mei_mei/crow_swarm",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mei_mei/trial",
+          "hint": "Complete the quest 'Black Bird Manipulation — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "bird_s_eye",
+      "name": "Bird's-Eye",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 40.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "night_vision:20:0"
+      },
+      "vfx": "jjk:mei_mei/bird_s_eye",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mei_mei/trial",
+          "hint": "Complete the quest 'Black Bird Manipulation — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "axe_cleave",
+      "name": "Axe Cleave",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 27.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:mei_mei/axe_cleave",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mei_mei/training",
+          "hint": "Complete the quest 'Black Bird Manipulation — Training'."
+        }
+      ]
+    },
+    {
+      "id": "crow_dive",
+      "name": "Crow Dive",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 27,
+        "stamina": 12
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 14.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:mei_mei/crow_dive",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mei_mei/training",
+          "hint": "Complete the quest 'Black Bird Manipulation — Training'."
+        }
+      ]
+    },
+    {
+      "id": "murder",
+      "name": "Murder",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 48
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "damage": 4,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:0"
+      },
+      "vfx": "jjk:mei_mei/murder",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mei_mei/awakening",
+          "hint": "Complete the quest 'Black Bird Manipulation — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "bird_strike",
+      "name": "Bird Strike",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:mei_mei/bird_strike",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mei_mei/mastery",
+          "hint": "Complete the quest 'Black Bird Manipulation — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

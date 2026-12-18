@@ -1,0 +1,17 @@
+{
+  "name": "Path of Genjutsu",
+  "description": "Every step of Genjutsu: Illusions, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:genjutsu/trial",
+    "naruto:genjutsu/training",
+    "naruto:genjutsu/awakening",
+    "naruto:genjutsu/stage_2",
+    "naruto:genjutsu/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Truth",
+  "description": "Divine — The Gate.",
+  "entity": "fma:the_truth",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

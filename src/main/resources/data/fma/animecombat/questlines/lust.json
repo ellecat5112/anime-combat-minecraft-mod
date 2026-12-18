@@ -1,0 +1,15 @@
+{
+  "name": "Path of Lust",
+  "description": "Every step of Lust: The Ultimate Spear, from the trial to its mastery.",
+  "steps": [
+    "fma:lust/trial",
+    "fma:lust/training",
+    "fma:lust/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

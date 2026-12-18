@@ -1,0 +1,84 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.wither.shoot",
+      "volume": 1.0,
+      "pitch": 0.6,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.4,
+        0
+      ],
+      "start_radius": 0.2,
+      "end_radius": 3.25,
+      "duration": 5,
+      "segments": 16,
+      "color": "#FF4A4A",
+      "tilt": 90
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.4,
+        0
+      ],
+      "speed": 4.0,
+      "lifetime": 11,
+      "head_particle": "minecraft:damage_indicator",
+      "trail_particle": "minecraft:damage_indicator",
+      "trail_density": 6,
+      "size": 1.16,
+      "color": "#B0001A"
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.4,
+        0
+      ],
+      "delay": 1,
+      "speed": 4.0,
+      "lifetime": 11,
+      "head_particle": "minecraft:dripping_lava",
+      "trail_particle": "minecraft:dripping_lava",
+      "trail_density": 4,
+      "size": 1.86,
+      "color": "#FF4A4A"
+    },
+    {
+      "type": "burst",
+      "anchor": "target",
+      "delay": 2,
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:dripping_lava",
+      "count": 37,
+      "spread": 0.5,
+      "speed": 0.3,
+      "color": "#2A0004"
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.35,
+      "shake_ticks": 10,
+      "fov_punch": 0.065,
+      "hitstop": 1,
+      "radius": 12
+    }
+  ]
+}

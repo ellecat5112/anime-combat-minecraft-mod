@@ -1,0 +1,34 @@
+{
+  "name": "The Promised Day — Training",
+  "description": "Drill the basics of The Promised Day.",
+  "prerequisites": [
+    "fma:the_promised_day/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:the_promised_day/eclipse",
+      "count": 10,
+      "description": "Use Eclipse 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:the_promised_day/mannequin_rising",
+      "count": 6,
+      "description": "Use Mannequin Rising 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

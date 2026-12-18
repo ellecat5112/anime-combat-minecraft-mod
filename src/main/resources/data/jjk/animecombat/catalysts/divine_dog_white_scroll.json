@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Divine Dog: White",
+  "hint": "Holds all of Divine Dog: White. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:divine_dog_white"
+    ],
+    "abilities": [
+      "jjk:divine_dog_white/fang",
+      "jjk:divine_dog_white/track",
+      "jjk:divine_dog_white/howl",
+      "jjk:divine_dog_white/pounce",
+      "jjk:divine_dog_white/pack_bite",
+      "jjk:divine_dog_white/shadow_pounce"
+    ],
+    "modes": []
+  }
+}

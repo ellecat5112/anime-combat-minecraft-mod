@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Acid Release: Corrosion",
+  "hint": "A sealed scroll holding all of Acid Release: Corrosion. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:acid_release"
+    ],
+    "abilities": [
+      "naruto:acid_release/acid_spit",
+      "naruto:acid_release/corrosive_spray",
+      "naruto:acid_release/acid_rain",
+      "naruto:acid_release/melting_pool",
+      "naruto:acid_release/acid_wave",
+      "naruto:acid_release/acid_release_deadly_upheaval",
+      "naruto:acid_release/dissolving_mist",
+      "naruto:acid_release/corrosion_flood"
+    ],
+    "modes": [
+      "naruto:acid_release/caustic_chakra",
+      "naruto:acid_release/acid_veins",
+      "naruto:acid_release/deadly_upheaval"
+    ]
+  }
+}

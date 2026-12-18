@@ -1,0 +1,16 @@
+{
+  "name": "Path of Okkotsu Bloodline",
+  "description": "Every step of Okkotsu Bloodline, from the trial to its mastery.",
+  "steps": [
+    "jjk:yuka_okkotsu/trial",
+    "jjk:yuka_okkotsu/training",
+    "jjk:yuka_okkotsu/awakening",
+    "jjk:yuka_okkotsu/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

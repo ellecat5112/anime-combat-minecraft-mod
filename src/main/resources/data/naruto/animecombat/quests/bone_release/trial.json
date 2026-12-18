@@ -1,0 +1,47 @@
+{
+  "name": "Bone Release: Calcium Forge — Trial",
+  "description": "Prove you can wield Bone Release: Calcium Forge.",
+  "prerequisites": [
+    "naruto:doton/trial",
+    "naruto:suiton/trial"
+  ],
+  "requirements": {
+    "stamina": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 40,
+      "description": "Reach 40 Stamina"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:skeleton",
+      "count": 13,
+      "description": "Defeat 13 skeletons"
+    },
+    {
+      "id": "use_doton",
+      "type": "use_ability",
+      "target": "naruto:doton/earth_style_wall",
+      "count": 5,
+      "description": "Use Earth Style Wall 5 times"
+    },
+    {
+      "id": "use_suiton",
+      "type": "use_ability",
+      "target": "naruto:suiton/water_dragon_bullet",
+      "count": 5,
+      "description": "Use Water Dragon Bullet 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Immortality: Barrier Arts — Training",
+  "description": "Drill the basics of Immortality: Barrier Arts.",
+  "prerequisites": [
+    "jjk:master_tengen/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:master_tengen/barrier_wall",
+      "count": 10,
+      "description": "Use Barrier: Wall 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:master_tengen/barrier_cage",
+      "count": 6,
+      "description": "Use Barrier: Cage 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

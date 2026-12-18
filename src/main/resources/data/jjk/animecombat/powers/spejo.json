@@ -1,0 +1,209 @@
+{
+  "name": "Simurian Arts: Spejo",
+  "description": "A Simurian from Modulo. His technique is the pack's own: mirrored alien light. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:end_crystal",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/simurian",
+    "tier/3",
+    "palette/alien",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:spejo/trial",
+      "hint": "Complete the quest 'Simurian Arts: Spejo — Trial'."
+    },
+    {
+      "structure": "jjk:end_city",
+      "hint": "Discover a End City."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "mirror_light",
+      "name": "Mirror Light",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 14,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:spejo/mirror_light",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:spejo/trial",
+          "hint": "Complete the quest 'Simurian Arts: Spejo — Trial'."
+        },
+        {
+          "structure": "jjk:end_city",
+          "hint": "Discover a End City."
+        }
+      ]
+    },
+    {
+      "id": "reflect",
+      "name": "Reflect",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 40.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 12
+      },
+      "vfx": "jjk:spejo/reflect",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:spejo/trial",
+          "hint": "Complete the quest 'Simurian Arts: Spejo — Trial'."
+        },
+        {
+          "structure": "jjk:end_city",
+          "hint": "Discover a End City."
+        }
+      ]
+    },
+    {
+      "id": "glint",
+      "name": "Glint",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 7,
+        "angle": 70,
+        "damage": 13.9,
+        "scale_spirit": 0.012,
+        "effects": "blindness:3:0"
+      },
+      "vfx": "jjk:spejo/glint",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:spejo/training",
+          "hint": "Complete the quest 'Simurian Arts: Spejo — Training'."
+        }
+      ]
+    },
+    {
+      "id": "phase_step",
+      "name": "Phase Step",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 30,
+        "stamina": 12
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 9.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:spejo/phase_step",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:spejo/training",
+          "hint": "Complete the quest 'Simurian Arts: Spejo — Training'."
+        }
+      ]
+    },
+    {
+      "id": "prism",
+      "name": "Prism",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 5,
+        "spread": 24,
+        "range": 24,
+        "damage": 5.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:spejo/prism",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:spejo/awakening",
+          "hint": "Complete the quest 'Simurian Arts: Spejo — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "mirror_world",
+      "name": "Mirror World",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:glass",
+        "damage": 10.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:spejo/mirror_world",
+      "tags": [
+        "category/simurian",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:spejo/mastery",
+          "hint": "Complete the quest 'Simurian Arts: Spejo — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

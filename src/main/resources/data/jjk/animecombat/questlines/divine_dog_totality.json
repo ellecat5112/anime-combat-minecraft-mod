@@ -1,0 +1,16 @@
+{
+  "name": "Path of Divine Dog",
+  "description": "Every step of Divine Dog: Totality, from the trial to its mastery.",
+  "steps": [
+    "jjk:divine_dog_totality/trial",
+    "jjk:divine_dog_totality/training",
+    "jjk:divine_dog_totality/awakening",
+    "jjk:divine_dog_totality/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

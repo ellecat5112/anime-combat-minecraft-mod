@@ -1,0 +1,67 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:block.powder_snow.break",
+      "volume": 1.0,
+      "pitch": 0.9,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "ring",
+      "anchor": "origin",
+      "offset": [
+        0,
+        0.1,
+        0
+      ],
+      "start_radius": 0.4,
+      "end_radius": 4.6,
+      "duration": 8,
+      "segments": 36,
+      "color": "#CFF4FF"
+    },
+    {
+      "type": "burst",
+      "anchor": "origin",
+      "offset": [
+        0,
+        0.5,
+        0
+      ],
+      "particle": "minecraft:snowflake",
+      "count": 31,
+      "spread": 1.64,
+      "speed": 0.25
+    },
+    {
+      "type": "aura",
+      "anchor": "origin",
+      "radius": 2.05,
+      "height": 3.9,
+      "duration": 10,
+      "particle": "minecraft:white_ash",
+      "density": 6,
+      "follow": false,
+      "color": "#8FE3FF"
+    },
+    {
+      "type": "sound",
+      "anchor": "origin",
+      "delay": 1,
+      "sound": "minecraft:entity.player.hurt_freeze",
+      "volume": 1.0,
+      "pitch": 0.9,
+      "pitch_variance": 0.15
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.2,
+      "shake_ticks": 4,
+      "fov_punch": 0.02,
+      "radius": 0
+    }
+  ]
+}

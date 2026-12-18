@@ -1,0 +1,34 @@
+{
+  "name": "Disaster Tides — Training",
+  "description": "Drill the basics of Disaster Tides.",
+  "prerequisites": [
+    "jjk:dagon/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:dagon/death_swarm",
+      "count": 10,
+      "description": "Use Death Swarm 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:dagon/tidal_pillar",
+      "count": 6,
+      "description": "Use Tidal Pillar 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

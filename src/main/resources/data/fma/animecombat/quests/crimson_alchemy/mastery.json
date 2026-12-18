@@ -1,0 +1,36 @@
+{
+  "name": "Crimson Alchemy — Mastery",
+  "description": "Master Crimson Alchemy and unlock its ultimate technique: Crimson Lotus.",
+  "prerequisites": [
+    "fma:crimson_alchemy/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:crimson_alchemy/detonate",
+      "count": 5,
+      "description": "Use Detonate 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "fma:spar",
+      "count": 3,
+      "description": "Spar with alchemists or soldiers until they yield (3)"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

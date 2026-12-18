@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Sakon & Ukon's Clan: Molecular Fusion",
+  "hint": "A sealed scroll holding all of Sakon & Ukon's Clan: Molecular Fusion. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:sakon_ukon"
+    ],
+    "abilities": [
+      "naruto:sakon_ukon/parasite_strike",
+      "naruto:sakon_ukon/twin_fist_barrage",
+      "naruto:sakon_ukon/cell_erosion",
+      "naruto:sakon_ukon/body_split",
+      "naruto:sakon_ukon/second_head",
+      "naruto:sakon_ukon/parasitic_demon_lair",
+      "naruto:sakon_ukon/summoning_triple_rashomon",
+      "naruto:sakon_ukon/molecular_annihilation"
+    ],
+    "modes": [
+      "naruto:sakon_ukon/cursed_seal_level_1",
+      "naruto:sakon_ukon/cursed_seal_level_2",
+      "naruto:sakon_ukon/rashomon_pair"
+    ]
+  }
+}

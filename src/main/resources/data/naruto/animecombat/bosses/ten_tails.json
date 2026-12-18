@@ -1,0 +1,13 @@
+{
+  "name": "The Ten-Tails",
+  "description": "The progenitor of all chakra.",
+  "entity": "minecraft:wither",
+  "tag": "naruto_ten_tails",
+  "min_damage_share": 0.2,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

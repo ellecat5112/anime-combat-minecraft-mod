@@ -1,0 +1,47 @@
+{
+  "name": "Bōenkyō Byakugan: Telescope White Eye — Awakening",
+  "description": "Awaken the first stage of Bōenkyō Byakugan: Telescope White Eye's Mode.",
+  "prerequisites": [
+    "naruto:boenkyo_byakugan/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:boenkyo_byakugan/rotation",
+      "count": 5,
+      "description": "Use Rotation 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:boenkyo_byakugan/tenketsu_snipe",
+      "count": 5,
+      "description": "Use Tenketsu Snipe 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:vindicator",
+      "count": 14,
+      "description": "Defeat 14 vindicators"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

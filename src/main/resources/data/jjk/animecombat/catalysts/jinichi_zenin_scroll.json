@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Ponderous Palms",
+  "hint": "Holds all of Ponderous Palms. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:jinichi_zenin"
+    ],
+    "abilities": [
+      "jjk:jinichi_zenin/giant_palm",
+      "jjk:jinichi_zenin/pressing_hand",
+      "jjk:jinichi_zenin/clap",
+      "jjk:jinichi_zenin/grip",
+      "jjk:jinichi_zenin/brace",
+      "jjk:jinichi_zenin/heaven_pressing_palms"
+    ],
+    "modes": []
+  }
+}

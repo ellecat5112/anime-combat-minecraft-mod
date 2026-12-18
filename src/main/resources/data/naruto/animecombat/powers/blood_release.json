@@ -1,0 +1,393 @@
+{
+  "name": "Blood Release: Crimson Arts",
+  "description": "Many fan blood releases, one idea: blood hardened into blades, drawn from wounds and spent for power.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "hp": 22
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/2",
+    "palette/blood"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:blood_release/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "blood_blade",
+      "name": "Blood Blade",
+      "requirements": {
+        "hp": 22
+      },
+      "costs": {
+        "stamina": 15
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "lifesteal": 0.2,
+        "damage": 8.7,
+        "scale_hp": 0.012
+      },
+      "vfx": "naruto:blood_release/blood_blade",
+      "tags": [
+        "palette/blood",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:blood_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "crimson_needles",
+      "name": "Crimson Needles",
+      "requirements": {
+        "hp": 24
+      },
+      "costs": {
+        "stamina": 22.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 7,
+        "spread": 24,
+        "range": 24,
+        "lifesteal": 0.1,
+        "damage": 3.4,
+        "scale_hp": 0.012
+      },
+      "vfx": "naruto:blood_release/crimson_needles",
+      "tags": [
+        "palette/blood",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:blood_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "blood_whip",
+      "name": "Blood Whip",
+      "requirements": {
+        "hp": 27
+      },
+      "costs": {
+        "stamina": 25
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 7,
+        "angle": 70,
+        "damage": 10.1,
+        "scale_hp": 0.012,
+        "effects": "wither:2:0"
+      },
+      "vfx": "naruto:blood_release/blood_whip",
+      "tags": [
+        "palette/blood",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:blood_release/training",
+          "hint": "Complete the quest 'Blood Release: Crimson Arts — Training'."
+        }
+      ]
+    },
+    {
+      "id": "clotting_shell",
+      "name": "Clotting Shell",
+      "requirements": {
+        "hp": 31,
+        "spirit": 23
+      },
+      "costs": {
+        "stamina": 38.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 10,
+        "self_effects": "resistance:6:0"
+      },
+      "vfx": "naruto:blood_release/clotting_shell",
+      "tags": [
+        "palette/blood",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:blood_release/training",
+          "hint": "Complete the quest 'Blood Release: Crimson Arts — Training'."
+        }
+      ]
+    },
+    {
+      "id": "haemal_spear",
+      "name": "Haemal Spear",
+      "requirements": {
+        "hp": 36,
+        "spirit": 27
+      },
+      "costs": {
+        "stamina": 29.2
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "lifesteal": 0.3,
+        "damage": 17.4,
+        "scale_hp": 0.012
+      },
+      "vfx": "naruto:blood_release/haemal_spear",
+      "tags": [
+        "palette/blood",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:blood_release/awakening",
+          "hint": "Complete the quest 'Blood Release: Crimson Arts — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "blood_rain",
+      "name": "Blood Rain",
+      "mode_stage": 1,
+      "requirements": {
+        "hp": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "stamina": 10
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 6,
+        "launch": 0.5,
+        "lifesteal": 0.3,
+        "damage": 28.4,
+        "scale_hp": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "naruto:blood_release/blood_rain",
+      "tags": [
+        "palette/blood",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:blood_release/awakening"
+        }
+      ]
+    },
+    {
+      "id": "blood_moon_field",
+      "name": "Blood Moon Field",
+      "mode_stage": 2,
+      "requirements": {
+        "hp": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "stamina": 12
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 8,
+        "duration": 120,
+        "interval": 20,
+        "lifesteal": 0.25,
+        "damage": 7,
+        "scale_hp": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "naruto:blood_release/blood_moon_field",
+      "tags": [
+        "palette/blood",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:blood_release/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "scarlet_dragon",
+      "name": "Scarlet Dragon",
+      "mode_stage": 3,
+      "requirements": {
+        "hp": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "stamina": 9
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "lifesteal": 0.5,
+        "damage": 31.3,
+        "scale_hp": 0.012,
+        "effects": "wither:4:0"
+      },
+      "vfx": "naruto:blood_release/scarlet_dragon",
+      "tags": [
+        "palette/blood",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:blood_release/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "blood_pact",
+      "name": "Blood Pact",
+      "requirements": {
+        "mode": 18,
+        "hp": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "hp",
+          "add": 8
+        },
+        {
+          "stat": "spirit",
+          "add": 4
+        },
+        {
+          "stat": "defense",
+          "add": 4
+        },
+        {
+          "stat": "hp",
+          "add": 4
+        }
+      ],
+      "aura_vfx": "naruto:blood_release/mode_1_aura",
+      "enter_vfx": "naruto:blood_release/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:blood_release/awakening",
+          "hint": "Complete the quest 'Blood Release: Crimson Arts — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "crimson_flow",
+      "name": "Crimson Flow",
+      "requirements": {
+        "mode": 26,
+        "hp": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "hp",
+          "add": 14
+        },
+        {
+          "stat": "spirit",
+          "add": 8
+        },
+        {
+          "stat": "defense",
+          "add": 8
+        },
+        {
+          "stat": "hp",
+          "add": 8
+        }
+      ],
+      "aura_vfx": "naruto:blood_release/mode_2_aura",
+      "enter_vfx": "naruto:blood_release/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:blood_release/stage_2",
+          "hint": "Complete the quest 'Blood Release: Crimson Arts — Crimson Flow'."
+        }
+      ]
+    },
+    {
+      "id": "sanguine_lord",
+      "name": "Sanguine Lord",
+      "requirements": {
+        "mode": 34,
+        "hp": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "hp",
+          "add": 20
+        },
+        {
+          "stat": "spirit",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 12
+        },
+        {
+          "stat": "hp",
+          "add": 12
+        }
+      ],
+      "aura_vfx": "naruto:blood_release/mode_3_aura",
+      "enter_vfx": "naruto:blood_release/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:blood_release/stage_3",
+          "hint": "Complete the quest 'Blood Release: Crimson Arts — Sanguine Lord'."
+        }
+      ]
+    }
+  ]
+}

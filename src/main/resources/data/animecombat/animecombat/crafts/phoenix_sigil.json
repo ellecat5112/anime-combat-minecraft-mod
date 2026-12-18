@@ -1,0 +1,6 @@
+{
+  "name": "Phoenix Sigil",
+  "description": "Craft fire charges at a crafting table.",
+  "item": "minecraft:fire_charge",
+  "station": "minecraft:crafting"
+}

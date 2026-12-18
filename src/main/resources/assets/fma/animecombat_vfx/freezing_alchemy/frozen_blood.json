@@ -1,0 +1,64 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "target",
+      "sound": "minecraft:block.amethyst_block.chime",
+      "volume": 1.0,
+      "pitch": 1.8,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "ring",
+      "anchor": "target",
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "start_radius": 1.4,
+      "end_radius": 1.4,
+      "duration": 40,
+      "segments": 4,
+      "color": "#8FE3FF",
+      "tilt": 90
+    },
+    {
+      "type": "ring",
+      "anchor": "target",
+      "offset": [
+        0,
+        0.1,
+        0
+      ],
+      "start_radius": 1.2,
+      "end_radius": 1.2,
+      "duration": 40,
+      "segments": 4,
+      "color": "#CFF4FF",
+      "tilt": 0
+    },
+    {
+      "type": "burst",
+      "anchor": "target",
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:snowflake",
+      "count": 16,
+      "spread": 0.4,
+      "speed": 0.2
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.2,
+      "shake_ticks": 6,
+      "fov_punch": 0.03,
+      "hitstop": 2,
+      "radius": 10
+    }
+  ]
+}

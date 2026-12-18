@@ -1,0 +1,29 @@
+{
+  "name": "Âge Release: Sealed Motion — Trial",
+  "description": "Prove you can wield Âge Release: Sealed Motion.",
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:stray",
+      "count": 13,
+      "description": "Defeat 13 strays"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

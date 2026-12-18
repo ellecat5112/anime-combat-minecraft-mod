@@ -1,0 +1,29 @@
+{
+  "name": "Serpent Synthesis — Trial",
+  "description": "Prove you can wield Serpent Synthesis.",
+  "requirements": {
+    "stamina": 6
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 10,
+      "description": "Reach 10 Stamina"
+    },
+    {
+      "id": "contract",
+      "type": "trigger",
+      "target": "fma:contract/chimera_snake",
+      "count": 1,
+      "description": "Bind Snake Chimera through its transmutation circle"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

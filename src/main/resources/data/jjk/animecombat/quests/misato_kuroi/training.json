@@ -1,0 +1,34 @@
+{
+  "name": "Maid Service — Training",
+  "description": "Drill the basics of Maid Service.",
+  "prerequisites": [
+    "jjk:misato_kuroi/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:misato_kuroi/tea_tray_strike",
+      "count": 10,
+      "description": "Use Tea Tray Strike 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:misato_kuroi/hurry",
+      "count": 6,
+      "description": "Use Hurry 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Lure Song — Training",
+  "description": "Drill the basics of Lure Song.",
+  "prerequisites": [
+    "jjk:remi/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:remi/siren_note",
+      "count": 10,
+      "description": "Use Siren Note 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:remi/off_key",
+      "count": 6,
+      "description": "Use Off-Key 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

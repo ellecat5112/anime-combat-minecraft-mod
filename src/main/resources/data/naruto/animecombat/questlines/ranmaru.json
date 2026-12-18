@@ -1,0 +1,17 @@
+{
+  "name": "Path of Ranmaru's Clan",
+  "description": "Every step of Ranmaru's Clan: Penetrating Sight, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:ranmaru/trial",
+    "naruto:ranmaru/training",
+    "naruto:ranmaru/awakening",
+    "naruto:ranmaru/stage_2",
+    "naruto:ranmaru/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

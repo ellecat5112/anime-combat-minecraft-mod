@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: G Warstaff",
+  "hint": "Holds all of G Warstaff. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:charles_bernard"
+    ],
+    "abilities": [
+      "jjk:charles_bernard/warstaff_slash",
+      "jjk:charles_bernard/next_panel",
+      "jjk:charles_bernard/foresight",
+      "jjk:charles_bernard/splash_page",
+      "jjk:charles_bernard/ink_strike",
+      "jjk:charles_bernard/climax_panel"
+    ],
+    "modes": []
+  }
+}

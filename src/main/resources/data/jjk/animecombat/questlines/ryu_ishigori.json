@@ -1,0 +1,16 @@
+{
+  "name": "Path of Granite Blast",
+  "description": "Every step of Granite Blast, from the trial to its mastery.",
+  "steps": [
+    "jjk:ryu_ishigori/trial",
+    "jjk:ryu_ishigori/training",
+    "jjk:ryu_ishigori/awakening",
+    "jjk:ryu_ishigori/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

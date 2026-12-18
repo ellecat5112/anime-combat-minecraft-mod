@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: School Ghost",
+  "hint": "Holds all of School Ghost. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:grade3_hallway"
+    ],
+    "abilities": [
+      "jjk:grade3_hallway/long_reach",
+      "jjk:grade3_hallway/lurch",
+      "jjk:grade3_hallway/locker_slam",
+      "jjk:grade3_hallway/whisper",
+      "jjk:grade3_hallway/vanish",
+      "jjk:grade3_hallway/after_school_terror"
+    ],
+    "modes": []
+  }
+}

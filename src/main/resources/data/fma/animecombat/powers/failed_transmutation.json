@@ -1,0 +1,141 @@
+{
+  "name": "Rebounded Flesh",
+  "description": "What comes back when human transmutation fails: something that breathes, briefly, and is not the person who was wanted.",
+  "icon": "minecraft:lead",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "fma/chimera",
+    "tier/2",
+    "palette/rebound"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:failed_transmutation/trial",
+      "hint": "Complete the quest 'Rebounded Flesh — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "grasp",
+      "name": "Grasp",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 20
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 6,
+        "pull": 1.2,
+        "damage": 4.3,
+        "scale_stamina": 0.012,
+        "effects": "slowness:2:1"
+      },
+      "vfx": "fma:failed_transmutation/grasp",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:failed_transmutation/trial",
+          "hint": "Complete the quest 'Rebounded Flesh — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "wail",
+      "name": "Wail",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 27.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 0.8,
+        "damage": 9.4,
+        "scale_stamina": 0.012,
+        "effects": "nausea:4:0"
+      },
+      "vfx": "fma:failed_transmutation/wail",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:failed_transmutation/trial",
+          "hint": "Complete the quest 'Rebounded Flesh — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "writhe",
+      "name": "Writhe",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 25
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 10.1,
+        "scale_stamina": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "fma:failed_transmutation/writhe",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:failed_transmutation/training",
+          "hint": "Complete the quest 'Rebounded Flesh — Training'."
+        }
+      ]
+    },
+    {
+      "id": "rebound_spasm",
+      "name": "Rebound Spasm",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5.3,
+        "knockback": 1.4,
+        "damage": 20.1,
+        "scale_stamina": 0.012,
+        "effects": "wither:4:0"
+      },
+      "vfx": "fma:failed_transmutation/rebound_spasm",
+      "tags": [
+        "category/chimera",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:failed_transmutation/mastery",
+          "hint": "Complete the quest 'Rebounded Flesh — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

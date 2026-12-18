@@ -1,0 +1,432 @@
+{
+  "name": "Sharingan (Shisui's Lineage): Kotoamatsukami",
+  "description": "Shisui of the Body Flicker. Kotoamatsukami plants a thought so deep that the target believes it is their own.",
+  "icon": "minecraft:ender_eye",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/dojutsu",
+    "tier/3",
+    "palette/sharingan"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:sharingan_shisui/trial"
+    },
+    {
+      "structure": "naruto:stronghold",
+      "hint": "Discover a Stronghold."
+    },
+    {
+      "boss": "naruto:akatsuki_agent",
+      "hint": "Defeat Akatsuki Agent (/function naruto:summon/akatsuki_agent)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "body_flicker_strike",
+      "name": "Body Flicker Strike",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 21,
+        "stamina": 12
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 14,
+        "behind": 1,
+        "radius": 2.5,
+        "damage": 12,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sharingan_shisui/body_flicker_strike",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_shisui/trial"
+        },
+        {
+          "structure": "naruto:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "boss": "naruto:akatsuki_agent",
+          "hint": "Defeat Akatsuki Agent (/function naruto:summon/akatsuki_agent)."
+        }
+      ]
+    },
+    {
+      "id": "afterimage_clones",
+      "name": "Afterimage Clones",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 27
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 60,
+        "range": 24,
+        "damage": 4.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sharingan_shisui/afterimage_clones",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_shisui/trial"
+        },
+        {
+          "structure": "naruto:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "boss": "naruto:akatsuki_agent",
+          "hint": "Defeat Akatsuki Agent (/function naruto:summon/akatsuki_agent)."
+        }
+      ]
+    },
+    {
+      "id": "sharingan_genjutsu",
+      "name": "Sharingan Genjutsu",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 10,
+        "angle": 70,
+        "damage": 13.9,
+        "scale_spirit": 0.012,
+        "effects": "nausea:5:0,slowness:3:1"
+      },
+      "vfx": "naruto:sharingan_shisui/sharingan_genjutsu",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_shisui/training",
+          "hint": "Complete the quest 'Sharingan (Shisui's Lineage): Kotoamatsukami — Training'."
+        }
+      ]
+    },
+    {
+      "id": "crow_guidance",
+      "name": "Crow Guidance",
+      "requirements": {
+        "spirit": 58,
+        "mode": 32
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "pierce": 1,
+        "damage": 17.4,
+        "scale_spirit": 0.012,
+        "effects": "blindness:3:0"
+      },
+      "vfx": "naruto:sharingan_shisui/crow_guidance",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_shisui/training",
+          "hint": "Complete the quest 'Sharingan (Shisui's Lineage): Kotoamatsukami — Training'."
+        }
+      ]
+    },
+    {
+      "id": "shunshin_rush",
+      "name": "Shunshin Rush",
+      "requirements": {
+        "spirit": 68,
+        "mode": 36
+      },
+      "costs": {
+        "spirit": 30,
+        "stamina": 12
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 14,
+        "knockback": 1,
+        "damage": 15.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sharingan_shisui/shunshin_rush",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_shisui/awakening",
+          "hint": "Complete the quest 'Sharingan (Shisui's Lineage): Kotoamatsukami — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "flicker_of_ten_thousand",
+      "name": "Flicker of Ten Thousand",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 9.6
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 80,
+        "range": 28.3,
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sharingan_shisui/flicker_of_ten_thousand",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_shisui/awakening"
+        }
+      ]
+    },
+    {
+      "id": "kotoamatsukami",
+      "name": "Kotoamatsukami",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 14.4
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 7,
+        "duration": 120,
+        "interval": 20,
+        "damage": 9.6,
+        "scale_spirit": 0.012,
+        "effects": "nausea:10:0,weakness:10:0,slowness:6:3"
+      },
+      "vfx": "naruto:sharingan_shisui/kotoamatsukami",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_shisui/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "susanoo_shisui_s_guard",
+      "name": "Susanoo: Shisui's Guard",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 13.2
+      },
+      "cooldown": 288,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 4,
+        "duration": 80,
+        "block": "minecraft:green_stained_glass"
+      },
+      "vfx": "naruto:sharingan_shisui/susanoo_shisui_s_guard",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_shisui/stage_3"
+        }
+      ]
+    },
+    {
+      "id": "susanoo_shuriken_storm",
+      "name": "Susanoo Shuriken Storm",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 9.6
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 24,
+        "range": 32.6,
+        "knockback": 1,
+        "damage": 15.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sharingan_shisui/susanoo_shuriken_storm",
+      "tags": [
+        "palette/sharingan",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_shisui/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "sharingan",
+      "name": "Sharingan",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 14.0
+        },
+        {
+          "stat": "mode",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:sharingan_shisui/mode_1_aura",
+      "enter_vfx": "naruto:sharingan_shisui/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_shisui/awakening",
+          "hint": "Complete the quest 'Sharingan (Shisui's Lineage): Kotoamatsukami — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "mangekyo_sharingan",
+      "name": "Mangekyō Sharingan",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 24.0
+        },
+        {
+          "stat": "mode",
+          "add": 16.0
+        },
+        {
+          "stat": "defense",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:sharingan_shisui/mode_2_aura",
+      "enter_vfx": "naruto:sharingan_shisui/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_shisui/stage_2",
+          "hint": "Complete the quest 'Sharingan (Shisui's Lineage): Kotoamatsukami — Mangekyō Sharingan'."
+        }
+      ]
+    },
+    {
+      "id": "eternal_mangekyo_sharingan",
+      "name": "Eternal Mangekyō Sharingan",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 36.0
+        },
+        {
+          "stat": "mode",
+          "add": 24.0
+        },
+        {
+          "stat": "defense",
+          "add": 14.0
+        },
+        {
+          "stat": "hp",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:sharingan_shisui/mode_3_aura",
+      "enter_vfx": "naruto:sharingan_shisui/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sharingan_shisui/stage_3",
+          "hint": "Complete the quest 'Sharingan (Shisui's Lineage): Kotoamatsukami — Eternal Mangekyō Sharingan'."
+        },
+        {
+          "boss": "naruto:akatsuki_agent",
+          "count": 2,
+          "hint": "Defeat Akatsuki Agent twice."
+        }
+      ]
+    }
+  ]
+}

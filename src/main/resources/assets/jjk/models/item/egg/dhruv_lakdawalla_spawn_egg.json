@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "jjk:item/egg/dhruv_lakdawalla_spawn_egg"
+  }
+}

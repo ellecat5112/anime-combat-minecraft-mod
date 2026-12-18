@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Raiton: Lightning Release",
+  "hint": "A sealed scroll holding all of Raiton: Lightning Release. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:raiton"
+    ],
+    "abilities": [
+      "naruto:raiton/chidori_stream",
+      "naruto:raiton/lightning_ball",
+      "naruto:raiton/false_darkness",
+      "naruto:raiton/lightning_hound",
+      "naruto:raiton/kirin_spark",
+      "naruto:raiton/chidori",
+      "naruto:raiton/raikiri",
+      "naruto:raiton/kirin"
+    ],
+    "modes": [
+      "naruto:raiton/lightning_chakra_mode",
+      "naruto:raiton/lightning_armour",
+      "naruto:raiton/thunder_god_form"
+    ]
+  }
+}

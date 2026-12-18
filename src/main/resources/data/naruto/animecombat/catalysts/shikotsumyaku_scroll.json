@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Shikotsumyaku: Dead Bone Pulse",
+  "hint": "A sealed scroll holding all of Shikotsumyaku: Dead Bone Pulse. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:shikotsumyaku"
+    ],
+    "abilities": [
+      "naruto:shikotsumyaku/dance_of_the_willow",
+      "naruto:shikotsumyaku/finger_drill_bullets",
+      "naruto:shikotsumyaku/dance_of_the_camellia",
+      "naruto:shikotsumyaku/bone_armour",
+      "naruto:shikotsumyaku/dance_of_the_larch",
+      "naruto:shikotsumyaku/dance_of_the_clematis_vine",
+      "naruto:shikotsumyaku/dance_of_the_clematis_flower",
+      "naruto:shikotsumyaku/dance_of_the_seedling_fern"
+    ],
+    "modes": [
+      "naruto:shikotsumyaku/bone_pulse",
+      "naruto:shikotsumyaku/cursed_seal_level_2",
+      "naruto:shikotsumyaku/bone_emperor"
+    ]
+  }
+}

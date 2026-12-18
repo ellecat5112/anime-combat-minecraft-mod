@@ -1,0 +1,210 @@
+{
+  "name": "Projection Sorcery: Naoya",
+  "description": "Naoya Zen'in, the clan's arrogant heir, already unmatched in speed among his generation.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/volt"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:naoya_zenin/trial",
+      "hint": "Complete the quest 'Projection Sorcery: Naoya — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "frame_lock",
+      "name": "Frame Lock",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 21
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:freeze_frame",
+      "params": {
+        "range": 16,
+        "duration": 30,
+        "damage": 12,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:naoya_zenin/frame_lock",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:naoya_zenin/trial",
+          "hint": "Complete the quest 'Projection Sorcery: Naoya — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "afterimage",
+      "name": "Afterimage",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 24
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 14,
+        "behind": 1,
+        "radius": 0,
+        "damage": 13,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:naoya_zenin/afterimage",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:naoya_zenin/trial",
+          "hint": "Complete the quest 'Projection Sorcery: Naoya — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "mach_strike",
+      "name": "Mach Strike",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 31.2
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 18.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:naoya_zenin/mach_strike",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:naoya_zenin/training",
+          "hint": "Complete the quest 'Projection Sorcery: Naoya — Training'."
+        }
+      ]
+    },
+    {
+      "id": "flurry",
+      "name": "Flurry",
+      "requirements": {
+        "stamina": 58,
+        "spirit": 32
+      },
+      "costs": {
+        "stamina": 33
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "damage": 5.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:naoya_zenin/flurry",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:naoya_zenin/training",
+          "hint": "Complete the quest 'Projection Sorcery: Naoya — Training'."
+        }
+      ]
+    },
+    {
+      "id": "kick",
+      "name": "Kick",
+      "requirements": {
+        "stamina": 68,
+        "spirit": 36
+      },
+      "costs": {
+        "stamina": 36
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "knockback": 1.2,
+        "damage": 15.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:naoya_zenin/kick",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:naoya_zenin/awakening",
+          "hint": "Complete the quest 'Projection Sorcery: Naoya — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "frame_perfect_combo",
+      "name": "Frame-Perfect Combo",
+      "requirements": {
+        "stamina": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 20,
+        "range": 32.6,
+        "damage": 12.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:naoya_zenin/frame_perfect_combo",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:naoya_zenin/mastery",
+          "hint": "Complete the quest 'Projection Sorcery: Naoya — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

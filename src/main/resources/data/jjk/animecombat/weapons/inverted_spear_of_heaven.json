@@ -1,0 +1,36 @@
+{
+  "name": "Inverted Spear of Heaven",
+  "description": "A special grade cursed tool: a short three-pronged blade that forcibly cancels any technique it touches.",
+  "icon": "jjk:inverted_spear_of_heaven",
+  "requirements": {
+    "stamina": 45
+  },
+  "items": [
+    "jjk:inverted_spear_of_heaven"
+  ],
+  "damage_bonus": 3.0,
+  "synergies": [
+    {
+      "power": "jjk:toji_fushiguro",
+      "damage_multiplier": 1.2
+    },
+    {
+      "power": "jjk:heavenly_restriction",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:tools/inverted_spear_of_heaven",
+      "hint": "Complete the quest 'Cursed Tool: Inverted Spear of Heaven'."
+    },
+    {
+      "structure": "jjk:ancient_city",
+      "hint": "Discover an Ancient City."
+    },
+    {
+      "craft": "jjk:craft_inverted_spear_of_heaven",
+      "hint": "Craft Inverted Spear of Heaven."
+    }
+  ]
+}

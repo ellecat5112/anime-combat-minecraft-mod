@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Divine Dog: Totality",
+  "hint": "Holds all of Divine Dog: Totality. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:divine_dog_totality"
+    ],
+    "abilities": [
+      "jjk:divine_dog_totality/totality_fang",
+      "jjk:divine_dog_totality/shadow_claws",
+      "jjk:divine_dog_totality/pack_howl",
+      "jjk:divine_dog_totality/lunge",
+      "jjk:divine_dog_totality/maul",
+      "jjk:divine_dog_totality/wolf_of_shadow"
+    ],
+    "modes": []
+  }
+}

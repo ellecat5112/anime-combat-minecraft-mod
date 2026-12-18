@@ -1,0 +1,196 @@
+{
+  "name": "Piercing Ox",
+  "description": "A Ten Shadows shikigami that hits harder the farther it charges in a straight line.",
+  "icon": "minecraft:black_dye",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "jjk/shikigami",
+    "tier/2",
+    "palette/red"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:piercing_ox/trial",
+      "hint": "Complete the quest 'Piercing Ox — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "piercing_charge",
+      "name": "Piercing Charge",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 24
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 2,
+        "damage": 32.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:piercing_ox/piercing_charge",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:piercing_ox/trial",
+          "hint": "Complete the quest 'Piercing Ox — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "horn_toss",
+      "name": "Horn Toss",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 22.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "launch": 1,
+        "damage": 9.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:piercing_ox/horn_toss",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:piercing_ox/trial",
+          "hint": "Complete the quest 'Piercing Ox — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "stampede",
+      "name": "Stampede",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 26
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 13.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:piercing_ox/stampede",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:piercing_ox/training",
+          "hint": "Complete the quest 'Piercing Ox — Training'."
+        }
+      ]
+    },
+    {
+      "id": "snort",
+      "name": "Snort",
+      "requirements": {
+        "stamina": 31,
+        "hp": 23
+      },
+      "costs": {
+        "stamina": 27.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 10.8,
+        "scale_stamina": 0.012,
+        "effects": "weakness:2:0"
+      },
+      "vfx": "jjk:piercing_ox/snort",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:piercing_ox/training",
+          "hint": "Complete the quest 'Piercing Ox — Training'."
+        }
+      ]
+    },
+    {
+      "id": "stomp",
+      "name": "Stomp",
+      "requirements": {
+        "stamina": 36,
+        "hp": 27
+      },
+      "costs": {
+        "stamina": 35
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1,
+        "damage": 11.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:piercing_ox/stomp",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:piercing_ox/awakening",
+          "hint": "Complete the quest 'Piercing Ox — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "unstoppable_charge",
+      "name": "Unstoppable Charge",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 2.4,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:piercing_ox/unstoppable_charge",
+      "tags": [
+        "category/shikigami",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:piercing_ox/mastery",
+          "hint": "Complete the quest 'Piercing Ox — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

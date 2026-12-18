@@ -1,0 +1,47 @@
+{
+  "name": "Body Release: Flesh Shaping — Trial",
+  "description": "Prove you can wield Body Release: Flesh Shaping.",
+  "prerequisites": [
+    "naruto:suiton/trial",
+    "naruto:yoton_yang/trial"
+  ],
+  "requirements": {
+    "stamina": 18
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 22,
+      "description": "Reach 22 Stamina"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:husk",
+      "count": 10,
+      "description": "Defeat 10 husks"
+    },
+    {
+      "id": "use_suiton",
+      "type": "use_ability",
+      "target": "naruto:suiton/water_dragon_bullet",
+      "count": 5,
+      "description": "Use Water Dragon Bullet 5 times"
+    },
+    {
+      "id": "use_yoton_yang",
+      "type": "use_ability",
+      "target": "naruto:yoton_yang/vital_pulse",
+      "count": 5,
+      "description": "Use Vital Pulse 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

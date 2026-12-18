@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "fma:rigs/armor/state_military_boots_0",
+      "texture": "fma:textures/look/armor/state_military_boots_0.png",
+      "render": "cutout"
+    }
+  ]
+}

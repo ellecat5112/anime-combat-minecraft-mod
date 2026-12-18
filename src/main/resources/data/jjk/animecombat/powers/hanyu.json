@@ -1,0 +1,196 @@
+{
+  "name": "Feather Edge",
+  "description": "A Culling Game player. Their technique is not shown; these razor feathers are the pack's own. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/2",
+    "palette/wind",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:hanyu/trial",
+      "hint": "Complete the quest 'Feather Edge — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "feather_darts",
+      "name": "Feather Darts",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 20
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 5,
+        "spread": 24,
+        "range": 24,
+        "damage": 3.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:hanyu/feather_darts",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hanyu/trial",
+          "hint": "Complete the quest 'Feather Edge — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "updraft",
+      "name": "Updraft",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 27.5
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 3.5,
+        "launch": 1,
+        "damage": 11,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:hanyu/updraft",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hanyu/trial",
+          "hint": "Complete the quest 'Feather Edge — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "glide",
+      "name": "Glide",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 22.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 6.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:hanyu/glide",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hanyu/training",
+          "hint": "Complete the quest 'Feather Edge — Training'."
+        }
+      ]
+    },
+    {
+      "id": "wing_cut",
+      "name": "Wing Cut",
+      "requirements": {
+        "stamina": 31,
+        "spirit": 23
+      },
+      "costs": {
+        "stamina": 27.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "damage": 10.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:hanyu/wing_cut",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hanyu/training",
+          "hint": "Complete the quest 'Feather Edge — Training'."
+        }
+      ]
+    },
+    {
+      "id": "molt",
+      "name": "Molt",
+      "requirements": {
+        "stamina": 36,
+        "spirit": 27
+      },
+      "costs": {
+        "stamina": 41.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "slow_falling:10:0,speed:8:0"
+      },
+      "vfx": "jjk:hanyu/molt",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hanyu/awakening",
+          "hint": "Complete the quest 'Feather Edge — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "feather_storm",
+      "name": "Feather Storm",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 60,
+        "range": 32.6,
+        "damage": 9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:hanyu/feather_storm",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:hanyu/mastery",
+          "hint": "Complete the quest 'Feather Edge — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

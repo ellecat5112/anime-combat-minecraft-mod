@@ -1,0 +1,18 @@
+{
+  "name": "Path of Tailed Beast",
+  "description": "Every step of Tailed Beast: Son Gokū the Four-Tails, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:four_tails/trial",
+    "naruto:four_tails/training",
+    "naruto:four_tails/awakening",
+    "naruto:four_tails/stage_2",
+    "naruto:four_tails/stage_3",
+    "naruto:four_tails/stage_4"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

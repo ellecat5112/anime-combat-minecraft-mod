@@ -1,0 +1,16 @@
+{
+  "name": "Path of Sunny Fist",
+  "description": "Every step of Sunny Fist, from the trial to its mastery.",
+  "steps": [
+    "jjk:haibara_student/trial",
+    "jjk:haibara_student/training",
+    "jjk:haibara_student/awakening",
+    "jjk:haibara_student/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

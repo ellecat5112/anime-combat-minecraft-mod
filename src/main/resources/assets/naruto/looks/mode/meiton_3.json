@@ -1,0 +1,48 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/meiton_3_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/meiton_3_1.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/meiton_3_2.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/meiton_3_3.png",
+      "slim_texture": "naruto:textures/look/mode/meiton_3_3_slim.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/meiton_3_4.png",
+      "inflate": 0.8,
+      "render": "translucent",
+      "pulse": 0.2
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/meiton_3_5.png",
+      "inflate": 1.3,
+      "render": "translucent"
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/meiton_3_6",
+      "texture": "naruto:textures/look/mode/meiton_3_6.png",
+      "render": "cutout"
+    }
+  ]
+}

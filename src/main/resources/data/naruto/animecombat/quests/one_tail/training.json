@@ -1,0 +1,34 @@
+{
+  "name": "Tailed Beast: Shukaku the One-Tail — Training",
+  "description": "Drill the basics of Tailed Beast: Shukaku the One-Tail.",
+  "prerequisites": [
+    "naruto:one_tail/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:one_tail/sand_coffin",
+      "count": 10,
+      "description": "Use Sand Coffin 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:one_tail/sand_shuriken",
+      "count": 6,
+      "description": "Use Sand Shuriken 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "defense",
+      "amount": 1
+    }
+  ]
+}

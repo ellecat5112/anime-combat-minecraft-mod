@@ -1,0 +1,10 @@
+{
+  "name": "Ruined Portal",
+  "structure": "#minecraft:ruined_portal",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 2
+    }
+  ]
+}

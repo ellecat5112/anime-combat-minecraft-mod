@@ -1,0 +1,34 @@
+{
+  "name": "Shikotsumyaku: Dead Bone Pulse — Training",
+  "description": "Drill the basics of Shikotsumyaku: Dead Bone Pulse.",
+  "prerequisites": [
+    "naruto:shikotsumyaku/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:shikotsumyaku/dance_of_the_willow",
+      "count": 10,
+      "description": "Use Dance of the Willow 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:shikotsumyaku/finger_drill_bullets",
+      "count": 6,
+      "description": "Use Finger Drill Bullets 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Ranmaru's Clan: Penetrating Sight",
+  "hint": "A sealed scroll holding all of Ranmaru's Clan: Penetrating Sight. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:ranmaru"
+    ],
+    "abilities": [
+      "naruto:ranmaru/guided_strike",
+      "naruto:ranmaru/sensory_pulse",
+      "naruto:ranmaru/weak_point_sight",
+      "naruto:ranmaru/mist_pathfinding",
+      "naruto:ranmaru/chakra_thread_mark",
+      "naruto:ranmaru/weak_point_volley",
+      "naruto:ranmaru/hunting_sense",
+      "naruto:ranmaru/perfect_guidance"
+    ],
+    "modes": [
+      "naruto:ranmaru/sensory_sight",
+      "naruto:ranmaru/chakra_map",
+      "naruto:ranmaru/total_perception"
+    ]
+  }
+}

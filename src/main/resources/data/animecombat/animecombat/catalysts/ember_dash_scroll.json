@@ -1,0 +1,12 @@
+{
+  "name": "Ember Dash Scroll",
+  "hint": "Reward for 'Embers Rising'.",
+  "requirements": {
+    "stamina": 12
+  },
+  "unlocks": {
+    "abilities": [
+      "flame_release/ember_dash"
+    ]
+  }
+}

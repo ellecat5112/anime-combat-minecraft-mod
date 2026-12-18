@@ -1,0 +1,384 @@
+{
+  "name": "Âge Release: Sealed Motion",
+  "description": "This kekkei tōta seals progression and motion itself, freezing targets in a world where nothing moves. The price is the user's own body slowly freezing.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/3",
+    "palette/age"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:age_release/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "halt",
+      "name": "Halt",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "freeze_seconds": 4,
+        "damage": 14,
+        "scale_spirit": 0.012,
+        "effects": "slowness:4:3"
+      },
+      "vfx": "naruto:age_release/halt",
+      "tags": [
+        "palette/age",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:age_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "stilled_moment",
+      "name": "Stilled Moment",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.6,
+        "damage": 13,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:3"
+      },
+      "vfx": "naruto:age_release/stilled_moment",
+      "tags": [
+        "palette/age",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:age_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "frozen_step",
+      "name": "Frozen Step",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 27,
+        "stamina": 12
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "self_effects": "speed:4:2"
+      },
+      "vfx": "naruto:age_release/frozen_step",
+      "tags": [
+        "palette/age",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:age_release/training",
+          "hint": "Complete the quest 'Âge Release: Sealed Motion — Training'."
+        }
+      ]
+    },
+    {
+      "id": "sealed_ground",
+      "name": "Sealed Ground",
+      "requirements": {
+        "spirit": 58,
+        "mode": 32
+      },
+      "costs": {
+        "spirit": 45
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "freeze_seconds": 3,
+        "damage": 3.7,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:3"
+      },
+      "vfx": "naruto:age_release/sealed_ground",
+      "tags": [
+        "palette/age",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:age_release/training",
+          "hint": "Complete the quest 'Âge Release: Sealed Motion — Training'."
+        }
+      ]
+    },
+    {
+      "id": "clock_stop_prison",
+      "name": "Clock Stop Prison",
+      "requirements": {
+        "spirit": 68,
+        "mode": 36
+      },
+      "costs": {
+        "spirit": 45
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:packed_ice",
+        "damage": 7.9,
+        "scale_spirit": 0.012,
+        "effects": "slowness:6:3"
+      },
+      "vfx": "naruto:age_release/clock_stop_prison",
+      "tags": [
+        "palette/age",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:age_release/awakening",
+          "hint": "Complete the quest 'Âge Release: Sealed Motion — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "freeze_frame",
+      "name": "Freeze Frame",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 12
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 7,
+        "knockback": 0.6,
+        "freeze_seconds": 6,
+        "damage": 33.6,
+        "scale_spirit": 0.012,
+        "effects": "slowness:6:3"
+      },
+      "vfx": "naruto:age_release/freeze_frame",
+      "tags": [
+        "palette/age",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:age_release/awakening"
+        }
+      ]
+    },
+    {
+      "id": "sealed_era",
+      "name": "Sealed Era",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 14.4
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 9,
+        "duration": 140,
+        "interval": 20,
+        "freeze_seconds": 8,
+        "damage": 9.6,
+        "scale_spirit": 0.012,
+        "effects": "slowness:6:3"
+      },
+      "vfx": "naruto:age_release/sealed_era",
+      "tags": [
+        "palette/age",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:age_release/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "end_of_time",
+      "name": "End of Time",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 6
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "freeze_seconds": 10,
+        "explode": 2,
+        "damage": 50.4,
+        "scale_spirit": 0.012,
+        "effects": "wither:5:1"
+      },
+      "vfx": "naruto:age_release/end_of_time",
+      "tags": [
+        "palette/age",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:age_release/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "still_breath",
+      "name": "Still Breath",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 16.0
+        },
+        {
+          "stat": "mode",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:age_release/mode_1_aura",
+      "enter_vfx": "naruto:age_release/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:age_release/awakening",
+          "hint": "Complete the quest 'Âge Release: Sealed Motion — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "age_seal",
+      "name": "Age Seal",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 26.0
+        },
+        {
+          "stat": "mode",
+          "add": 16.0
+        },
+        {
+          "stat": "defense",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:age_release/mode_2_aura",
+      "enter_vfx": "naruto:age_release/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:age_release/stage_2",
+          "hint": "Complete the quest 'Âge Release: Sealed Motion — Age Seal'."
+        }
+      ]
+    },
+    {
+      "id": "world_without_motion",
+      "name": "World Without Motion",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 38.0
+        },
+        {
+          "stat": "mode",
+          "add": 24.0
+        },
+        {
+          "stat": "defense",
+          "add": 12.0
+        }
+      ],
+      "aura_vfx": "naruto:age_release/mode_3_aura",
+      "enter_vfx": "naruto:age_release/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:age_release/stage_3",
+          "hint": "Complete the quest 'Âge Release: Sealed Motion — World Without Motion'."
+        }
+      ]
+    }
+  ]
+}

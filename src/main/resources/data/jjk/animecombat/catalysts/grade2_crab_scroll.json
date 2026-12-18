@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Pincer Grip",
+  "hint": "Holds all of Pincer Grip. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "hp": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:grade2_crab"
+    ],
+    "abilities": [
+      "jjk:grade2_crab/pincer",
+      "jjk:grade2_crab/shell_spin",
+      "jjk:grade2_crab/sideways_rush",
+      "jjk:grade2_crab/rock_toss",
+      "jjk:grade2_crab/shell_up",
+      "jjk:grade2_crab/crushing_claws"
+    ],
+    "modes": []
+  }
+}

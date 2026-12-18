@@ -1,0 +1,206 @@
+{
+  "name": "Sudden Transition",
+  "description": "Ui Ui, Mei Mei's younger brother, teleports himself and those around him in a flash.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/space"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:ui_ui/trial",
+      "hint": "Complete the quest 'Sudden Transition — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "transition",
+      "name": "Transition",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 21,
+        "stamina": 12
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 20,
+        "radius": 2.5,
+        "damage": 8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:ui_ui/transition",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ui_ui/trial",
+          "hint": "Complete the quest 'Sudden Transition — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "displace",
+      "name": "Displace",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 20,
+        "others": 1,
+        "damage": 6.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:ui_ui/displace",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ui_ui/trial",
+          "hint": "Complete the quest 'Sudden Transition — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "space_slip",
+      "name": "Space Slip",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 24,
+        "stamina": 12
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 13.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:ui_ui/space_slip",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ui_ui/training",
+          "hint": "Complete the quest 'Sudden Transition — Training'."
+        }
+      ]
+    },
+    {
+      "id": "pocket",
+      "name": "Pocket",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 46.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 8
+      },
+      "vfx": "jjk:ui_ui/pocket",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ui_ui/training",
+          "hint": "Complete the quest 'Sudden Transition — Training'."
+        }
+      ]
+    },
+    {
+      "id": "relocate",
+      "name": "Relocate",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 3.5,
+        "launch": 0.8,
+        "damage": 18.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:ui_ui/relocate",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ui_ui/awakening",
+          "hint": "Complete the quest 'Sudden Transition — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "mass_transition",
+      "name": "Mass Transition",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 30,
+        "radius": 4,
+        "damage": 14.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:ui_ui/mass_transition",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:ui_ui/mastery",
+          "hint": "Complete the quest 'Sudden Transition — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

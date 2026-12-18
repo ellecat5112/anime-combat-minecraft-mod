@@ -1,0 +1,34 @@
+{
+  "name": "Bōenkyō Byakugan: Telescope White Eye — Training",
+  "description": "Drill the basics of Bōenkyō Byakugan: Telescope White Eye.",
+  "prerequisites": [
+    "naruto:boenkyo_byakugan/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:boenkyo_byakugan/long_range_air_palm",
+      "count": 10,
+      "description": "Use Long-Range Air Palm 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:boenkyo_byakugan/telescope_gentle_fist",
+      "count": 6,
+      "description": "Use Telescope Gentle Fist 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

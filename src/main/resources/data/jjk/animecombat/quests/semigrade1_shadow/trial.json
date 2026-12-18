@@ -1,0 +1,29 @@
+{
+  "name": "Living Shade — Trial",
+  "description": "Prove you can wield Living Shade.",
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "jjk:semigrade1_shadow",
+      "count": 4,
+      "description": "Defeat Semi-Grade 1 Curse: Shadow Wraith ×4"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

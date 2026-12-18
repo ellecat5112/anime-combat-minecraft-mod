@@ -1,0 +1,194 @@
+{
+  "name": "Star Plasma Vessel",
+  "description": "Riko Amanai, the Star Plasma Vessel meant to merge with Master Tengen. She has no technique; this kit is the pack's own. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 10
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/1",
+    "palette/star",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:riko_amanai/trial",
+      "hint": "Complete the quest 'Star Plasma Vessel — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "bright_spark",
+      "name": "Bright Spark",
+      "requirements": {
+        "spirit": 10
+      },
+      "costs": {
+        "spirit": 7.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 23.8,
+        "damage": 5.2,
+        "scale_spirit": 0.012,
+        "effects": "glowing:5:0"
+      },
+      "vfx": "jjk:riko_amanai/bright_spark",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:riko_amanai/trial",
+          "hint": "Complete the quest 'Star Plasma Vessel — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "run_away",
+      "name": "Run Away",
+      "requirements": {
+        "spirit": 12
+      },
+      "costs": {
+        "spirit": 16,
+        "stamina": 8
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 4.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:riko_amanai/run_away",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:riko_amanai/trial",
+          "hint": "Complete the quest 'Star Plasma Vessel — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "starlight",
+      "name": "Starlight",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 29
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 8
+      },
+      "vfx": "jjk:riko_amanai/starlight",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:riko_amanai/training",
+          "hint": "Complete the quest 'Star Plasma Vessel — Training'."
+        }
+      ]
+    },
+    {
+      "id": "tengen_s_favour",
+      "name": "Tengen's Favour",
+      "requirements": {
+        "spirit": 19,
+        "stamina": 17
+      },
+      "costs": {
+        "spirit": 31
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 8
+      },
+      "vfx": "jjk:riko_amanai/tengen_s_favour",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:riko_amanai/training",
+          "hint": "Complete the quest 'Star Plasma Vessel — Training'."
+        }
+      ]
+    },
+    {
+      "id": "little_flare",
+      "name": "Little Flare",
+      "requirements": {
+        "spirit": 24,
+        "stamina": 21
+      },
+      "costs": {
+        "spirit": 21
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 3.8,
+        "knockback": 0.6,
+        "damage": 5.9,
+        "scale_spirit": 0.012,
+        "effects": "blindness:2:0"
+      },
+      "vfx": "jjk:riko_amanai/little_flare",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:riko_amanai/awakening",
+          "hint": "Complete the quest 'Star Plasma Vessel — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "vessel_s_light",
+      "name": "Vessel's Light",
+      "requirements": {
+        "spirit": 25,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 30
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5.3,
+        "knockback": 0.6,
+        "heal": 10,
+        "damage": 13.9,
+        "scale_spirit": 0.012,
+        "effects": "blindness:4:0"
+      },
+      "vfx": "jjk:riko_amanai/vessel_s_light",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:riko_amanai/mastery",
+          "hint": "Complete the quest 'Star Plasma Vessel — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

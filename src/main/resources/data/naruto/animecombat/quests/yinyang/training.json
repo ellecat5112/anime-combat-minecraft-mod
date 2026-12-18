@@ -1,0 +1,34 @@
+{
+  "name": "Onmyōton: Yin–Yang Release — Training",
+  "description": "Drill the basics of Onmyōton: Yin–Yang Release.",
+  "prerequisites": [
+    "naruto:yinyang/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:yinyang/truth_seeking_orb",
+      "count": 10,
+      "description": "Use Truth-Seeking Orb 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:yinyang/gravity_shift",
+      "count": 6,
+      "description": "Use Gravity Shift 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

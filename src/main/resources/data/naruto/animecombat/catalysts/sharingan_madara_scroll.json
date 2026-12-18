@@ -1,0 +1,29 @@
+{
+  "name": "Scroll: Sharingan (Madara's Lineage): Eternal Mangekyō of the Founder",
+  "hint": "A sealed scroll holding all of Sharingan (Madara's Lineage): Eternal Mangekyō of the Founder. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:sharingan_madara"
+    ],
+    "abilities": [
+      "naruto:sharingan_madara/fire_release_majestic_destroyer_flame",
+      "naruto:sharingan_madara/sharingan_genjutsu_beast_control",
+      "naruto:sharingan_madara/fire_release_dragon_flame_song",
+      "naruto:sharingan_madara/uchiha_return",
+      "naruto:sharingan_madara/gunbai_rebound",
+      "naruto:sharingan_madara/fire_release_great_fire_annihilation",
+      "naruto:sharingan_madara/susanoo_rib_cage_grip",
+      "naruto:sharingan_madara/perfect_susanoo_mountain_cleaver",
+      "naruto:sharingan_madara/perfect_susanoo_yasaka_magatama"
+    ],
+    "modes": [
+      "naruto:sharingan_madara/sharingan",
+      "naruto:sharingan_madara/mangekyo_sharingan",
+      "naruto:sharingan_madara/eternal_mangekyo_sharingan"
+    ]
+  }
+}

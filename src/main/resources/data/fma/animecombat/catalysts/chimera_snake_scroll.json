@@ -1,0 +1,20 @@
+{
+  "name": "Technique Scroll: Serpent Synthesis",
+  "hint": "Holds all of Serpent Synthesis. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 10
+  },
+  "unlocks": {
+    "powers": [
+      "fma:chimera_snake"
+    ],
+    "abilities": [
+      "fma:chimera_snake/venom_strike",
+      "fma:chimera_snake/constrict",
+      "fma:chimera_snake/slither",
+      "fma:chimera_snake/ambush_from_within"
+    ],
+    "modes": []
+  }
+}

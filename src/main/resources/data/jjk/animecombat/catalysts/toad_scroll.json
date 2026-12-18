@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Toad",
+  "hint": "Holds all of Toad. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 10
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:toad"
+    ],
+    "abilities": [
+      "jjk:toad/tongue_grab",
+      "jjk:toad/hop",
+      "jjk:toad/croak",
+      "jjk:toad/swallow",
+      "jjk:toad/slime",
+      "jjk:toad/big_gulp"
+    ],
+    "modes": []
+  }
+}

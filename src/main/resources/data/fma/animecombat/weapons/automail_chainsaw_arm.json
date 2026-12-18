@@ -1,0 +1,28 @@
+{
+  "name": "Automail Chainsaw Arm",
+  "description": "A Briggs combat arm with a chainsaw where the forearm should be. Right-click to throw a cutting arc.",
+  "icon": "fma:automail_chainsaw_arm",
+  "requirements": {
+    "stamina": 45
+  },
+  "items": [
+    "fma:automail_chainsaw_arm"
+  ],
+  "damage_bonus": 3.0,
+  "synergies": [
+    {
+      "power": "fma:hawkeye",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "fma:weapons/automail_chainsaw_arm",
+      "hint": "Complete the quest 'Weapon: Automail Chainsaw Arm'."
+    },
+    {
+      "structure": "fma:stronghold",
+      "hint": "Discover a Stronghold."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Reverse Cursed Technique: Student",
+  "hint": "Holds all of Reverse Cursed Technique: Student. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:shoko_student"
+    ],
+    "abilities": [
+      "jjk:shoko_student/patch_up",
+      "jjk:shoko_student/quick_fix",
+      "jjk:shoko_student/run_for_it",
+      "jjk:shoko_student/smoke_break",
+      "jjk:shoko_student/scalpel_flick",
+      "jjk:shoko_student/full_patch"
+    ],
+    "modes": []
+  }
+}

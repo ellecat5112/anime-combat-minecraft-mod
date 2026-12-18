@@ -1,0 +1,16 @@
+{
+  "name": "Path of Eye of God",
+  "description": "Every step of Eye of God, from the trial to its mastery.",
+  "steps": [
+    "fma:eye_of_god/trial",
+    "fma:eye_of_god/training",
+    "fma:eye_of_god/awakening",
+    "fma:eye_of_god/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Executioner's Sword",
+  "description": "Judgeman's verdict made steel. Granted only by a death sentence, it kills whatever it cuts.",
+  "icon": "jjk:sword_of_extermination",
+  "requirements": {
+    "stamina": 45
+  },
+  "items": [
+    "jjk:sword_of_extermination"
+  ],
+  "damage_bonus": 3.0,
+  "synergies": [
+    {
+      "power": "jjk:hiromi_higuruma",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:tools/sword_of_extermination",
+      "hint": "Complete the quest 'Cursed Tool: Executioner's Sword'."
+    },
+    {
+      "structure": "jjk:ancient_city",
+      "hint": "Discover an Ancient City."
+    },
+    {
+      "craft": "jjk:craft_sword_of_extermination",
+      "hint": "Craft Executioner's Sword."
+    }
+  ]
+}

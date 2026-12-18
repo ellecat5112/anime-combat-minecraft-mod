@@ -1,0 +1,40 @@
+{
+  "name": "Star Rage — Awakening",
+  "description": "Draw out the rest of Star Rage.",
+  "prerequisites": [
+    "jjk:yuki_tsukumo/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:yuki_tsukumo/star_kick",
+      "count": 5,
+      "description": "Use Star Kick 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:yuki_tsukumo/bonbaye",
+      "count": 5,
+      "description": "Use Bonbaye 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

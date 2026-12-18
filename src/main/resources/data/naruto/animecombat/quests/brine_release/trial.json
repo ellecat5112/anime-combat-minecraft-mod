@@ -1,0 +1,39 @@
+{
+  "name": "Brine Release: Salt Water — Trial",
+  "description": "Prove you can wield Brine Release: Salt Water.",
+  "prerequisites": [
+    "naruto:suiton/trial"
+  ],
+  "requirements": {
+    "defense": 18
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:defense",
+      "count": 22,
+      "description": "Reach 22 Defense"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:drowned",
+      "count": 10,
+      "description": "Defeat 10 drowneds"
+    },
+    {
+      "id": "use_suiton",
+      "type": "use_ability",
+      "target": "naruto:suiton/water_dragon_bullet",
+      "count": 5,
+      "description": "Use Water Dragon Bullet 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

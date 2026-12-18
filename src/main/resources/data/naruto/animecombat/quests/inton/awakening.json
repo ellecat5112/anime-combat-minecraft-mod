@@ -1,0 +1,47 @@
+{
+  "name": "Inton: Yin Release — Awakening",
+  "description": "Awaken the first stage of Inton: Yin Release's Mode.",
+  "prerequisites": [
+    "naruto:inton/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:inton/phantom_chains",
+      "count": 5,
+      "description": "Use Phantom Chains 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:inton/nightmare_vision",
+      "count": 5,
+      "description": "Use Nightmare Vision 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 14,
+      "description": "Reach 14 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:enderman",
+      "count": 10,
+      "description": "Defeat 10 endermans"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

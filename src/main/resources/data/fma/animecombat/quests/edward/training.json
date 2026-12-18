@@ -1,0 +1,34 @@
+{
+  "name": "Fullmetal: Hand-Clap Alchemy — Training",
+  "description": "Drill the basics of Fullmetal: Hand-Clap Alchemy.",
+  "prerequisites": [
+    "fma:edward/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:edward/automail_blade",
+      "count": 10,
+      "description": "Use Automail Blade 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:edward/spear_field",
+      "count": 6,
+      "description": "Use Spear Field 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

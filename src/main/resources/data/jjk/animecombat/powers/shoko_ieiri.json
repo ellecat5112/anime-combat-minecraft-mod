@@ -1,0 +1,199 @@
+{
+  "name": "Reverse Cursed Technique: Healer",
+  "description": "Shoko Ieiri, the only sorcerer able to heal other people with Reverse Cursed Technique.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/heal"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:shoko_ieiri/trial",
+      "hint": "Complete the quest 'Reverse Cursed Technique: Healer — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "restore",
+      "name": "Restore",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 37.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 12
+      },
+      "vfx": "jjk:shoko_ieiri/restore",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:shoko_ieiri/trial",
+          "hint": "Complete the quest 'Reverse Cursed Technique: Healer — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "mending_field",
+      "name": "Mending Field",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 40.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 6,
+        "self_effects": "regeneration:8:1"
+      },
+      "vfx": "jjk:shoko_ieiri/mending_field",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:shoko_ieiri/trial",
+          "hint": "Complete the quest 'Reverse Cursed Technique: Healer — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "scalpel",
+      "name": "Scalpel",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 15.8
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 23.8,
+        "damage": 12.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:shoko_ieiri/scalpel",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:shoko_ieiri/training",
+          "hint": "Complete the quest 'Reverse Cursed Technique: Healer — Training'."
+        }
+      ]
+    },
+    {
+      "id": "triage",
+      "name": "Triage",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 46.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 10,
+        "self_effects": "regeneration:6:1"
+      },
+      "vfx": "jjk:shoko_ieiri/triage",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:shoko_ieiri/training",
+          "hint": "Complete the quest 'Reverse Cursed Technique: Healer — Training'."
+        }
+      ]
+    },
+    {
+      "id": "sedate",
+      "name": "Sedate",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 15.8,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "jjk:shoko_ieiri/sedate",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:shoko_ieiri/awakening",
+          "hint": "Complete the quest 'Reverse Cursed Technique: Healer — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "reverse_cursed_technique_full_restoration",
+      "name": "Reverse Cursed Technique: Full Restoration",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40,
+        "absorption": 20,
+        "self_effects": "regeneration:10:2"
+      },
+      "vfx": "jjk:shoko_ieiri/reverse_cursed_technique_full_restoration",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:shoko_ieiri/mastery",
+          "hint": "Complete the quest 'Reverse Cursed Technique: Healer — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

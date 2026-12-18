@@ -1,0 +1,397 @@
+{
+  "name": "Jinton: Dust Release",
+  "description": "Fire, wind and earth joined: geometric fields that disintegrate everything at the molecular level.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/tota",
+    "tier/3",
+    "palette/dust"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:jinton_dust/trial"
+    },
+    {
+      "structure": "naruto:desert_pyramid",
+      "hint": "Discover a Desert Pyramid."
+    },
+    {
+      "boss": "naruto:akatsuki_agent",
+      "hint": "Defeat Akatsuki Agent (/function naruto:summon/akatsuki_agent)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "detachment_of_the_primitive_world",
+      "name": "Detachment of the Primitive World",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 35.1
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 15.6,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "naruto:jinton_dust/detachment_of_the_primitive_world",
+      "tags": [
+        "palette/dust",
+        "category/tota"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jinton_dust/trial"
+        },
+        {
+          "structure": "naruto:desert_pyramid",
+          "hint": "Discover a Desert Pyramid."
+        },
+        {
+          "boss": "naruto:akatsuki_agent",
+          "hint": "Defeat Akatsuki Agent (/function naruto:summon/akatsuki_agent)."
+        }
+      ]
+    },
+    {
+      "id": "dust_cube",
+      "name": "Dust Cube",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 3,
+        "launch": 0.5,
+        "damage": 15.1,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "naruto:jinton_dust/dust_cube",
+      "tags": [
+        "palette/dust",
+        "category/tota"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jinton_dust/trial"
+        },
+        {
+          "structure": "naruto:desert_pyramid",
+          "hint": "Discover a Desert Pyramid."
+        },
+        {
+          "boss": "naruto:akatsuki_agent",
+          "hint": "Defeat Akatsuki Agent (/function naruto:summon/akatsuki_agent)."
+        }
+      ]
+    },
+    {
+      "id": "dust_cone",
+      "name": "Dust Cone",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 10,
+        "angle": 70,
+        "damage": 13.9,
+        "scale_spirit": 0.012,
+        "effects": "wither:2:0"
+      },
+      "vfx": "naruto:jinton_dust/dust_cone",
+      "tags": [
+        "palette/dust",
+        "category/tota"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jinton_dust/training",
+          "hint": "Complete the quest 'Jinton: Dust Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "atomic_dismantling",
+      "name": "Atomic Dismantling",
+      "requirements": {
+        "spirit": 58,
+        "mode": 32
+      },
+      "costs": {
+        "spirit": 31.2
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "pierce": 1,
+        "explode": 1,
+        "damage": 22.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:jinton_dust/atomic_dismantling",
+      "tags": [
+        "palette/dust",
+        "category/tota"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jinton_dust/training",
+          "hint": "Complete the quest 'Jinton: Dust Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "dust_shield",
+      "name": "Dust Shield",
+      "requirements": {
+        "spirit": 68,
+        "mode": 36
+      },
+      "costs": {
+        "spirit": 45
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 3,
+        "duration": 80,
+        "block": "minecraft:white_concrete"
+      },
+      "vfx": "naruto:jinton_dust/dust_shield",
+      "tags": [
+        "palette/dust",
+        "category/tota"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jinton_dust/awakening",
+          "hint": "Complete the quest 'Jinton: Dust Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "detachment_prism",
+      "name": "Detachment Prism",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 14.4
+      },
+      "cooldown": 192,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "damage": 5.2,
+        "scale_spirit": 0.012,
+        "effects": "wither:4:1"
+      },
+      "vfx": "naruto:jinton_dust/detachment_prism",
+      "tags": [
+        "palette/dust",
+        "category/tota",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jinton_dust/awakening"
+        }
+      ]
+    },
+    {
+      "id": "great_dismantling",
+      "name": "Great Dismantling",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 12
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 8,
+        "knockback": 0.6,
+        "explode": 1,
+        "damage": 38.4,
+        "scale_spirit": 0.012,
+        "effects": "wither:4:1"
+      },
+      "vfx": "naruto:jinton_dust/great_dismantling",
+      "tags": [
+        "palette/dust",
+        "category/tota",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jinton_dust/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "primitive_world_total_detachment",
+      "name": "Primitive World: Total Detachment",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 10.8
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 48,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 36,
+        "scale_spirit": 0.012,
+        "effects": "wither:6:1"
+      },
+      "vfx": "naruto:jinton_dust/primitive_world_total_detachment",
+      "tags": [
+        "palette/dust",
+        "category/tota",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jinton_dust/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "dust_chakra",
+      "name": "Dust Chakra",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 11
+        },
+        {
+          "stat": "mode",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 3
+        }
+      ],
+      "aura_vfx": "naruto:jinton_dust/mode_1_aura",
+      "enter_vfx": "naruto:jinton_dust/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:jinton_dust/awakening",
+          "hint": "Complete the quest 'Jinton: Dust Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "primitive_world",
+      "name": "Primitive World",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 24.0
+        },
+        {
+          "stat": "mode",
+          "add": 12.0
+        }
+      ],
+      "aura_vfx": "naruto:jinton_dust/mode_2_aura",
+      "enter_vfx": "naruto:jinton_dust/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:jinton_dust/stage_2",
+          "hint": "Complete the quest 'Jinton: Dust Release — Primitive World'."
+        }
+      ]
+    },
+    {
+      "id": "onoki_s_resolve",
+      "name": "Ōnoki's Resolve",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 29
+        },
+        {
+          "stat": "mode",
+          "add": 18
+        },
+        {
+          "stat": "defense",
+          "add": 9
+        }
+      ],
+      "aura_vfx": "naruto:jinton_dust/mode_3_aura",
+      "enter_vfx": "naruto:jinton_dust/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:jinton_dust/stage_3",
+          "hint": "Complete the quest 'Jinton: Dust Release — Ōnoki's Resolve'."
+        },
+        {
+          "boss": "naruto:akatsuki_agent",
+          "count": 2,
+          "hint": "Defeat Akatsuki Agent twice."
+        }
+      ]
+    }
+  ]
+}

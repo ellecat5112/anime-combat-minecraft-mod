@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Onmyōton: Yin–Yang Release",
+  "hint": "A sealed scroll holding all of Onmyōton: Yin–Yang Release. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:yinyang"
+    ],
+    "abilities": [
+      "naruto:yinyang/truth_seeking_orb",
+      "naruto:yinyang/gravity_shift",
+      "naruto:yinyang/creation_of_all_things",
+      "naruto:yinyang/black_white_wave",
+      "naruto:yinyang/balance_breaker",
+      "naruto:yinyang/orb_barrage",
+      "naruto:yinyang/planetary_devastation",
+      "naruto:yinyang/six_paths_yinyang_annihilation"
+    ],
+    "modes": [
+      "naruto:yinyang/yinyang_harmony",
+      "naruto:yinyang/six_paths_chakra_cloak",
+      "naruto:yinyang/sage_of_creation"
+    ]
+  }
+}

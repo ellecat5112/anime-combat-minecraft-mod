@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Disaster Tides",
+  "hint": "Holds all of Disaster Tides. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:dagon"
+    ],
+    "abilities": [
+      "jjk:dagon/death_swarm",
+      "jjk:dagon/tidal_pillar",
+      "jjk:dagon/abyssal_wave",
+      "jjk:dagon/water_prison",
+      "jjk:dagon/shikigami_torrent",
+      "jjk:dagon/domain_expansion_horizon_of_the_captivating_skandha"
+    ],
+    "modes": []
+  }
+}

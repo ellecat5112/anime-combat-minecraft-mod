@@ -1,0 +1,378 @@
+{
+  "name": "Rinha Clan: Chakra Leech",
+  "description": "A clan that absorbs the chakra of others and copies the appearance of whoever it has fed on.",
+  "icon": "minecraft:name_tag",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/clan",
+    "tier/2",
+    "palette/chakra"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:rinha/trial"
+    },
+    {
+      "structure": "naruto:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "chakra_draining_touch",
+      "name": "Chakra Draining Touch",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 15,
+        "stamina": 10
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "lifesteal": 0.4,
+        "damage": 8.7,
+        "scale_spirit": 0.012,
+        "effects": "weakness:3:0"
+      },
+      "vfx": "naruto:rinha/chakra_draining_touch",
+      "tags": [
+        "palette/chakra",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:rinha/trial"
+        },
+        {
+          "structure": "naruto:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "leech_field",
+      "name": "Leech Field",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 32.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "lifesteal": 0.3,
+        "damage": 2.3,
+        "scale_spirit": 0.012,
+        "effects": "hunger:4:0"
+      },
+      "vfx": "naruto:rinha/leech_field",
+      "tags": [
+        "palette/chakra",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:rinha/trial"
+        },
+        {
+          "structure": "naruto:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "stolen_face",
+      "name": "Stolen Face",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 36.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "invisibility:8:0,speed:8:1"
+      },
+      "vfx": "naruto:rinha/stolen_face",
+      "tags": [
+        "palette/chakra",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:rinha/training",
+          "hint": "Complete the quest 'Rinha Clan: Chakra Leech — Training'."
+        }
+      ]
+    },
+    {
+      "id": "drain_lash",
+      "name": "Drain Lash",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 27.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "lifesteal": 0.2,
+        "damage": 5.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:rinha/drain_lash",
+      "tags": [
+        "palette/chakra",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:rinha/training",
+          "hint": "Complete the quest 'Rinha Clan: Chakra Leech — Training'."
+        }
+      ]
+    },
+    {
+      "id": "siphon_bolt",
+      "name": "Siphon Bolt",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "lifesteal": 0.4,
+        "damage": 13.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:rinha/siphon_bolt",
+      "tags": [
+        "palette/chakra",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:rinha/awakening",
+          "hint": "Complete the quest 'Rinha Clan: Chakra Leech — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "total_siphon",
+      "name": "Total Siphon",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 10
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 6,
+        "knockback": 0.6,
+        "lifesteal": 0.5,
+        "damage": 19.8,
+        "scale_spirit": 0.012,
+        "effects": "weakness:5:0"
+      },
+      "vfx": "naruto:rinha/total_siphon",
+      "tags": [
+        "palette/chakra",
+        "category/clan",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:rinha/awakening"
+        }
+      ]
+    },
+    {
+      "id": "copied_technique",
+      "name": "Copied Technique",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 5
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 2,
+        "lifesteal": 0.3,
+        "damage": 32.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:rinha/copied_technique",
+      "tags": [
+        "palette/chakra",
+        "category/clan",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:rinha/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "chakra_famine",
+      "name": "Chakra Famine",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 12
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 9,
+        "duration": 140,
+        "interval": 20,
+        "lifesteal": 0.4,
+        "damage": 7.8,
+        "scale_spirit": 0.012,
+        "effects": "hunger:8:0,weakness:6:0"
+      },
+      "vfx": "naruto:rinha/chakra_famine",
+      "tags": [
+        "palette/chakra",
+        "category/clan",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:rinha/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "rinha_hunger",
+      "name": "Rinha Hunger",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 12.0
+        },
+        {
+          "stat": "stamina",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:rinha/mode_1_aura",
+      "enter_vfx": "naruto:rinha/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:rinha/awakening",
+          "hint": "Complete the quest 'Rinha Clan: Chakra Leech — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "borrowed_strength",
+      "name": "Borrowed Strength",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20.0
+        },
+        {
+          "stat": "stamina",
+          "add": 14.0
+        },
+        {
+          "stat": "defense",
+          "add": 6.0
+        }
+      ],
+      "aura_vfx": "naruto:rinha/mode_2_aura",
+      "enter_vfx": "naruto:rinha/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:rinha/stage_2",
+          "hint": "Complete the quest 'Rinha Clan: Chakra Leech — Borrowed Strength'."
+        }
+      ]
+    },
+    {
+      "id": "perfect_mimic",
+      "name": "Perfect Mimic",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 30.0
+        },
+        {
+          "stat": "stamina",
+          "add": 20.0
+        },
+        {
+          "stat": "defense",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:rinha/mode_3_aura",
+      "enter_vfx": "naruto:rinha/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:rinha/stage_3",
+          "hint": "Complete the quest 'Rinha Clan: Chakra Leech — Perfect Mimic'."
+        }
+      ]
+    }
+  ]
+}

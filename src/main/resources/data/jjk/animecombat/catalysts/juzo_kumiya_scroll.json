@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Cursed Brawl",
+  "hint": "Holds all of Cursed Brawl. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:juzo_kumiya"
+    ],
+    "abilities": [
+      "jjk:juzo_kumiya/brass_strike",
+      "jjk:juzo_kumiya/gut_punch",
+      "jjk:juzo_kumiya/bounty_rush",
+      "jjk:juzo_kumiya/iron_fist_volley",
+      "jjk:juzo_kumiya/cursed_knee",
+      "jjk:juzo_kumiya/hitman_s_finish"
+    ],
+    "modes": []
+  }
+}

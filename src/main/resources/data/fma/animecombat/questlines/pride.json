@@ -1,0 +1,16 @@
+{
+  "name": "Path of Pride",
+  "description": "Every step of Pride: Shadow, from the trial to its mastery.",
+  "steps": [
+    "fma:pride/trial",
+    "fma:pride/training",
+    "fma:pride/awakening",
+    "fma:pride/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sakon_ukon_1_0.png",
+      "slim_texture": "naruto:textures/look/mode/sakon_ukon_1_0_slim.png",
+      "inflate": 0.03,
+      "render": "cutout"
+    }
+  ]
+}

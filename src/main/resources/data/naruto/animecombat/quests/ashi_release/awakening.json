@@ -1,0 +1,47 @@
+{
+  "name": "Ashi Release: Reeds & Roots — Awakening",
+  "description": "Awaken the first stage of Ashi Release: Reeds & Roots's Mode.",
+  "prerequisites": [
+    "naruto:ashi_release/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:ashi_release/vine_whip",
+      "count": 5,
+      "description": "Use Vine Whip 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:ashi_release/reed_needles",
+      "count": 5,
+      "description": "Use Reed Needles 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:spider",
+      "count": 12,
+      "description": "Defeat 12 spiders"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Deiton: Mud Release — Bog Shroud",
+  "description": "Push Deiton: Mud Release's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:deiton/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:deiton/mud_chakra",
+      "count": 3,
+      "description": "Enter Mud Chakra 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:deiton/mud_dragon",
+      "count": 5,
+      "description": "Use Mud Dragon 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 34,
+      "description": "Reach 34 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    }
+  ]
+}

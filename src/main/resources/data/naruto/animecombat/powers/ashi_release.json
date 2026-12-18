@@ -1,0 +1,400 @@
+{
+  "name": "Ashi Release: Reeds & Roots",
+  "description": "A clan release unlocked through the clan's Hanagan. It controls reeds, roots and vines rather than wood.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/2",
+    "palette/wood"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:ashi_release/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "reed_lash",
+      "name": "Reed Lash",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 20
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 70,
+        "damage": 8.7,
+        "scale_stamina": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "naruto:ashi_release/reed_lash",
+      "tags": [
+        "palette/wood",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ashi_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "root_snare",
+      "name": "Root Snare",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:muddy_mangrove_roots",
+        "damage": 4.7,
+        "scale_stamina": 0.012,
+        "effects": "slowness:4:3"
+      },
+      "vfx": "naruto:ashi_release/root_snare",
+      "tags": [
+        "palette/wood",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ashi_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "vine_whip",
+      "name": "Vine Whip",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 25
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "damage": 5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:ashi_release/vine_whip",
+      "tags": [
+        "palette/wood",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ashi_release/training",
+          "hint": "Complete the quest 'Ashi Release: Reeds & Roots — Training'."
+        }
+      ]
+    },
+    {
+      "id": "reed_needles",
+      "name": "Reed Needles",
+      "requirements": {
+        "stamina": 31,
+        "spirit": 23
+      },
+      "costs": {
+        "stamina": 27.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "damage": 4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:ashi_release/reed_needles",
+      "tags": [
+        "palette/wood",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ashi_release/training",
+          "hint": "Complete the quest 'Ashi Release: Reeds & Roots — Training'."
+        }
+      ]
+    },
+    {
+      "id": "thorn_bed",
+      "name": "Thorn Bed",
+      "requirements": {
+        "stamina": 36,
+        "spirit": 27
+      },
+      "costs": {
+        "stamina": 35
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 2,
+        "height": 2,
+        "duration": 50,
+        "block": "minecraft:mangrove_roots",
+        "damage": 9.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:ashi_release/thorn_bed",
+      "tags": [
+        "palette/wood",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ashi_release/awakening",
+          "hint": "Complete the quest 'Ashi Release: Reeds & Roots — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "strangling_vines",
+      "name": "Strangling Vines",
+      "mode_stage": 1,
+      "requirements": {
+        "stamina": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "stamina": 12
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 7,
+        "duration": 120,
+        "interval": 20,
+        "damage": 6.1,
+        "scale_stamina": 0.012,
+        "effects": "slowness:5:3,poison:3:0"
+      },
+      "vfx": "naruto:ashi_release/strangling_vines",
+      "tags": [
+        "palette/wood",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ashi_release/awakening"
+        }
+      ]
+    },
+    {
+      "id": "root_eruption",
+      "name": "Root Eruption",
+      "mode_stage": 2,
+      "requirements": {
+        "stamina": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "stamina": 10
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 6,
+        "launch": 1.2,
+        "damage": 32.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:ashi_release/root_eruption",
+      "tags": [
+        "palette/wood",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ashi_release/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "marsh_of_reeds",
+      "name": "Marsh of Reeds",
+      "mode_stage": 3,
+      "requirements": {
+        "stamina": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "stamina": 10
+      },
+      "cooldown": 158,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 21.8,
+        "radius": 5,
+        "height": 3,
+        "duration": 50,
+        "block": "minecraft:mangrove_roots",
+        "damage": 26.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:ashi_release/marsh_of_reeds",
+      "tags": [
+        "palette/wood",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ashi_release/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "hanagan_bloom",
+      "name": "Hanagan Bloom",
+      "requirements": {
+        "mode": 18,
+        "stamina": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 8
+        },
+        {
+          "stat": "spirit",
+          "add": 4
+        },
+        {
+          "stat": "defense",
+          "add": 4
+        },
+        {
+          "stat": "hp",
+          "add": 4
+        }
+      ],
+      "aura_vfx": "naruto:ashi_release/mode_1_aura",
+      "enter_vfx": "naruto:ashi_release/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ashi_release/awakening",
+          "hint": "Complete the quest 'Ashi Release: Reeds & Roots — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "tsutsuji_stage",
+      "name": "Tsutsuji Stage",
+      "requirements": {
+        "mode": 26,
+        "stamina": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 14
+        },
+        {
+          "stat": "spirit",
+          "add": 8
+        },
+        {
+          "stat": "defense",
+          "add": 8
+        },
+        {
+          "stat": "hp",
+          "add": 8
+        }
+      ],
+      "aura_vfx": "naruto:ashi_release/mode_2_aura",
+      "enter_vfx": "naruto:ashi_release/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ashi_release/stage_2",
+          "hint": "Complete the quest 'Ashi Release: Reeds & Roots — Tsutsuji Stage'."
+        }
+      ]
+    },
+    {
+      "id": "reed_forest",
+      "name": "Reed Forest",
+      "requirements": {
+        "mode": 34,
+        "stamina": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 20
+        },
+        {
+          "stat": "spirit",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 12
+        },
+        {
+          "stat": "hp",
+          "add": 12
+        }
+      ],
+      "aura_vfx": "naruto:ashi_release/mode_3_aura",
+      "enter_vfx": "naruto:ashi_release/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ashi_release/stage_3",
+          "hint": "Complete the quest 'Ashi Release: Reeds & Roots — Reed Forest'."
+        }
+      ]
+    }
+  ]
+}

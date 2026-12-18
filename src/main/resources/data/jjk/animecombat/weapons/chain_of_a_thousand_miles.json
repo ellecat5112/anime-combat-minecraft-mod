@@ -1,0 +1,28 @@
+{
+  "name": "Chain of a Thousand Miles",
+  "description": "A chain with no end that Toji carries in his inventory curse, tied to his other tools.",
+  "icon": "jjk:chain_of_a_thousand_miles",
+  "requirements": {
+    "stamina": 35
+  },
+  "items": [
+    "jjk:chain_of_a_thousand_miles"
+  ],
+  "damage_bonus": 2.0,
+  "synergies": [
+    {
+      "power": "jjk:toji_fushiguro",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:tools/chain_of_a_thousand_miles",
+      "hint": "Complete the quest 'Cursed Tool: Chain of a Thousand Miles'."
+    },
+    {
+      "structure": "jjk:trial_chambers",
+      "hint": "Discover Trial Chambers."
+    }
+  ]
+}

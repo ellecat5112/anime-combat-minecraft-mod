@@ -1,0 +1,16 @@
+{
+  "name": "Path of Hawk's Eye",
+  "description": "Every step of Hawk's Eye, from the trial to its mastery.",
+  "steps": [
+    "fma:hawkeye/trial",
+    "fma:hawkeye/training",
+    "fma:hawkeye/awakening",
+    "fma:hawkeye/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

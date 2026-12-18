@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Black Rope Dance",
+  "hint": "Holds all of Black Rope Dance. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:miguel"
+    ],
+    "abilities": [
+      "jjk:miguel/black_rope_lash",
+      "jjk:miguel/rope_dance",
+      "jjk:miguel/unravel",
+      "jjk:miguel/dancer_s_step",
+      "jjk:miguel/rhythm",
+      "jjk:miguel/black_rope_dance"
+    ],
+    "modes": []
+  }
+}

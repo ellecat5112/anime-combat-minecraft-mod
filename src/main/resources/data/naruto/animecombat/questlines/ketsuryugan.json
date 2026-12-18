@@ -1,0 +1,17 @@
+{
+  "name": "Path of Ketsuryūgan",
+  "description": "Every step of Ketsuryūgan: Blood Dragon Eye, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:ketsuryugan/trial",
+    "naruto:ketsuryugan/training",
+    "naruto:ketsuryugan/awakening",
+    "naruto:ketsuryugan/stage_2",
+    "naruto:ketsuryugan/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

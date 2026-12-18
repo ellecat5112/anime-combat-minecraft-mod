@@ -1,0 +1,17 @@
+{
+  "name": "Path of Atom Release",
+  "description": "Every step of Atom Release: Transmutation, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:atom_release/trial",
+    "naruto:atom_release/training",
+    "naruto:atom_release/awakening",
+    "naruto:atom_release/stage_2",
+    "naruto:atom_release/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

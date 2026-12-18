@@ -1,0 +1,23 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.breeze.wind_burst",
+      "volume": 1.0,
+      "pitch": 1.8,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "aura",
+      "anchor": "origin",
+      "radius": 0.4,
+      "height": 2.0,
+      "duration": 8,
+      "particle": "minecraft:white_ash",
+      "density": 5,
+      "follow": false,
+      "color": "#8FE3FF"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "name": "Innate Barrier",
+  "description": "Your innate domain worn close to the skin: Domain Amplification, Hollow Wicker Basket and Falling Blossom Emotion, the old answers to a sure-hit.",
+  "icon": "minecraft:book",
+  "requirements": {
+    "spirit": 5
+  },
+  "tags": [
+    "jjk/extra",
+    "tier/3",
+    "palette/barrier",
+    "animecombat:universal"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:innate_barrier/trial",
+      "hint": "Complete the quest 'Innate Barrier — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "domain_amplification",
+      "name": "Domain Amplification",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 37.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "simple_domain": 8,
+        "self_effects": "resistance:8:1"
+      },
+      "vfx": "jjk:innate_barrier/domain_amplification",
+      "tags": [
+        "category/extra"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:innate_barrier/trial",
+          "hint": "Complete the quest 'Innate Barrier — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "hollow_wicker_basket",
+      "name": "Hollow Wicker Basket",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 40.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "simple_domain": 15,
+        "absorption": 8
+      },
+      "vfx": "jjk:innate_barrier/hollow_wicker_basket",
+      "tags": [
+        "category/extra"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:innate_barrier/trial",
+          "hint": "Complete the quest 'Innate Barrier — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "falling_blossom_emotion",
+      "name": "Falling Blossom Emotion",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1.2,
+        "simple_domain": 4,
+        "damage": 18.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:innate_barrier/falling_blossom_emotion",
+      "tags": [
+        "category/extra"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:innate_barrier/training",
+          "hint": "Complete the quest 'Innate Barrier — Training'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

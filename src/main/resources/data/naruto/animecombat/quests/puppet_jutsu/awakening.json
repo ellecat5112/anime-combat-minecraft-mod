@@ -1,0 +1,47 @@
+{
+  "name": "Kugutsu no Jutsu: Puppet Jutsu — Awakening",
+  "description": "Awaken the first stage of Kugutsu no Jutsu: Puppet Jutsu's Mode.",
+  "prerequisites": [
+    "naruto:puppet_jutsu/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:puppet_jutsu/puppet_guard",
+      "count": 5,
+      "description": "Use Puppet Guard 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:puppet_jutsu/poison_fog_puppet",
+      "count": 5,
+      "description": "Use Poison Fog Puppet 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:skeleton",
+      "count": 12,
+      "description": "Defeat 12 skeletons"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

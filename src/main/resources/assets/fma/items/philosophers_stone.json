@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "fma:item/stone/philosophers_stone",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -3141602
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -11927546
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -20304
+      }
+    ]
+  }
+}

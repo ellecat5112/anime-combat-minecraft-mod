@@ -1,0 +1,199 @@
+{
+  "name": "The Promised Day",
+  "description": "The day of the eclipse, when the sun and moon line up over the nationwide circle and five human sacrifices are made to open the Gate. Everything Father worked toward for four hundred years, in one afternoon.",
+  "icon": "minecraft:brewing_stand",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "fma/alchemy",
+    "tier/4",
+    "palette/eclipse",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:the_promised_day/trial",
+      "hint": "Complete the quest 'The Promised Day — Trial'."
+    },
+    {
+      "structure": "fma:stronghold",
+      "hint": "Discover a Stronghold."
+    },
+    {
+      "craft": "fma:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "eclipse",
+      "name": "Eclipse",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 10,
+        "duration": 100,
+        "interval": 20,
+        "damage": 4.1,
+        "scale_spirit": 0.012,
+        "effects": "darkness:8:0,blindness:2:0"
+      },
+      "vfx": "fma:the_promised_day/eclipse",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:the_promised_day/trial",
+          "hint": "Complete the quest 'The Promised Day — Trial'."
+        },
+        {
+          "structure": "fma:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "mannequin_rising",
+      "name": "Mannequin Rising",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 56
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "fma:mannequin_soldier",
+        "count": 4,
+        "duration": 400
+      },
+      "vfx": "fma:the_promised_day/mannequin_rising",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:the_promised_day/trial",
+          "hint": "Complete the quest 'The Promised Day — Trial'."
+        },
+        {
+          "structure": "fma:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "five_sacrifices",
+      "name": "Five Sacrifices",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 12,
+        "pull": 1.2,
+        "damage": 9.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:the_promised_day/five_sacrifices",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:the_promised_day/training",
+          "hint": "Complete the quest 'The Promised Day — Training'."
+        }
+      ]
+    },
+    {
+      "id": "tectonic_stillness",
+      "name": "Tectonic Stillness",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 52.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 8,
+        "duration": 100,
+        "interval": 20,
+        "damage": 5,
+        "scale_spirit": 0.012,
+        "effects": "weakness:4:0,mining_fatigue:4:0"
+      },
+      "vfx": "fma:the_promised_day/tectonic_stillness",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:the_promised_day/training",
+          "hint": "Complete the quest 'The Promised Day — Training'."
+        }
+      ]
+    },
+    {
+      "id": "the_day_of_the_eclipse",
+      "name": "The Day of the Eclipse",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 27.2,
+        "radius": 12,
+        "duration": 100,
+        "pull": 0.4,
+        "damage": 60,
+        "scale_spirit": 0.012,
+        "effects": "wither:4:0"
+      },
+      "vfx": "fma:the_promised_day/the_day_of_the_eclipse",
+      "tags": [
+        "category/alchemy",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:the_promised_day/mastery",
+          "hint": "Complete the quest 'The Promised Day — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

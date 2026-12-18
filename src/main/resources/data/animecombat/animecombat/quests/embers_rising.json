@@ -1,0 +1,29 @@
+{
+  "name": "Embers Rising",
+  "description": "Burn brighter: transform and hunt blazes.",
+  "objectives": [
+    {
+      "id": "enter_blaze",
+      "type": "enter_mode",
+      "target": "animecombat:flame_release/blaze",
+      "description": "Enter Blaze Mode"
+    },
+    {
+      "id": "slay_blazes",
+      "type": "kill_entity",
+      "target": "minecraft:blaze",
+      "count": 3,
+      "description": "Defeat 3 blazes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "catalyst",
+      "catalyst": "ember_dash_scroll"
+    },
+    {
+      "type": "resource",
+      "resource": "mode"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Hawk's Eye — Training",
+  "description": "Drill the basics of Hawk's Eye.",
+  "prerequisites": [
+    "fma:hawkeye/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:hawkeye/pinpoint_shot",
+      "count": 10,
+      "description": "Use Pinpoint Shot 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:hawkeye/covering_fire",
+      "count": 6,
+      "description": "Use Covering Fire 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Craft Split Soul Katana",
+  "item": "jjk:split_soul_katana",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 1
+    }
+  ]
+}

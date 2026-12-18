@@ -1,0 +1,16 @@
+{
+  "name": "Path of Inversion",
+  "description": "Every step of Inversion, from the trial to its mastery.",
+  "steps": [
+    "jjk:jiro_awasaka/trial",
+    "jjk:jiro_awasaka/training",
+    "jjk:jiro_awasaka/awakening",
+    "jjk:jiro_awasaka/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "name": "Supervisor's Instinct",
+  "description": "A jujutsu staff member whose technique the series has not shown; this cautious support kit is the pack's own. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 10
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/1",
+    "palette/barrier",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:osada/trial",
+      "hint": "Complete the quest 'Supervisor's Instinct — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "warning_shot",
+      "name": "Warning Shot",
+      "requirements": {
+        "spirit": 10
+      },
+      "costs": {
+        "spirit": 7.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 23.8,
+        "damage": 5.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:osada/warning_shot",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:osada/trial",
+          "hint": "Complete the quest 'Supervisor's Instinct — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "quick_curtain",
+      "name": "Quick Curtain",
+      "requirements": {
+        "spirit": 12
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 3,
+        "duration": 60,
+        "block": "minecraft:white_stained_glass"
+      },
+      "vfx": "jjk:osada/quick_curtain",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:osada/trial",
+          "hint": "Complete the quest 'Supervisor's Instinct — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "flash_tag",
+      "name": "Flash Tag",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "damage": 7,
+        "scale_spirit": 0.012,
+        "effects": "blindness:2:0"
+      },
+      "vfx": "jjk:osada/flash_tag",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:osada/training",
+          "hint": "Complete the quest 'Supervisor's Instinct — Training'."
+        }
+      ]
+    },
+    {
+      "id": "duck",
+      "name": "Duck!",
+      "requirements": {
+        "spirit": 19,
+        "stamina": 17
+      },
+      "costs": {
+        "spirit": 20,
+        "stamina": 8
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:osada/duck",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:osada/training",
+          "hint": "Complete the quest 'Supervisor's Instinct — Training'."
+        }
+      ]
+    },
+    {
+      "id": "steady",
+      "name": "Steady",
+      "requirements": {
+        "spirit": 24,
+        "stamina": 21
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "resistance:6:0"
+      },
+      "vfx": "jjk:osada/steady",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:osada/awakening",
+          "hint": "Complete the quest 'Supervisor's Instinct — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "lockdown",
+      "name": "Lockdown",
+      "requirements": {
+        "spirit": 25,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 30
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:white_stained_glass",
+        "damage": 5.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:osada/lockdown",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:osada/mastery",
+          "hint": "Complete the quest 'Supervisor's Instinct — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

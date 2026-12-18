@@ -1,0 +1,36 @@
+{
+  "name": "Contract Re-creation — Mastery",
+  "description": "Master Contract Re-creation and unlock its ultimate technique: Receipt Storm.",
+  "prerequisites": [
+    "jjk:reggie_star/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:reggie_star/receipt_fire",
+      "count": 5,
+      "description": "Use Receipt: Fire 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "jjk:spar",
+      "count": 3,
+      "description": "Spar with sorcerers until they yield (3)"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

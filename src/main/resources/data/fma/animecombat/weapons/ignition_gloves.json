@@ -1,0 +1,28 @@
+{
+  "name": "Ignition Gloves",
+  "description": "White gloves of ignition cloth with a flame circle stitched on the back. Snap (right-click) and the air around what you look at catches fire.",
+  "icon": "fma:ignition_gloves",
+  "requirements": {
+    "stamina": 35
+  },
+  "items": [
+    "fma:ignition_gloves"
+  ],
+  "damage_bonus": 2.0,
+  "synergies": [
+    {
+      "power": "fma:flame_alchemy",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "fma:weapons/ignition_gloves",
+      "hint": "Complete the quest 'Weapon: Ignition Gloves'."
+    },
+    {
+      "structure": "fma:trial_chambers",
+      "hint": "Discover Trial Chambers."
+    }
+  ]
+}

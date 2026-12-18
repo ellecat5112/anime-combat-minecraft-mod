@@ -1,0 +1,29 @@
+{
+  "name": "Rebounded Flesh — Mastery",
+  "description": "Master Rebounded Flesh and unlock its ultimate technique: Rebound Spasm.",
+  "prerequisites": [
+    "fma:failed_transmutation/training"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:failed_transmutation/writhe",
+      "count": 5,
+      "description": "Use Writhe 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

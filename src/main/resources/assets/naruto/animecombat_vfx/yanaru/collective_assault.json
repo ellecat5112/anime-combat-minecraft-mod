@@ -1,0 +1,68 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.illusioner.cast_spell",
+      "volume": 1.0,
+      "pitch": 0.6,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "ring",
+      "anchor": "origin",
+      "offset": [
+        0,
+        0.1,
+        0
+      ],
+      "start_radius": 0.4,
+      "end_radius": 8.5,
+      "duration": 8,
+      "segments": 36,
+      "color": "#6FD3FF"
+    },
+    {
+      "type": "burst",
+      "anchor": "origin",
+      "offset": [
+        0,
+        0.5,
+        0
+      ],
+      "particle": "minecraft:glow",
+      "count": 55,
+      "spread": 3.2,
+      "speed": 0.25
+    },
+    {
+      "type": "aura",
+      "anchor": "origin",
+      "radius": 4,
+      "height": 6.96,
+      "duration": 10,
+      "particle": "minecraft:enchanted_hit",
+      "density": 6,
+      "follow": false,
+      "color": "#C9F3FF"
+    },
+    {
+      "type": "sound",
+      "anchor": "origin",
+      "delay": 1,
+      "sound": "minecraft:entity.evoker.prepare_attack",
+      "volume": 1.0,
+      "pitch": 0.9,
+      "pitch_variance": 0.15
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.35,
+      "shake_ticks": 10,
+      "fov_punch": 0.065,
+      "hitstop": 1,
+      "radius": 12
+    }
+  ]
+}

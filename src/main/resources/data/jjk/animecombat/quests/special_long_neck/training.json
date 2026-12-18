@@ -1,0 +1,34 @@
+{
+  "name": "Rokurokubi — Training",
+  "description": "Drill the basics of Rokurokubi.",
+  "prerequisites": [
+    "jjk:special_long_neck/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:special_long_neck/neck_lash",
+      "count": 10,
+      "description": "Use Neck Lash 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:special_long_neck/head_butt",
+      "count": 6,
+      "description": "Use Head Butt 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Technique Scroll: Father: The Dwarf in the Flask",
+  "hint": "Holds all of Father: The Dwarf in the Flask. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "fma:father"
+    ],
+    "abilities": [
+      "fma:father/circleless_transmutation",
+      "fma:father/alchemic_lightning",
+      "fma:father/alchemy_suppression",
+      "fma:father/stone_barrier",
+      "fma:father/shockwave",
+      "fma:father/souls_for_fuel",
+      "fma:father/miniature_sun",
+      "fma:father/absolute_restraint",
+      "fma:father/gravity_well",
+      "fma:father/hand_of_god"
+    ],
+    "modes": [
+      "fma:father/vessel_of_god",
+      "fma:father/god"
+    ]
+  }
+}

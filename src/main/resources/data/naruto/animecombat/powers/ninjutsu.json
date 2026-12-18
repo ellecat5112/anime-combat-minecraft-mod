@@ -1,0 +1,358 @@
+{
+  "name": "Ninjutsu: Typeless Techniques",
+  "description": "Pure chakra shaped without a nature: clones, Rasengan, body flicker and substitution.",
+  "icon": "minecraft:book",
+  "requirements": {
+    "spirit": 10
+  },
+  "tags": [
+    "naruto/jutsu",
+    "tier/1",
+    "palette/chakra"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:ninjutsu/trial"
+    }
+  ],
+  "abilities": [
+    {
+      "id": "rasengan",
+      "name": "Rasengan",
+      "requirements": {
+        "spirit": 10
+      },
+      "costs": {
+        "spirit": 15.6,
+        "stamina": 8
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 1.4,
+        "damage": 7.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:ninjutsu/rasengan",
+      "tags": [
+        "palette/chakra",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ninjutsu/trial"
+        }
+      ]
+    },
+    {
+      "id": "shadow_clone_technique",
+      "name": "Shadow Clone Technique",
+      "requirements": {
+        "spirit": 12
+      },
+      "costs": {
+        "spirit": 32
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:wolf",
+        "count": 3,
+        "duration": 300
+      },
+      "vfx": "naruto:ninjutsu/shadow_clone_technique",
+      "tags": [
+        "palette/chakra",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ninjutsu/trial"
+        }
+      ]
+    },
+    {
+      "id": "body_flicker",
+      "name": "Body Flicker",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 18,
+        "stamina": 8
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 14,
+        "radius": 2.5
+      },
+      "vfx": "naruto:ninjutsu/body_flicker",
+      "tags": [
+        "palette/chakra",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ninjutsu/training",
+          "hint": "Complete the quest 'Ninjutsu: Typeless Techniques — Training'."
+        }
+      ]
+    },
+    {
+      "id": "chakra_shockwave",
+      "name": "Chakra Shockwave",
+      "requirements": {
+        "spirit": 19,
+        "stamina": 17
+      },
+      "costs": {
+        "spirit": 26
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1.2,
+        "damage": 7.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:ninjutsu/chakra_shockwave",
+      "tags": [
+        "palette/chakra",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ninjutsu/training",
+          "hint": "Complete the quest 'Ninjutsu: Typeless Techniques — Training'."
+        }
+      ]
+    },
+    {
+      "id": "chakra_bullet",
+      "name": "Chakra Bullet",
+      "requirements": {
+        "spirit": 24,
+        "stamina": 21
+      },
+      "costs": {
+        "spirit": 18
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 9.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:ninjutsu/chakra_bullet",
+      "tags": [
+        "palette/chakra",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ninjutsu/awakening",
+          "hint": "Complete the quest 'Ninjutsu: Typeless Techniques — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "massive_rasengan",
+      "name": "Massive Rasengan",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 16,
+        "mode": 14
+      },
+      "costs": {
+        "mode": 20,
+        "spirit": 4
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "knockback": 1.6,
+        "explode": 1,
+        "damage": 19.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:ninjutsu/massive_rasengan",
+      "tags": [
+        "palette/chakra",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ninjutsu/awakening"
+        }
+      ]
+    },
+    {
+      "id": "rasengan_barrage",
+      "name": "Rasengan Barrage",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 20,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 26,
+        "spirit": 6.4
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 4.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:ninjutsu/rasengan_barrage",
+      "tags": [
+        "palette/chakra",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ninjutsu/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "super_tailed_beast_rasengan",
+      "name": "Super Tailed Beast Rasengan",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 24,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 32,
+        "spirit": 8
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 7,
+        "launch": 0.5,
+        "explode": 2.5,
+        "damage": 25.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:ninjutsu/super_tailed_beast_rasengan",
+      "tags": [
+        "palette/chakra",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ninjutsu/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "chakra_control",
+      "name": "Chakra Control",
+      "requirements": {
+        "mode": 14,
+        "spirit": 16
+      },
+      "entry_cost": 22,
+      "drain": 3.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 5
+        },
+        {
+          "stat": "stamina",
+          "add": 2
+        },
+        {
+          "stat": "defense",
+          "add": 1
+        }
+      ],
+      "aura_vfx": "naruto:ninjutsu/mode_1_aura",
+      "enter_vfx": "naruto:ninjutsu/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ninjutsu/awakening",
+          "hint": "Complete the quest 'Ninjutsu: Typeless Techniques — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "sage_grade_chakra_flow",
+      "name": "Sage-Grade Chakra Flow",
+      "requirements": {
+        "mode": 22,
+        "spirit": 22
+      },
+      "entry_cost": 30,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 10.0
+        },
+        {
+          "stat": "stamina",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:ninjutsu/mode_2_aura",
+      "enter_vfx": "naruto:ninjutsu/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ninjutsu/stage_2",
+          "hint": "Complete the quest 'Ninjutsu: Typeless Techniques — Sage-Grade Chakra Flow'."
+        }
+      ]
+    },
+    {
+      "id": "kurama_link_chakra",
+      "name": "Kurama-Link Chakra",
+      "requirements": {
+        "mode": 30,
+        "spirit": 28
+      },
+      "entry_cost": 38,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 11
+        },
+        {
+          "stat": "stamina",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 3
+        }
+      ],
+      "aura_vfx": "naruto:ninjutsu/mode_3_aura",
+      "enter_vfx": "naruto:ninjutsu/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ninjutsu/stage_3",
+          "hint": "Complete the quest 'Ninjutsu: Typeless Techniques — Kurama-Link Chakra'."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Taiton: Typhoon Release",
+  "hint": "A sealed scroll holding all of Taiton: Typhoon Release. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:taiton"
+    ],
+    "abilities": [
+      "naruto:taiton/consecutive_bursting_winds",
+      "naruto:taiton/great_vortex",
+      "naruto:taiton/typhoon_wall",
+      "naruto:taiton/cyclone_kick",
+      "naruto:taiton/extreme_winds",
+      "naruto:taiton/great_consecutive_extreme_winds",
+      "naruto:taiton/typhoon_pillar",
+      "naruto:taiton/calamity_vortex"
+    ],
+    "modes": [
+      "naruto:taiton/vortex_chakra",
+      "naruto:taiton/eye_of_the_storm",
+      "naruto:taiton/living_typhoon"
+    ]
+  }
+}

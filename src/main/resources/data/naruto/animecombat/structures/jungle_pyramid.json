@@ -1,0 +1,10 @@
+{
+  "name": "Jungle Pyramid",
+  "structure": "minecraft:jungle_pyramid",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 2
+    }
+  ]
+}

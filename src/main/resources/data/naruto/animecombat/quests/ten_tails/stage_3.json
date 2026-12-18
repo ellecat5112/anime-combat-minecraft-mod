@@ -1,0 +1,43 @@
+{
+  "name": "Tailed Beast: The Ten-Tails — Ten-Tails Full Release",
+  "description": "Push Tailed Beast: The Ten-Tails's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:ten_tails/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:ten_tails/six_paths_ascension",
+      "count": 3,
+      "description": "Enter Six Paths Ascension 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:ten_tails/ten_tailed_beast_ball",
+      "count": 5,
+      "description": "Use Ten-Tailed Beast Ball 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 83,
+      "description": "Reach 83 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 42,
+      "description": "Reach 42 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

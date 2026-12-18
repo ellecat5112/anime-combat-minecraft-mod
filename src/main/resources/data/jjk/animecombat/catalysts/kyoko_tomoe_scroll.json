@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Twin Comma",
+  "hint": "Holds all of Twin Comma. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:kyoko_tomoe"
+    ],
+    "abilities": [
+      "jjk:kyoko_tomoe/mark",
+      "jjk:kyoko_tomoe/draw_in",
+      "jjk:kyoko_tomoe/cast_out",
+      "jjk:kyoko_tomoe/spiral_step",
+      "jjk:kyoko_tomoe/ward",
+      "jjk:kyoko_tomoe/tomoe_vortex"
+    ],
+    "modes": []
+  }
+}

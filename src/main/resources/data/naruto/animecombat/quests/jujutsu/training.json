@@ -1,0 +1,34 @@
+{
+  "name": "Jujutsu: Curse Techniques — Training",
+  "description": "Drill the basics of Jujutsu: Curse Techniques.",
+  "prerequisites": [
+    "naruto:jujutsu/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:jujutsu/curse_mark_lash",
+      "count": 10,
+      "description": "Use Curse Mark Lash 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:jujutsu/blood_pact",
+      "count": 6,
+      "description": "Use Blood Pact 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

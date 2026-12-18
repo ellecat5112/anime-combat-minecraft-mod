@@ -1,0 +1,246 @@
+{
+  "name": "Disaster Tides",
+  "description": "The cursed technique of Dagon, the curse born from humanity's fear of the sea: water, and the shikigami fish that live in it.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/4",
+    "palette/tide"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:dagon/trial",
+      "hint": "Complete the quest 'Disaster Tides — Trial'."
+    },
+    {
+      "structure": "jjk:ruined_portal",
+      "hint": "Discover a Ruined Portal."
+    },
+    {
+      "boss": "jjk:dagon",
+      "hint": "Exorcise Dagon (/function jjk:summon/dagon)."
+    },
+    {
+      "craft": "jjk:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "death_swarm",
+      "name": "Death Swarm",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 28
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 40,
+        "range": 24,
+        "damage": 5.9,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:0"
+      },
+      "vfx": "jjk:dagon/death_swarm",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:dagon/trial",
+          "hint": "Complete the quest 'Disaster Tides — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        },
+        {
+          "boss": "jjk:dagon",
+          "hint": "Exorcise Dagon (/function jjk:summon/dagon)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "tidal_pillar",
+      "name": "Tidal Pillar",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 50.1
+      },
+      "cooldown": 84,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 26,
+        "radius": 4.1,
+        "launch": 0.9,
+        "damage": 26.5,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:0"
+      },
+      "vfx": "jjk:dagon/tidal_pillar",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:dagon/trial",
+          "hint": "Complete the quest 'Disaster Tides — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        },
+        {
+          "boss": "jjk:dagon",
+          "hint": "Exorcise Dagon (/function jjk:summon/dagon)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "abyssal_wave",
+      "name": "Abyssal Wave",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 10,
+        "angle": 70,
+        "knockback": 1.6,
+        "damage": 18.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:dagon/abyssal_wave",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:dagon/training",
+          "hint": "Complete the quest 'Disaster Tides — Training'."
+        }
+      ]
+    },
+    {
+      "id": "water_prison",
+      "name": "Water Prison",
+      "requirements": {
+        "spirit": 83,
+        "hp": 44
+      },
+      "costs": {
+        "spirit": 49
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:prismarine",
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:dagon/water_prison",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:dagon/training",
+          "hint": "Complete the quest 'Disaster Tides — Training'."
+        }
+      ]
+    },
+    {
+      "id": "shikigami_torrent",
+      "name": "Shikigami Torrent",
+      "requirements": {
+        "spirit": 93,
+        "hp": 48
+      },
+      "costs": {
+        "spirit": 59.1
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "pierce": 1,
+        "knockback": 0.8,
+        "damage": 27.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:dagon/shikigami_torrent",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:dagon/awakening",
+          "hint": "Complete the quest 'Disaster Tides — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "domain_expansion_horizon_of_the_captivating_skandha",
+      "name": "Domain Expansion: Horizon of the Captivating Skandha",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 11,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 400,
+        "block": "minecraft:blue_concrete",
+        "damage": 5.9,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:0",
+        "self_effects": "regeneration:2:1",
+        "scatter": "minecraft:smooth_sandstone"
+      },
+      "vfx": "jjk:dagon/domain_expansion_horizon_of_the_captivating_skandha",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:dagon/mastery",
+          "hint": "Complete the quest 'Disaster Tides — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

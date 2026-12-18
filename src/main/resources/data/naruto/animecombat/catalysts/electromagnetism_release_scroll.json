@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Electromagnetism Release: Lodestone Storm",
+  "hint": "A sealed scroll holding all of Electromagnetism Release: Lodestone Storm. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:electromagnetism_release"
+    ],
+    "abilities": [
+      "naruto:electromagnetism_release/magnetic_railshot",
+      "naruto:electromagnetism_release/polarity_pull",
+      "naruto:electromagnetism_release/charged_shrapnel",
+      "naruto:electromagnetism_release/repulsion_burst",
+      "naruto:electromagnetism_release/magnetised_detonation",
+      "naruto:electromagnetism_release/railgun",
+      "naruto:electromagnetism_release/magnetic_storm",
+      "naruto:electromagnetism_release/polarity_reversal"
+    ],
+    "modes": [
+      "naruto:electromagnetism_release/polarised_body",
+      "naruto:electromagnetism_release/earth_s_magnetism",
+      "naruto:electromagnetism_release/electromagnetic_overlord"
+    ]
+  }
+}

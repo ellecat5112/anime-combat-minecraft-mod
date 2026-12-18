@@ -1,0 +1,34 @@
+{
+  "name": "Alphonse: Soul-Bound Armour — Training",
+  "description": "Drill the basics of Alphonse: Soul-Bound Armour.",
+  "prerequisites": [
+    "fma:alphonse/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:alphonse/armour_charge",
+      "count": 10,
+      "description": "Use Armour Charge 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:alphonse/earth_cage",
+      "count": 6,
+      "description": "Use Earth Cage 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

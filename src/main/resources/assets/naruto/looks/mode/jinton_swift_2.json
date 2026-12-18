@@ -1,0 +1,30 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/jinton_swift_2_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/jinton_swift_2_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/jinton_swift_2_2.png",
+      "inflate": 0.5,
+      "render": "glow",
+      "pulse": 0.5
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/jinton_swift_2_4.png",
+      "inflate": 0.9,
+      "render": "glow",
+      "pulse": 0.6
+    }
+  ]
+}

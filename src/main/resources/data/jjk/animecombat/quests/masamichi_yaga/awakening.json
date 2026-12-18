@@ -1,0 +1,40 @@
+{
+  "name": "Cursed Corpse Creation — Awakening",
+  "description": "Draw out the rest of Cursed Corpse Creation.",
+  "prerequisites": [
+    "jjk:masamichi_yaga/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:masamichi_yaga/stitch_strike",
+      "count": 5,
+      "description": "Use Stitch Strike 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:masamichi_yaga/glove_punch",
+      "count": 5,
+      "description": "Use Glove Punch 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

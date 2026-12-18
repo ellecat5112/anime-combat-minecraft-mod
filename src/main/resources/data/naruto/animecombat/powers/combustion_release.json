@@ -1,0 +1,380 @@
+{
+  "name": "Combustion Release: Plasma",
+  "description": "Fire and lightning speed up molecules into blazing heat and condensed plasma spheres that explode on impact.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/3",
+    "palette/combust"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:combustion_release/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "plasma_sphere",
+      "name": "Plasma Sphere",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 19.5
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "fire_seconds": 5,
+        "explode": 1,
+        "damage": 18.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:combustion_release/plasma_sphere",
+      "tags": [
+        "palette/combust",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:combustion_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "combustion_lance",
+      "name": "Combustion Lance",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 32,
+        "width": 0.8,
+        "fire_seconds": 4,
+        "damage": 13,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:combustion_release/combustion_lance",
+      "tags": [
+        "palette/combust",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:combustion_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "ignition_wave",
+      "name": "Ignition Wave",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 70,
+        "fire_seconds": 5,
+        "damage": 13.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:combustion_release/ignition_wave",
+      "tags": [
+        "palette/combust",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:combustion_release/training",
+          "hint": "Complete the quest 'Combustion Release: Plasma — Training'."
+        }
+      ]
+    },
+    {
+      "id": "plasma_mine_field",
+      "name": "Plasma Mine Field",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 39
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 4,
+        "launch": 0.5,
+        "explode": 1.2,
+        "damage": 17.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:combustion_release/plasma_mine_field",
+      "tags": [
+        "palette/combust",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:combustion_release/training",
+          "hint": "Complete the quest 'Combustion Release: Plasma — Training'."
+        }
+      ]
+    },
+    {
+      "id": "heat_shield",
+      "name": "Heat Shield",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 49.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 8,
+        "self_effects": "fire_resistance:15:0"
+      },
+      "vfx": "naruto:combustion_release/heat_shield",
+      "tags": [
+        "palette/combust",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:combustion_release/awakening",
+          "hint": "Complete the quest 'Combustion Release: Plasma — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "plasma_barrage",
+      "name": "Plasma Barrage",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 9.6
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 32.6,
+        "fire_seconds": 6,
+        "explode": 1,
+        "damage": 12.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:combustion_release/plasma_barrage",
+      "tags": [
+        "palette/combust",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:combustion_release/awakening"
+        }
+      ]
+    },
+    {
+      "id": "plasma_sun",
+      "name": "Plasma Sun",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 6
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 4,
+        "fire_seconds": 12,
+        "damage": 44.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:combustion_release/plasma_sun",
+      "tags": [
+        "palette/combust",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:combustion_release/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "total_combustion",
+      "name": "Total Combustion",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 12
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 9,
+        "knockback": 0.6,
+        "explode": 3,
+        "fire_seconds": 10,
+        "damage": 43.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:combustion_release/total_combustion",
+      "tags": [
+        "palette/combust",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:combustion_release/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "combustion",
+      "name": "Combustion",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 11
+        },
+        {
+          "stat": "stamina",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 3
+        }
+      ],
+      "aura_vfx": "naruto:combustion_release/mode_1_aura",
+      "enter_vfx": "naruto:combustion_release/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:combustion_release/awakening",
+          "hint": "Complete the quest 'Combustion Release: Plasma — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "plasma_body",
+      "name": "Plasma Body",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "stamina",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:combustion_release/mode_2_aura",
+      "enter_vfx": "naruto:combustion_release/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:combustion_release/stage_2",
+          "hint": "Complete the quest 'Combustion Release: Plasma — Plasma Body'."
+        }
+      ]
+    },
+    {
+      "id": "neton_overdrive",
+      "name": "Neton Overdrive",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 29
+        },
+        {
+          "stat": "stamina",
+          "add": 18
+        },
+        {
+          "stat": "defense",
+          "add": 9
+        }
+      ],
+      "aura_vfx": "naruto:combustion_release/mode_3_aura",
+      "enter_vfx": "naruto:combustion_release/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:combustion_release/stage_3",
+          "hint": "Complete the quest 'Combustion Release: Plasma — Neton Overdrive'."
+        }
+      ]
+    }
+  ]
+}

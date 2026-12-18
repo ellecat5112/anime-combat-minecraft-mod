@@ -1,0 +1,43 @@
+{
+  "name": "Doton: Earth Release — Earth Golem Armour",
+  "description": "Push Doton: Earth Release's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:doton/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:doton/stone_skin",
+      "count": 3,
+      "description": "Enter Stone Skin 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:doton/earth_flow_spear",
+      "count": 5,
+      "description": "Use Earth Flow Spear 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 22,
+      "description": "Reach 22 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

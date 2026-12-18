@@ -1,0 +1,16 @@
+{
+  "name": "Path of Kogane",
+  "description": "Every step of Kogane, from the trial to its mastery.",
+  "steps": [
+    "jjk:kogane/trial",
+    "jjk:kogane/training",
+    "jjk:kogane/awakening",
+    "jjk:kogane/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

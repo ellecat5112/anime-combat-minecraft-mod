@@ -1,0 +1,21 @@
+{
+  "name": "Technique Scroll: Sloth (2003): Liquid Body",
+  "hint": "Holds all of Sloth (2003): Liquid Body. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "fma:sloth_2003"
+    ],
+    "abilities": [
+      "fma:sloth_2003/drowning_embrace",
+      "fma:sloth_2003/tide_lash",
+      "fma:sloth_2003/liquid_body",
+      "fma:sloth_2003/flood_spear",
+      "fma:sloth_2003/deluge"
+    ],
+    "modes": []
+  }
+}

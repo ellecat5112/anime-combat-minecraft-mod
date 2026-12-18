@@ -1,0 +1,39 @@
+{
+  "name": "Senjutsu: Dragon Sage Mode — Trial",
+  "description": "Prove you can wield Senjutsu: Dragon Sage Mode.",
+  "prerequisites": [
+    "naruto:sage_snake/trial"
+  ],
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:cave_spider",
+      "count": 13,
+      "description": "Defeat 13 cave spiders"
+    },
+    {
+      "id": "use_sage_snake",
+      "type": "use_ability",
+      "target": "naruto:sage_snake/hidden_shadow_snake_hands",
+      "count": 5,
+      "description": "Use Hidden Shadow Snake Hands 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

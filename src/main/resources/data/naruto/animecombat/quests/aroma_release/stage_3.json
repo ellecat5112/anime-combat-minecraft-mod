@@ -1,0 +1,43 @@
+{
+  "name": "Aroma Release: Scent Arts — Perfumer's Garden",
+  "description": "Push Aroma Release: Scent Arts's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:aroma_release/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:aroma_release/blossom_aura",
+      "count": 3,
+      "description": "Enter Blossom Aura 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:aroma_release/garden_of_sleep",
+      "count": 5,
+      "description": "Use Garden of Sleep 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 34,
+      "description": "Reach 34 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

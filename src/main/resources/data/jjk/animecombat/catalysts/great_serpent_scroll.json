@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Great Serpent",
+  "hint": "Holds all of Great Serpent. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:great_serpent"
+    ],
+    "abilities": [
+      "jjk:great_serpent/ambush",
+      "jjk:great_serpent/constrict",
+      "jjk:great_serpent/fangs",
+      "jjk:great_serpent/tail_sweep",
+      "jjk:great_serpent/burrow",
+      "jjk:great_serpent/serpent_s_jaws"
+    ],
+    "modes": []
+  }
+}

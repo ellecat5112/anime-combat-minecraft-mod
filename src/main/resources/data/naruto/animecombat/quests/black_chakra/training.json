@@ -1,0 +1,34 @@
+{
+  "name": "Black Chakra: Corrupted Beast Chakra — Training",
+  "description": "Drill the basics of Black Chakra: Corrupted Beast Chakra.",
+  "prerequisites": [
+    "naruto:black_chakra/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:black_chakra/black_chakra_bolt",
+      "count": 10,
+      "description": "Use Black Chakra Bolt 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:black_chakra/corrupting_grip",
+      "count": 6,
+      "description": "Use Corrupting Grip 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

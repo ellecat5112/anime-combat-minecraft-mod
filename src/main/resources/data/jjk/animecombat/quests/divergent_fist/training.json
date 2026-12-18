@@ -1,0 +1,34 @@
+{
+  "name": "Divergent Fist › Black Flash — Training",
+  "description": "Drill the basics of Divergent Fist › Black Flash.",
+  "prerequisites": [
+    "jjk:divergent_fist/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:divergent_fist/divergent_fist",
+      "count": 10,
+      "description": "Use Divergent Fist 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:divergent_fist/black_flash",
+      "count": 6,
+      "description": "Use Black Flash 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

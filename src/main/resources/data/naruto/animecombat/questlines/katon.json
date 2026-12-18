@@ -1,0 +1,17 @@
+{
+  "name": "Path of Katon",
+  "description": "Every step of Katon: Fire Release, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:katon/trial",
+    "naruto:katon/training",
+    "naruto:katon/awakening",
+    "naruto:katon/stage_2",
+    "naruto:katon/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

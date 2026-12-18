@@ -1,0 +1,34 @@
+{
+  "name": "Grasping Crowd — Training",
+  "description": "Drill the basics of Grasping Crowd.",
+  "prerequisites": [
+    "jjk:semigrade2_arms/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:semigrade2_arms/many_fists",
+      "count": 10,
+      "description": "Use Many Fists 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:semigrade2_arms/grapple",
+      "count": 6,
+      "description": "Use Grapple 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

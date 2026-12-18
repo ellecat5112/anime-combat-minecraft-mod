@@ -1,0 +1,34 @@
+{
+  "name": "Granite Blast — Training",
+  "description": "Drill the basics of Granite Blast.",
+  "prerequisites": [
+    "jjk:ryu_ishigori/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:ryu_ishigori/granite_blast",
+      "count": 10,
+      "description": "Use Granite Blast 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:ryu_ishigori/cannon_fist",
+      "count": 6,
+      "description": "Use Cannon Fist 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

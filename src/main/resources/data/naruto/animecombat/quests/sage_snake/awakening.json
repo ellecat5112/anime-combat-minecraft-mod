@@ -1,0 +1,47 @@
+{
+  "name": "Senjutsu: Ryūchi Cave Snake Sage — Awakening",
+  "description": "Awaken the first stage of Senjutsu: Ryūchi Cave Snake Sage's Mode.",
+  "prerequisites": [
+    "naruto:sage_snake/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:sage_snake/snake_shedding",
+      "count": 5,
+      "description": "Use Snake Shedding 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:sage_snake/serpent_coil",
+      "count": 5,
+      "description": "Use Serpent Coil 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:cave_spider",
+      "count": 14,
+      "description": "Defeat 14 cave spiders"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

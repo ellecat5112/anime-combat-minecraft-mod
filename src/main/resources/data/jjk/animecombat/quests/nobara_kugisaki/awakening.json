@@ -1,0 +1,40 @@
+{
+  "name": "Straw Doll Technique — Awakening",
+  "description": "Draw out the rest of Straw Doll Technique.",
+  "prerequisites": [
+    "jjk:nobara_kugisaki/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:nobara_kugisaki/resonance",
+      "count": 5,
+      "description": "Use Resonance 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:nobara_kugisaki/hammer_swing",
+      "count": 5,
+      "description": "Use Hammer Swing 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

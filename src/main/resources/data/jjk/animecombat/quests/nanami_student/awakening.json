@@ -1,0 +1,40 @@
+{
+  "name": "Ratio Technique: Student — Awakening",
+  "description": "Draw out the rest of Ratio Technique: Student.",
+  "prerequisites": [
+    "jjk:nanami_student/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:nanami_student/ratio_cut",
+      "count": 5,
+      "description": "Use Ratio Cut 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:nanami_student/guard_up",
+      "count": 5,
+      "description": "Use Guard Up 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

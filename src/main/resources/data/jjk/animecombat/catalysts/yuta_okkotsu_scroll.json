@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Copy",
+  "hint": "Holds all of Copy. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:yuta_okkotsu"
+    ],
+    "abilities": [
+      "jjk:yuta_okkotsu/rika",
+      "jjk:yuta_okkotsu/cursed_speech_die",
+      "jjk:yuta_okkotsu/katana_draw",
+      "jjk:yuta_okkotsu/pure_love_beam",
+      "jjk:yuta_okkotsu/reverse_cursed_technique",
+      "jjk:yuta_okkotsu/domain_expansion_authentic_mutual_love"
+    ],
+    "modes": []
+  }
+}

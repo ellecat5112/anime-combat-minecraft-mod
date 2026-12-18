@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "LCL",
+    " R ",
+    " R "
+  ],
+  "key": {
+    "L": "minecraft:lightning_rod",
+    "C": "minecraft:copper_block",
+    "R": "minecraft:blaze_rod"
+  },
+  "result": {
+    "id": "jjk:kamutoke",
+    "count": 1
+  }
+}

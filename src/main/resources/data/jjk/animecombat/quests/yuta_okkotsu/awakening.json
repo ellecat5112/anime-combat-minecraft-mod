@@ -1,0 +1,40 @@
+{
+  "name": "Copy — Awakening",
+  "description": "Draw out the rest of Copy.",
+  "prerequisites": [
+    "jjk:yuta_okkotsu/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:yuta_okkotsu/katana_draw",
+      "count": 5,
+      "description": "Use Katana Draw 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:yuta_okkotsu/pure_love_beam",
+      "count": 5,
+      "description": "Use Pure Love Beam 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

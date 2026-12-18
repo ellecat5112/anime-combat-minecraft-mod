@@ -1,0 +1,214 @@
+{
+  "name": "Rot Technique: Kechizu",
+  "description": "Kechizu, third of the Death Painting wombs: a crawling, spitting thing whose blood rots flesh.",
+  "icon": "minecraft:painting",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/death_painting",
+    "tier/3",
+    "palette/rot"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:kechizu/trial",
+      "hint": "Complete the quest 'Rot Technique: Kechizu — Trial'."
+    },
+    {
+      "structure": "jjk:desert_pyramid",
+      "hint": "Discover a Desert Pyramid."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "rot_spit",
+      "name": "Rot Spit",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 14,
+        "scale_spirit": 0.012,
+        "effects": "poison:4:0"
+      },
+      "vfx": "jjk:kechizu/rot_spit",
+      "tags": [
+        "category/death_painting"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kechizu/trial",
+          "hint": "Complete the quest 'Rot Technique: Kechizu — Trial'."
+        },
+        {
+          "structure": "jjk:desert_pyramid",
+          "hint": "Discover a Desert Pyramid."
+        }
+      ]
+    },
+    {
+      "id": "crawling_lunge",
+      "name": "Crawling Lunge",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 21,
+        "stamina": 12
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 13,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:kechizu/crawling_lunge",
+      "tags": [
+        "category/death_painting"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kechizu/trial",
+          "hint": "Complete the quest 'Rot Technique: Kechizu — Trial'."
+        },
+        {
+          "structure": "jjk:desert_pyramid",
+          "hint": "Discover a Desert Pyramid."
+        }
+      ]
+    },
+    {
+      "id": "decay_pool",
+      "name": "Decay Pool",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "damage": 3.5,
+        "scale_spirit": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "jjk:kechizu/decay_pool",
+      "tags": [
+        "category/death_painting"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kechizu/training",
+          "hint": "Complete the quest 'Rot Technique: Kechizu — Training'."
+        }
+      ]
+    },
+    {
+      "id": "gnash",
+      "name": "Gnash",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 3,
+        "angle": 70,
+        "damage": 14.9,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "jjk:kechizu/gnash",
+      "tags": [
+        "category/death_painting"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kechizu/training",
+          "hint": "Complete the quest 'Rot Technique: Kechizu — Training'."
+        }
+      ]
+    },
+    {
+      "id": "blood_splash",
+      "name": "Blood Splash",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 31.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 3.8,
+        "knockback": 0.6,
+        "damage": 11.9,
+        "scale_spirit": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "jjk:kechizu/blood_splash",
+      "tags": [
+        "category/death_painting"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kechizu/awakening",
+          "hint": "Complete the quest 'Rot Technique: Kechizu — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "wing_king_kechizu",
+      "name": "Wing King: Kechizu",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 40,
+        "range": 24,
+        "damage": 7.8,
+        "scale_spirit": 0.012,
+        "effects": "poison:5:0,wither:3:0"
+      },
+      "vfx": "jjk:kechizu/wing_king_kechizu",
+      "tags": [
+        "category/death_painting",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kechizu/mastery",
+          "hint": "Complete the quest 'Rot Technique: Kechizu — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

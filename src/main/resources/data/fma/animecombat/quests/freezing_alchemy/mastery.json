@@ -1,0 +1,36 @@
+{
+  "name": "Freezing Alchemy — Mastery",
+  "description": "Master Freezing Alchemy and unlock its ultimate technique: Glacier over Central.",
+  "prerequisites": [
+    "fma:freezing_alchemy/training"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:freezing_alchemy/frozen_blood",
+      "count": 5,
+      "description": "Use Frozen Blood 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "fma:spar",
+      "count": 3,
+      "description": "Spar with alchemists or soldiers until they yield (3)"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

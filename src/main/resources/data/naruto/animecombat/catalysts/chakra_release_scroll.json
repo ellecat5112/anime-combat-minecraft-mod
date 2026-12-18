@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Chakra Release: Particle Absorption",
+  "hint": "A sealed scroll holding all of Chakra Release: Particle Absorption. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:chakra_release"
+    ],
+    "abilities": [
+      "naruto:chakra_release/particle_break",
+      "naruto:chakra_release/absorb_surroundings",
+      "naruto:chakra_release/chakra_overflow",
+      "naruto:chakra_release/particle_shield",
+      "naruto:chakra_release/disintegration_ray",
+      "naruto:chakra_release/total_absorption",
+      "naruto:chakra_release/overflow_nova",
+      "naruto:chakra_release/disintegration_storm"
+    ],
+    "modes": [
+      "naruto:chakra_release/chakra_release",
+      "naruto:chakra_release/endless_reservoir",
+      "naruto:chakra_release/particle_god"
+    ]
+  }
+}

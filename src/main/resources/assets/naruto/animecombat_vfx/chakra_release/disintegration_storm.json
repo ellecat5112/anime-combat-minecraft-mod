@@ -1,0 +1,172 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.evoker.cast_spell",
+      "volume": 1.0,
+      "pitch": 0.6,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "delay": 0,
+      "offset": [
+        -1,
+        1.4,
+        0
+      ],
+      "speed": 2.0,
+      "lifetime": 17,
+      "head_particle": "minecraft:glow",
+      "trail_particle": "minecraft:enchanted_hit",
+      "trail_density": 2,
+      "size": 0.58,
+      "color": "#6FD3FF"
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "delay": 1,
+      "offset": [
+        -0.75,
+        1.4,
+        0
+      ],
+      "speed": 2.0,
+      "lifetime": 17,
+      "head_particle": "minecraft:glow",
+      "trail_particle": "minecraft:enchanted_hit",
+      "trail_density": 2,
+      "size": 0.58,
+      "color": "#C9F3FF"
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "delay": 2,
+      "offset": [
+        -0.5,
+        1.4,
+        0
+      ],
+      "speed": 2.0,
+      "lifetime": 17,
+      "head_particle": "minecraft:glow",
+      "trail_particle": "minecraft:enchanted_hit",
+      "trail_density": 2,
+      "size": 0.58,
+      "color": "#6FD3FF"
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "delay": 3,
+      "offset": [
+        -0.25,
+        1.4,
+        0
+      ],
+      "speed": 2.0,
+      "lifetime": 17,
+      "head_particle": "minecraft:glow",
+      "trail_particle": "minecraft:enchanted_hit",
+      "trail_density": 2,
+      "size": 0.58,
+      "color": "#C9F3FF"
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "delay": 4,
+      "offset": [
+        0,
+        1.4,
+        0
+      ],
+      "speed": 2.0,
+      "lifetime": 17,
+      "head_particle": "minecraft:glow",
+      "trail_particle": "minecraft:enchanted_hit",
+      "trail_density": 2,
+      "size": 0.58,
+      "color": "#6FD3FF"
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "delay": 5,
+      "offset": [
+        0.25,
+        1.4,
+        0
+      ],
+      "speed": 2.0,
+      "lifetime": 17,
+      "head_particle": "minecraft:glow",
+      "trail_particle": "minecraft:enchanted_hit",
+      "trail_density": 2,
+      "size": 0.58,
+      "color": "#C9F3FF"
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "delay": 6,
+      "offset": [
+        0.5,
+        1.4,
+        0
+      ],
+      "speed": 2.0,
+      "lifetime": 17,
+      "head_particle": "minecraft:glow",
+      "trail_particle": "minecraft:enchanted_hit",
+      "trail_density": 2,
+      "size": 0.58,
+      "color": "#6FD3FF"
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "delay": 7,
+      "offset": [
+        0.75,
+        1.4,
+        0
+      ],
+      "speed": 2.0,
+      "lifetime": 17,
+      "head_particle": "minecraft:glow",
+      "trail_particle": "minecraft:enchanted_hit",
+      "trail_density": 2,
+      "size": 0.58,
+      "color": "#C9F3FF"
+    },
+    {
+      "type": "burst",
+      "anchor": "target",
+      "delay": 5,
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:enchanted_hit",
+      "count": 23,
+      "spread": 0.4,
+      "speed": 0.2,
+      "color": "#C9F3FF"
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.35,
+      "shake_ticks": 10,
+      "fov_punch": 0.065,
+      "hitstop": 1,
+      "radius": 12
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Rika Orimoto",
+  "description": "Special Grade — Queen of Curses.",
+  "entity": "jjk:rika",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

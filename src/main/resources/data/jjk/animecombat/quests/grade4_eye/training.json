@@ -1,0 +1,34 @@
+{
+  "name": "Staring Malice — Training",
+  "description": "Drill the basics of Staring Malice.",
+  "prerequisites": [
+    "jjk:grade4_eye/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:grade4_eye/glare",
+      "count": 10,
+      "description": "Use Glare 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:grade4_eye/blink_away",
+      "count": 6,
+      "description": "Use Blink Away 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

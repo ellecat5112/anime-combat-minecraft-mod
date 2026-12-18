@@ -1,0 +1,70 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.ender_dragon.growl",
+      "volume": 1.0,
+      "pitch": 1.1,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "slash",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.1,
+        0
+      ],
+      "radius": 7.2,
+      "arc": 90,
+      "roll": 0,
+      "duration": 5,
+      "segments": 32,
+      "thickness": 0.25,
+      "color": "#6B3A8A",
+      "glow_color": "#FF4A4A",
+      "edge_color": "#0A0014"
+    },
+    {
+      "type": "slash",
+      "anchor": "source",
+      "delay": 2,
+      "offset": [
+        0,
+        1.0,
+        0
+      ],
+      "radius": 11.4,
+      "arc": 80,
+      "roll": 0,
+      "duration": 5,
+      "segments": 36,
+      "thickness": 0.2,
+      "color": "#FF4A4A",
+      "glow_color": "#6B3A8A"
+    },
+    {
+      "type": "burst",
+      "anchor": "source",
+      "delay": 2,
+      "offset": [
+        0,
+        1.2,
+        0
+      ],
+      "particle": "minecraft:reverse_portal",
+      "count": 24,
+      "spread": 1.2,
+      "speed": 0.35
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.12,
+      "shake_ticks": 4,
+      "fov_punch": 0.02,
+      "radius": 0
+    }
+  ]
+}

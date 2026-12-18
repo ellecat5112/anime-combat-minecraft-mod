@@ -1,0 +1,42 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/nine_tails_4_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/nine_tails_4_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/nine_tails_4_2.png",
+      "inflate": 0.025,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/nine_tails_4_3.png",
+      "inflate": 0.55,
+      "render": "emissive",
+      "pulse": 0.2
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/nine_tails_4_4.png",
+      "inflate": 0.6,
+      "render": "cutout"
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/nine_tails_4_5",
+      "texture": "naruto:textures/look/mode/nine_tails_4_5.png",
+      "render": "emissive",
+      "pulse": 0.2
+    }
+  ]
+}

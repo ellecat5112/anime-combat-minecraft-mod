@@ -1,0 +1,16 @@
+{
+  "name": "Path of Medicine Seller",
+  "description": "Every step of Medicine Seller, from the trial to its mastery.",
+  "steps": [
+    "jjk:yakumaru/trial",
+    "jjk:yakumaru/training",
+    "jjk:yakumaru/awakening",
+    "jjk:yakumaru/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

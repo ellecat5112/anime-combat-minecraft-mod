@@ -1,0 +1,47 @@
+{
+  "name": "Brine Release: Salt Water — Awakening",
+  "description": "Awaken the first stage of Brine Release: Salt Water's Mode.",
+  "prerequisites": [
+    "naruto:brine_release/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:brine_release/brine_shield",
+      "count": 5,
+      "description": "Use Brine Shield 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:brine_release/salt_burial",
+      "count": 5,
+      "description": "Use Salt Burial 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:drowned",
+      "count": 12,
+      "description": "Defeat 12 drowneds"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

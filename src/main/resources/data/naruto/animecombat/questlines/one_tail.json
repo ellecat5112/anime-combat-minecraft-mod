@@ -1,0 +1,18 @@
+{
+  "name": "Path of Tailed Beast",
+  "description": "Every step of Tailed Beast: Shukaku the One-Tail, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:one_tail/trial",
+    "naruto:one_tail/training",
+    "naruto:one_tail/awakening",
+    "naruto:one_tail/stage_2",
+    "naruto:one_tail/stage_3",
+    "naruto:one_tail/stage_4"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

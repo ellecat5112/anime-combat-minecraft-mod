@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Bōenkyō Byakugan: Telescope White Eye",
+  "hint": "A sealed scroll holding all of Bōenkyō Byakugan: Telescope White Eye. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:boenkyo_byakugan"
+    ],
+    "abilities": [
+      "naruto:boenkyo_byakugan/long_range_air_palm",
+      "naruto:boenkyo_byakugan/telescope_gentle_fist",
+      "naruto:boenkyo_byakugan/rotation",
+      "naruto:boenkyo_byakugan/tenketsu_snipe",
+      "naruto:boenkyo_byakugan/vacuum_palm_volley",
+      "naruto:boenkyo_byakugan/distant_64_palms",
+      "naruto:boenkyo_byakugan/great_vacuum_cannon",
+      "naruto:boenkyo_byakugan/horizon_rotation"
+    ],
+    "modes": [
+      "naruto:boenkyo_byakugan/boenkyo_byakugan",
+      "naruto:boenkyo_byakugan/no_limit_sight",
+      "naruto:boenkyo_byakugan/telescope_mastery"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "God's Model Arm Blade",
+  "description": "The blade of the God's Model automail, sharper than anything a human can forge.",
+  "icon": "fma:gods_model_blade",
+  "requirements": {
+    "stamina": 55
+  },
+  "items": [
+    "fma:gods_model_blade"
+  ],
+  "damage_bonus": 4.0,
+  "synergies": [
+    {
+      "power": "fma:godhood",
+      "damage_multiplier": 1.2
+    },
+    {
+      "power": "fma:edward",
+      "damage_multiplier": 1.2
+    },
+    {
+      "power": "fma:philosophers_stone",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "fma:weapons/gods_model_blade",
+      "hint": "Complete the quest 'Weapon: God's Model Arm Blade'."
+    },
+    {
+      "structure": "fma:stronghold",
+      "hint": "Discover a Stronghold."
+    }
+  ]
+}

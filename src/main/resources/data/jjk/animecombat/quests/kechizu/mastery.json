@@ -1,0 +1,36 @@
+{
+  "name": "Rot Technique: Kechizu — Mastery",
+  "description": "Master Rot Technique: Kechizu and unlock its ultimate technique: Wing King: Kechizu.",
+  "prerequisites": [
+    "jjk:kechizu/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:kechizu/blood_splash",
+      "count": 5,
+      "description": "Use Blood Splash 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "again",
+      "type": "kill_entity",
+      "target": "#jjk:curses",
+      "count": 19,
+      "description": "Exorcise 19 cursed spirits"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

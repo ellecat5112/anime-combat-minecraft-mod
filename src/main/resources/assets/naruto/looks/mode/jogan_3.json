@@ -1,0 +1,36 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/jogan_3_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/jogan_3_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/jogan_3_2.png",
+      "inflate": 0.6,
+      "render": "emissive",
+      "pulse": 0.2
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/jogan_3_3.png",
+      "inflate": 0.65,
+      "render": "cutout"
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/jogan_3_4",
+      "texture": "naruto:textures/look/mode/jogan_3_4.png",
+      "render": "emissive",
+      "pulse": 0.2
+    }
+  ]
+}

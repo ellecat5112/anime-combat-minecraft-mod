@@ -1,0 +1,15 @@
+{
+  "name": "Path of Freezing Alchemy",
+  "description": "Every step of Freezing Alchemy, from the trial to its mastery.",
+  "steps": [
+    "fma:freezing_alchemy/trial",
+    "fma:freezing_alchemy/training",
+    "fma:freezing_alchemy/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

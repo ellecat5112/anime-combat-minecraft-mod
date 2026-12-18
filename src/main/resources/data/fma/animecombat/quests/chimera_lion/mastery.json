@@ -1,0 +1,29 @@
+{
+  "name": "Lion Synthesis — Mastery",
+  "description": "Master Lion Synthesis and unlock its ultimate technique: King of Beasts.",
+  "prerequisites": [
+    "fma:chimera_lion/training"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:chimera_lion/leaping_strike",
+      "count": 5,
+      "description": "Use Leaping Strike 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

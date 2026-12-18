@@ -1,0 +1,34 @@
+{
+  "name": "State Military Drill — Training",
+  "description": "Drill the basics of State Military Drill.",
+  "prerequisites": [
+    "fma:amestrian_soldier/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:amestrian_soldier/rifle_shot",
+      "count": 10,
+      "description": "Use Rifle Shot 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:amestrian_soldier/bayonet",
+      "count": 6,
+      "description": "Use Bayonet 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

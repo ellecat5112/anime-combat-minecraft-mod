@@ -1,0 +1,12 @@
+{
+  "name": "Pride (Selim Bradley)",
+  "description": "Divine — Pride: Shadow.",
+  "entity": "fma:pride",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

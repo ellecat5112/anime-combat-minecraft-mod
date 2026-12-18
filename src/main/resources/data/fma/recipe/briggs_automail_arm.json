@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MM ",
+    "MRM",
+    " MM"
+  ],
+  "key": {
+    "M": "minecraft:diamond",
+    "R": "fma:automail_arm"
+  },
+  "result": {
+    "id": "fma:briggs_automail_arm",
+    "count": 1
+  }
+}

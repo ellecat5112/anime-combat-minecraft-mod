@@ -1,0 +1,16 @@
+{
+  "name": "Path of Toad",
+  "description": "Every step of Toad, from the trial to its mastery.",
+  "steps": [
+    "jjk:toad/trial",
+    "jjk:toad/training",
+    "jjk:toad/awakening",
+    "jjk:toad/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

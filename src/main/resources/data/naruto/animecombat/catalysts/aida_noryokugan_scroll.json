@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Aida Noryokugan: Span Ability Eye",
+  "hint": "A sealed scroll holding all of Aida Noryokugan: Span Ability Eye. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:aida_noryokugan"
+    ],
+    "abilities": [
+      "naruto:aida_noryokugan/span_strike",
+      "naruto:aida_noryokugan/gap_lance",
+      "naruto:aida_noryokugan/interval_cut",
+      "naruto:aida_noryokugan/measured_guard",
+      "naruto:aida_noryokugan/four_branches",
+      "naruto:aida_noryokugan/four_branches_technique",
+      "naruto:aida_noryokugan/closing_the_span",
+      "naruto:aida_noryokugan/infinite_interval"
+    ],
+    "modes": [
+      "naruto:aida_noryokugan/noryokugan",
+      "naruto:aida_noryokugan/span_sight",
+      "naruto:aida_noryokugan/aida_noryokugan"
+    ]
+  }
+}

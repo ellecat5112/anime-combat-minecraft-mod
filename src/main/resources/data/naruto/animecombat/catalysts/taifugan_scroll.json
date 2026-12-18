@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: \"Original\" Taifugan: Eye of the Typhoon",
+  "hint": "A sealed scroll holding all of \"Original\" Taifugan: Eye of the Typhoon. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:taifugan"
+    ],
+    "abilities": [
+      "naruto:taifugan/eye_of_the_storm",
+      "naruto:taifugan/typhoon_lance",
+      "naruto:taifugan/primordial_gaze",
+      "naruto:taifugan/cyclone_wall",
+      "naruto:taifugan/thunderhead_strike",
+      "naruto:taifugan/eyewall_barrage",
+      "naruto:taifugan/heaven_splitting_typhoon",
+      "naruto:taifugan/progenitor_tempest"
+    ],
+    "modes": [
+      "naruto:taifugan/taifugan",
+      "naruto:taifugan/storm_eye_awakened",
+      "naruto:taifugan/original_eye"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Love Rendezvous",
+  "hint": "Holds all of Love Rendezvous. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:kirara_hoshi"
+    ],
+    "abilities": [
+      "jjk:kirara_hoshi/star_mark",
+      "jjk:kirara_hoshi/spica",
+      "jjk:kirara_hoshi/southern_cross",
+      "jjk:kirara_hoshi/constellation_shift",
+      "jjk:kirara_hoshi/orbit",
+      "jjk:kirara_hoshi/constellation_love_rendezvous"
+    ],
+    "modes": []
+  }
+}

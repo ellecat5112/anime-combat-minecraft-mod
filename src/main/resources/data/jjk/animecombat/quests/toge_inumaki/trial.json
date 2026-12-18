@@ -1,0 +1,29 @@
+{
+  "name": "Cursed Speech — Trial",
+  "description": "Prove you can wield Cursed Speech.",
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "jjk:spar/toge_inumaki",
+      "count": 1,
+      "description": "Spar with Toge Inumaki until they yield"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Path of Cursed Camera",
+  "description": "Every step of Cursed Camera, from the trial to its mastery.",
+  "steps": [
+    "jjk:nanako_hasaba/trial",
+    "jjk:nanako_hasaba/training",
+    "jjk:nanako_hasaba/awakening",
+    "jjk:nanako_hasaba/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

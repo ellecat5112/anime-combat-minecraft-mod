@@ -1,0 +1,16 @@
+{
+  "name": "Path of Staring Malice",
+  "description": "Every step of Staring Malice, from the trial to its mastery.",
+  "steps": [
+    "jjk:grade4_eye/trial",
+    "jjk:grade4_eye/training",
+    "jjk:grade4_eye/awakening",
+    "jjk:grade4_eye/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

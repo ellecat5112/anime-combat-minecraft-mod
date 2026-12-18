@@ -1,0 +1,34 @@
+{
+  "name": "Moon Dregs — Training",
+  "description": "Drill the basics of Moon Dregs.",
+  "prerequisites": [
+    "jjk:junpei_yoshino/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:junpei_yoshino/moon_dregs",
+      "count": 10,
+      "description": "Use Moon Dregs 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:junpei_yoshino/poison_sting",
+      "count": 6,
+      "description": "Use Poison Sting 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

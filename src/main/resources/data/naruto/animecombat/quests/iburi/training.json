@@ -1,0 +1,34 @@
+{
+  "name": "Iburi Clan: Smoke Body — Training",
+  "description": "Drill the basics of Iburi Clan: Smoke Body.",
+  "prerequisites": [
+    "naruto:iburi/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:iburi/smoke_body_step",
+      "count": 10,
+      "description": "Use Smoke Body Step 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:iburi/choking_smoke",
+      "count": 6,
+      "description": "Use Choking Smoke 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

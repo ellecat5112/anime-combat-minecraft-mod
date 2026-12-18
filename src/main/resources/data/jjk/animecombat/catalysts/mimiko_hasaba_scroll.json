@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Doll Curse",
+  "hint": "Holds all of Doll Curse. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:mimiko_hasaba"
+    ],
+    "abilities": [
+      "jjk:mimiko_hasaba/doll_strike",
+      "jjk:mimiko_hasaba/hanging_doll",
+      "jjk:mimiko_hasaba/curse_doll",
+      "jjk:mimiko_hasaba/needle",
+      "jjk:mimiko_hasaba/twin_bond",
+      "jjk:mimiko_hasaba/doll_parade"
+    ],
+    "modes": []
+  }
+}

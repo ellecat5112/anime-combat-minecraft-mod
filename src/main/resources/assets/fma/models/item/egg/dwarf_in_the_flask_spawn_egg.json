@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "fma:item/egg/dwarf_in_the_flask_spawn_egg"
+  }
+}

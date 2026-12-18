@@ -1,0 +1,36 @@
+{
+  "name": "Split Soul Katana",
+  "description": "A grade 1 cursed tool that cuts the soul directly, ignoring the hardness of the body it passes through.",
+  "icon": "jjk:split_soul_katana",
+  "requirements": {
+    "stamina": 45
+  },
+  "items": [
+    "jjk:split_soul_katana"
+  ],
+  "damage_bonus": 3.0,
+  "synergies": [
+    {
+      "power": "jjk:toji_fushiguro",
+      "damage_multiplier": 1.2
+    },
+    {
+      "power": "jjk:heavenly_restriction",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:tools/split_soul_katana",
+      "hint": "Complete the quest 'Cursed Tool: Split Soul Katana'."
+    },
+    {
+      "structure": "jjk:ancient_city",
+      "hint": "Discover an Ancient City."
+    },
+    {
+      "craft": "jjk:craft_split_soul_katana",
+      "hint": "Craft Split Soul Katana."
+    }
+  ]
+}

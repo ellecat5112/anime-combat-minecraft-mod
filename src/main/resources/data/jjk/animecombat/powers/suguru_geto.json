@@ -1,0 +1,234 @@
+{
+  "name": "Cursed Spirit Manipulation",
+  "description": "Suguru Geto after his defection: a curse user who swallows cursed spirits and commands them by the thousand.",
+  "icon": "minecraft:ender_eye",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/curse_user",
+    "tier/4",
+    "palette/cursed"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:suguru_geto/trial",
+      "hint": "Complete the quest 'Cursed Spirit Manipulation — Trial'."
+    },
+    {
+      "structure": "jjk:pillager_outpost",
+      "hint": "Discover a Pillager Outpost."
+    },
+    {
+      "boss": "jjk:suguru_geto",
+      "hint": "Exorcise Suguru Geto (/function jjk:summon/suguru_geto)."
+    },
+    {
+      "craft": "jjk:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "release_grade_1_curse",
+      "name": "Release: Grade 1 Curse",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 52.5
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:grade1_ogre",
+        "count": 1,
+        "duration": 500
+      },
+      "vfx": "jjk:suguru_geto/release_grade_1_curse",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:suguru_geto/trial",
+          "hint": "Complete the quest 'Cursed Spirit Manipulation — Trial'."
+        },
+        {
+          "structure": "jjk:pillager_outpost",
+          "hint": "Discover a Pillager Outpost."
+        },
+        {
+          "boss": "jjk:suguru_geto",
+          "hint": "Exorcise Suguru Geto (/function jjk:summon/suguru_geto)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "release_rainbow_dragon",
+      "name": "Release: Rainbow Dragon",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 56
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:rainbow_dragon",
+        "count": 1,
+        "duration": 400
+      },
+      "vfx": "jjk:suguru_geto/release_rainbow_dragon",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:suguru_geto/trial",
+          "hint": "Complete the quest 'Cursed Spirit Manipulation — Trial'."
+        },
+        {
+          "structure": "jjk:pillager_outpost",
+          "hint": "Discover a Pillager Outpost."
+        },
+        {
+          "boss": "jjk:suguru_geto",
+          "hint": "Exorcise Suguru Geto (/function jjk:summon/suguru_geto)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "curse_volley",
+      "name": "Curse Volley",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 30,
+        "range": 24,
+        "damage": 6.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:suguru_geto/curse_volley",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:suguru_geto/training",
+          "hint": "Complete the quest 'Cursed Spirit Manipulation — Training'."
+        }
+      ]
+    },
+    {
+      "id": "kyoto_curse_parade",
+      "name": "Kyoto Curse Parade",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 63
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:grade3_hallway",
+        "count": 3,
+        "duration": 400
+      },
+      "vfx": "jjk:suguru_geto/kyoto_curse_parade",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:suguru_geto/training",
+          "hint": "Complete the quest 'Cursed Spirit Manipulation — Training'."
+        }
+      ]
+    },
+    {
+      "id": "cursed_wall",
+      "name": "Cursed Wall",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 45.5
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 5,
+        "height": 3,
+        "duration": 100,
+        "block": "minecraft:black_concrete",
+        "damage": 7.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:suguru_geto/cursed_wall",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:suguru_geto/awakening",
+          "hint": "Complete the quest 'Cursed Spirit Manipulation — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "maximum_uzumaki",
+      "name": "Maximum: Uzumaki",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "pierce": 1,
+        "explode": 3,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:suguru_geto/maximum_uzumaki",
+      "tags": [
+        "category/curse_user",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:suguru_geto/mastery",
+          "hint": "Complete the quest 'Cursed Spirit Manipulation — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

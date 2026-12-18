@@ -1,0 +1,21 @@
+{
+  "name": "Technique Scroll: Human Transmutation",
+  "hint": "Holds all of Human Transmutation. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "fma:human_transmutation"
+    ],
+    "abilities": [
+      "fma:human_transmutation/forbidden_circle",
+      "fma:human_transmutation/the_toll",
+      "fma:human_transmutation/failed_creation",
+      "fma:human_transmutation/glimpse_of_truth",
+      "fma:human_transmutation/through_the_gate"
+    ],
+    "modes": []
+  }
+}

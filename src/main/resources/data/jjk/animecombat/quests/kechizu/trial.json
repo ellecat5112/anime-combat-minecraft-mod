@@ -1,0 +1,29 @@
+{
+  "name": "Rot Technique: Kechizu — Trial",
+  "description": "Prove you can wield Rot Technique: Kechizu.",
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "jjk:kechizu",
+      "count": 4,
+      "description": "Defeat Kechizu ×4"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

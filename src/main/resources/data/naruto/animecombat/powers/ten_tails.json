@@ -1,0 +1,428 @@
+{
+  "name": "Tailed Beast: The Ten-Tails",
+  "description": "The progenitor of all chakra. Its jinchūriki wields the Truth-Seeking Balls and the power of creation.",
+  "icon": "minecraft:dragon_breath",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "naruto/beast",
+    "tier/4",
+    "palette/beast10"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:ten_tails/trial"
+    },
+    {
+      "structure": "naruto:end_city",
+      "hint": "Discover a End City."
+    },
+    {
+      "boss": "naruto:ten_tails",
+      "hint": "Defeat The Ten-Tails (/function naruto:summon/ten_tails)."
+    },
+    {
+      "craft": "naruto:craft_end_crystal",
+      "hint": "Craft a end crystal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "wood_release_god_tree_roots",
+      "name": "Wood Release: God Tree Roots",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 4,
+        "height": 3,
+        "duration": 50,
+        "block": "minecraft:oak_log",
+        "damage": 13.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:ten_tails/wood_release_god_tree_roots",
+      "tags": [
+        "palette/beast10",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ten_tails/trial"
+        },
+        {
+          "structure": "naruto:end_city",
+          "hint": "Discover a End City."
+        },
+        {
+          "boss": "naruto:ten_tails",
+          "hint": "Defeat The Ten-Tails (/function naruto:summon/ten_tails)."
+        },
+        {
+          "craft": "naruto:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "truth_seeking_ball_volley",
+      "name": "Truth-Seeking Ball Volley",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 31.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "explode": 1,
+        "pierce": 1,
+        "damage": 6.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:ten_tails/truth_seeking_ball_volley",
+      "tags": [
+        "palette/beast10",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ten_tails/trial"
+        },
+        {
+          "structure": "naruto:end_city",
+          "hint": "Discover a End City."
+        },
+        {
+          "boss": "naruto:ten_tails",
+          "hint": "Defeat The Ten-Tails (/function naruto:summon/ten_tails)."
+        },
+        {
+          "craft": "naruto:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "ten_tailed_roar",
+      "name": "Ten-Tailed Roar",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 12,
+        "angle": 70,
+        "knockback": 2.4,
+        "damage": 18.8,
+        "scale_spirit": 0.012,
+        "effects": "nausea:4:0"
+      },
+      "vfx": "naruto:ten_tails/ten_tailed_roar",
+      "tags": [
+        "palette/beast10",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ten_tails/training",
+          "hint": "Complete the quest 'Tailed Beast: The Ten-Tails — Training'."
+        }
+      ]
+    },
+    {
+      "id": "chakra_flower",
+      "name": "Chakra Flower",
+      "requirements": {
+        "spirit": 83,
+        "hp": 44
+      },
+      "costs": {
+        "spirit": 45.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 7,
+        "knockback": 0.6,
+        "lifesteal": 0.4,
+        "damage": 20.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:ten_tails/chakra_flower",
+      "tags": [
+        "palette/beast10",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ten_tails/training",
+          "hint": "Complete the quest 'Tailed Beast: The Ten-Tails — Training'."
+        }
+      ]
+    },
+    {
+      "id": "tailed_beast_ball_rain",
+      "name": "Tailed Beast Ball Rain",
+      "requirements": {
+        "spirit": 93,
+        "hp": 48
+      },
+      "costs": {
+        "spirit": 63.7
+      },
+      "cooldown": 84,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 26,
+        "radius": 6,
+        "launch": 0.5,
+        "explode": 2.5,
+        "damage": 32.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:ten_tails/tailed_beast_ball_rain",
+      "tags": [
+        "palette/beast10",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ten_tails/awakening",
+          "hint": "Complete the quest 'Tailed Beast: The Ten-Tails — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "truth_seeking_shield_sphere",
+      "name": "Truth-Seeking Shield Sphere",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 77,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 26,
+        "spirit": 15.4
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 4,
+        "duration": 120,
+        "block": "minecraft:black_concrete"
+      },
+      "vfx": "naruto:ten_tails/truth_seeking_shield_sphere",
+      "tags": [
+        "palette/beast10",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ten_tails/awakening"
+        }
+      ]
+    },
+    {
+      "id": "ten_tailed_beast_ball",
+      "name": "Ten-Tailed Beast Ball",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 81,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 32,
+        "spirit": 7
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 5,
+        "radius": 8,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:ten_tails/ten_tailed_beast_ball",
+      "tags": [
+        "palette/beast10",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ten_tails/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "infinite_tsukuyomi_bloom",
+      "name": "Infinite Tsukuyomi Bloom",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 85,
+        "mode": 42
+      },
+      "costs": {
+        "mode": 38,
+        "spirit": 16.8
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 10,
+        "duration": 160,
+        "interval": 20,
+        "damage": 14.6,
+        "scale_spirit": 0.012,
+        "effects": "nausea:8:0,wither:4:1"
+      },
+      "vfx": "naruto:ten_tails/infinite_tsukuyomi_bloom",
+      "tags": [
+        "palette/beast10",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ten_tails/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "ten_tails_jinchuriki",
+      "name": "Ten-Tails Jinchūriki",
+      "requirements": {
+        "mode": 26,
+        "spirit": 71
+      },
+      "entry_cost": 28,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 14
+        },
+        {
+          "stat": "hp",
+          "add": 8
+        },
+        {
+          "stat": "defense",
+          "add": 8
+        },
+        {
+          "stat": "hp",
+          "add": 8
+        }
+      ],
+      "aura_vfx": "naruto:ten_tails/mode_1_aura",
+      "enter_vfx": "naruto:ten_tails/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ten_tails/awakening",
+          "hint": "Complete the quest 'Tailed Beast: The Ten-Tails — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "six_paths_ascension",
+      "name": "Six Paths Ascension",
+      "requirements": {
+        "mode": 34,
+        "spirit": 77
+      },
+      "entry_cost": 36,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 26
+        },
+        {
+          "stat": "hp",
+          "add": 16
+        },
+        {
+          "stat": "defense",
+          "add": 16
+        },
+        {
+          "stat": "hp",
+          "add": 16
+        }
+      ],
+      "aura_vfx": "naruto:ten_tails/mode_2_aura",
+      "enter_vfx": "naruto:ten_tails/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ten_tails/stage_2",
+          "hint": "Complete the quest 'Tailed Beast: The Ten-Tails — Six Paths Ascension'."
+        }
+      ]
+    },
+    {
+      "id": "ten_tails_full_release",
+      "name": "Ten-Tails Full Release",
+      "requirements": {
+        "mode": 42,
+        "spirit": 83
+      },
+      "entry_cost": 44,
+      "drain": 7,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 38
+        },
+        {
+          "stat": "hp",
+          "add": 24
+        },
+        {
+          "stat": "defense",
+          "add": 24
+        },
+        {
+          "stat": "hp",
+          "add": 24
+        }
+      ],
+      "aura_vfx": "naruto:ten_tails/mode_3_aura",
+      "enter_vfx": "naruto:ten_tails/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ten_tails/stage_3",
+          "hint": "Complete the quest 'Tailed Beast: The Ten-Tails — Ten-Tails Full Release'."
+        },
+        {
+          "boss": "naruto:ten_tails",
+          "count": 2,
+          "hint": "Defeat The Ten-Tails twice."
+        }
+      ]
+    }
+  ]
+}

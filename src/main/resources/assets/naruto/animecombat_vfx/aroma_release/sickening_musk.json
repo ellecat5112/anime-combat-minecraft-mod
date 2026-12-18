@@ -1,0 +1,77 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:block.amethyst_block.chime",
+      "volume": 1.0,
+      "pitch": 1.1,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "ring",
+      "anchor": "origin",
+      "offset": [
+        0,
+        0.1,
+        0
+      ],
+      "start_radius": 0.4,
+      "end_radius": 5.5,
+      "duration": 8,
+      "segments": 36,
+      "color": "#FFB0E6"
+    },
+    {
+      "type": "burst",
+      "anchor": "origin",
+      "offset": [
+        0,
+        0.5,
+        0
+      ],
+      "particle": "minecraft:cherry_leaves",
+      "count": 24,
+      "spread": 2,
+      "speed": 0.25
+    },
+    {
+      "type": "aura",
+      "anchor": "origin",
+      "radius": 5,
+      "height": 1.2,
+      "duration": 20,
+      "particle": "minecraft:spore_blossom_air",
+      "density": 5,
+      "follow": false,
+      "color": "#FFE6F7"
+    },
+    {
+      "type": "aura",
+      "anchor": "origin",
+      "radius": 3,
+      "height": 0.6,
+      "duration": 20,
+      "particle": "minecraft:cherry_leaves",
+      "density": 3,
+      "follow": false
+    },
+    {
+      "type": "sound",
+      "anchor": "origin",
+      "delay": 1,
+      "sound": "minecraft:entity.player.levelup",
+      "volume": 1.0,
+      "pitch": 0.9,
+      "pitch_variance": 0.15
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.12,
+      "shake_ticks": 4,
+      "fov_punch": 0.02,
+      "radius": 0
+    }
+  ]
+}

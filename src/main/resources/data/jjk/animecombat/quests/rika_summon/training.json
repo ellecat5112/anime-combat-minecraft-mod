@@ -1,0 +1,34 @@
+{
+  "name": "Rika: Yuta's Partner — Training",
+  "description": "Drill the basics of Rika: Yuta's Partner.",
+  "prerequisites": [
+    "jjk:rika_summon/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:rika_summon/rika_s_fist",
+      "count": 10,
+      "description": "Use Rika's Fist 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:rika_summon/cursed_beam",
+      "count": 6,
+      "description": "Use Cursed Beam 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

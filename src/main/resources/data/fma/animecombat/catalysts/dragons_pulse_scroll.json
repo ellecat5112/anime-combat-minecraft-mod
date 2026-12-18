@@ -1,0 +1,21 @@
+{
+  "name": "Technique Scroll: Dragon's Pulse",
+  "hint": "Holds all of Dragon's Pulse. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "fma:dragons_pulse"
+    ],
+    "abilities": [
+      "fma:dragons_pulse/earth_pulse",
+      "fma:dragons_pulse/read_the_flow",
+      "fma:dragons_pulse/pulse_strike",
+      "fma:dragons_pulse/healing_current",
+      "fma:dragons_pulse/dragon_s_vein_eruption"
+    ],
+    "modes": []
+  }
+}

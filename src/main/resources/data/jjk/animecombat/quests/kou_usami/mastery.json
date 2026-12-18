@@ -1,0 +1,36 @@
+{
+  "name": "Rabbit's Foot — Mastery",
+  "description": "Master Rabbit's Foot and unlock its ultimate technique: Moon Rabbit.",
+  "prerequisites": [
+    "jjk:kou_usami/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:kou_usami/hare_rush",
+      "count": 5,
+      "description": "Use Hare Rush 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "jjk:spar",
+      "count": 3,
+      "description": "Spar with sorcerers until they yield (3)"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

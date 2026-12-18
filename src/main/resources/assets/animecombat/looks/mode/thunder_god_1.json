@@ -1,0 +1,56 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "animecombat:textures/look/mode/thunder_god_1_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "animecombat:textures/look/mode/thunder_god_1_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "animecombat:textures/look/mode/thunder_god_1_2.png",
+      "inflate": 0.5,
+      "render": "glow",
+      "pulse": 0.5
+    },
+    {
+      "kind": "rig",
+      "rig": "animecombat:rigs/mode/thunder_god_1_3",
+      "texture": "animecombat:textures/look/mode/thunder_god_1_3.png",
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "animecombat:textures/look/mode/thunder_god_1_4.png",
+      "inflate": 0.9,
+      "render": "glow",
+      "pulse": 0.6
+    },
+    {
+      "kind": "skin",
+      "texture": "animecombat:textures/look/mode/thunder_god_1_5.png",
+      "inflate": 1.2,
+      "render": "emissive",
+      "pulse": 0.4
+    },
+    {
+      "kind": "rig",
+      "rig": "animecombat:rigs/mode/thunder_god_1_6",
+      "texture": "animecombat:textures/look/mode/thunder_god_1_6.png",
+      "render": "emissive",
+      "pulse": 0.4
+    },
+    {
+      "kind": "rig",
+      "rig": "animecombat:rigs/mode/thunder_god_1_7",
+      "texture": "animecombat:textures/look/mode/thunder_god_1_7.png",
+      "render": "cutout"
+    }
+  ]
+}

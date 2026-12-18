@@ -1,0 +1,275 @@
+{
+  "name": "Pride: Shadow",
+  "description": "The eldest homunculus, hiding as the Führer's adopted son. His true body is the shadow: blades and mouths that cut and swallow whatever stands in it. Strong light, or no light at all, leaves him powerless.",
+  "icon": "minecraft:redstone",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "fma/homunculus",
+    "tier/4",
+    "palette/pride"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:pride/trial",
+      "hint": "Complete the quest 'Pride: Shadow — Trial'."
+    },
+    {
+      "structure": "fma:ancient_city",
+      "hint": "Discover a Ancient City."
+    },
+    {
+      "boss": "fma:pride",
+      "hint": "Defeat Pride (Selim Bradley) (/function fma:summon/pride)."
+    },
+    {
+      "craft": "fma:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shadow_blades",
+      "name": "Shadow Blades",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 24.5
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 18,
+        "count": 4,
+        "width": 0.7,
+        "damage": 16.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:pride/shadow_blades",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:pride/trial",
+          "hint": "Complete the quest 'Pride: Shadow — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "fma:pride",
+          "hint": "Defeat Pride (Selim Bradley) (/function fma:summon/pride)."
+        },
+        {
+          "craft": "fma:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "shadow_grasp",
+      "name": "Shadow Grasp",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 31.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 10,
+        "pull": 1.2,
+        "damage": 8.7,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:2"
+      },
+      "vfx": "fma:pride/shadow_grasp",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:pride/trial",
+          "hint": "Complete the quest 'Pride: Shadow — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "fma:pride",
+          "hint": "Defeat Pride (Selim Bradley) (/function fma:summon/pride)."
+        },
+        {
+          "craft": "fma:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "swallowing_shade",
+      "name": "Swallowing Shade",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 41
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.1,
+        "magic": 1,
+        "damage": 24.4,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "fma:pride/swallowing_shade",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:pride/training",
+          "hint": "Complete the quest 'Pride: Shadow — Training'."
+        }
+      ]
+    },
+    {
+      "id": "shadow_lattice",
+      "name": "Shadow Lattice",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 49
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 18,
+        "radius": 5,
+        "count": 4,
+        "damage": 16.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:pride/shadow_lattice",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:pride/training",
+          "hint": "Complete the quest 'Pride: Shadow — Training'."
+        }
+      ]
+    },
+    {
+      "id": "eyes_in_the_dark",
+      "name": "Eyes in the Dark",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 56
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "damage": 5.3,
+        "scale_spirit": 0.012,
+        "effects": "blindness:4:0,darkness:4:0"
+      },
+      "vfx": "fma:pride/eyes_in_the_dark",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:pride/awakening",
+          "hint": "Complete the quest 'Pride: Shadow — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "homunculus_regeneration",
+      "name": "Homunculus Regeneration",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {},
+      "cooldown": 0,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "regeneration:10:0"
+      },
+      "tags": [
+        "category/homunculus",
+        "animecombat:passive"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:pride/trial",
+          "hint": "Complete the quest 'Pride: Shadow — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "fma:pride",
+          "hint": "Defeat Pride (Selim Bradley) (/function fma:summon/pride)."
+        },
+        {
+          "craft": "fma:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "devour",
+      "name": "Devour",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 27.2,
+        "radius": 9,
+        "duration": 60,
+        "pull": 0.4,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:pride/devour",
+      "tags": [
+        "category/homunculus",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:pride/mastery",
+          "hint": "Complete the quest 'Pride: Shadow — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

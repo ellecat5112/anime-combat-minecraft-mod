@@ -1,0 +1,43 @@
+{
+  "name": "Black Chakra: Corrupted Beast Chakra — Black Chakra Cloak",
+  "description": "Push Black Chakra: Corrupted Beast Chakra's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:black_chakra/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:black_chakra/beast_cell_surge",
+      "count": 3,
+      "description": "Enter Beast-Cell Surge 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:black_chakra/corruption_field",
+      "count": 5,
+      "description": "Use Corruption Field 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 58,
+      "description": "Reach 58 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 38,
+      "description": "Reach 38 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 9
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Blood Release: Crimson Arts",
+  "hint": "A sealed scroll holding all of Blood Release: Crimson Arts. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "hp": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:blood_release"
+    ],
+    "abilities": [
+      "naruto:blood_release/blood_blade",
+      "naruto:blood_release/crimson_needles",
+      "naruto:blood_release/blood_whip",
+      "naruto:blood_release/clotting_shell",
+      "naruto:blood_release/haemal_spear",
+      "naruto:blood_release/blood_rain",
+      "naruto:blood_release/blood_moon_field",
+      "naruto:blood_release/scarlet_dragon"
+    ],
+    "modes": [
+      "naruto:blood_release/blood_pact",
+      "naruto:blood_release/crimson_flow",
+      "naruto:blood_release/sanguine_lord"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Kenjaku",
+  "description": "Special Grade — Body Swap: Kenjaku.",
+  "entity": "jjk:kenjaku",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

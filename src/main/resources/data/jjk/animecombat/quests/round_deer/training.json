@@ -1,0 +1,34 @@
+{
+  "name": "Round Deer — Training",
+  "description": "Drill the basics of Round Deer.",
+  "prerequisites": [
+    "jjk:round_deer/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:round_deer/healing_light",
+      "count": 10,
+      "description": "Use Healing Light 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:round_deer/antler_toss",
+      "count": 6,
+      "description": "Use Antler Toss 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

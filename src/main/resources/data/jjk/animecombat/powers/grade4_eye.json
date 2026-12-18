@@ -1,0 +1,198 @@
+{
+  "name": "Staring Malice",
+  "description": "A grade 4 curse: a single bloodshot eye that crawls on tiny hands and stares.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "spirit": 10
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/1",
+    "palette/cursed"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:grade4_eye/trial",
+      "hint": "Complete the quest 'Staring Malice — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "glare",
+      "name": "Glare",
+      "requirements": {
+        "spirit": 10
+      },
+      "costs": {
+        "spirit": 7.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 23.8,
+        "damage": 5.2,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:0"
+      },
+      "vfx": "jjk:grade4_eye/glare",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade4_eye/trial",
+          "hint": "Complete the quest 'Staring Malice — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "blink_away",
+      "name": "Blink Away",
+      "requirements": {
+        "spirit": 12
+      },
+      "costs": {
+        "spirit": 12,
+        "stamina": 8
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.1,
+        "damage": 3.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:grade4_eye/blink_away",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade4_eye/trial",
+          "hint": "Complete the quest 'Staring Malice — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "unblinking",
+      "name": "Unblinking",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "damage": 7,
+        "scale_spirit": 0.012,
+        "effects": "glowing:5:0"
+      },
+      "vfx": "jjk:grade4_eye/unblinking",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade4_eye/training",
+          "hint": "Complete the quest 'Staring Malice — Training'."
+        }
+      ]
+    },
+    {
+      "id": "tear_drop",
+      "name": "Tear Drop",
+      "requirements": {
+        "spirit": 19,
+        "stamina": 17
+      },
+      "costs": {
+        "spirit": 12
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 23.8,
+        "damage": 6.5,
+        "scale_spirit": 0.012,
+        "effects": "poison:2:0"
+      },
+      "vfx": "jjk:grade4_eye/tear_drop",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade4_eye/training",
+          "hint": "Complete the quest 'Staring Malice — Training'."
+        }
+      ]
+    },
+    {
+      "id": "eye_poke",
+      "name": "Eye-Poke",
+      "requirements": {
+        "spirit": 24,
+        "stamina": 21
+      },
+      "costs": {
+        "spirit": 15,
+        "stamina": 8
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 5.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:grade4_eye/eye_poke",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade4_eye/awakening",
+          "hint": "Complete the quest 'Staring Malice — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "evil_eye",
+      "name": "Evil Eye",
+      "requirements": {
+        "spirit": 25,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 30
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 27.2,
+        "width": 0.8,
+        "damage": 8,
+        "scale_spirit": 0.012,
+        "effects": "weakness:3:0"
+      },
+      "vfx": "jjk:grade4_eye/evil_eye",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade4_eye/mastery",
+          "hint": "Complete the quest 'Staring Malice — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

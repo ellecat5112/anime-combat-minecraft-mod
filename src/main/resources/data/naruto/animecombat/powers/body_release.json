@@ -1,0 +1,384 @@
+{
+  "name": "Body Release: Flesh Shaping",
+  "description": "Water and Yang let the user rewrite their own body: stretch limbs, harden skin, change form.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/2",
+    "palette/body"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:body_release/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "stretch_punch",
+      "name": "Stretch Punch",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 20
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 30,
+        "knockback": 1.4,
+        "damage": 8.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:body_release/stretch_punch",
+      "tags": [
+        "palette/body",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:body_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "hardened_skin",
+      "name": "Hardened Skin",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 33.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 6,
+        "self_effects": "resistance:8:1"
+      },
+      "vfx": "naruto:body_release/hardened_skin",
+      "tags": [
+        "palette/body",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:body_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "limb_whip",
+      "name": "Limb Whip",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 25
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "damage": 5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:body_release/limb_whip",
+      "tags": [
+        "palette/body",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:body_release/training",
+          "hint": "Complete the quest 'Body Release: Flesh Shaping — Training'."
+        }
+      ]
+    },
+    {
+      "id": "elastic_slam",
+      "name": "Elastic Slam",
+      "requirements": {
+        "stamina": 31,
+        "hp": 23
+      },
+      "costs": {
+        "stamina": 32.5
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 4,
+        "launch": 1,
+        "damage": 12.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:body_release/elastic_slam",
+      "tags": [
+        "palette/body",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:body_release/training",
+          "hint": "Complete the quest 'Body Release: Flesh Shaping — Training'."
+        }
+      ]
+    },
+    {
+      "id": "body_bullet",
+      "name": "Body Bullet",
+      "requirements": {
+        "stamina": 36,
+        "hp": 27
+      },
+      "costs": {
+        "stamina": 32.5
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 1.6,
+        "damage": 14.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:body_release/body_bullet",
+      "tags": [
+        "palette/body",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:body_release/awakening",
+          "hint": "Complete the quest 'Body Release: Flesh Shaping — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "thousand_fists",
+      "name": "Thousand Fists",
+      "mode_stage": 1,
+      "requirements": {
+        "stamina": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "stamina": 8
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 24,
+        "range": 8,
+        "knockback": 0.8,
+        "damage": 8.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:body_release/thousand_fists",
+      "tags": [
+        "palette/body",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:body_release/awakening"
+        }
+      ]
+    },
+    {
+      "id": "giant_body",
+      "name": "Giant Body",
+      "mode_stage": 2,
+      "requirements": {
+        "stamina": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "stamina": 10
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 7,
+        "knockback": 2.2,
+        "damage": 27.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:body_release/giant_body",
+      "tags": [
+        "palette/body",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:body_release/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "reformation",
+      "name": "Reformation",
+      "mode_stage": 3,
+      "requirements": {
+        "stamina": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "stamina": 12.5
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 24,
+        "absorption": 16,
+        "self_effects": "regeneration:10:2"
+      },
+      "vfx": "naruto:body_release/reformation",
+      "tags": [
+        "palette/body",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:body_release/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "shaped_body",
+      "name": "Shaped Body",
+      "requirements": {
+        "mode": 18,
+        "stamina": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 8
+        },
+        {
+          "stat": "hp",
+          "add": 4
+        },
+        {
+          "stat": "defense",
+          "add": 4
+        },
+        {
+          "stat": "hp",
+          "add": 4
+        }
+      ],
+      "aura_vfx": "naruto:body_release/mode_1_aura",
+      "enter_vfx": "naruto:body_release/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:body_release/awakening",
+          "hint": "Complete the quest 'Body Release: Flesh Shaping — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "fluid_form",
+      "name": "Fluid Form",
+      "requirements": {
+        "mode": 26,
+        "stamina": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 14
+        },
+        {
+          "stat": "hp",
+          "add": 8
+        },
+        {
+          "stat": "defense",
+          "add": 8
+        },
+        {
+          "stat": "hp",
+          "add": 8
+        }
+      ],
+      "aura_vfx": "naruto:body_release/mode_2_aura",
+      "enter_vfx": "naruto:body_release/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:body_release/stage_2",
+          "hint": "Complete the quest 'Body Release: Flesh Shaping — Fluid Form'."
+        }
+      ]
+    },
+    {
+      "id": "perfect_body",
+      "name": "Perfect Body",
+      "requirements": {
+        "mode": 34,
+        "stamina": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 20
+        },
+        {
+          "stat": "hp",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 12
+        },
+        {
+          "stat": "hp",
+          "add": 12
+        }
+      ],
+      "aura_vfx": "naruto:body_release/mode_3_aura",
+      "enter_vfx": "naruto:body_release/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:body_release/stage_3",
+          "hint": "Complete the quest 'Body Release: Flesh Shaping — Perfect Body'."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Simurian Arts: Spejo — Training",
+  "description": "Drill the basics of Simurian Arts: Spejo.",
+  "prerequisites": [
+    "jjk:spejo/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:spejo/mirror_light",
+      "count": 10,
+      "description": "Use Mirror Light 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:spejo/reflect",
+      "count": 6,
+      "description": "Use Reflect 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

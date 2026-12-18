@@ -1,0 +1,182 @@
+{
+  "name": "Blood Rune",
+  "description": "A seal drawn in blood that binds a soul to an object, the way Al is bound to his armour. Bound souls can be tethered, and a seal can be broken.",
+  "icon": "minecraft:brewing_stand",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "fma/alchemy",
+    "tier/3",
+    "palette/blood",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:blood_rune/trial",
+      "hint": "Complete the quest 'Blood Rune — Trial'."
+    },
+    {
+      "structure": "fma:stronghold",
+      "hint": "Discover a Stronghold."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "blood_seal",
+      "name": "Blood Seal",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:mark",
+      "params": {
+        "range": 28,
+        "duration": 600,
+        "count": 1,
+        "damage": 10,
+        "scale_spirit": 0.012,
+        "effects": "glowing:20:0"
+      },
+      "vfx": "fma:blood_rune/blood_seal",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:blood_rune/trial",
+          "hint": "Complete the quest 'Blood Rune — Trial'."
+        },
+        {
+          "structure": "fma:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "soul_tether",
+      "name": "Soul Tether",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 27
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 10,
+        "pull": 1.2,
+        "damage": 6.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:blood_rune/soul_tether",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:blood_rune/trial",
+          "hint": "Complete the quest 'Blood Rune — Trial'."
+        },
+        {
+          "structure": "fma:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "break_the_seal",
+      "name": "Break the Seal",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 35.1
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.1,
+        "magic": 1,
+        "damage": 18.1,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "fma:blood_rune/break_the_seal",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:blood_rune/training",
+          "hint": "Complete the quest 'Blood Rune — Training'."
+        }
+      ]
+    },
+    {
+      "id": "bound_armour",
+      "name": "Bound Armour",
+      "requirements": {
+        "spirit": 58,
+        "hp": 32
+      },
+      "costs": {
+        "spirit": 46.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 16,
+        "self_effects": "resistance:8:1"
+      },
+      "vfx": "fma:blood_rune/bound_armour",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:blood_rune/training",
+          "hint": "Complete the quest 'Blood Rune — Training'."
+        }
+      ]
+    },
+    {
+      "id": "soul_binding_circle",
+      "name": "Soul-Binding Circle",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 100,
+        "block": "minecraft:red_stained_glass",
+        "damage": 10.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:blood_rune/soul_binding_circle",
+      "tags": [
+        "category/alchemy",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:blood_rune/mastery",
+          "hint": "Complete the quest 'Blood Rune — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

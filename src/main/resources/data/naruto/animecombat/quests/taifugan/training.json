@@ -1,0 +1,34 @@
+{
+  "name": "\"Original\" Taifugan: Eye of the Typhoon — Training",
+  "description": "Drill the basics of \"Original\" Taifugan: Eye of the Typhoon.",
+  "prerequisites": [
+    "naruto:taifugan/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:taifugan/eye_of_the_storm",
+      "count": 10,
+      "description": "Use Eye of the Storm 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:taifugan/typhoon_lance",
+      "count": 6,
+      "description": "Use Typhoon Lance 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

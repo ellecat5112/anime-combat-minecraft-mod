@@ -1,0 +1,62 @@
+{
+  "parts": [
+    {
+      "type": "slash",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.0,
+        0
+      ],
+      "radius": 2.4,
+      "arc": 150,
+      "roll": -60,
+      "duration": 4,
+      "segments": 30,
+      "thickness": 0.2,
+      "color": "#FFF1C1",
+      "glow_color": "#FF7B00",
+      "edge_color": "#4A0E00"
+    },
+    {
+      "type": "aura",
+      "anchor": "source",
+      "radius": 0.7,
+      "height": 2.0,
+      "duration": 10,
+      "particle": "minecraft:flame",
+      "density": 12,
+      "follow": true
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "delay": 6,
+      "offset": [
+        0,
+        0.2,
+        0
+      ],
+      "start_radius": 0.6,
+      "end_radius": 3.5,
+      "duration": 6,
+      "segments": 24,
+      "color": "#FF9E3D"
+    },
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.blaze.shoot",
+      "pitch": 0.7
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.3,
+      "shake_ticks": 6,
+      "fov_punch": 0.15,
+      "hitstop": 2,
+      "radius": 0
+    }
+  ]
+}

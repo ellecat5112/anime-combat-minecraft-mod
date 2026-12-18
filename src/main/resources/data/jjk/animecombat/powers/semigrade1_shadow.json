@@ -1,0 +1,213 @@
+{
+  "name": "Living Shade",
+  "description": "A semi-grade 1 curse that pours out of dark corners and swallows the light.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/3",
+    "palette/shadow"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:semigrade1_shadow/trial",
+      "hint": "Complete the quest 'Living Shade — Trial'."
+    },
+    {
+      "structure": "jjk:ruined_portal",
+      "hint": "Discover a Ruined Portal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shade_bolt",
+      "name": "Shade Bolt",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 14,
+        "scale_spirit": 0.012,
+        "effects": "blindness:2:0"
+      },
+      "vfx": "jjk:semigrade1_shadow/shade_bolt",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade1_shadow/trial",
+          "hint": "Complete the quest 'Living Shade — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        }
+      ]
+    },
+    {
+      "id": "darkness",
+      "name": "Darkness",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 39
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "damage": 3.2,
+        "scale_spirit": 0.012,
+        "effects": "darkness:4:0"
+      },
+      "vfx": "jjk:semigrade1_shadow/darkness",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade1_shadow/trial",
+          "hint": "Complete the quest 'Living Shade — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        }
+      ]
+    },
+    {
+      "id": "shadow_step",
+      "name": "Shadow Step",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 27,
+        "stamina": 12
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 9.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:semigrade1_shadow/shadow_step",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade1_shadow/training",
+          "hint": "Complete the quest 'Living Shade — Training'."
+        }
+      ]
+    },
+    {
+      "id": "engulf",
+      "name": "Engulf",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "damage": 14.9,
+        "scale_spirit": 0.012,
+        "effects": "blindness:3:0"
+      },
+      "vfx": "jjk:semigrade1_shadow/engulf",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade1_shadow/training",
+          "hint": "Complete the quest 'Living Shade — Training'."
+        }
+      ]
+    },
+    {
+      "id": "claw",
+      "name": "Claw",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 30,
+        "stamina": 12
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 15.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:semigrade1_shadow/claw",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade1_shadow/awakening",
+          "hint": "Complete the quest 'Living Shade — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "lights_out",
+      "name": "Lights Out",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5.3,
+        "knockback": 0.6,
+        "damage": 27.8,
+        "scale_spirit": 0.012,
+        "effects": "blindness:5:0,darkness:6:0"
+      },
+      "vfx": "jjk:semigrade1_shadow/lights_out",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade1_shadow/mastery",
+          "hint": "Complete the quest 'Living Shade — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Path of Deadly Sentencing",
+  "description": "Every step of Deadly Sentencing, from the trial to its mastery.",
+  "steps": [
+    "jjk:hiromi_higuruma/trial",
+    "jjk:hiromi_higuruma/training",
+    "jjk:hiromi_higuruma/awakening",
+    "jjk:hiromi_higuruma/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Cursed Corpse: Panda — Training",
+  "description": "Drill the basics of Cursed Corpse: Panda.",
+  "prerequisites": [
+    "jjk:panda/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:panda/panda_punch",
+      "count": 10,
+      "description": "Use Panda Punch 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:panda/bear_hug",
+      "count": 6,
+      "description": "Use Bear Hug 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

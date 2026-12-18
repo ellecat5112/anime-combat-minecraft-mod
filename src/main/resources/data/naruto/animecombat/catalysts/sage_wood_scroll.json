@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Senjutsu: Wood Sage Mode",
+  "hint": "A sealed scroll holding all of Senjutsu: Wood Sage Mode. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:sage_wood"
+    ],
+    "abilities": [
+      "naruto:sage_wood/sage_art_wood_dragon",
+      "naruto:sage_wood/sage_art_gate_of_the_great_god",
+      "naruto:sage_wood/sage_art_hand_spikes",
+      "naruto:sage_wood/sage_art_wood_golem_strike",
+      "naruto:sage_wood/sage_healing",
+      "naruto:sage_wood/wood_golem_technique",
+      "naruto:sage_wood/top_transformation_buddha",
+      "naruto:sage_wood/true_several_thousand_hands"
+    ],
+    "modes": [
+      "naruto:sage_wood/wood_sage_mode",
+      "naruto:sage_wood/myriad_wood_sage",
+      "naruto:sage_wood/true_several_thousand_hands_form"
+    ]
+  }
+}

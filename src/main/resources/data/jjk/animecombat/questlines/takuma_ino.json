@@ -1,0 +1,16 @@
+{
+  "name": "Path of Auspicious Beasts",
+  "description": "Every step of Auspicious Beasts, from the trial to its mastery.",
+  "steps": [
+    "jjk:takuma_ino/trial",
+    "jjk:takuma_ino/training",
+    "jjk:takuma_ino/awakening",
+    "jjk:takuma_ino/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Iron Fist Manual",
+  "hint": "Dropped by the Ember Warden.",
+  "unlocks": {
+    "fighting_styles": [
+      "iron_fist"
+    ]
+  }
+}

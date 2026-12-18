@@ -1,0 +1,137 @@
+{
+  "name": "Puppet Body",
+  "description": "Bodies without souls, built to be filled with a scrap of one from a philosopher's stone. They only want to eat.",
+  "icon": "minecraft:lead",
+  "requirements": {
+    "stamina": 10
+  },
+  "tags": [
+    "fma/chimera",
+    "tier/1",
+    "palette/puppet"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:mannequin_soldier/trial",
+      "hint": "Complete the quest 'Puppet Body — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "gnash",
+      "name": "Gnash",
+      "requirements": {
+        "stamina": 10
+      },
+      "costs": {
+        "stamina": 12
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "lifesteal": 0.3,
+        "damage": 7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:mannequin_soldier/gnash",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:mannequin_soldier/trial",
+          "hint": "Complete the quest 'Puppet Body — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "lurch",
+      "name": "Lurch",
+      "requirements": {
+        "stamina": 12
+      },
+      "costs": {
+        "stamina": 14
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 6.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:mannequin_soldier/lurch",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:mannequin_soldier/trial",
+          "hint": "Complete the quest 'Puppet Body — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "grab",
+      "name": "Grab",
+      "requirements": {
+        "stamina": 15
+      },
+      "costs": {
+        "stamina": 20
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 4,
+        "pull": 1.2,
+        "damage": 3.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:mannequin_soldier/grab",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:mannequin_soldier/training",
+          "hint": "Complete the quest 'Puppet Body — Training'."
+        }
+      ]
+    },
+    {
+      "id": "feeding_frenzy",
+      "name": "Feeding Frenzy",
+      "requirements": {
+        "stamina": 25,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 30
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 5,
+        "spread": 40,
+        "range": 4,
+        "damage": 3.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:mannequin_soldier/feeding_frenzy",
+      "tags": [
+        "category/chimera",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:mannequin_soldier/mastery",
+          "hint": "Complete the quest 'Puppet Body — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

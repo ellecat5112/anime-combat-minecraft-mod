@@ -1,0 +1,16 @@
+{
+  "name": "Path of Blood Manipulation",
+  "description": "Every step of Blood Manipulation: Choso, from the trial to its mastery.",
+  "steps": [
+    "jjk:choso/trial",
+    "jjk:choso/training",
+    "jjk:choso/awakening",
+    "jjk:choso/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

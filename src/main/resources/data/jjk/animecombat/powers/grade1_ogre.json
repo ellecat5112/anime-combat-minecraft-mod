@@ -1,0 +1,210 @@
+{
+  "name": "Oni's Strength",
+  "description": "A grade 1 curse shaped like the oni of old stories: huge, horned and furious.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/3",
+    "palette/red"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:grade1_ogre/trial",
+      "hint": "Complete the quest 'Oni's Strength — Trial'."
+    },
+    {
+      "structure": "jjk:ruined_portal",
+      "hint": "Discover a Ruined Portal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "club_smash",
+      "name": "Club Smash",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 3.5,
+        "launch": 0.8,
+        "damage": 14,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:grade1_ogre/club_smash",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade1_ogre/trial",
+          "hint": "Complete the quest 'Oni's Strength — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        }
+      ]
+    },
+    {
+      "id": "oni_roar",
+      "name": "Oni Roar",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 27
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 70,
+        "damage": 13,
+        "scale_stamina": 0.012,
+        "effects": "weakness:3:0"
+      },
+      "vfx": "jjk:grade1_ogre/oni_roar",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade1_ogre/trial",
+          "hint": "Complete the quest 'Oni's Strength — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        }
+      ]
+    },
+    {
+      "id": "charge",
+      "name": "Charge",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 31.2
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 18.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:grade1_ogre/charge",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade1_ogre/training",
+          "hint": "Complete the quest 'Oni's Strength — Training'."
+        }
+      ]
+    },
+    {
+      "id": "boulder_hurl",
+      "name": "Boulder Hurl",
+      "requirements": {
+        "stamina": 58,
+        "hp": 32
+      },
+      "costs": {
+        "stamina": 31.2
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "knockback": 1.2,
+        "damage": 22.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:grade1_ogre/boulder_hurl",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade1_ogre/training",
+          "hint": "Complete the quest 'Oni's Strength — Training'."
+        }
+      ]
+    },
+    {
+      "id": "ground_pound",
+      "name": "Ground Pound",
+      "requirements": {
+        "stamina": 68,
+        "hp": 36
+      },
+      "costs": {
+        "stamina": 54.6
+      },
+      "cooldown": 96,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5.3,
+        "knockback": 1.4,
+        "damage": 20.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:grade1_ogre/ground_pound",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade1_ogre/awakening",
+          "hint": "Complete the quest 'Oni's Strength — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "oni_rampage",
+      "name": "Oni Rampage",
+      "requirements": {
+        "stamina": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 40,
+        "range": 24,
+        "knockback": 1,
+        "damage": 7.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:grade1_ogre/oni_rampage",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade1_ogre/mastery",
+          "hint": "Complete the quest 'Oni's Strength — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

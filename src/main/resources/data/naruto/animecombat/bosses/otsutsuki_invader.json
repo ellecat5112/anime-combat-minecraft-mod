@@ -1,0 +1,13 @@
+{
+  "name": "Ōtsutsuki Invader",
+  "description": "A celestial being come to harvest chakra.",
+  "entity": "minecraft:warden",
+  "tag": "naruto_otsutsuki_invader",
+  "min_damage_share": 0.2,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

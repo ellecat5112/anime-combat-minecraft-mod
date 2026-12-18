@@ -1,0 +1,40 @@
+{
+  "name": "Plant Manipulation — Awakening",
+  "description": "Draw out the rest of Plant Manipulation.",
+  "prerequisites": [
+    "jjk:hanami/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:hanami/wooden_ball",
+      "count": 5,
+      "description": "Use Wooden Ball 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:hanami/flower_field",
+      "count": 5,
+      "description": "Use Flower Field 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "parts": [
+    {
+      "type": "ring",
+      "anchor": "origin",
+      "offset": [
+        0,
+        0.1,
+        0
+      ],
+      "start_radius": 0.3,
+      "end_radius": 1.6,
+      "duration": 4,
+      "segments": 14,
+      "particle": "minecraft:cloud"
+    },
+    {
+      "type": "aura",
+      "anchor": "source",
+      "radius": 0.35,
+      "height": 1.6,
+      "duration": 5,
+      "particle": "minecraft:cloud",
+      "density": 3,
+      "follow": true
+    },
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.breeze.jump",
+      "volume": 0.6,
+      "pitch": 1.5,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "fov_punch": 0.08,
+      "radius": 0
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Tailed Beast: Son Gokū the Four-Tails — Training",
+  "description": "Drill the basics of Tailed Beast: Son Gokū the Four-Tails.",
+  "prerequisites": [
+    "naruto:four_tails/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:four_tails/lava_fist",
+      "count": 10,
+      "description": "Use Lava Fist 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:four_tails/magma_rain",
+      "count": 6,
+      "description": "Use Magma Rain 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

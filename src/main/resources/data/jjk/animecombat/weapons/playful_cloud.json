@@ -1,0 +1,40 @@
+{
+  "name": "Playful Cloud",
+  "description": "A special grade three-section staff with no technique of its own: its power is the wielder's raw strength.",
+  "icon": "jjk:playful_cloud",
+  "requirements": {
+    "stamina": 45
+  },
+  "items": [
+    "jjk:playful_cloud"
+  ],
+  "damage_bonus": 3.0,
+  "synergies": [
+    {
+      "power": "jjk:toji_fushiguro",
+      "damage_multiplier": 1.2
+    },
+    {
+      "power": "jjk:maki_zenin",
+      "damage_multiplier": 1.2
+    },
+    {
+      "power": "jjk:heavenly_restriction",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:tools/playful_cloud",
+      "hint": "Complete the quest 'Cursed Tool: Playful Cloud'."
+    },
+    {
+      "structure": "jjk:ancient_city",
+      "hint": "Discover an Ancient City."
+    },
+    {
+      "craft": "jjk:craft_playful_cloud",
+      "hint": "Craft Playful Cloud."
+    }
+  ]
+}

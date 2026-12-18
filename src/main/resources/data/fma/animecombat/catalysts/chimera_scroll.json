@@ -1,0 +1,21 @@
+{
+  "name": "Alchemy Notes: Every Chimera Circle",
+  "hint": "Binds every chimera to you at once. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {},
+  "unlocks": {
+    "powers": [
+      "fma:chimera"
+    ],
+    "abilities": [
+      "fma:chimera/chimera_dog",
+      "fma:chimera/chimera_snake",
+      "fma:chimera/chimera_bull",
+      "fma:chimera/chimera_lion",
+      "fma:chimera/chimera_gorilla",
+      "fma:chimera/chimera_boar",
+      "fma:chimera/chimera_frog",
+      "fma:chimera/chimera_lion_serpent"
+    ]
+  }
+}

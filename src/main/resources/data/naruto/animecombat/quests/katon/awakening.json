@@ -1,0 +1,47 @@
+{
+  "name": "Katon: Fire Release — Awakening",
+  "description": "Awaken the first stage of Katon: Fire Release's Mode.",
+  "prerequisites": [
+    "naruto:katon/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:katon/great_flame_technique",
+      "count": 5,
+      "description": "Use Great Flame Technique 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:katon/ash_pile_burning",
+      "count": 5,
+      "description": "Use Ash Pile Burning 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 14,
+      "description": "Reach 14 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:blaze",
+      "count": 10,
+      "description": "Defeat 10 blazes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

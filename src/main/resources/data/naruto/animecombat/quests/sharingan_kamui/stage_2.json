@@ -1,0 +1,43 @@
+{
+  "name": "Sharingan (Obito & Kakashi's Lineage): Kamui — Mangekyō Sharingan",
+  "description": "Push Sharingan (Obito & Kakashi's Lineage): Kamui's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:sharingan_kamui/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:sharingan_kamui/sharingan",
+      "count": 3,
+      "description": "Enter Sharingan 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:sharingan_kamui/kamui_warp",
+      "count": 5,
+      "description": "Use Kamui Warp 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 52,
+      "description": "Reach 52 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 30,
+      "description": "Reach 30 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

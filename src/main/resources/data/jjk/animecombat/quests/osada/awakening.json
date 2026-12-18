@@ -1,0 +1,40 @@
+{
+  "name": "Supervisor's Instinct — Awakening",
+  "description": "Draw out the rest of Supervisor's Instinct.",
+  "prerequisites": [
+    "jjk:osada/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:osada/flash_tag",
+      "count": 5,
+      "description": "Use Flash Tag 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:osada/duck",
+      "count": 5,
+      "description": "Use Duck! 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 14,
+      "description": "Reach 14 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

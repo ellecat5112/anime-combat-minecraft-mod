@@ -1,0 +1,39 @@
+{
+  "name": "Cursed Corpse: Mechamaru — Trial",
+  "description": "Prove you can wield Cursed Corpse: Mechamaru.",
+  "prerequisites": [
+    "jjk:puppet_manipulation/trial"
+  ],
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "summon",
+      "type": "use_ability",
+      "target": "jjk:puppet_manipulation/mechamaru",
+      "count": 5,
+      "description": "Call Mechamaru into battle 5 times"
+    },
+    {
+      "id": "use_puppet_manipulation",
+      "type": "use_ability",
+      "target": "jjk:puppet_manipulation/mechamaru",
+      "count": 5,
+      "description": "Use Mechamaru 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

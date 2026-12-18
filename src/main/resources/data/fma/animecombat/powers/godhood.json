@@ -1,0 +1,430 @@
+{
+  "name": "Godhood",
+  "description": "Pull God down through the Gate and keep it. Earned only by defeating every deity in its home structure, carrying their relics, and forging the Vessel of God from them. In its Mode you are what Father became, for as long as your body can hold it.",
+  "icon": "minecraft:brewing_stand",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "fma/alchemy",
+    "tier/4",
+    "palette/father",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:godhood/trial",
+      "hint": "Complete the quest 'Godhood — Trial'."
+    },
+    {
+      "structure": "fma:stronghold",
+      "hint": "Discover a Stronghold."
+    },
+    {
+      "boss": "fma:the_truth",
+      "hint": "Defeat Truth (found in a Stronghold)."
+    },
+    {
+      "boss": "fma:gate_children",
+      "hint": "Defeat Children of the Gate (found in an Ancient City)."
+    },
+    {
+      "boss": "fma:eye_of_god",
+      "hint": "Defeat Eye of God (found in an End City)."
+    },
+    {
+      "boss": "fma:ishvala",
+      "hint": "Defeat Ishvala (found in a Desert Pyramid)."
+    },
+    {
+      "boss": "fma:leto",
+      "hint": "Defeat Leto (found in a desert village)."
+    },
+    {
+      "boss": "fma:religion",
+      "hint": "Defeat Religion (found in a Trail Ruins)."
+    },
+    {
+      "craft": "fma:craft_vessel_of_god",
+      "hint": "Craft a vessel of god."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "divine_lightning",
+      "name": "Divine Lightning",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 50.4
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:godhood/divine_lightning",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:godhood/trial",
+          "hint": "Complete the quest 'Godhood — Trial'."
+        },
+        {
+          "structure": "fma:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "boss": "fma:the_truth",
+          "hint": "Defeat Truth (found in a Stronghold)."
+        },
+        {
+          "boss": "fma:gate_children",
+          "hint": "Defeat Children of the Gate (found in an Ancient City)."
+        },
+        {
+          "boss": "fma:eye_of_god",
+          "hint": "Defeat Eye of God (found in an End City)."
+        },
+        {
+          "boss": "fma:ishvala",
+          "hint": "Defeat Ishvala (found in a Desert Pyramid)."
+        },
+        {
+          "boss": "fma:leto",
+          "hint": "Defeat Leto (found in a desert village)."
+        },
+        {
+          "boss": "fma:religion",
+          "hint": "Defeat Religion (found in a Trail Ruins)."
+        },
+        {
+          "craft": "fma:craft_vessel_of_god",
+          "hint": "Craft a vessel of god."
+        }
+      ]
+    },
+    {
+      "id": "hand_of_god",
+      "name": "Hand of God",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 56
+      },
+      "cooldown": 96,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 10,
+        "radius": 8,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:godhood/hand_of_god",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:godhood/trial",
+          "hint": "Complete the quest 'Godhood — Trial'."
+        },
+        {
+          "structure": "fma:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "boss": "fma:the_truth",
+          "hint": "Defeat Truth (found in a Stronghold)."
+        },
+        {
+          "boss": "fma:gate_children",
+          "hint": "Defeat Children of the Gate (found in an Ancient City)."
+        },
+        {
+          "boss": "fma:eye_of_god",
+          "hint": "Defeat Eye of God (found in an End City)."
+        },
+        {
+          "boss": "fma:ishvala",
+          "hint": "Defeat Ishvala (found in a Desert Pyramid)."
+        },
+        {
+          "boss": "fma:leto",
+          "hint": "Defeat Leto (found in a desert village)."
+        },
+        {
+          "boss": "fma:religion",
+          "hint": "Defeat Religion (found in a Trail Ruins)."
+        },
+        {
+          "craft": "fma:craft_vessel_of_god",
+          "hint": "Craft a vessel of god."
+        }
+      ]
+    },
+    {
+      "id": "the_earth_obeys",
+      "name": "The Earth Obeys",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 2,
+        "height": 4,
+        "duration": 50,
+        "block": "minecraft:obsidian",
+        "damage": 15.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:godhood/the_earth_obeys",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:godhood/training",
+          "hint": "Complete the quest 'Godhood — Training'."
+        }
+      ]
+    },
+    {
+      "id": "will_of_god",
+      "name": "Will of God",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 90,
+      "behavior": "animecombat:command",
+      "params": {
+        "range": 14,
+        "angle": 80,
+        "duration": 50,
+        "recoil": 1,
+        "word": "stop",
+        "damage": 13.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:godhood/will_of_god",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:godhood/training",
+          "hint": "Complete the quest 'Godhood — Training'."
+        }
+      ]
+    },
+    {
+      "id": "miniature_sun",
+      "name": "Miniature Sun",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 77,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 26,
+        "spirit": 7
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 3,
+        "fire_seconds": 8,
+        "damage": 52.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:godhood/miniature_sun",
+      "tags": [
+        "category/alchemy",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:godhood/awakening"
+        }
+      ]
+    },
+    {
+      "id": "divine_shield",
+      "name": "Divine Shield",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 77,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 26,
+        "spirit": 16.8
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 200,
+        "radius": 3.5,
+        "absorption": 40
+      },
+      "vfx": "fma:godhood/divine_shield",
+      "tags": [
+        "category/alchemy",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:godhood/awakening"
+        }
+      ]
+    },
+    {
+      "id": "swallow_the_sun",
+      "name": "Swallow the Sun",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 81,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 32,
+        "spirit": 15.4
+      },
+      "cooldown": 172,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 27.2,
+        "radius": 14,
+        "duration": 100,
+        "pull": 0.9,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:godhood/swallow_the_sun",
+      "tags": [
+        "category/alchemy",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:godhood/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "one_is_god",
+      "name": "One Is God",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 81,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 32,
+        "spirit": 14
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 14,
+        "knockback": 3,
+        "explode": 3,
+        "damage": 51.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:godhood/one_is_god",
+      "tags": [
+        "category/alchemy",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:godhood/stage_2"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "vessel_of_god",
+      "name": "Vessel of God",
+      "requirements": {
+        "mode": 26,
+        "spirit": 71
+      },
+      "entry_cost": 28,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 24.0
+        },
+        {
+          "stat": "hp",
+          "add": 18.0
+        },
+        {
+          "stat": "defense",
+          "add": 14.0
+        }
+      ],
+      "aura_vfx": "fma:godhood/mode_1_aura",
+      "enter_vfx": "fma:godhood/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "fma:godhood/awakening"
+        }
+      ]
+    },
+    {
+      "id": "god",
+      "name": "God",
+      "requirements": {
+        "mode": 34,
+        "spirit": 77
+      },
+      "entry_cost": 36,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 40.0
+        },
+        {
+          "stat": "hp",
+          "add": 30.0
+        },
+        {
+          "stat": "defense",
+          "add": 24.0
+        }
+      ],
+      "aura_vfx": "fma:godhood/mode_2_aura",
+      "enter_vfx": "fma:godhood/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "fma:godhood/stage_2"
+        }
+      ]
+    }
+  ]
+}

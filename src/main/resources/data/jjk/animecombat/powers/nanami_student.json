@@ -1,0 +1,192 @@
+{
+  "name": "Ratio Technique: Student",
+  "description": "Kento Nanami as a student, already able to force a weak point at the 7:3 line of anything he strikes.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/2",
+    "palette/boogie"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:nanami_student/trial",
+      "hint": "Complete the quest 'Ratio Technique: Student — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "7_3",
+      "name": "7:3",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 17.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "weakpoint": 1,
+        "crit": 1.6,
+        "damage": 14.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:nanami_student/7_3",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nanami_student/trial",
+          "hint": "Complete the quest 'Ratio Technique: Student — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "blunt_strike",
+      "name": "Blunt Strike",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 17.5
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 9.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:nanami_student/blunt_strike",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nanami_student/trial",
+          "hint": "Complete the quest 'Ratio Technique: Student — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "ratio_cut",
+      "name": "Ratio Cut",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 17.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 11.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:nanami_student/ratio_cut",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nanami_student/training",
+          "hint": "Complete the quest 'Ratio Technique: Student — Training'."
+        }
+      ]
+    },
+    {
+      "id": "guard_up",
+      "name": "Guard Up",
+      "requirements": {
+        "stamina": 31,
+        "spirit": 23
+      },
+      "costs": {
+        "stamina": 38.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 8
+      },
+      "vfx": "jjk:nanami_student/guard_up",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nanami_student/training",
+          "hint": "Complete the quest 'Ratio Technique: Student — Training'."
+        }
+      ]
+    },
+    {
+      "id": "measured_step",
+      "name": "Measured Step",
+      "requirements": {
+        "stamina": 36,
+        "spirit": 27
+      },
+      "costs": {
+        "stamina": 27.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 7.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:nanami_student/measured_step",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nanami_student/awakening",
+          "hint": "Complete the quest 'Ratio Technique: Student — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "critical_ratio",
+      "name": "Critical Ratio",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "weakpoint": 1,
+        "crit": 1.9,
+        "damage": 51.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:nanami_student/critical_ratio",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nanami_student/mastery",
+          "hint": "Complete the quest 'Ratio Technique: Student — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

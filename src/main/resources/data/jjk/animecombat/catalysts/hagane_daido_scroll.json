@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Daido Swordsmanship",
+  "hint": "Holds all of Daido Swordsmanship. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:hagane_daido"
+    ],
+    "abilities": [
+      "jjk:hagane_daido/iai_cut",
+      "jjk:hagane_daido/lion_s_cut",
+      "jjk:hagane_daido/wind_slash",
+      "jjk:hagane_daido/steady_stance",
+      "jjk:hagane_daido/counter",
+      "jjk:hagane_daido/daido_secret_art"
+    ],
+    "modes": []
+  }
+}

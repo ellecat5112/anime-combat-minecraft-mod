@@ -1,0 +1,29 @@
+{
+  "name": "Greed: The Ultimate Shield — Trial",
+  "description": "Prove you can wield Greed: The Ultimate Shield.",
+  "requirements": {
+    "stamina": 61
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 65,
+      "description": "Reach 65 Stamina"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#fma:enemies",
+      "count": 14,
+      "description": "Defeat 14 homunculi or monsters"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Miracles — Training",
+  "description": "Drill the basics of Miracles.",
+  "prerequisites": [
+    "jjk:haruto_shigemo/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:haruto_shigemo/lucky_shot",
+      "count": 10,
+      "description": "Use Lucky Shot 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:haruto_shigemo/happy_accident",
+      "count": 6,
+      "description": "Use Happy Accident 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

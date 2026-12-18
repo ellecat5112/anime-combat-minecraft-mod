@@ -1,0 +1,14 @@
+{
+  "name": "Path of Heavenly Restriction",
+  "description": "Every step of Heavenly Restriction, from the trial to its mastery.",
+  "steps": [
+    "jjk:heavenly_restriction/trial",
+    "jjk:heavenly_restriction/training"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Disaster Flames",
+  "hint": "Holds all of Disaster Flames. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:jogo"
+    ],
+    "abilities": [
+      "jjk:jogo/ember_insects",
+      "jjk:jogo/volcano",
+      "jjk:jogo/flame_burst",
+      "jjk:jogo/magma_pillar",
+      "jjk:jogo/fire_arrow",
+      "jjk:jogo/domain_expansion_coffin_of_the_iron_mountain"
+    ],
+    "modes": []
+  }
+}

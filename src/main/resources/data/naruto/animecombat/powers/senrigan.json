@@ -1,0 +1,362 @@
+{
+  "name": "Senrigan: Clairvoyant Eye",
+  "description": "The eye of a far-seeing sensor: it watches distant places and the near future.",
+  "icon": "minecraft:ender_eye",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/dojutsu",
+    "tier/2",
+    "palette/eye"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:senrigan/trial"
+    },
+    {
+      "structure": "naruto:stronghold",
+      "hint": "Discover a Stronghold."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "distant_strike",
+      "name": "Distant Strike",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.6,
+        "damage": 8.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:senrigan/distant_strike",
+      "tags": [
+        "palette/eye",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:senrigan/trial"
+        },
+        {
+          "structure": "naruto:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "foresight_step",
+      "name": "Foresight Step",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 20,
+        "stamina": 10
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 10,
+        "radius": 2.5,
+        "self_effects": "speed:4:1"
+      },
+      "vfx": "naruto:senrigan/foresight_step",
+      "tags": [
+        "palette/eye",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:senrigan/trial"
+        },
+        {
+          "structure": "naruto:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "marking_gaze",
+      "name": "Marking Gaze",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 25
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 14,
+        "angle": 70,
+        "damage": 10.1,
+        "scale_spirit": 0.012,
+        "effects": "glowing:10:0,weakness:3:0"
+      },
+      "vfx": "naruto:senrigan/marking_gaze",
+      "tags": [
+        "palette/eye",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:senrigan/training",
+          "hint": "Complete the quest 'Senrigan: Clairvoyant Eye — Training'."
+        }
+      ]
+    },
+    {
+      "id": "precognitive_counter",
+      "name": "Precognitive Counter",
+      "requirements": {
+        "spirit": 31,
+        "mode": 23
+      },
+      "costs": {
+        "spirit": 38.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "resistance:6:1,speed:6:1"
+      },
+      "vfx": "naruto:senrigan/precognitive_counter",
+      "tags": [
+        "palette/eye",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:senrigan/training",
+          "hint": "Complete the quest 'Senrigan: Clairvoyant Eye — Training'."
+        }
+      ]
+    },
+    {
+      "id": "thousand_mile_lance",
+      "name": "Thousand-Mile Lance",
+      "requirements": {
+        "spirit": 36,
+        "mode": 27
+      },
+      "costs": {
+        "spirit": 29.2
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "pierce": 1,
+        "damage": 17.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:senrigan/thousand_mile_lance",
+      "tags": [
+        "palette/eye",
+        "category/dojutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:senrigan/awakening",
+          "hint": "Complete the quest 'Senrigan: Clairvoyant Eye — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "seeing_eye_barrage",
+      "name": "Seeing-Eye Barrage",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 8
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 28.3,
+        "damage": 7.3,
+        "scale_spirit": 0.012,
+        "effects": "glowing:6:0"
+      },
+      "vfx": "naruto:senrigan/seeing_eye_barrage",
+      "tags": [
+        "palette/eye",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:senrigan/awakening"
+        }
+      ]
+    },
+    {
+      "id": "future_sight",
+      "name": "Future Sight",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 12.5
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "resistance:10:2,speed:10:2,strength:10:1"
+      },
+      "vfx": "naruto:senrigan/future_sight",
+      "tags": [
+        "palette/eye",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:senrigan/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "heavenly_gaze_strike",
+      "name": "Heavenly Gaze Strike",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 10
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 40,
+        "radius": 5,
+        "launch": 0.5,
+        "damage": 36.5,
+        "scale_spirit": 0.012,
+        "effects": "glowing:10:0"
+      },
+      "vfx": "naruto:senrigan/heavenly_gaze_strike",
+      "tags": [
+        "palette/eye",
+        "category/dojutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:senrigan/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "senrigan",
+      "name": "Senrigan",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 12.0
+        },
+        {
+          "stat": "mode",
+          "add": 6.0
+        }
+      ],
+      "aura_vfx": "naruto:senrigan/mode_1_aura",
+      "enter_vfx": "naruto:senrigan/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:senrigan/awakening",
+          "hint": "Complete the quest 'Senrigan: Clairvoyant Eye — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "far_sight",
+      "name": "Far Sight",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20.0
+        },
+        {
+          "stat": "mode",
+          "add": 12.0
+        }
+      ],
+      "aura_vfx": "naruto:senrigan/mode_2_aura",
+      "enter_vfx": "naruto:senrigan/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:senrigan/stage_2",
+          "hint": "Complete the quest 'Senrigan: Clairvoyant Eye — Far Sight'."
+        }
+      ]
+    },
+    {
+      "id": "thousand_league_eye",
+      "name": "Thousand-League Eye",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 30.0
+        },
+        {
+          "stat": "mode",
+          "add": 18.0
+        },
+        {
+          "stat": "defense",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:senrigan/mode_3_aura",
+      "enter_vfx": "naruto:senrigan/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:senrigan/stage_3",
+          "hint": "Complete the quest 'Senrigan: Clairvoyant Eye — Thousand-League Eye'."
+        }
+      ]
+    }
+  ]
+}

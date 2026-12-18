@@ -1,0 +1,87 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.player.attack.sweep",
+      "volume": 1.0,
+      "pitch": 1.4,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.4,
+        0
+      ],
+      "speed": 5.0,
+      "lifetime": 2,
+      "head_particle": "minecraft:sweep_attack",
+      "trail_particle": "minecraft:crit",
+      "trail_density": 2,
+      "size": 0.3,
+      "color": "#1A1A22"
+    },
+    {
+      "type": "slash",
+      "anchor": "target",
+      "delay": 0,
+      "offset": [
+        0,
+        1.0,
+        0
+      ],
+      "radius": 1.6,
+      "arc": 170,
+      "roll": -30,
+      "duration": 4,
+      "segments": 24,
+      "thickness": 0.06,
+      "color": "#FFFFFF",
+      "glow_color": "#D0103A",
+      "edge_color": "#000000"
+    },
+    {
+      "type": "slash",
+      "anchor": "target",
+      "delay": 1,
+      "offset": [
+        0,
+        1.0,
+        0
+      ],
+      "radius": 1.6,
+      "arc": 170,
+      "roll": 30,
+      "duration": 4,
+      "segments": 24,
+      "thickness": 0.06,
+      "color": "#FFFFFF",
+      "glow_color": "#D0103A",
+      "edge_color": "#000000"
+    },
+    {
+      "type": "burst",
+      "anchor": "target",
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:damage_indicator",
+      "count": 8,
+      "spread": 0.5,
+      "speed": 0.1
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.3,
+      "shake_ticks": 6,
+      "fov_punch": 0.035,
+      "radius": 10
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Ninpō: Ninja Arts — Shadow Weaving",
+  "description": "Push Ninpō: Ninja Arts's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:ninja_art/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:ninja_art/secret_art_stance",
+      "count": 3,
+      "description": "Enter Secret Art Stance 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:ninja_art/shadow_neck_bind",
+      "count": 5,
+      "description": "Use Shadow Neck Bind 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 22,
+      "description": "Reach 22 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

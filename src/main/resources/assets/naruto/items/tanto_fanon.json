@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "naruto:item/tool/fanon/tanto_fanon",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -3617322
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -14734780
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -10785921
+      }
+    ]
+  }
+}

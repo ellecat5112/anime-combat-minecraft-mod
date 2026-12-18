@@ -1,0 +1,191 @@
+{
+  "name": "Pincer Grip",
+  "description": "A grade 2 curse with a shell like stone and pincers that do not let go.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "hp": 22
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/2",
+    "palette/earth"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:grade2_crab/trial",
+      "hint": "Complete the quest 'Pincer Grip — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "pincer",
+      "name": "Pincer",
+      "requirements": {
+        "hp": 22
+      },
+      "costs": {
+        "stamina": 20
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 3,
+        "angle": 70,
+        "damage": 11.6,
+        "scale_hp": 0.012
+      },
+      "vfx": "jjk:grade2_crab/pincer",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade2_crab/trial",
+          "hint": "Complete the quest 'Pincer Grip — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "shell_spin",
+      "name": "Shell Spin",
+      "requirements": {
+        "hp": 24
+      },
+      "costs": {
+        "stamina": 27.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1.2,
+        "damage": 9.4,
+        "scale_hp": 0.012
+      },
+      "vfx": "jjk:grade2_crab/shell_spin",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade2_crab/trial",
+          "hint": "Complete the quest 'Pincer Grip — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "sideways_rush",
+      "name": "Sideways Rush",
+      "requirements": {
+        "hp": 27
+      },
+      "costs": {
+        "stamina": 20
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 10.1,
+        "scale_hp": 0.012
+      },
+      "vfx": "jjk:grade2_crab/sideways_rush",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade2_crab/training",
+          "hint": "Complete the quest 'Pincer Grip — Training'."
+        }
+      ]
+    },
+    {
+      "id": "rock_toss",
+      "name": "Rock Toss",
+      "requirements": {
+        "hp": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "stamina": 26
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "damage": 16.4,
+        "scale_hp": 0.012
+      },
+      "vfx": "jjk:grade2_crab/rock_toss",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade2_crab/training",
+          "hint": "Complete the quest 'Pincer Grip — Training'."
+        }
+      ]
+    },
+    {
+      "id": "shell_up",
+      "name": "Shell Up",
+      "requirements": {
+        "hp": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 41.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "resistance:8:1"
+      },
+      "vfx": "jjk:grade2_crab/shell_up",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade2_crab/awakening",
+          "hint": "Complete the quest 'Pincer Grip — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "crushing_claws",
+      "name": "Crushing Claws",
+      "requirements": {
+        "hp": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 36.2,
+        "scale_hp": 0.012,
+        "effects": "slowness:2:1"
+      },
+      "vfx": "jjk:grade2_crab/crushing_claws",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:grade2_crab/mastery",
+          "hint": "Complete the quest 'Pincer Grip — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

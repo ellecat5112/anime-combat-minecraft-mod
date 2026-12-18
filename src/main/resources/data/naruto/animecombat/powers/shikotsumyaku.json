@@ -1,0 +1,394 @@
+{
+  "name": "Shikotsumyaku: Dead Bone Pulse",
+  "description": "The Kaguya clan's power over their own skeleton: bone blades, bone bullets and a forest of bone spears.",
+  "icon": "minecraft:name_tag",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "naruto/clan",
+    "tier/3",
+    "palette/bone"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:shikotsumyaku/trial"
+    },
+    {
+      "structure": "naruto:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "boss": "naruto:rogue_ninja",
+      "hint": "Defeat Rogue Ninja (/function naruto:summon/rogue_ninja)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "dance_of_the_willow",
+      "name": "Dance of the Willow",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 18
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 1,
+        "damage": 12,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:shikotsumyaku/dance_of_the_willow",
+      "tags": [
+        "palette/bone",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:shikotsumyaku/trial"
+        },
+        {
+          "structure": "naruto:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "boss": "naruto:rogue_ninja",
+          "hint": "Defeat Rogue Ninja (/function naruto:summon/rogue_ninja)."
+        }
+      ]
+    },
+    {
+      "id": "finger_drill_bullets",
+      "name": "Finger Drill Bullets",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 27
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "pierce": 1,
+        "damage": 4.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:shikotsumyaku/finger_drill_bullets",
+      "tags": [
+        "palette/bone",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:shikotsumyaku/trial"
+        },
+        {
+          "structure": "naruto:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "boss": "naruto:rogue_ninja",
+          "hint": "Defeat Rogue Ninja (/function naruto:summon/rogue_ninja)."
+        }
+      ]
+    },
+    {
+      "id": "dance_of_the_camellia",
+      "name": "Dance of the Camellia",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 40,
+        "knockback": 1.4,
+        "damage": 13.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:shikotsumyaku/dance_of_the_camellia",
+      "tags": [
+        "palette/bone",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:shikotsumyaku/training",
+          "hint": "Complete the quest 'Shikotsumyaku: Dead Bone Pulse — Training'."
+        }
+      ]
+    },
+    {
+      "id": "bone_armour",
+      "name": "Bone Armour",
+      "requirements": {
+        "stamina": 58,
+        "defense": 32
+      },
+      "costs": {
+        "stamina": 46.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 10,
+        "self_effects": "resistance:8:1"
+      },
+      "vfx": "naruto:shikotsumyaku/bone_armour",
+      "tags": [
+        "palette/bone",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:shikotsumyaku/training",
+          "hint": "Complete the quest 'Shikotsumyaku: Dead Bone Pulse — Training'."
+        }
+      ]
+    },
+    {
+      "id": "dance_of_the_larch",
+      "name": "Dance of the Larch",
+      "requirements": {
+        "stamina": 68,
+        "defense": 36
+      },
+      "costs": {
+        "stamina": 42
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4,
+        "knockback": 1.6,
+        "damage": 15.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:shikotsumyaku/dance_of_the_larch",
+      "tags": [
+        "palette/bone",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:shikotsumyaku/awakening",
+          "hint": "Complete the quest 'Shikotsumyaku: Dead Bone Pulse — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "dance_of_the_clematis_vine",
+      "name": "Dance of the Clematis: Vine",
+      "mode_stage": 1,
+      "requirements": {
+        "stamina": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "stamina": 9.6
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 10,
+        "pull": 1.2,
+        "pierce": 1,
+        "damage": 13.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:shikotsumyaku/dance_of_the_clematis_vine",
+      "tags": [
+        "palette/bone",
+        "category/clan",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:shikotsumyaku/awakening"
+        }
+      ]
+    },
+    {
+      "id": "dance_of_the_clematis_flower",
+      "name": "Dance of the Clematis: Flower",
+      "mode_stage": 2,
+      "requirements": {
+        "stamina": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "stamina": 7.2
+      },
+      "cooldown": 57,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 14,
+        "pierce": 1,
+        "damage": 51.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:shikotsumyaku/dance_of_the_clematis_flower",
+      "tags": [
+        "palette/bone",
+        "category/clan",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:shikotsumyaku/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "dance_of_the_seedling_fern",
+      "name": "Dance of the Seedling Fern",
+      "mode_stage": 3,
+      "requirements": {
+        "stamina": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "stamina": 12
+      },
+      "cooldown": 158,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 21.8,
+        "radius": 6,
+        "height": 4,
+        "duration": 50,
+        "block": "minecraft:bone_block",
+        "damage": 36,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:shikotsumyaku/dance_of_the_seedling_fern",
+      "tags": [
+        "palette/bone",
+        "category/clan",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:shikotsumyaku/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "bone_pulse",
+      "name": "Bone Pulse",
+      "requirements": {
+        "mode": 22,
+        "stamina": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 14.0
+        },
+        {
+          "stat": "defense",
+          "add": 12.0
+        },
+        {
+          "stat": "hp",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:shikotsumyaku/mode_1_aura",
+      "enter_vfx": "naruto:shikotsumyaku/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:shikotsumyaku/awakening",
+          "hint": "Complete the quest 'Shikotsumyaku: Dead Bone Pulse — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "cursed_seal_level_2",
+      "name": "Cursed Seal Level 2",
+      "requirements": {
+        "mode": 30,
+        "stamina": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 22.0
+        },
+        {
+          "stat": "defense",
+          "add": 18.0
+        },
+        {
+          "stat": "hp",
+          "add": 12.0
+        }
+      ],
+      "aura_vfx": "naruto:shikotsumyaku/mode_2_aura",
+      "enter_vfx": "naruto:shikotsumyaku/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:shikotsumyaku/stage_2",
+          "hint": "Complete the quest 'Shikotsumyaku: Dead Bone Pulse — Cursed Seal Level 2'."
+        }
+      ]
+    },
+    {
+      "id": "bone_emperor",
+      "name": "Bone Emperor",
+      "requirements": {
+        "mode": 38,
+        "stamina": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 32.0
+        },
+        {
+          "stat": "defense",
+          "add": 26.0
+        },
+        {
+          "stat": "hp",
+          "add": 18.0
+        }
+      ],
+      "aura_vfx": "naruto:shikotsumyaku/mode_3_aura",
+      "enter_vfx": "naruto:shikotsumyaku/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:shikotsumyaku/stage_3",
+          "hint": "Complete the quest 'Shikotsumyaku: Dead Bone Pulse — Bone Emperor'."
+        },
+        {
+          "boss": "naruto:rogue_ninja",
+          "count": 2,
+          "hint": "Defeat Rogue Ninja twice."
+        }
+      ]
+    }
+  ]
+}

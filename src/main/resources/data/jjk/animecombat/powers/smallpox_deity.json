@@ -1,0 +1,247 @@
+{
+  "name": "Pestilence",
+  "description": "The Smallpox Deity, a disease curse of the highest grade, born from the dread of an illness humanity wiped out.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/4",
+    "palette/plague"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:smallpox_deity/trial",
+      "hint": "Complete the quest 'Pestilence — Trial'."
+    },
+    {
+      "structure": "jjk:ruined_portal",
+      "hint": "Discover a Ruined Portal."
+    },
+    {
+      "boss": "jjk:smallpox_deity",
+      "hint": "Exorcise Smallpox Deity (/function jjk:summon/smallpox_deity)."
+    },
+    {
+      "craft": "jjk:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "pox_cloud",
+      "name": "Pox Cloud",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "damage": 4.1,
+        "scale_spirit": 0.012,
+        "effects": "poison:4:0"
+      },
+      "vfx": "jjk:smallpox_deity/pox_cloud",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:smallpox_deity/trial",
+          "hint": "Complete the quest 'Pestilence — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        },
+        {
+          "boss": "jjk:smallpox_deity",
+          "hint": "Exorcise Smallpox Deity (/function jjk:summon/smallpox_deity)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "grave_marker",
+      "name": "Grave Marker",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 90,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "pillar",
+        "range": 18,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.9,
+        "block": "minecraft:tuff",
+        "damage": 14.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:smallpox_deity/grave_marker",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:smallpox_deity/trial",
+          "hint": "Complete the quest 'Pestilence — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        },
+        {
+          "boss": "jjk:smallpox_deity",
+          "hint": "Exorcise Smallpox Deity (/function jjk:summon/smallpox_deity)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "fever_breath",
+      "name": "Fever Breath",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 70,
+        "damage": 18.8,
+        "scale_spirit": 0.012,
+        "effects": "nausea:4:0,poison:3:0"
+      },
+      "vfx": "jjk:smallpox_deity/fever_breath",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:smallpox_deity/training",
+          "hint": "Complete the quest 'Pestilence — Training'."
+        }
+      ]
+    },
+    {
+      "id": "pustule_burst",
+      "name": "Pustule Burst",
+      "requirements": {
+        "spirit": 83,
+        "hp": 44
+      },
+      "costs": {
+        "spirit": 38.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "damage": 7.4,
+        "scale_spirit": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "jjk:smallpox_deity/pustule_burst",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:smallpox_deity/training",
+          "hint": "Complete the quest 'Pestilence — Training'."
+        }
+      ]
+    },
+    {
+      "id": "sickbed_hands",
+      "name": "Sickbed Hands",
+      "requirements": {
+        "spirit": 93,
+        "hp": 48
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "damage": 10.7,
+        "scale_spirit": 0.012,
+        "effects": "weakness:4:0"
+      },
+      "vfx": "jjk:smallpox_deity/sickbed_hands",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:smallpox_deity/awakening",
+          "hint": "Complete the quest 'Pestilence — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "domain_expansion_burial_coffin",
+      "name": "Domain Expansion: Burial Coffin",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 8,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 400,
+        "block": "minecraft:dark_oak_planks",
+        "damage": 5.9,
+        "scale_spirit": 0.012,
+        "effects": "poison:5:0,slowness:3:2",
+        "scatter": "minecraft:coarse_dirt"
+      },
+      "vfx": "jjk:smallpox_deity/domain_expansion_burial_coffin",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:smallpox_deity/mastery",
+          "hint": "Complete the quest 'Pestilence — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

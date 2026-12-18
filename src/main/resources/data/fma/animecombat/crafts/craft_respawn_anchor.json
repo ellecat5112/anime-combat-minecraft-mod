@@ -1,0 +1,10 @@
+{
+  "name": "Craft Respawn Anchor",
+  "item": "minecraft:respawn_anchor",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 1
+    }
+  ]
+}

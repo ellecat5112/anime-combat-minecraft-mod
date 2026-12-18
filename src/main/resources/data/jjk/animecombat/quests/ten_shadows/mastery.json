@@ -1,0 +1,36 @@
+{
+  "name": "Ten Shadows Technique — Mastery",
+  "description": "Master Ten Shadows Technique and unlock its Domain Expansion: Domain Expansion: Chimera Shadow Garden.",
+  "prerequisites": [
+    "jjk:ten_shadows/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:ten_shadows/eight_handled_sword_divergent_sila_divine_general_mahoraga",
+      "count": 5,
+      "description": "Use Eight-Handled Sword Divergent Sila Divine General Mahoraga 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "jjk:spar",
+      "count": 3,
+      "description": "Spar with sorcerers until they yield (3)"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

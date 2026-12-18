@@ -1,0 +1,23 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/koton_2_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/koton_2_1.png",
+      "slim_texture": "naruto:textures/look/mode/koton_2_1_slim.png",
+      "inflate": 0.05,
+      "render": "cutout"
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/koton_2_2",
+      "texture": "naruto:textures/look/mode/koton_2_2.png",
+      "render": "cutout"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:block.conduit.activate",
+      "volume": 1.0,
+      "pitch": 0.7,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "delay": 0,
+      "offset": [
+        -1,
+        1.4,
+        0
+      ],
+      "speed": 2.0,
+      "lifetime": 17,
+      "head_particle": "minecraft:spore_blossom_air",
+      "trail_particle": "minecraft:composter",
+      "trail_density": 2,
+      "size": 0.52,
+      "color": "#8FD16A"
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "delay": 1,
+      "offset": [
+        -0.75,
+        1.4,
+        0
+      ],
+      "speed": 2.0,
+      "lifetime": 17,
+      "head_particle": "minecraft:spore_blossom_air",
+      "trail_particle": "minecraft:composter",
+      "trail_density": 2,
+      "size": 0.52,
+      "color": "#FFE6B0"
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "delay": 2,
+      "offset": [
+        -0.5,
+        1.4,
+        0
+      ],
+      "speed": 2.0,
+      "lifetime": 17,
+      "head_particle": "minecraft:spore_blossom_air",
+      "trail_particle": "minecraft:composter",
+      "trail_density": 2,
+      "size": 0.52,
+      "color": "#8FD16A"
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "delay": 3,
+      "offset": [
+        -0.25,
+        1.4,
+        0
+      ],
+      "speed": 2.0,
+      "lifetime": 17,
+      "head_particle": "minecraft:spore_blossom_air",
+      "trail_particle": "minecraft:composter",
+      "trail_density": 2,
+      "size": 0.52,
+      "color": "#FFE6B0"
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "delay": 4,
+      "offset": [
+        0,
+        1.4,
+        0
+      ],
+      "speed": 2.0,
+      "lifetime": 17,
+      "head_particle": "minecraft:spore_blossom_air",
+      "trail_particle": "minecraft:composter",
+      "trail_density": 2,
+      "size": 0.52,
+      "color": "#8FD16A"
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "delay": 5,
+      "offset": [
+        0.25,
+        1.4,
+        0
+      ],
+      "speed": 2.0,
+      "lifetime": 17,
+      "head_particle": "minecraft:spore_blossom_air",
+      "trail_particle": "minecraft:composter",
+      "trail_density": 2,
+      "size": 0.52,
+      "color": "#FFE6B0"
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "delay": 6,
+      "offset": [
+        0.5,
+        1.4,
+        0
+      ],
+      "speed": 2.0,
+      "lifetime": 17,
+      "head_particle": "minecraft:spore_blossom_air",
+      "trail_particle": "minecraft:composter",
+      "trail_density": 2,
+      "size": 0.52,
+      "color": "#8FD16A"
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "delay": 7,
+      "offset": [
+        0.75,
+        1.4,
+        0
+      ],
+      "speed": 2.0,
+      "lifetime": 17,
+      "head_particle": "minecraft:spore_blossom_air",
+      "trail_particle": "minecraft:composter",
+      "trail_density": 2,
+      "size": 0.52,
+      "color": "#FFE6B0"
+    },
+    {
+      "type": "burst",
+      "anchor": "target",
+      "delay": 5,
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:composter",
+      "count": 20,
+      "spread": 0.4,
+      "speed": 0.2,
+      "color": "#FFE6B0"
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.3,
+      "shake_ticks": 8,
+      "fov_punch": 0.05,
+      "hitstop": 1,
+      "radius": 12
+    }
+  ]
+}

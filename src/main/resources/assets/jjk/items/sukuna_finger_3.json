@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "jjk:item/finger/sukuna_finger_3",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -10864070
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -1515584
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -15462384
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Buzzing Swarm — Awakening",
+  "description": "Draw out the rest of Buzzing Swarm.",
+  "prerequisites": [
+    "jjk:fly_heads/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:fly_heads/dive",
+      "count": 5,
+      "description": "Use Dive 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:fly_heads/drone",
+      "count": 5,
+      "description": "Use Drone 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 14,
+      "description": "Reach 14 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

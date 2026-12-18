@@ -1,0 +1,23 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/chemical_release_1_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/chemical_release_1_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/chemical_release_1_2.png",
+      "slim_texture": "naruto:textures/look/mode/chemical_release_1_2_slim.png",
+      "inflate": 0.03,
+      "render": "glow"
+    }
+  ]
+}

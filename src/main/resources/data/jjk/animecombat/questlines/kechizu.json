@@ -1,0 +1,16 @@
+{
+  "name": "Path of Rot Technique",
+  "description": "Every step of Rot Technique: Kechizu, from the trial to its mastery.",
+  "steps": [
+    "jjk:kechizu/trial",
+    "jjk:kechizu/training",
+    "jjk:kechizu/awakening",
+    "jjk:kechizu/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

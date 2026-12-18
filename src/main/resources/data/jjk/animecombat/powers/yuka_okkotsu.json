@@ -1,0 +1,207 @@
+{
+  "name": "Okkotsu Bloodline",
+  "description": "A descendant of Yuta Okkotsu. Her technique is the pack's own: her grandfather's swordsmanship and a share of his enormous cursed energy. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/cursed",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:yuka_okkotsu/trial",
+      "hint": "Complete the quest 'Okkotsu Bloodline — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "blade_draw",
+      "name": "Blade Draw",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 23.4
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 15.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:yuka_okkotsu/blade_draw",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuka_okkotsu/trial",
+          "hint": "Complete the quest 'Okkotsu Bloodline — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "cursed_wave",
+      "name": "Cursed Wave",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 32,
+        "width": 0.8,
+        "damage": 13,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:yuka_okkotsu/cursed_wave",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuka_okkotsu/trial",
+          "hint": "Complete the quest 'Okkotsu Bloodline — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "heirloom_cut",
+      "name": "Heirloom Cut",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "damage": 25.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:yuka_okkotsu/heirloom_cut",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuka_okkotsu/training",
+          "hint": "Complete the quest 'Okkotsu Bloodline — Training'."
+        }
+      ]
+    },
+    {
+      "id": "inherited_guard",
+      "name": "Inherited Guard",
+      "requirements": {
+        "stamina": 58,
+        "spirit": 32
+      },
+      "costs": {
+        "stamina": 46.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 12
+      },
+      "vfx": "jjk:yuka_okkotsu/inherited_guard",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuka_okkotsu/training",
+          "hint": "Complete the quest 'Okkotsu Bloodline — Training'."
+        }
+      ]
+    },
+    {
+      "id": "rush",
+      "name": "Rush",
+      "requirements": {
+        "stamina": 68,
+        "spirit": 36
+      },
+      "costs": {
+        "stamina": 36
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 5,
+        "spread": 24,
+        "range": 24,
+        "damage": 5.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:yuka_okkotsu/rush",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuka_okkotsu/awakening",
+          "hint": "Complete the quest 'Okkotsu Bloodline — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "okkotsu_legacy",
+      "name": "Okkotsu Legacy",
+      "requirements": {
+        "stamina": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "pierce": 1,
+        "explode": 1,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:yuka_okkotsu/okkotsu_legacy",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yuka_okkotsu/mastery",
+          "hint": "Complete the quest 'Okkotsu Bloodline — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

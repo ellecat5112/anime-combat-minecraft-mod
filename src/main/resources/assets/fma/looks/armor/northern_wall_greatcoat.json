@@ -1,0 +1,16 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "fma:textures/look/armor/northern_wall_greatcoat_0.png",
+      "inflate": 0.34,
+      "render": "cutout"
+    },
+    {
+      "kind": "rig",
+      "rig": "fma:rigs/armor/northern_wall_greatcoat_1",
+      "texture": "fma:textures/look/armor/northern_wall_greatcoat_1.png",
+      "render": "cutout"
+    }
+  ]
+}

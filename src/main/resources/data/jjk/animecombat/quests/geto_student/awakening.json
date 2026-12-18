@@ -1,0 +1,40 @@
+{
+  "name": "Cursed Spirit Manipulation: Student — Awakening",
+  "description": "Draw out the rest of Cursed Spirit Manipulation: Student.",
+  "prerequisites": [
+    "jjk:geto_student/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:geto_student/curse_volley",
+      "count": 5,
+      "description": "Use Curse Volley 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:geto_student/cursed_shield",
+      "count": 5,
+      "description": "Use Cursed Shield 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

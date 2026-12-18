@@ -1,0 +1,34 @@
+{
+  "name": "Endless Night — Training",
+  "description": "Drill the basics of Endless Night.",
+  "prerequisites": [
+    "jjk:special_dark/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:special_dark/night_falls",
+      "count": 10,
+      "description": "Use Night Falls 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:special_dark/shadow_hands",
+      "count": 6,
+      "description": "Use Shadow Hands 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

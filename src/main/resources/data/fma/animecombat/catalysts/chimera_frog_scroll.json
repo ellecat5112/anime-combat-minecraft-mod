@@ -1,0 +1,20 @@
+{
+  "name": "Technique Scroll: Frog Synthesis",
+  "hint": "Holds all of Frog Synthesis. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 10
+  },
+  "unlocks": {
+    "powers": [
+      "fma:chimera_frog"
+    ],
+    "abilities": [
+      "fma:chimera_frog/acid_spit",
+      "fma:chimera_frog/tongue_lash",
+      "fma:chimera_frog/frog_leap",
+      "fma:chimera_frog/acid_flood"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Nether Fortress",
+  "structure": "minecraft:fortress",
+  "rewards": [
+    {
+      "type": "buff",
+      "buff": "focus"
+    }
+  ]
+}

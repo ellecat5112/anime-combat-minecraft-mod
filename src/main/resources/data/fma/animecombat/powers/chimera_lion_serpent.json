@@ -1,0 +1,140 @@
+{
+  "name": "Twin-Headed Synthesis",
+  "description": "A lion with a living serpent for a tail, the kind of beast Tucker made his name with: one head bites while the other poisons.",
+  "icon": "minecraft:lead",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "fma/chimera",
+    "tier/2",
+    "palette/chimera"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:chimera_lion_serpent/trial",
+      "hint": "Complete the quest 'Twin-Headed Synthesis — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "lion_s_maw",
+      "name": "Lion's Maw",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 15
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "damage": 13,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:chimera_lion_serpent/lion_s_maw",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_lion_serpent/trial",
+          "hint": "Complete the quest 'Twin-Headed Synthesis — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "serpent_tail",
+      "name": "Serpent Tail",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 22.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 9.4,
+        "scale_stamina": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "fma:chimera_lion_serpent/serpent_tail",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_lion_serpent/trial",
+          "hint": "Complete the quest 'Twin-Headed Synthesis — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "pounce",
+      "name": "Pounce",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 22.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 10,
+        "behind": 1,
+        "radius": 0,
+        "damage": 10.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:chimera_lion_serpent/pounce",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_lion_serpent/training",
+          "hint": "Complete the quest 'Twin-Headed Synthesis — Training'."
+        }
+      ]
+    },
+    {
+      "id": "two_headed_fury",
+      "name": "Two-Headed Fury",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 20,
+        "range": 6,
+        "damage": 7.4,
+        "scale_stamina": 0.012,
+        "effects": "poison:2:0"
+      },
+      "vfx": "fma:chimera_lion_serpent/two_headed_fury",
+      "tags": [
+        "category/chimera",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_lion_serpent/mastery",
+          "hint": "Complete the quest 'Twin-Headed Synthesis — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

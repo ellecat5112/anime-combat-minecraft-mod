@@ -1,0 +1,15 @@
+{
+  "name": "Path of Sloth",
+  "description": "Every step of Sloth: The Fastest Homunculus, from the trial to its mastery.",
+  "steps": [
+    "fma:sloth/trial",
+    "fma:sloth/training",
+    "fma:sloth/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

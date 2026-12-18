@@ -1,0 +1,34 @@
+{
+  "name": "Cursed Corpse Creation — Training",
+  "description": "Drill the basics of Cursed Corpse Creation.",
+  "prerequisites": [
+    "jjk:masamichi_yaga/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:masamichi_yaga/cursed_corpse_bear",
+      "count": 10,
+      "description": "Use Cursed Corpse: Bear 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:masamichi_yaga/cursed_corpse_swarm",
+      "count": 6,
+      "description": "Use Cursed Corpse: Swarm 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

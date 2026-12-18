@@ -1,0 +1,383 @@
+{
+  "name": "Meiton: Dark Release",
+  "description": "Darkness that swallows chakra and light: absorbing seals and black voids.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/kekkei",
+    "tier/2",
+    "palette/dark"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:meiton/trial"
+    },
+    {
+      "structure": "naruto:ancient_city",
+      "hint": "Discover a Ancient City."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "chakra_absorption",
+      "name": "Chakra Absorption",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "lifesteal": 0.6,
+        "damage": 4.3,
+        "scale_spirit": 0.012,
+        "effects": "weakness:3:0"
+      },
+      "vfx": "naruto:meiton/chakra_absorption",
+      "tags": [
+        "palette/dark",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:meiton/trial"
+        },
+        {
+          "structure": "naruto:ancient_city",
+          "hint": "Discover a Ancient City."
+        }
+      ]
+    },
+    {
+      "id": "shadow_void",
+      "name": "Shadow Void",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 19.5
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "damage": 14.3,
+        "scale_spirit": 0.012,
+        "effects": "darkness:4:0,wither:2:0"
+      },
+      "vfx": "naruto:meiton/shadow_void",
+      "tags": [
+        "palette/dark",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:meiton/trial"
+        },
+        {
+          "structure": "naruto:ancient_city",
+          "hint": "Discover a Ancient City."
+        }
+      ]
+    },
+    {
+      "id": "black_hole_seal",
+      "name": "Black Hole Seal",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "pull": 0.4,
+        "damage": 2.5,
+        "scale_spirit": 0.012,
+        "effects": "darkness:3:0"
+      },
+      "vfx": "naruto:meiton/black_hole_seal",
+      "tags": [
+        "palette/dark",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:meiton/training",
+          "hint": "Complete the quest 'Meiton: Dark Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "night_shroud",
+      "name": "Night Shroud",
+      "requirements": {
+        "spirit": 31,
+        "mode": 23
+      },
+      "costs": {
+        "spirit": 38.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "invisibility:8:0,speed:8:0"
+      },
+      "vfx": "naruto:meiton/night_shroud",
+      "tags": [
+        "palette/dark",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:meiton/training",
+          "hint": "Complete the quest 'Meiton: Dark Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "devouring_darkness",
+      "name": "Devouring Darkness",
+      "requirements": {
+        "spirit": 36,
+        "mode": 27
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 70,
+        "lifesteal": 0.4,
+        "damage": 11.5,
+        "scale_spirit": 0.012,
+        "effects": "darkness:4:0"
+      },
+      "vfx": "naruto:meiton/devouring_darkness",
+      "tags": [
+        "palette/dark",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:meiton/awakening",
+          "hint": "Complete the quest 'Meiton: Dark Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "dark_release_black_gravity",
+      "name": "Dark Release: Black Gravity",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 8
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 12,
+        "pull": 1.2,
+        "damage": 12.2,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "naruto:meiton/dark_release_black_gravity",
+      "tags": [
+        "palette/dark",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:meiton/awakening"
+        }
+      ]
+    },
+    {
+      "id": "chakra_eclipse",
+      "name": "Chakra Eclipse",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 10
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 7,
+        "knockback": 0.6,
+        "lifesteal": 0.5,
+        "damage": 27.8,
+        "scale_spirit": 0.012,
+        "effects": "darkness:6:0"
+      },
+      "vfx": "naruto:meiton/chakra_eclipse",
+      "tags": [
+        "palette/dark",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:meiton/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "event_horizon",
+      "name": "Event Horizon",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 12
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 7,
+        "duration": 120,
+        "interval": 20,
+        "pull": 0.8,
+        "damage": 7.8,
+        "scale_spirit": 0.012,
+        "effects": "wither:4:1"
+      },
+      "vfx": "naruto:meiton/event_horizon",
+      "tags": [
+        "palette/dark",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:meiton/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "dark_chakra",
+      "name": "Dark Chakra",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 8
+        },
+        {
+          "stat": "mode",
+          "add": 4
+        },
+        {
+          "stat": "defense",
+          "add": 2
+        }
+      ],
+      "aura_vfx": "naruto:meiton/mode_1_aura",
+      "enter_vfx": "naruto:meiton/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:meiton/awakening",
+          "hint": "Complete the quest 'Meiton: Dark Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "abyssal_cloak",
+      "name": "Abyssal Cloak",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 12.0
+        },
+        {
+          "stat": "mode",
+          "add": 10.0
+        },
+        {
+          "stat": "defense",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:meiton/mode_2_aura",
+      "enter_vfx": "naruto:meiton/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:meiton/stage_2",
+          "hint": "Complete the quest 'Meiton: Dark Release — Abyssal Cloak'."
+        }
+      ]
+    },
+    {
+      "id": "void_sovereign",
+      "name": "Void Sovereign",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "mode",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:meiton/mode_3_aura",
+      "enter_vfx": "naruto:meiton/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:meiton/stage_3",
+          "hint": "Complete the quest 'Meiton: Dark Release — Void Sovereign'."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Sharingan (Itachi's Lineage): Tsukuyomi & Amaterasu — Mangekyō Sharingan",
+  "description": "Push Sharingan (Itachi's Lineage): Tsukuyomi & Amaterasu's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:sharingan_itachi/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:sharingan_itachi/sharingan",
+      "count": 3,
+      "description": "Enter Sharingan 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:sharingan_itachi/tomoe_genjutsu_trap",
+      "count": 5,
+      "description": "Use Tomoe Genjutsu Trap 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 52,
+      "description": "Reach 52 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 30,
+      "description": "Reach 30 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

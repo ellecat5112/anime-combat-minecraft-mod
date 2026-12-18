@@ -1,0 +1,16 @@
+{
+  "name": "Path of Simurian Arts",
+  "description": "Every step of Simurian Arts: Spejo, from the trial to its mastery.",
+  "steps": [
+    "jjk:spejo/trial",
+    "jjk:spejo/training",
+    "jjk:spejo/awakening",
+    "jjk:spejo/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "jjk:rigs/mode/mechamaru_2_0",
+      "texture": "jjk:textures/look/mode/mechamaru_2_0.png",
+      "render": "cutout"
+    },
+    {
+      "kind": "rig",
+      "rig": "jjk:rigs/mode/mechamaru_2_1",
+      "texture": "jjk:textures/look/mode/mechamaru_2_1.png",
+      "render": "emissive",
+      "pulse": 0.3
+    }
+  ]
+}

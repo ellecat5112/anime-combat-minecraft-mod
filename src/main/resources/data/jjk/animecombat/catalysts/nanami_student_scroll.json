@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Ratio Technique: Student",
+  "hint": "Holds all of Ratio Technique: Student. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:nanami_student"
+    ],
+    "abilities": [
+      "jjk:nanami_student/7_3",
+      "jjk:nanami_student/blunt_strike",
+      "jjk:nanami_student/ratio_cut",
+      "jjk:nanami_student/guard_up",
+      "jjk:nanami_student/measured_step",
+      "jjk:nanami_student/critical_ratio"
+    ],
+    "modes": []
+  }
+}

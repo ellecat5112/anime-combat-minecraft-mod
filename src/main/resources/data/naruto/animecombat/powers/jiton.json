@@ -1,0 +1,383 @@
+{
+  "name": "Jiton: Magnet Release",
+  "description": "Magnetised chakra commanding iron sand and gold dust.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/kekkei",
+    "tier/2",
+    "palette/magnet"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:jiton/trial"
+    },
+    {
+      "structure": "naruto:mineshaft",
+      "hint": "Discover a Mineshaft."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "iron_sand_drizzle",
+      "name": "Iron Sand Drizzle",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 36,
+        "range": 24,
+        "damage": 3.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:jiton/iron_sand_drizzle",
+      "tags": [
+        "palette/magnet",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jiton/trial"
+        },
+        {
+          "structure": "naruto:mineshaft",
+          "hint": "Discover a Mineshaft."
+        }
+      ]
+    },
+    {
+      "id": "iron_sand_spikes",
+      "name": "Iron Sand Spikes",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 27.5
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 2,
+        "height": 2,
+        "duration": 50,
+        "block": "minecraft:black_concrete",
+        "damage": 7.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:jiton/iron_sand_spikes",
+      "tags": [
+        "palette/magnet",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jiton/trial"
+        },
+        {
+          "structure": "naruto:mineshaft",
+          "hint": "Discover a Mineshaft."
+        }
+      ]
+    },
+    {
+      "id": "magnetic_pull",
+      "name": "Magnetic Pull",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 25
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 11,
+        "pull": 1.2,
+        "damage": 5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:jiton/magnetic_pull",
+      "tags": [
+        "palette/magnet",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jiton/training",
+          "hint": "Complete the quest 'Jiton: Magnet Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "iron_sand_wall",
+      "name": "Iron Sand Wall",
+      "requirements": {
+        "spirit": 31,
+        "defense": 23
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 5,
+        "height": 4,
+        "duration": 100,
+        "block": "minecraft:black_concrete",
+        "damage": 3.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:jiton/iron_sand_wall",
+      "tags": [
+        "palette/magnet",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jiton/training",
+          "hint": "Complete the quest 'Jiton: Magnet Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "gold_dust_wave",
+      "name": "Gold Dust Wave",
+      "requirements": {
+        "spirit": 36,
+        "defense": 27
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 9,
+        "angle": 70,
+        "damage": 11.5,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "naruto:jiton/gold_dust_wave",
+      "tags": [
+        "palette/magnet",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jiton/awakening",
+          "hint": "Complete the quest 'Jiton: Magnet Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "iron_sand_world_method",
+      "name": "Iron Sand World Method",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 10
+      },
+      "cooldown": 158,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 21.8,
+        "radius": 4,
+        "height": 3,
+        "duration": 50,
+        "block": "minecraft:black_concrete",
+        "damage": 20.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:jiton/iron_sand_world_method",
+      "tags": [
+        "palette/magnet",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jiton/awakening"
+        }
+      ]
+    },
+    {
+      "id": "magnetic_collapse",
+      "name": "Magnetic Collapse",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 8
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 14,
+        "pull": 1.2,
+        "damage": 13.9,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:2"
+      },
+      "vfx": "naruto:jiton/magnetic_collapse",
+      "tags": [
+        "palette/magnet",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jiton/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "gold_dust_burial",
+      "name": "Gold Dust Burial",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 10
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 7,
+        "launch": 1,
+        "damage": 36.5,
+        "scale_spirit": 0.012,
+        "effects": "slowness:4:3"
+      },
+      "vfx": "naruto:jiton/gold_dust_burial",
+      "tags": [
+        "palette/magnet",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:jiton/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "magnetic_field",
+      "name": "Magnetic Field",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 8
+        },
+        {
+          "stat": "defense",
+          "add": 4
+        },
+        {
+          "stat": "defense",
+          "add": 2
+        }
+      ],
+      "aura_vfx": "naruto:jiton/mode_1_aura",
+      "enter_vfx": "naruto:jiton/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:jiton/awakening",
+          "hint": "Complete the quest 'Jiton: Magnet Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "iron_sand_armour",
+      "name": "Iron Sand Armour",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 18.0
+        },
+        {
+          "stat": "spirit",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:jiton/mode_2_aura",
+      "enter_vfx": "naruto:jiton/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:jiton/stage_2",
+          "hint": "Complete the quest 'Jiton: Magnet Release — Iron Sand Armour'."
+        }
+      ]
+    },
+    {
+      "id": "gold_dust_avalanche",
+      "name": "Gold Dust Avalanche",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "defense",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:jiton/mode_3_aura",
+      "enter_vfx": "naruto:jiton/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:jiton/stage_3",
+          "hint": "Complete the quest 'Jiton: Magnet Release — Gold Dust Avalanche'."
+        }
+      ]
+    }
+  ]
+}

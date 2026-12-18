@@ -1,0 +1,381 @@
+{
+  "name": "Baragan > Shiroikiba Baragan: Rose Eye",
+  "description": "A rose-coloured eye that awakens under great stress. The Shiroikiba clan's version blooms into a stronger second form.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/3",
+    "palette/rose"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:baragan/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "thorn_gaze",
+      "name": "Thorn Gaze",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 14,
+        "scale_spirit": 0.012,
+        "effects": "weakness:3:0,poison:2:0"
+      },
+      "vfx": "naruto:baragan/thorn_gaze",
+      "tags": [
+        "palette/rose",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:baragan/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "petal_storm",
+      "name": "Petal Storm",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 27
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 9,
+        "angle": 70,
+        "damage": 13,
+        "scale_spirit": 0.012,
+        "effects": "blindness:3:0"
+      },
+      "vfx": "naruto:baragan/petal_storm",
+      "tags": [
+        "palette/rose",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:baragan/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "briar_prison",
+      "name": "Briar Prison",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 39
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:pink_terracotta",
+        "damage": 7,
+        "scale_spirit": 0.012,
+        "effects": "slowness:4:3"
+      },
+      "vfx": "naruto:baragan/briar_prison",
+      "tags": [
+        "palette/rose",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:baragan/training",
+          "hint": "Complete the quest 'Baragan > Shiroikiba Baragan: Rose Eye — Training'."
+        }
+      ]
+    },
+    {
+      "id": "rose_bloom_burst",
+      "name": "Rose Bloom Burst",
+      "requirements": {
+        "spirit": 58,
+        "mode": 32
+      },
+      "costs": {
+        "spirit": 39
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.6,
+        "damage": 14.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:baragan/rose_bloom_burst",
+      "tags": [
+        "palette/rose",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:baragan/training",
+          "hint": "Complete the quest 'Baragan > Shiroikiba Baragan: Rose Eye — Training'."
+        }
+      ]
+    },
+    {
+      "id": "rose_thorn_volley",
+      "name": "Rose Thorn Volley",
+      "requirements": {
+        "spirit": 68,
+        "mode": 36
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "damage": 5.8,
+        "scale_spirit": 0.012,
+        "effects": "poison:2:0"
+      },
+      "vfx": "naruto:baragan/rose_thorn_volley",
+      "tags": [
+        "palette/rose",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:baragan/awakening",
+          "hint": "Complete the quest 'Baragan > Shiroikiba Baragan: Rose Eye — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "garden_of_thorns",
+      "name": "Garden of Thorns",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 12
+      },
+      "cooldown": 158,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 21.8,
+        "radius": 5,
+        "height": 2,
+        "duration": 50,
+        "block": "minecraft:pink_terracotta",
+        "damage": 28,
+        "scale_spirit": 0.012,
+        "effects": "poison:4:0"
+      },
+      "vfx": "naruto:baragan/garden_of_thorns",
+      "tags": [
+        "palette/rose",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:baragan/awakening"
+        }
+      ]
+    },
+    {
+      "id": "crimson_petal_tempest",
+      "name": "Crimson Petal Tempest",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 14.4
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 8,
+        "duration": 120,
+        "interval": 20,
+        "damage": 9.6,
+        "scale_spirit": 0.012,
+        "effects": "blindness:5:0,poison:4:0"
+      },
+      "vfx": "naruto:baragan/crimson_petal_tempest",
+      "tags": [
+        "palette/rose",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:baragan/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "white_fang_rose",
+      "name": "White Fang Rose",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 7.2
+      },
+      "cooldown": 57,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 16,
+        "lifesteal": 0.3,
+        "damage": 57.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:baragan/white_fang_rose",
+      "tags": [
+        "palette/rose",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:baragan/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "baragan",
+      "name": "Baragan",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 16.0
+        },
+        {
+          "stat": "mode",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:baragan/mode_1_aura",
+      "enter_vfx": "naruto:baragan/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:baragan/awakening",
+          "hint": "Complete the quest 'Baragan > Shiroikiba Baragan: Rose Eye — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "blooming_rose",
+      "name": "Blooming Rose",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 24.0
+        },
+        {
+          "stat": "mode",
+          "add": 16.0
+        },
+        {
+          "stat": "defense",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:baragan/mode_2_aura",
+      "enter_vfx": "naruto:baragan/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:baragan/stage_2",
+          "hint": "Complete the quest 'Baragan > Shiroikiba Baragan: Rose Eye — Blooming Rose'."
+        }
+      ]
+    },
+    {
+      "id": "shiroikiba_baragan",
+      "name": "Shiroikiba Baragan",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 36.0
+        },
+        {
+          "stat": "mode",
+          "add": 24.0
+        },
+        {
+          "stat": "defense",
+          "add": 12.0
+        }
+      ],
+      "aura_vfx": "naruto:baragan/mode_3_aura",
+      "enter_vfx": "naruto:baragan/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:baragan/stage_3",
+          "hint": "Complete the quest 'Baragan > Shiroikiba Baragan: Rose Eye — Shiroikiba Baragan'."
+        }
+      ]
+    }
+  ]
+}

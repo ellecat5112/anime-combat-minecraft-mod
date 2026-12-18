@@ -1,0 +1,34 @@
+{
+  "name": "Tailed Beast: The Ten-Tails — Training",
+  "description": "Drill the basics of Tailed Beast: The Ten-Tails.",
+  "prerequisites": [
+    "naruto:ten_tails/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:ten_tails/wood_release_god_tree_roots",
+      "count": 10,
+      "description": "Use Wood Release: God Tree Roots 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:ten_tails/truth_seeking_ball_volley",
+      "count": 6,
+      "description": "Use Truth-Seeking Ball Volley 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

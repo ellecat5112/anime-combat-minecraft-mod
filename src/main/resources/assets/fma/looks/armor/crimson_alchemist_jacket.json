@@ -1,0 +1,16 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "fma:textures/look/armor/crimson_alchemist_jacket_0.png",
+      "inflate": 0.34,
+      "render": "cutout"
+    },
+    {
+      "kind": "rig",
+      "rig": "fma:rigs/armor/crimson_alchemist_jacket_1",
+      "texture": "fma:textures/look/armor/crimson_alchemist_jacket_1.png",
+      "render": "cutout"
+    }
+  ]
+}

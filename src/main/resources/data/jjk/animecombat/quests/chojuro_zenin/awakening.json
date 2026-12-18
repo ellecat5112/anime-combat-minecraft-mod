@@ -1,0 +1,40 @@
+{
+  "name": "Hei Command — Awakening",
+  "description": "Draw out the rest of Hei Command.",
+  "prerequisites": [
+    "jjk:chojuro_zenin/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:chojuro_zenin/hei_formation",
+      "count": 5,
+      "description": "Use Hei Formation 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:chojuro_zenin/bind",
+      "count": 5,
+      "description": "Use Bind 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

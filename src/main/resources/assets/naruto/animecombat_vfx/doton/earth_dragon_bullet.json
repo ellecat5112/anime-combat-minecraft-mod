@@ -1,0 +1,80 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:block.stone.break",
+      "volume": 1.0,
+      "pitch": 0.9,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "burst",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.4,
+        0
+      ],
+      "particle": "minecraft:dust_plume",
+      "count": 10,
+      "spread": 0.2,
+      "speed": 0.05
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.4,
+        0
+      ],
+      "speed": 1.8,
+      "lifetime": 19,
+      "head_particle": "minecraft:dust_plume",
+      "trail_particle": "minecraft:poof",
+      "trail_density": 3,
+      "size": 0.45,
+      "color": "#A07850"
+    },
+    {
+      "type": "burst",
+      "anchor": "target",
+      "delay": 4,
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:poof",
+      "count": 15,
+      "spread": 0.4,
+      "speed": 0.2,
+      "color": "#D9B27A"
+    },
+    {
+      "type": "ring",
+      "anchor": "target",
+      "delay": 4,
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "start_radius": 0.3,
+      "end_radius": 2.34,
+      "duration": 6,
+      "segments": 18,
+      "color": "#D9B27A",
+      "tilt": 90
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.2,
+      "shake_ticks": 4,
+      "fov_punch": 0.02,
+      "radius": 0
+    }
+  ]
+}

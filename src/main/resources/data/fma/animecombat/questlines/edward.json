@@ -1,0 +1,16 @@
+{
+  "name": "Path of Fullmetal",
+  "description": "Every step of Fullmetal: Hand-Clap Alchemy, from the trial to its mastery.",
+  "steps": [
+    "fma:edward/trial",
+    "fma:edward/training",
+    "fma:edward/awakening",
+    "fma:edward/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

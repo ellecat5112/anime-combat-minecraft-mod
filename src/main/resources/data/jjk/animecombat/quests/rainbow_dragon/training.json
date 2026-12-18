@@ -1,0 +1,34 @@
+{
+  "name": "Unbreakable Coil — Training",
+  "description": "Drill the basics of Unbreakable Coil.",
+  "prerequisites": [
+    "jjk:rainbow_dragon/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:rainbow_dragon/coiling_charge",
+      "count": 10,
+      "description": "Use Coiling Charge 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:rainbow_dragon/prism_breath",
+      "count": 6,
+      "description": "Use Prism Breath 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "hp",
+      "amount": 1
+    }
+  ]
+}

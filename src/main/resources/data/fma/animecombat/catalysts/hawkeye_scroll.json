@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Hawk's Eye",
+  "hint": "Holds all of Hawk's Eye. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "fma:hawkeye"
+    ],
+    "abilities": [
+      "fma:hawkeye/pinpoint_shot",
+      "fma:hawkeye/covering_fire",
+      "fma:hawkeye/rifle_line",
+      "fma:hawkeye/flash_grenade",
+      "fma:hawkeye/take_aim",
+      "fma:hawkeye/perfect_aim"
+    ],
+    "modes": []
+  }
+}

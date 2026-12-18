@@ -1,0 +1,43 @@
+{
+  "name": "Tailed Beast: Kurama the Nine-Tails — Version 1: One Tail",
+  "description": "Push Tailed Beast: Kurama the Nine-Tails's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:nine_tails/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:nine_tails/jinchuriki_cloak",
+      "count": 3,
+      "description": "Enter Jinchūriki Cloak 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:nine_tails/rasengan_chakra_arms",
+      "count": 5,
+      "description": "Use Rasengan: Chakra Arms 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 52,
+      "description": "Reach 52 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 30,
+      "description": "Reach 30 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

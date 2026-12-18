@@ -1,0 +1,37 @@
+{
+  "name": "Polearms (Legendary)",
+  "description": "Ninja tools of the polearms family, tier 3.",
+  "icon": "naruto:transformation_adamantine_staff",
+  "requirements": {
+    "stamina": 45,
+    "defense": 30
+  },
+  "items": [
+    "#naruto:weapons/polearm_t3"
+  ],
+  "damage_bonus": 2.0,
+  "synergies": [
+    {
+      "power": "naruto:bukijutsu",
+      "damage_multiplier": 1.2
+    },
+    {
+      "power": "naruto:taijutsu",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:academy/polearm",
+      "hint": "Complete the Academy lesson: Polearms."
+    },
+    {
+      "structure": "naruto:mansion",
+      "hint": "Discover a Woodland Mansion."
+    },
+    {
+      "boss": "naruto:missing_nin",
+      "hint": "Defeat the Missing-nin (/function naruto:summon/missing_nin)."
+    }
+  ]
+}

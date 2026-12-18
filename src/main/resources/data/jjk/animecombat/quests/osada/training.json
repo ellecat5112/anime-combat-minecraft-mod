@@ -1,0 +1,34 @@
+{
+  "name": "Supervisor's Instinct — Training",
+  "description": "Drill the basics of Supervisor's Instinct.",
+  "prerequisites": [
+    "jjk:osada/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:osada/warning_shot",
+      "count": 10,
+      "description": "Use Warning Shot 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:osada/quick_curtain",
+      "count": 6,
+      "description": "Use Quick Curtain 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

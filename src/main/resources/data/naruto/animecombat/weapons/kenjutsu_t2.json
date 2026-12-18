@@ -1,0 +1,37 @@
+{
+  "name": "Kenjutsu Blades (Rare)",
+  "description": "Ninja tools of the kenjutsu blades family, tier 2.",
+  "icon": "naruto:katana",
+  "requirements": {
+    "stamina": 25,
+    "spirit": 15
+  },
+  "items": [
+    "#naruto:weapons/kenjutsu_t2"
+  ],
+  "damage_bonus": 1.0,
+  "synergies": [
+    {
+      "power": "naruto:bukijutsu",
+      "damage_multiplier": 1.16
+    },
+    {
+      "power": "naruto:raiton",
+      "damage_multiplier": 1.16
+    },
+    {
+      "power": "naruto:futon",
+      "damage_multiplier": 1.16
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:academy/kenjutsu",
+      "hint": "Complete the Academy lesson: Kenjutsu Blades."
+    },
+    {
+      "structure": "naruto:pillager_outpost",
+      "hint": "Discover a Pillager Outpost."
+    }
+  ]
+}

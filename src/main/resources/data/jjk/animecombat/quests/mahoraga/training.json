@@ -1,0 +1,34 @@
+{
+  "name": "Divine General Mahoraga — Training",
+  "description": "Drill the basics of Divine General Mahoraga.",
+  "prerequisites": [
+    "jjk:mahoraga/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:mahoraga/sword_of_extermination",
+      "count": 10,
+      "description": "Use Sword of Extermination 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:mahoraga/adaptation",
+      "count": 6,
+      "description": "Use Adaptation 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

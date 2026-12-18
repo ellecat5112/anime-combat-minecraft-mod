@@ -1,0 +1,36 @@
+{
+  "name": "Moon Dregs — Mastery",
+  "description": "Master Moon Dregs and unlock its ultimate technique: Moon Dregs: Full Venom.",
+  "prerequisites": [
+    "jjk:junpei_yoshino/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:junpei_yoshino/toxic_cloud",
+      "count": 5,
+      "description": "Use Toxic Cloud 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "again",
+      "type": "kill_entity",
+      "target": "#jjk:curses",
+      "count": 16,
+      "description": "Exorcise 16 cursed spirits"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

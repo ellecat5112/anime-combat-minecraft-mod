@@ -1,0 +1,21 @@
+{
+  "name": "Technique Scroll: Rasayana",
+  "hint": "Holds all of Rasayana. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "fma:rasayana"
+    ],
+    "abilities": [
+      "fma:rasayana/mercury_elixir",
+      "fma:rasayana/quicksilver_lash",
+      "fma:rasayana/sulphur_bolt",
+      "fma:rasayana/bodily_balance",
+      "fma:rasayana/amrita"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Puppet Body — Mastery",
+  "description": "Master Puppet Body and unlock its ultimate technique: Feeding Frenzy.",
+  "prerequisites": [
+    "fma:mannequin_soldier/training"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:mannequin_soldier/grab",
+      "count": 5,
+      "description": "Use Grab 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

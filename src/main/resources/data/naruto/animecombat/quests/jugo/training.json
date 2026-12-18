@@ -1,0 +1,34 @@
+{
+  "name": "Jūgo Clan: Natural Energy Body — Training",
+  "description": "Drill the basics of Jūgo Clan: Natural Energy Body.",
+  "prerequisites": [
+    "naruto:jugo/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:jugo/transformation_fist",
+      "count": 10,
+      "description": "Use Transformation Fist 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:jugo/cell_jet_burst",
+      "count": 6,
+      "description": "Use Cell Jet Burst 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

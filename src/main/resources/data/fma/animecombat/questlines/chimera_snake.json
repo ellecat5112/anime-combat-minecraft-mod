@@ -1,0 +1,15 @@
+{
+  "name": "Path of Serpent Synthesis",
+  "description": "Every step of Serpent Synthesis, from the trial to its mastery.",
+  "steps": [
+    "fma:chimera_snake/trial",
+    "fma:chimera_snake/training",
+    "fma:chimera_snake/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

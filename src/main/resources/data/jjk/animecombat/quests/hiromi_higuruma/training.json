@@ -1,0 +1,34 @@
+{
+  "name": "Deadly Sentencing — Training",
+  "description": "Drill the basics of Deadly Sentencing.",
+  "prerequisites": [
+    "jjk:hiromi_higuruma/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:hiromi_higuruma/gavel_strike",
+      "count": 10,
+      "description": "Use Gavel Strike 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:hiromi_higuruma/gavel_swing",
+      "count": 6,
+      "description": "Use Gavel Swing 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

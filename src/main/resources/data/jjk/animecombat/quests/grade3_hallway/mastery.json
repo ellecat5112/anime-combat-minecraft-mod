@@ -1,0 +1,36 @@
+{
+  "name": "School Ghost — Mastery",
+  "description": "Master School Ghost and unlock its ultimate technique: After-School Terror.",
+  "prerequisites": [
+    "jjk:grade3_hallway/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:grade3_hallway/vanish",
+      "count": 5,
+      "description": "Use Vanish 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "again",
+      "type": "kill_entity",
+      "target": "#jjk:curses",
+      "count": 13,
+      "description": "Exorcise 13 cursed spirits"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

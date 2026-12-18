@@ -1,0 +1,16 @@
+{
+  "name": "Path of Cursed Brawl",
+  "description": "Every step of Cursed Brawl, from the trial to its mastery.",
+  "steps": [
+    "jjk:juzo_kumiya/trial",
+    "jjk:juzo_kumiya/training",
+    "jjk:juzo_kumiya/awakening",
+    "jjk:juzo_kumiya/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

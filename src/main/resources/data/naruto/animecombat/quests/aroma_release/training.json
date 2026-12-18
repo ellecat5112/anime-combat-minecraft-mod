@@ -1,0 +1,34 @@
+{
+  "name": "Aroma Release: Scent Arts — Training",
+  "description": "Drill the basics of Aroma Release: Scent Arts.",
+  "prerequisites": [
+    "naruto:aroma_release/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:aroma_release/tracking_scent",
+      "count": 10,
+      "description": "Use Tracking Scent 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:aroma_release/sickening_musk",
+      "count": 6,
+      "description": "Use Sickening Musk 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "name": "Shikigami Contracts",
+  "description": "Shikigami you have bound by defeating them in a contract ritual. Each can be called with any technique equipped.",
+  "icon": "minecraft:black_dye",
+  "requirements": {},
+  "tags": [
+    "jjk/extra",
+    "animecombat:universal"
+  ],
+  "abilities": [
+    {
+      "id": "divine_dog_white",
+      "name": "Summon: Divine Dog: White",
+      "requirements": {
+        "spirit": 17
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:divine_dog_white",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "jjk:shikigami_contracts/divine_dog_white",
+      "tags": [
+        "category/extra"
+      ]
+    },
+    {
+      "id": "divine_dog_black",
+      "name": "Summon: Divine Dog: Black",
+      "requirements": {
+        "spirit": 17
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:divine_dog_black",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "jjk:shikigami_contracts/divine_dog_black",
+      "tags": [
+        "category/extra"
+      ]
+    },
+    {
+      "id": "divine_dog_totality",
+      "name": "Summon: Divine Dog: Totality",
+      "requirements": {
+        "spirit": 25
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:divine_dog_totality",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "jjk:shikigami_contracts/divine_dog_totality",
+      "tags": [
+        "category/extra"
+      ]
+    },
+    {
+      "id": "nue",
+      "name": "Summon: Nue",
+      "requirements": {
+        "spirit": 21
+      },
+      "costs": {
+        "spirit": 22
+      },
+      "cooldown": 540,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:nue",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "jjk:shikigami_contracts/nue",
+      "tags": [
+        "category/extra"
+      ]
+    },
+    {
+      "id": "toad",
+      "name": "Summon: Toad",
+      "requirements": {
+        "spirit": 13
+      },
+      "costs": {
+        "spirit": 18
+      },
+      "cooldown": 420,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:toad",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "jjk:shikigami_contracts/toad",
+      "tags": [
+        "category/extra"
+      ]
+    },
+    {
+      "id": "great_serpent",
+      "name": "Summon: Great Serpent",
+      "requirements": {
+        "spirit": 25
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:great_serpent",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "jjk:shikigami_contracts/great_serpent",
+      "tags": [
+        "category/extra"
+      ]
+    },
+    {
+      "id": "max_elephant",
+      "name": "Summon: Max Elephant",
+      "requirements": {
+        "spirit": 25
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:max_elephant",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "jjk:shikigami_contracts/max_elephant",
+      "tags": [
+        "category/extra"
+      ]
+    },
+    {
+      "id": "rabbit_escape",
+      "name": "Summon: Rabbit Escape",
+      "requirements": {
+        "spirit": 9
+      },
+      "costs": {
+        "spirit": 16
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:rabbit_escape",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "jjk:shikigami_contracts/rabbit_escape",
+      "tags": [
+        "category/extra"
+      ]
+    },
+    {
+      "id": "round_deer",
+      "name": "Summon: Round Deer",
+      "requirements": {
+        "spirit": 21
+      },
+      "costs": {
+        "spirit": 22
+      },
+      "cooldown": 540,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:round_deer",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "jjk:shikigami_contracts/round_deer",
+      "tags": [
+        "category/extra"
+      ]
+    },
+    {
+      "id": "piercing_ox",
+      "name": "Summon: Piercing Ox",
+      "requirements": {
+        "spirit": 21
+      },
+      "costs": {
+        "spirit": 22
+      },
+      "cooldown": 540,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:piercing_ox",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "jjk:shikigami_contracts/piercing_ox",
+      "tags": [
+        "category/extra"
+      ]
+    },
+    {
+      "id": "tiger_funeral",
+      "name": "Summon: Tiger Funeral",
+      "requirements": {
+        "spirit": 25
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:tiger_funeral",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "jjk:shikigami_contracts/tiger_funeral",
+      "tags": [
+        "category/extra"
+      ]
+    },
+    {
+      "id": "agito",
+      "name": "Summon: Merged Beast Agito",
+      "requirements": {
+        "spirit": 29
+      },
+      "costs": {
+        "spirit": 26
+      },
+      "cooldown": 660,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:agito",
+        "count": 1,
+        "duration": 400
+      },
+      "vfx": "jjk:shikigami_contracts/agito",
+      "tags": [
+        "category/extra"
+      ]
+    },
+    {
+      "id": "mahoraga",
+      "name": "Summon: Eight-Handled Sword Divergent Sila Divine General Mahoraga",
+      "requirements": {
+        "spirit": 33
+      },
+      "costs": {
+        "spirit": 28
+      },
+      "cooldown": 720,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:mahoraga",
+        "count": 1,
+        "duration": 400
+      },
+      "vfx": "jjk:shikigami_contracts/mahoraga",
+      "tags": [
+        "category/extra"
+      ]
+    },
+    {
+      "id": "garuda",
+      "name": "Summon: Garuda",
+      "requirements": {
+        "spirit": 25
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:garuda",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "jjk:shikigami_contracts/garuda",
+      "tags": [
+        "category/extra"
+      ]
+    },
+    {
+      "id": "kogane",
+      "name": "Summon: Kogane",
+      "requirements": {
+        "spirit": 13
+      },
+      "costs": {
+        "spirit": 18
+      },
+      "cooldown": 420,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:kogane",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "jjk:shikigami_contracts/kogane",
+      "tags": [
+        "category/extra"
+      ]
+    },
+    {
+      "id": "moon_dregs",
+      "name": "Summon: Moon Dregs",
+      "requirements": {
+        "spirit": 17
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:moon_dregs",
+        "count": 1,
+        "duration": 600
+      },
+      "vfx": "jjk:shikigami_contracts/moon_dregs",
+      "tags": [
+        "category/extra"
+      ]
+    }
+  ],
+  "modes": []
+}

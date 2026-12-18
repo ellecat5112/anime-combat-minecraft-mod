@@ -1,0 +1,40 @@
+{
+  "name": "Maid Service — Awakening",
+  "description": "Draw out the rest of Maid Service.",
+  "prerequisites": [
+    "jjk:misato_kuroi/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:misato_kuroi/bandages",
+      "count": 5,
+      "description": "Use Bandages 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:misato_kuroi/shield_riko",
+      "count": 5,
+      "description": "Use Shield Riko 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 14,
+      "description": "Reach 14 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

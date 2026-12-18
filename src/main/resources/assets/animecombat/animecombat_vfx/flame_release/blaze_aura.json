@@ -1,0 +1,25 @@
+{
+  "loop": true,
+  "parts": [
+    {
+      "type": "aura",
+      "anchor": "source",
+      "radius": 0.55,
+      "height": 1.9,
+      "duration": 20,
+      "particle": "minecraft:flame",
+      "density": 2,
+      "follow": true
+    },
+    {
+      "type": "aura",
+      "anchor": "source",
+      "radius": 0.7,
+      "height": 0.3,
+      "duration": 20,
+      "color": "#FF7B00",
+      "density": 1,
+      "follow": true
+    }
+  ]
+}

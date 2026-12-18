@@ -1,0 +1,35 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sage_slug_3_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sage_slug_3_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sage_slug_3_2.png",
+      "inflate": 0.025,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sage_slug_3_3.png",
+      "inflate": 0.8,
+      "render": "emissive",
+      "pulse": 0.25
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/sage_slug_3_4",
+      "texture": "naruto:textures/look/mode/sage_slug_3_4.png",
+      "render": "translucent"
+    }
+  ]
+}

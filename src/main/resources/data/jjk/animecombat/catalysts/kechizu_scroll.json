@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Rot Technique: Kechizu",
+  "hint": "Holds all of Rot Technique: Kechizu. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:kechizu"
+    ],
+    "abilities": [
+      "jjk:kechizu/rot_spit",
+      "jjk:kechizu/crawling_lunge",
+      "jjk:kechizu/decay_pool",
+      "jjk:kechizu/gnash",
+      "jjk:kechizu/blood_splash",
+      "jjk:kechizu/wing_king_kechizu"
+    ],
+    "modes": []
+  }
+}

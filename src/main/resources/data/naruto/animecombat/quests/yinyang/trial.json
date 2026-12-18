@@ -1,0 +1,47 @@
+{
+  "name": "Onmyōton: Yin–Yang Release — Trial",
+  "description": "Prove you can wield Onmyōton: Yin–Yang Release.",
+  "prerequisites": [
+    "naruto:inton/trial",
+    "naruto:yoton_yang/trial"
+  ],
+  "requirements": {
+    "spirit": 18
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 22,
+      "description": "Reach 22 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:witch",
+      "count": 10,
+      "description": "Defeat 10 witchs"
+    },
+    {
+      "id": "use_inton",
+      "type": "use_ability",
+      "target": "naruto:inton/spirit_lash",
+      "count": 5,
+      "description": "Use Spirit Lash 5 times"
+    },
+    {
+      "id": "use_yoton_yang",
+      "type": "use_ability",
+      "target": "naruto:yoton_yang/vital_pulse",
+      "count": 5,
+      "description": "Use Vital Pulse 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

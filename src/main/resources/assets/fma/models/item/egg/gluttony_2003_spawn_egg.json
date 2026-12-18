@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "fma:item/egg/gluttony_2003_spawn_egg"
+  }
+}

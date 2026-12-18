@@ -1,0 +1,39 @@
+{
+  "loop": true,
+  "parts": [
+    {
+      "type": "aura",
+      "anchor": "source",
+      "radius": 0.7,
+      "height": 2.2,
+      "duration": 20,
+      "particle": "minecraft:flame",
+      "density": 4,
+      "follow": true
+    },
+    {
+      "type": "aura",
+      "anchor": "source",
+      "radius": 0.9,
+      "height": 2.4,
+      "duration": 20,
+      "particle": "minecraft:soul_fire_flame",
+      "density": 1,
+      "follow": true
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "offset": [
+        0,
+        0.05,
+        0
+      ],
+      "start_radius": 0.9,
+      "end_radius": 1.2,
+      "duration": 20,
+      "segments": 6,
+      "color": "#FFD166"
+    }
+  ]
+}

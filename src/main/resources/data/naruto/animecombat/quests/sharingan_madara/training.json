@@ -1,0 +1,34 @@
+{
+  "name": "Sharingan (Madara's Lineage): Eternal Mangekyō of the Founder — Training",
+  "description": "Drill the basics of Sharingan (Madara's Lineage): Eternal Mangekyō of the Founder.",
+  "prerequisites": [
+    "naruto:sharingan_madara/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:sharingan_madara/fire_release_majestic_destroyer_flame",
+      "count": 10,
+      "description": "Use Fire Release: Majestic Destroyer Flame 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:sharingan_madara/sharingan_genjutsu_beast_control",
+      "count": 6,
+      "description": "Use Sharingan Genjutsu: Beast Control 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

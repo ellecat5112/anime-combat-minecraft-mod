@@ -1,0 +1,12 @@
+{
+  "name": "Kenjaku (Vessel: Kaori Itadori)",
+  "description": "Special Grade — Body Swap: Kenjaku.",
+  "entity": "jjk:kenjaku_kaori",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

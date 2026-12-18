@@ -1,0 +1,16 @@
+{
+  "name": "Path of Queen of Curses",
+  "description": "Every step of Queen of Curses, from the trial to its mastery.",
+  "steps": [
+    "jjk:rika/trial",
+    "jjk:rika/training",
+    "jjk:rika/awakening",
+    "jjk:rika/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

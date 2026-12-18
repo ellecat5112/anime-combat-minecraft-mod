@@ -1,0 +1,34 @@
+{
+  "name": "Hohenheim: Living Philosopher's Stone — Training",
+  "description": "Drill the basics of Hohenheim: Living Philosopher's Stone.",
+  "prerequisites": [
+    "fma:hohenheim/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:hohenheim/instant_transmutation",
+      "count": 10,
+      "description": "Use Instant Transmutation 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:hohenheim/earth_lance",
+      "count": 6,
+      "description": "Use Earth Lance 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

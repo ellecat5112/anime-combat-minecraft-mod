@@ -1,0 +1,16 @@
+{
+  "name": "Path of Contract Re-creation",
+  "description": "Every step of Contract Re-creation, from the trial to its mastery.",
+  "steps": [
+    "jjk:reggie_star/trial",
+    "jjk:reggie_star/training",
+    "jjk:reggie_star/awakening",
+    "jjk:reggie_star/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

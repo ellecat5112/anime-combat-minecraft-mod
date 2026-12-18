@@ -1,0 +1,499 @@
+{
+  "name": "Tailed Beast: Son Gokū the Four-Tails",
+  "description": "The lava ape: Lava Release, monkey strength and molten rock.",
+  "icon": "minecraft:dragon_breath",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "naruto/beast",
+    "tier/3",
+    "palette/beast4"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:four_tails/trial"
+    },
+    {
+      "structure": "naruto:ruined_portal",
+      "hint": "Discover a Ruined Portal."
+    },
+    {
+      "boss": "naruto:son_goku",
+      "hint": "Defeat Son Gokū the Four-Tails (/function naruto:summon/son_goku)."
+    },
+    {
+      "craft": "naruto:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "lava_fist",
+      "name": "Lava Fist",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 18
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "fire_seconds": 5,
+        "knockback": 1.2,
+        "damage": 12,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:four_tails/lava_fist",
+      "tags": [
+        "palette/beast4",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:four_tails/trial"
+        },
+        {
+          "structure": "naruto:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        },
+        {
+          "boss": "naruto:son_goku",
+          "hint": "Defeat Son Gokū the Four-Tails (/function naruto:summon/son_goku)."
+        },
+        {
+          "craft": "naruto:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "magma_rain",
+      "name": "Magma Rain",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 27
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "fire_seconds": 5,
+        "damage": 4.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:four_tails/magma_rain",
+      "tags": [
+        "palette/beast4",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:four_tails/trial"
+        },
+        {
+          "structure": "naruto:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        },
+        {
+          "boss": "naruto:son_goku",
+          "hint": "Defeat Son Gokū the Four-Tails (/function naruto:summon/son_goku)."
+        },
+        {
+          "craft": "naruto:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "lava_globule",
+      "name": "Lava Globule",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 27.3
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "fire_seconds": 6,
+        "explode": 1,
+        "damage": 21.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:four_tails/lava_globule",
+      "tags": [
+        "palette/beast4",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:four_tails/training",
+          "hint": "Complete the quest 'Tailed Beast: Son Gokū the Four-Tails — Training'."
+        }
+      ]
+    },
+    {
+      "id": "volcanic_ground",
+      "name": "Volcanic Ground",
+      "requirements": {
+        "stamina": 58,
+        "hp": 32
+      },
+      "costs": {
+        "stamina": 45
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "fire_seconds": 5,
+        "damage": 3.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:four_tails/volcanic_ground",
+      "tags": [
+        "palette/beast4",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:four_tails/training",
+          "hint": "Complete the quest 'Tailed Beast: Son Gokū the Four-Tails — Training'."
+        }
+      ]
+    },
+    {
+      "id": "ape_roar",
+      "name": "Ape Roar",
+      "requirements": {
+        "stamina": 68,
+        "hp": 36
+      },
+      "costs": {
+        "stamina": 36
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 9,
+        "angle": 70,
+        "knockback": 1.8,
+        "damage": 15.8,
+        "scale_stamina": 0.012,
+        "effects": "weakness:3:0"
+      },
+      "vfx": "naruto:four_tails/ape_roar",
+      "tags": [
+        "palette/beast4",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:four_tails/awakening",
+          "hint": "Complete the quest 'Tailed Beast: Son Gokū the Four-Tails — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "lava_release_rubber_wall",
+      "name": "Lava Release: Rubber Wall",
+      "mode_stage": 1,
+      "requirements": {
+        "stamina": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "stamina": 10.8
+      },
+      "cooldown": 201,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 5,
+        "height": 5,
+        "duration": 100,
+        "block": "minecraft:magma_block",
+        "fire_seconds": 4,
+        "damage": 11.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:four_tails/lava_release_rubber_wall",
+      "tags": [
+        "palette/beast4",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:four_tails/awakening"
+        }
+      ]
+    },
+    {
+      "id": "lava_release_volcano",
+      "name": "Lava Release: Volcano",
+      "mode_stage": 2,
+      "requirements": {
+        "stamina": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "stamina": 12
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 7,
+        "launch": 0.5,
+        "fire_seconds": 8,
+        "explode": 2,
+        "damage": 44.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:four_tails/lava_release_volcano",
+      "tags": [
+        "palette/beast4",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:four_tails/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "great_ape_rampage",
+      "name": "Great Ape Rampage",
+      "mode_stage": 3,
+      "requirements": {
+        "stamina": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "stamina": 12
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 7,
+        "knockback": 2.2,
+        "fire_seconds": 6,
+        "damage": 43.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:four_tails/great_ape_rampage",
+      "tags": [
+        "palette/beast4",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:four_tails/stage_3"
+        }
+      ]
+    },
+    {
+      "id": "tailed_beast_ball_lava",
+      "name": "Tailed Beast Ball: Lava",
+      "mode_stage": 4,
+      "requirements": {
+        "stamina": 62,
+        "mode": 46
+      },
+      "costs": {
+        "mode": 42,
+        "stamina": 6
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 4,
+        "fire_seconds": 10,
+        "radius": 6,
+        "damage": 56,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:four_tails/tailed_beast_ball_lava",
+      "tags": [
+        "palette/beast4",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:four_tails/stage_4"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "jinchuriki_cloak",
+      "name": "Jinchūriki Cloak",
+      "requirements": {
+        "mode": 22,
+        "stamina": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 11
+        },
+        {
+          "stat": "hp",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        },
+        {
+          "stat": "hp",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:four_tails/mode_1_aura",
+      "enter_vfx": "naruto:four_tails/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:four_tails/awakening",
+          "hint": "Complete the quest 'Tailed Beast: Son Gokū the Four-Tails — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "version_1_lava_cloak",
+      "name": "Version 1: Lava Cloak",
+      "requirements": {
+        "mode": 30,
+        "stamina": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 20
+        },
+        {
+          "stat": "hp",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 12
+        },
+        {
+          "stat": "hp",
+          "add": 12
+        }
+      ],
+      "aura_vfx": "naruto:four_tails/mode_2_aura",
+      "enter_vfx": "naruto:four_tails/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:four_tails/stage_2",
+          "hint": "Complete the quest 'Tailed Beast: Son Gokū the Four-Tails — Version 1: Lava Cloak'."
+        }
+      ]
+    },
+    {
+      "id": "version_2",
+      "name": "Version 2",
+      "requirements": {
+        "mode": 38,
+        "stamina": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 29
+        },
+        {
+          "stat": "hp",
+          "add": 18
+        },
+        {
+          "stat": "defense",
+          "add": 18
+        },
+        {
+          "stat": "hp",
+          "add": 18
+        }
+      ],
+      "aura_vfx": "naruto:four_tails/mode_3_aura",
+      "enter_vfx": "naruto:four_tails/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:four_tails/stage_3",
+          "hint": "Complete the quest 'Tailed Beast: Son Gokū the Four-Tails — Version 2'."
+        }
+      ]
+    },
+    {
+      "id": "son_goku_full_release",
+      "name": "Son Gokū Full Release",
+      "requirements": {
+        "mode": 46,
+        "stamina": 64
+      },
+      "entry_cost": 50,
+      "drain": 7.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 38
+        },
+        {
+          "stat": "hp",
+          "add": 24
+        },
+        {
+          "stat": "defense",
+          "add": 24
+        },
+        {
+          "stat": "hp",
+          "add": 24
+        }
+      ],
+      "aura_vfx": "naruto:four_tails/mode_4_aura",
+      "enter_vfx": "naruto:four_tails/mode_4_enter",
+      "unlock": [
+        {
+          "quest": "naruto:four_tails/stage_4",
+          "hint": "Complete the quest 'Tailed Beast: Son Gokū the Four-Tails — Son Gokū Full Release'."
+        },
+        {
+          "boss": "naruto:son_goku",
+          "count": 2,
+          "hint": "Defeat Son Gokū the Four-Tails twice."
+        }
+      ]
+    }
+  ]
+}

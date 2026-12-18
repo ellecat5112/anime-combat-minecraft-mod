@@ -1,0 +1,12 @@
+{
+  "name": "Envy (True Form)",
+  "description": "Divine — Envy: The Shapeshifter.",
+  "entity": "fma:envy_true_form",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

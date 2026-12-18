@@ -1,0 +1,405 @@
+{
+  "name": "Order Release: Pure Law",
+  "description": "No page for this one exists. It is invented for this mod as the opposite of Chaos Release: Yang-bright chakra that imposes stillness, symmetry and law.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "defense": 65
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/4",
+    "palette/order"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:order_release/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    },
+    {
+      "craft": "naruto:craft_end_crystal",
+      "hint": "Craft a end crystal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "law_of_stillness",
+      "name": "Law of Stillness",
+      "requirements": {
+        "defense": 65
+      },
+      "costs": {
+        "stamina": 17.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 18.9,
+        "scale_defense": 0.012,
+        "effects": "slowness:3:3"
+      },
+      "vfx": "naruto:order_release/law_of_stillness",
+      "tags": [
+        "palette/order",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:order_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        },
+        {
+          "craft": "naruto:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "symmetry_barrier",
+      "name": "Symmetry Barrier",
+      "requirements": {
+        "defense": 69
+      },
+      "costs": {
+        "stamina": 42
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 3,
+        "duration": 80,
+        "block": "minecraft:quartz_block"
+      },
+      "vfx": "naruto:order_release/symmetry_barrier",
+      "tags": [
+        "palette/order",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:order_release/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        },
+        {
+          "craft": "naruto:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "judgement_pillar",
+      "name": "Judgement Pillar",
+      "requirements": {
+        "defense": 75
+      },
+      "costs": {
+        "stamina": 38.5
+      },
+      "cooldown": 90,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "pillar",
+        "range": 18,
+        "height": 3,
+        "duration": 60,
+        "launch": 1,
+        "block": "minecraft:quartz_pillar",
+        "damage": 15.7,
+        "scale_defense": 0.012
+      },
+      "vfx": "naruto:order_release/judgement_pillar",
+      "tags": [
+        "palette/order",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:order_release/training",
+          "hint": "Complete the quest 'Order Release: Pure Law — Training'."
+        }
+      ]
+    },
+    {
+      "id": "restoring_light",
+      "name": "Restoring Light",
+      "requirements": {
+        "defense": 83,
+        "spirit": 44
+      },
+      "costs": {
+        "stamina": 54.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 12,
+        "self_effects": "regeneration:8:1,resistance:6:0"
+      },
+      "vfx": "naruto:order_release/restoring_light",
+      "tags": [
+        "palette/order",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:order_release/training",
+          "hint": "Complete the quest 'Order Release: Pure Law — Training'."
+        }
+      ]
+    },
+    {
+      "id": "edict_wave",
+      "name": "Edict Wave",
+      "requirements": {
+        "defense": 93,
+        "spirit": 48
+      },
+      "costs": {
+        "stamina": 42
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 10,
+        "angle": 70,
+        "damage": 21.4,
+        "scale_defense": 0.012,
+        "effects": "weakness:5:0,slowness:3:2"
+      },
+      "vfx": "naruto:order_release/edict_wave",
+      "tags": [
+        "palette/order",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:order_release/awakening",
+          "hint": "Complete the quest 'Order Release: Pure Law — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "pillars_of_law",
+      "name": "Pillars of Law",
+      "mode_stage": 1,
+      "requirements": {
+        "defense": 77,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 26,
+        "stamina": 14
+      },
+      "cooldown": 158,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 21.8,
+        "radius": 5,
+        "height": 4,
+        "duration": 50,
+        "block": "minecraft:quartz_pillar",
+        "damage": 37.8,
+        "scale_defense": 0.012
+      },
+      "vfx": "naruto:order_release/pillars_of_law",
+      "tags": [
+        "palette/order",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:order_release/awakening"
+        }
+      ]
+    },
+    {
+      "id": "sanctuary",
+      "name": "Sanctuary",
+      "mode_stage": 2,
+      "requirements": {
+        "defense": 81,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 32,
+        "stamina": 15.4
+      },
+      "cooldown": 288,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 5,
+        "duration": 160,
+        "block": "minecraft:white_stained_glass"
+      },
+      "vfx": "naruto:order_release/sanctuary",
+      "tags": [
+        "palette/order",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:order_release/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "final_judgement",
+      "name": "Final Judgement",
+      "mode_stage": 3,
+      "requirements": {
+        "defense": 85,
+        "mode": 42
+      },
+      "costs": {
+        "mode": 38,
+        "stamina": 14
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 9,
+        "launch": 0.5,
+        "explode": 3,
+        "damage": 60,
+        "scale_defense": 0.012,
+        "effects": "glowing:10:0"
+      },
+      "vfx": "naruto:order_release/final_judgement",
+      "tags": [
+        "palette/order",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:order_release/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "order_release",
+      "name": "Order Release",
+      "requirements": {
+        "mode": 26,
+        "defense": 71
+      },
+      "entry_cost": 28,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 14
+        },
+        {
+          "stat": "spirit",
+          "add": 8
+        },
+        {
+          "stat": "defense",
+          "add": 8
+        },
+        {
+          "stat": "hp",
+          "add": 8
+        }
+      ],
+      "aura_vfx": "naruto:order_release/mode_1_aura",
+      "enter_vfx": "naruto:order_release/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:order_release/awakening",
+          "hint": "Complete the quest 'Order Release: Pure Law — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "golden_law",
+      "name": "Golden Law",
+      "requirements": {
+        "mode": 34,
+        "defense": 77
+      },
+      "entry_cost": 36,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 26
+        },
+        {
+          "stat": "spirit",
+          "add": 16
+        },
+        {
+          "stat": "defense",
+          "add": 16
+        },
+        {
+          "stat": "hp",
+          "add": 16
+        }
+      ],
+      "aura_vfx": "naruto:order_release/mode_2_aura",
+      "enter_vfx": "naruto:order_release/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:order_release/stage_2",
+          "hint": "Complete the quest 'Order Release: Pure Law — Golden Law'."
+        }
+      ]
+    },
+    {
+      "id": "absolute_order",
+      "name": "Absolute Order",
+      "requirements": {
+        "mode": 42,
+        "defense": 83
+      },
+      "entry_cost": 44,
+      "drain": 7,
+      "modifiers": [
+        {
+          "stat": "defense",
+          "add": 38
+        },
+        {
+          "stat": "spirit",
+          "add": 24
+        },
+        {
+          "stat": "defense",
+          "add": 24
+        },
+        {
+          "stat": "hp",
+          "add": 24
+        }
+      ],
+      "aura_vfx": "naruto:order_release/mode_3_aura",
+      "enter_vfx": "naruto:order_release/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:order_release/stage_3",
+          "hint": "Complete the quest 'Order Release: Pure Law — Absolute Order'."
+        }
+      ]
+    }
+  ]
+}

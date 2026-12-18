@@ -1,0 +1,15 @@
+{
+  "name": "Path of Philosopher's Stone",
+  "description": "Every step of Philosopher's Stone, from the trial to its mastery.",
+  "steps": [
+    "fma:philosophers_stone/trial",
+    "fma:philosophers_stone/training",
+    "fma:philosophers_stone/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Technique Scroll: Cursed Corpse: Mechamaru",
+  "hint": "Holds all of Cursed Corpse: Mechamaru. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:mechamaru"
+    ],
+    "abilities": [
+      "jjk:mechamaru/ultra_cannon",
+      "jjk:mechamaru/rocket_fist",
+      "jjk:mechamaru/sword_arm",
+      "jjk:mechamaru/missile_volley",
+      "jjk:mechamaru/thruster_dash",
+      "jjk:mechamaru/absolute_cannon",
+      "jjk:mechamaru/mode_absolute_ultra_cannon_barrage"
+    ],
+    "modes": [
+      "jjk:mechamaru/ultimate_mechamaru",
+      "jjk:mechamaru/mode_absolute"
+    ]
+  }
+}

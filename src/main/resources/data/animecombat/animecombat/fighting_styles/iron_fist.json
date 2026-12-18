@@ -1,0 +1,56 @@
+{
+  "name": "Iron Fist",
+  "description": "Grounded, heavy strikes and a sturdy guard. Slower, pricier dashes.",
+  "icon": "minecraft:iron_block",
+  "requirements": {
+    "hp": 14,
+    "defense": 12
+  },
+  "mobility": {
+    "dash_distance": 0.8,
+    "dash_cooldown": 1.2,
+    "dash_cost": 1.25,
+    "guard_reduction": 0.7,
+    "guard_move_speed": 0.4
+  },
+  "passives": [
+    {
+      "stat": "hp",
+      "add": 2
+    },
+    {
+      "stat": "defense",
+      "multiply": 0.1
+    }
+  ],
+  "combos": [
+    {
+      "id": "hammer_chain",
+      "steps": [
+        {
+          "input": "heavy",
+          "damage": 1.3,
+          "window": 16,
+          "vfx": "animecombat:combo/heavy_slash"
+        },
+        {
+          "input": "heavy",
+          "damage": 1.5,
+          "window": 16,
+          "vfx": "animecombat:combo/heavy_slash"
+        },
+        {
+          "input": "guard",
+          "damage": 0.0,
+          "window": 10
+        },
+        {
+          "input": "heavy",
+          "damage": 2.2,
+          "window": 18,
+          "vfx": "animecombat:combo/iron_finisher"
+        }
+      ]
+    }
+  ]
+}

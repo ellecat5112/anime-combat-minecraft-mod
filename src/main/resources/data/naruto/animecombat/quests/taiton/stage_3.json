@@ -1,0 +1,43 @@
+{
+  "name": "Taiton: Typhoon Release — Living Typhoon",
+  "description": "Push Taiton: Typhoon Release's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:taiton/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:taiton/eye_of_the_storm",
+      "count": 3,
+      "description": "Enter Eye of the Storm 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:taiton/typhoon_pillar",
+      "count": 5,
+      "description": "Use Typhoon Pillar 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 34,
+      "description": "Reach 34 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

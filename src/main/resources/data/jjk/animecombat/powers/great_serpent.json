@@ -1,0 +1,213 @@
+{
+  "name": "Great Serpent",
+  "description": "A huge serpent of the Ten Shadows that bursts up from the ground beneath its prey.",
+  "icon": "minecraft:black_dye",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "jjk/shikigami",
+    "tier/3",
+    "palette/shadow"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:great_serpent/trial",
+      "hint": "Complete the quest 'Great Serpent — Trial'."
+    },
+    {
+      "structure": "jjk:stronghold",
+      "hint": "Discover a Stronghold."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "ambush",
+      "name": "Ambush",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 39
+      },
+      "cooldown": 84,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 26,
+        "radius": 4.1,
+        "launch": 1,
+        "damage": 18.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:great_serpent/ambush",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:great_serpent/trial",
+          "hint": "Complete the quest 'Great Serpent — Trial'."
+        },
+        {
+          "structure": "jjk:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "constrict",
+      "name": "Constrict",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 36
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:black_concrete",
+        "damage": 6.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:great_serpent/constrict",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:great_serpent/trial",
+          "hint": "Complete the quest 'Great Serpent — Trial'."
+        },
+        {
+          "structure": "jjk:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "fangs",
+      "name": "Fangs",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 24
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 13.9,
+        "scale_stamina": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "jjk:great_serpent/fangs",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:great_serpent/training",
+          "hint": "Complete the quest 'Great Serpent — Training'."
+        }
+      ]
+    },
+    {
+      "id": "tail_sweep",
+      "name": "Tail Sweep",
+      "requirements": {
+        "stamina": 58,
+        "hp": 32
+      },
+      "costs": {
+        "stamina": 33
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 70,
+        "knockback": 1.4,
+        "damage": 14.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:great_serpent/tail_sweep",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:great_serpent/training",
+          "hint": "Complete the quest 'Great Serpent — Training'."
+        }
+      ]
+    },
+    {
+      "id": "burrow",
+      "name": "Burrow",
+      "requirements": {
+        "stamina": 68,
+        "hp": 36
+      },
+      "costs": {
+        "stamina": 33
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 10.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:great_serpent/burrow",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:great_serpent/awakening",
+          "hint": "Complete the quest 'Great Serpent — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "serpent_s_jaws",
+      "name": "Serpent's Jaws",
+      "requirements": {
+        "stamina": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 4.8,
+        "launch": 1.2,
+        "damage": 40,
+        "scale_stamina": 0.012,
+        "effects": "poison:4:0"
+      },
+      "vfx": "jjk:great_serpent/serpent_s_jaws",
+      "tags": [
+        "category/shikigami",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:great_serpent/mastery",
+          "hint": "Complete the quest 'Great Serpent — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

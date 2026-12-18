@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Projection Sorcery: Naoya",
+  "hint": "Holds all of Projection Sorcery: Naoya. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:naoya_zenin"
+    ],
+    "abilities": [
+      "jjk:naoya_zenin/frame_lock",
+      "jjk:naoya_zenin/afterimage",
+      "jjk:naoya_zenin/mach_strike",
+      "jjk:naoya_zenin/flurry",
+      "jjk:naoya_zenin/kick",
+      "jjk:naoya_zenin/frame_perfect_combo"
+    ],
+    "modes": []
+  }
+}

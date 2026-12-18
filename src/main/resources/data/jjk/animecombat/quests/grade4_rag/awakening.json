@@ -1,0 +1,40 @@
+{
+  "name": "Fluttering Grudge — Awakening",
+  "description": "Draw out the rest of Fluttering Grudge.",
+  "prerequisites": [
+    "jjk:grade4_rag/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:grade4_rag/drift",
+      "count": 5,
+      "description": "Use Drift 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:grade4_rag/shiver",
+      "count": 5,
+      "description": "Use Shiver 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 14,
+      "description": "Reach 14 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

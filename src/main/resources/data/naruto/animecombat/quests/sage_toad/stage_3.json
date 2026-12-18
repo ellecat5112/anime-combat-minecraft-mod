@@ -1,0 +1,43 @@
+{
+  "name": "Senjutsu: Mount Myōboku Toad Sage — Toad Sage Fusion",
+  "description": "Push Senjutsu: Mount Myōboku Toad Sage's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:sage_toad/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:sage_toad/perfect_sage_mode",
+      "count": 3,
+      "description": "Enter Perfect Sage Mode 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:sage_toad/sage_art_massive_rasengan_barrage",
+      "count": 5,
+      "description": "Use Sage Art: Massive Rasengan Barrage 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 58,
+      "description": "Reach 58 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 38,
+      "description": "Reach 38 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 9
+    }
+  ]
+}

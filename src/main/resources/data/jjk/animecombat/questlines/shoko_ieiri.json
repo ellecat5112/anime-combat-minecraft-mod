@@ -1,0 +1,16 @@
+{
+  "name": "Path of Reverse Cursed Technique",
+  "description": "Every step of Reverse Cursed Technique: Healer, from the trial to its mastery.",
+  "steps": [
+    "jjk:shoko_ieiri/trial",
+    "jjk:shoko_ieiri/training",
+    "jjk:shoko_ieiri/awakening",
+    "jjk:shoko_ieiri/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

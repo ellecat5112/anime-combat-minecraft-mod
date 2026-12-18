@@ -1,0 +1,47 @@
+{
+  "name": "Taiton: Typhoon Release — Awakening",
+  "description": "Awaken the first stage of Taiton: Typhoon Release's Mode.",
+  "prerequisites": [
+    "naruto:taiton/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:taiton/typhoon_wall",
+      "count": 5,
+      "description": "Use Typhoon Wall 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:taiton/cyclone_kick",
+      "count": 5,
+      "description": "Use Cyclone Kick 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:phantom",
+      "count": 12,
+      "description": "Defeat 12 phantoms"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

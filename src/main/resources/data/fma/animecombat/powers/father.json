@@ -1,0 +1,430 @@
+{
+  "name": "Father: The Dwarf in the Flask",
+  "description": "Born in a flask from Hohenheim's blood in the city of Xerxes, he became a body by making a whole nation into a philosopher's stone. He transmutes without circle or clap, and can still the earth itself so that no one else's alchemy works near him.",
+  "icon": "minecraft:redstone",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "fma/homunculus",
+    "tier/4",
+    "palette/father",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:father/trial",
+      "hint": "Complete the quest 'Father: The Dwarf in the Flask — Trial'."
+    },
+    {
+      "structure": "fma:ancient_city",
+      "hint": "Discover a Ancient City."
+    },
+    {
+      "boss": "fma:father",
+      "hint": "Defeat Father (/function fma:summon/father)."
+    },
+    {
+      "craft": "fma:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "circleless_transmutation",
+      "name": "Circleless Transmutation",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 2,
+        "height": 3,
+        "duration": 50,
+        "block": "minecraft:stone",
+        "damage": 13.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:father/circleless_transmutation",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:father/trial",
+          "hint": "Complete the quest 'Father: The Dwarf in the Flask — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "fma:father",
+          "hint": "Defeat Father (/function fma:summon/father)."
+        },
+        {
+          "craft": "fma:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "alchemic_lightning",
+      "name": "Alchemic Lightning",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 45.5
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 22.7,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:0"
+      },
+      "vfx": "fma:father/alchemic_lightning",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:father/trial",
+          "hint": "Complete the quest 'Father: The Dwarf in the Flask — Trial'."
+        },
+        {
+          "structure": "fma:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "fma:father",
+          "hint": "Defeat Father (/function fma:summon/father)."
+        },
+        {
+          "craft": "fma:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "alchemy_suppression",
+      "name": "Alchemy Suppression",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 49
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 8,
+        "duration": 100,
+        "interval": 20,
+        "damage": 4.7,
+        "scale_spirit": 0.012,
+        "effects": "weakness:4:0,mining_fatigue:4:0"
+      },
+      "vfx": "fma:father/alchemy_suppression",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:father/training",
+          "hint": "Complete the quest 'Father: The Dwarf in the Flask — Training'."
+        }
+      ]
+    },
+    {
+      "id": "stone_barrier",
+      "name": "Stone Barrier",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 49
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 3,
+        "duration": 80,
+        "block": "minecraft:gold_block"
+      },
+      "vfx": "fma:father/stone_barrier",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:father/training",
+          "hint": "Complete the quest 'Father: The Dwarf in the Flask — Training'."
+        }
+      ]
+    },
+    {
+      "id": "shockwave",
+      "name": "Shockwave",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 78.4
+      },
+      "cooldown": 96,
+      "behavior": "animecombat:repulse",
+      "params": {
+        "range": 35.4,
+        "radius": 4.8,
+        "knockback": 2.6,
+        "launch": 0.6,
+        "damage": 39.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:father/shockwave",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:father/awakening",
+          "hint": "Complete the quest 'Father: The Dwarf in the Flask — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "souls_for_fuel",
+      "name": "Souls for Fuel",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 57.8
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 24
+      },
+      "vfx": "fma:father/souls_for_fuel",
+      "tags": [
+        "category/homunculus"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:father/awakening",
+          "hint": "Complete the quest 'Father: The Dwarf in the Flask — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "miniature_sun",
+      "name": "Miniature Sun",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 77,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 26,
+        "spirit": 7
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 3,
+        "fire_seconds": 6,
+        "damage": 52.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:father/miniature_sun",
+      "tags": [
+        "category/homunculus",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:father/awakening"
+        }
+      ]
+    },
+    {
+      "id": "absolute_restraint",
+      "name": "Absolute Restraint",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 77,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 26,
+        "spirit": 15.4
+      },
+      "cooldown": 192,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:black_concrete",
+        "damage": 14.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:father/absolute_restraint",
+      "tags": [
+        "category/homunculus",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:father/awakening"
+        }
+      ]
+    },
+    {
+      "id": "gravity_well",
+      "name": "Gravity Well",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 81,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 32,
+        "spirit": 15.4
+      },
+      "cooldown": 172,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 27.2,
+        "radius": 10,
+        "duration": 80,
+        "pull": 0.7,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:father/gravity_well",
+      "tags": [
+        "category/homunculus",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:father/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "hand_of_god",
+      "name": "Hand of God",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 81,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 32,
+        "spirit": 12.6
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 10,
+        "radius": 8,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:father/hand_of_god",
+      "tags": [
+        "category/homunculus",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:father/stage_2"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "vessel_of_god",
+      "name": "Vessel of God",
+      "requirements": {
+        "mode": 26,
+        "spirit": 71
+      },
+      "entry_cost": 28,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 14.0
+        },
+        {
+          "stat": "hp",
+          "add": 10.0
+        },
+        {
+          "stat": "defense",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "fma:father/mode_1_aura",
+      "enter_vfx": "fma:father/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "fma:father/awakening"
+        }
+      ]
+    },
+    {
+      "id": "god",
+      "name": "God",
+      "requirements": {
+        "mode": 34,
+        "spirit": 77
+      },
+      "entry_cost": 36,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 24.0
+        },
+        {
+          "stat": "hp",
+          "add": 16.0
+        },
+        {
+          "stat": "defense",
+          "add": 14.0
+        }
+      ],
+      "aura_vfx": "fma:father/mode_2_aura",
+      "enter_vfx": "fma:father/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "fma:father/stage_2"
+        }
+      ]
+    }
+  ]
+}

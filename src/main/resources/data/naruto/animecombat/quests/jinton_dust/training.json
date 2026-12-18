@@ -1,0 +1,34 @@
+{
+  "name": "Jinton: Dust Release — Training",
+  "description": "Drill the basics of Jinton: Dust Release.",
+  "prerequisites": [
+    "naruto:jinton_dust/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:jinton_dust/detachment_of_the_primitive_world",
+      "count": 10,
+      "description": "Use Detachment of the Primitive World 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:jinton_dust/dust_cube",
+      "count": 6,
+      "description": "Use Dust Cube 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "jjk:textures/look/armor/heian_king_kimono_0.png",
+      "inflate": 0.34,
+      "render": "cutout"
+    },
+    {
+      "kind": "rig",
+      "rig": "jjk:rigs/armor/heian_king_kimono_1",
+      "texture": "jjk:textures/look/armor/heian_king_kimono_1.png",
+      "render": "cutout"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "name": "Blood Manipulation: Kamo",
+  "description": "Noritoshi Kamo, heir of the Kamo clan, shapes his own blood — stored in bags — into arrows and armour.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/blood"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:noritoshi_kamo/trial",
+      "hint": "Complete the quest 'Blood Manipulation: Kamo — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "blood_arrow",
+      "name": "Blood Arrow",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "pierce": 1,
+        "damage": 14,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:noritoshi_kamo/blood_arrow",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:noritoshi_kamo/trial",
+          "hint": "Complete the quest 'Blood Manipulation: Kamo — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "piercing_blood",
+      "name": "Piercing Blood",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 32,
+        "width": 0.8,
+        "damage": 13,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:noritoshi_kamo/piercing_blood",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:noritoshi_kamo/trial",
+          "hint": "Complete the quest 'Blood Manipulation: Kamo — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "flowing_red_scale",
+      "name": "Flowing Red Scale",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 43.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:10:1,strength:10:1"
+      },
+      "vfx": "jjk:noritoshi_kamo/flowing_red_scale",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:noritoshi_kamo/training",
+          "hint": "Complete the quest 'Blood Manipulation: Kamo — Training'."
+        }
+      ]
+    },
+    {
+      "id": "convergence",
+      "name": "Convergence",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 29.2
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 3.8,
+        "knockback": 0.6,
+        "damage": 11.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:noritoshi_kamo/convergence",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:noritoshi_kamo/training",
+          "hint": "Complete the quest 'Blood Manipulation: Kamo — Training'."
+        }
+      ]
+    },
+    {
+      "id": "blood_volley",
+      "name": "Blood Volley",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 5,
+        "spread": 24,
+        "range": 24,
+        "damage": 5.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:noritoshi_kamo/blood_volley",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:noritoshi_kamo/awakening",
+          "hint": "Complete the quest 'Blood Manipulation: Kamo — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "flowing_red_scale_stack",
+      "name": "Flowing Red Scale: Stack",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 32.6,
+        "pierce": 1,
+        "damage": 12.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:noritoshi_kamo/flowing_red_scale_stack",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:noritoshi_kamo/mastery",
+          "hint": "Complete the quest 'Blood Manipulation: Kamo — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

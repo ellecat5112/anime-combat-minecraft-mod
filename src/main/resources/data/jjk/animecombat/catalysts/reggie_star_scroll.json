@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Contract Re-creation",
+  "hint": "Holds all of Contract Re-creation. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:reggie_star"
+    ],
+    "abilities": [
+      "jjk:reggie_star/receipt_truck",
+      "jjk:reggie_star/receipt_knives",
+      "jjk:reggie_star/receipt_water_tank",
+      "jjk:reggie_star/receipt_barrier",
+      "jjk:reggie_star/receipt_fire",
+      "jjk:reggie_star/receipt_storm"
+    ],
+    "modes": []
+  }
+}

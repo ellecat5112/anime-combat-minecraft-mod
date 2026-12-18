@@ -1,0 +1,78 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:block.bone_block.place",
+      "volume": 1.0,
+      "pitch": 0.9,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "ring",
+      "anchor": "origin",
+      "offset": [
+        0,
+        0.1,
+        0
+      ],
+      "start_radius": 0.4,
+      "end_radius": 6.5,
+      "duration": 8,
+      "segments": 36,
+      "color": "#6B5A3A"
+    },
+    {
+      "type": "burst",
+      "anchor": "origin",
+      "offset": [
+        0,
+        0.5,
+        0
+      ],
+      "particle": "minecraft:ash",
+      "count": 31,
+      "spread": 2.4,
+      "speed": 0.25
+    },
+    {
+      "type": "aura",
+      "anchor": "origin",
+      "radius": 6,
+      "height": 1.2,
+      "duration": 20,
+      "particle": "minecraft:mycelium",
+      "density": 5,
+      "follow": false,
+      "color": "#D8C89A"
+    },
+    {
+      "type": "aura",
+      "anchor": "origin",
+      "radius": 3.6,
+      "height": 0.6,
+      "duration": 20,
+      "particle": "minecraft:ash",
+      "density": 3,
+      "follow": false
+    },
+    {
+      "type": "sound",
+      "anchor": "origin",
+      "delay": 1,
+      "sound": "minecraft:entity.skeleton.step",
+      "volume": 1.0,
+      "pitch": 0.9,
+      "pitch_variance": 0.15
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.22,
+      "shake_ticks": 8,
+      "fov_punch": 0.05,
+      "hitstop": 1,
+      "radius": 12
+    }
+  ]
+}

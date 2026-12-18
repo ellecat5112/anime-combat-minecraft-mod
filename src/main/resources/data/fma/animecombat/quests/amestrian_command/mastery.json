@@ -1,0 +1,36 @@
+{
+  "name": "Amestrian High Command — Mastery",
+  "description": "Master Amestrian High Command and unlock its ultimate technique: Martial Law.",
+  "prerequisites": [
+    "fma:amestrian_command/training"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:amestrian_command/flash_grenade",
+      "count": 5,
+      "description": "Use Flash Grenade 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "fma:spar",
+      "count": 3,
+      "description": "Spar with alchemists or soldiers until they yield (3)"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

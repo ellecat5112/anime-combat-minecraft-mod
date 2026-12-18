@@ -1,0 +1,40 @@
+{
+  "name": "Blood Manipulation: Kamo — Awakening",
+  "description": "Draw out the rest of Blood Manipulation: Kamo.",
+  "prerequisites": [
+    "jjk:noritoshi_kamo/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:noritoshi_kamo/flowing_red_scale",
+      "count": 5,
+      "description": "Use Flowing Red Scale 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:noritoshi_kamo/convergence",
+      "count": 5,
+      "description": "Use Convergence 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

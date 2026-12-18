@@ -1,0 +1,16 @@
+{
+  "name": "Path of Black Rope Dance",
+  "description": "Every step of Black Rope Dance, from the trial to its mastery.",
+  "steps": [
+    "jjk:miguel/trial",
+    "jjk:miguel/training",
+    "jjk:miguel/awakening",
+    "jjk:miguel/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

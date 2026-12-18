@@ -1,0 +1,43 @@
+{
+  "name": "Senjutsu: Shikkotsu Forest Slug Sage — Great Slug Sage",
+  "description": "Push Senjutsu: Shikkotsu Forest Slug Sage's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:sage_slug/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:sage_slug/katsuyu_s_blessing",
+      "count": 3,
+      "description": "Enter Katsuyu's Blessing 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:sage_slug/mass_healing_network",
+      "count": 5,
+      "description": "Use Mass Healing Network 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 58,
+      "description": "Reach 58 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 38,
+      "description": "Reach 38 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 9
+    }
+  ]
+}

@@ -1,0 +1,422 @@
+{
+  "name": "Senjutsu: Six Paths Sage Mode",
+  "description": "The Sage of Six Paths' power: Truth-Seeking Balls, flight and the creation of all things.",
+  "icon": "minecraft:verdant_froglight",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "naruto/sage",
+    "tier/4",
+    "palette/sixpaths"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:sage_sixpaths/trial"
+    },
+    {
+      "structure": "naruto:end_city",
+      "hint": "Discover a End City."
+    },
+    {
+      "boss": "naruto:ten_tails",
+      "hint": "Defeat The Ten-Tails (/function naruto:summon/ten_tails)."
+    },
+    {
+      "craft": "naruto:craft_end_crystal",
+      "hint": "Craft a end crystal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "truth_seeking_ball",
+      "name": "Truth-Seeking Ball",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 22.8
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "pierce": 1,
+        "explode": 1.5,
+        "damage": 24.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sage_sixpaths/truth_seeking_ball",
+      "tags": [
+        "palette/sixpaths",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_sixpaths/trial"
+        },
+        {
+          "structure": "naruto:end_city",
+          "hint": "Discover a End City."
+        },
+        {
+          "boss": "naruto:ten_tails",
+          "hint": "Defeat The Ten-Tails (/function naruto:summon/ten_tails)."
+        },
+        {
+          "craft": "naruto:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "six_paths_flight",
+      "name": "Six Paths Flight",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 47.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "slow_falling:15:0,speed:15:2,jump_boost:15:2"
+      },
+      "vfx": "naruto:sage_sixpaths/six_paths_flight",
+      "tags": [
+        "palette/sixpaths",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_sixpaths/trial"
+        },
+        {
+          "structure": "naruto:end_city",
+          "hint": "Discover a End City."
+        },
+        {
+          "boss": "naruto:ten_tails",
+          "hint": "Defeat The Ten-Tails (/function naruto:summon/ten_tails)."
+        },
+        {
+          "craft": "naruto:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "truth_seeking_shield",
+      "name": "Truth-Seeking Shield",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 45.5
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 3,
+        "duration": 80,
+        "block": "minecraft:black_concrete"
+      },
+      "vfx": "naruto:sage_sixpaths/truth_seeking_shield",
+      "tags": [
+        "palette/sixpaths",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_sixpaths/training",
+          "hint": "Complete the quest 'Senjutsu: Six Paths Sage Mode — Training'."
+        }
+      ]
+    },
+    {
+      "id": "yinyang_staff",
+      "name": "Yin–Yang Staff",
+      "requirements": {
+        "spirit": 83,
+        "mode": 44
+      },
+      "costs": {
+        "spirit": 41,
+        "stamina": 14
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 1.4,
+        "damage": 26.1,
+        "scale_spirit": 0.012,
+        "effects": "wither:2:0"
+      },
+      "vfx": "naruto:sage_sixpaths/yinyang_staff",
+      "tags": [
+        "palette/sixpaths",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_sixpaths/training",
+          "hint": "Complete the quest 'Senjutsu: Six Paths Sage Mode — Training'."
+        }
+      ]
+    },
+    {
+      "id": "six_paths_rasengan",
+      "name": "Six Paths Rasengan",
+      "requirements": {
+        "spirit": 93,
+        "mode": 48
+      },
+      "costs": {
+        "spirit": 63.7
+      },
+      "cooldown": 84,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 26,
+        "radius": 4,
+        "launch": 0.5,
+        "explode": 2,
+        "damage": 32.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sage_sixpaths/six_paths_rasengan",
+      "tags": [
+        "palette/sixpaths",
+        "category/sage"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_sixpaths/awakening",
+          "hint": "Complete the quest 'Senjutsu: Six Paths Sage Mode — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "truth_seeking_barrage",
+      "name": "Truth-Seeking Barrage",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 77,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 26,
+        "spirit": 11.2
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 9,
+        "spread": 24,
+        "range": 32.6,
+        "explode": 1,
+        "pierce": 1,
+        "damage": 16.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:sage_sixpaths/truth_seeking_barrage",
+      "tags": [
+        "palette/sixpaths",
+        "category/sage",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_sixpaths/awakening"
+        }
+      ]
+    },
+    {
+      "id": "six_paths_ultra_big_ball_rasenshuriken",
+      "name": "Six Paths: Ultra-Big Ball Rasenshuriken",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 81,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 32,
+        "spirit": 7
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 4,
+        "radius": 6,
+        "damage": 60,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:3"
+      },
+      "vfx": "naruto:sage_sixpaths/six_paths_ultra_big_ball_rasenshuriken",
+      "tags": [
+        "palette/sixpaths",
+        "category/sage",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_sixpaths/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "six_paths_chibaku_tensei",
+      "name": "Six Paths: Chibaku Tensei",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 85,
+        "mode": 42
+      },
+      "costs": {
+        "mode": 38,
+        "spirit": 15.4
+      },
+      "cooldown": 172,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 27.2,
+        "radius": 9,
+        "duration": 80,
+        "pull": 0.4,
+        "damage": 38.9,
+        "scale_spirit": 0.012,
+        "effects": "levitation:3:0"
+      },
+      "vfx": "naruto:sage_sixpaths/six_paths_chibaku_tensei",
+      "tags": [
+        "palette/sixpaths",
+        "category/sage",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:sage_sixpaths/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "six_paths_sage_mode",
+      "name": "Six Paths Sage Mode",
+      "requirements": {
+        "mode": 26,
+        "spirit": 71
+      },
+      "entry_cost": 28,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 40.0
+        },
+        {
+          "stat": "mode",
+          "add": 20.0
+        },
+        {
+          "stat": "defense",
+          "add": 16.0
+        },
+        {
+          "stat": "hp",
+          "add": 16.0
+        }
+      ],
+      "aura_vfx": "naruto:sage_sixpaths/mode_1_aura",
+      "enter_vfx": "naruto:sage_sixpaths/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sage_sixpaths/awakening",
+          "hint": "Complete the quest 'Senjutsu: Six Paths Sage Mode — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "six_paths_chakra_mode",
+      "name": "Six Paths Chakra Mode",
+      "requirements": {
+        "mode": 34,
+        "spirit": 77
+      },
+      "entry_cost": 36,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 55.0
+        },
+        {
+          "stat": "mode",
+          "add": 30.0
+        },
+        {
+          "stat": "defense",
+          "add": 22.0
+        },
+        {
+          "stat": "hp",
+          "add": 22.0
+        }
+      ],
+      "aura_vfx": "naruto:sage_sixpaths/mode_2_aura",
+      "enter_vfx": "naruto:sage_sixpaths/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sage_sixpaths/stage_2",
+          "hint": "Complete the quest 'Senjutsu: Six Paths Sage Mode — Six Paths Chakra Mode'."
+        }
+      ]
+    },
+    {
+      "id": "sage_of_six_paths",
+      "name": "Sage of Six Paths",
+      "requirements": {
+        "mode": 42,
+        "spirit": 83
+      },
+      "entry_cost": 44,
+      "drain": 7,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 70.0
+        },
+        {
+          "stat": "mode",
+          "add": 40.0
+        },
+        {
+          "stat": "defense",
+          "add": 30.0
+        },
+        {
+          "stat": "hp",
+          "add": 30.0
+        }
+      ],
+      "aura_vfx": "naruto:sage_sixpaths/mode_3_aura",
+      "enter_vfx": "naruto:sage_sixpaths/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:sage_sixpaths/stage_3",
+          "hint": "Complete the quest 'Senjutsu: Six Paths Sage Mode — Sage of Six Paths'."
+        },
+        {
+          "boss": "naruto:ten_tails",
+          "count": 2,
+          "hint": "Defeat The Ten-Tails twice."
+        }
+      ]
+    }
+  ]
+}

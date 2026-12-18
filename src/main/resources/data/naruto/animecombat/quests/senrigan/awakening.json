@@ -1,0 +1,47 @@
+{
+  "name": "Senrigan: Clairvoyant Eye — Awakening",
+  "description": "Awaken the first stage of Senrigan: Clairvoyant Eye's Mode.",
+  "prerequisites": [
+    "naruto:senrigan/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:senrigan/marking_gaze",
+      "count": 5,
+      "description": "Use Marking Gaze 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:senrigan/precognitive_counter",
+      "count": 5,
+      "description": "Use Precognitive Counter 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:phantom",
+      "count": 12,
+      "description": "Defeat 12 phantoms"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Jujutsu: Curse Techniques — Awakening",
+  "description": "Awaken the first stage of Jujutsu: Curse Techniques's Mode.",
+  "prerequisites": [
+    "naruto:jujutsu/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:jujutsu/hex_circle",
+      "count": 5,
+      "description": "Use Hex Circle 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:jujutsu/death_ruling_possessed_blood",
+      "count": 5,
+      "description": "Use Death Ruling Possessed Blood 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:witch",
+      "count": 12,
+      "description": "Defeat 12 witchs"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

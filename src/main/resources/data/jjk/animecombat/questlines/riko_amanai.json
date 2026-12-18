@@ -1,0 +1,16 @@
+{
+  "name": "Path of Star Plasma Vessel",
+  "description": "Every step of Star Plasma Vessel, from the trial to its mastery.",
+  "steps": [
+    "jjk:riko_amanai/trial",
+    "jjk:riko_amanai/training",
+    "jjk:riko_amanai/awakening",
+    "jjk:riko_amanai/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

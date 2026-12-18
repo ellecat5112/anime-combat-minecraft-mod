@@ -1,0 +1,16 @@
+{
+  "name": "Path of Sumo",
+  "description": "Every step of Sumo, from the trial to its mastery.",
+  "steps": [
+    "jjk:rokujushi_miyo/trial",
+    "jjk:rokujushi_miyo/training",
+    "jjk:rokujushi_miyo/awakening",
+    "jjk:rokujushi_miyo/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

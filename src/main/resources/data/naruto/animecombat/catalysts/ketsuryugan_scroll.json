@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Ketsuryūgan: Blood Dragon Eye",
+  "hint": "A sealed scroll holding all of Ketsuryūgan: Blood Dragon Eye. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:ketsuryugan"
+    ],
+    "abilities": [
+      "naruto:ketsuryugan/blood_gaze",
+      "naruto:ketsuryugan/blood_needles",
+      "naruto:ketsuryugan/blood_mist",
+      "naruto:ketsuryugan/crimson_bind",
+      "naruto:ketsuryugan/haemorrhage",
+      "naruto:ketsuryugan/blood_dragon_explosion",
+      "naruto:ketsuryugan/crimson_nightmare",
+      "naruto:ketsuryugan/blood_tide"
+    ],
+    "modes": [
+      "naruto:ketsuryugan/ketsuryugan",
+      "naruto:ketsuryugan/chinoike_awakening",
+      "naruto:ketsuryugan/blood_dragon"
+    ]
+  }
+}

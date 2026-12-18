@@ -1,0 +1,29 @@
+{
+  "name": "Max Elephant — Mastery",
+  "description": "Master Max Elephant and unlock its ultimate technique: Deluge.",
+  "prerequisites": [
+    "jjk:max_elephant/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:max_elephant/flood",
+      "count": 5,
+      "description": "Use Flood 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

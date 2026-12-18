@@ -1,0 +1,205 @@
+{
+  "name": "Rika: Yuta's Partner",
+  "description": "Rika, manifested by Yuta for a few minutes at a time to fight at his side.",
+  "icon": "minecraft:black_dye",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/shikigami",
+    "tier/4",
+    "palette/cursed"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:rika_summon/trial",
+      "hint": "Complete the quest 'Rika: Yuta's Partner — Trial'."
+    },
+    {
+      "structure": "jjk:stronghold",
+      "hint": "Discover a Stronghold."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "rika_s_fist",
+      "name": "Rika's Fist",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 28
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 70,
+        "damage": 37.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:rika_summon/rika_s_fist",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rika_summon/trial",
+          "hint": "Complete the quest 'Rika: Yuta's Partner — Trial'."
+        },
+        {
+          "structure": "jjk:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "cursed_beam",
+      "name": "Cursed Beam",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 45.5
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "damage": 22.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:rika_summon/cursed_beam",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rika_summon/trial",
+          "hint": "Complete the quest 'Rika: Yuta's Partner — Trial'."
+        },
+        {
+          "structure": "jjk:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "shield_yuta",
+      "name": "Shield Yuta",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 50.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 20
+      },
+      "vfx": "jjk:rika_summon/shield_yuta",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rika_summon/training",
+          "hint": "Complete the quest 'Rika: Yuta's Partner — Training'."
+        }
+      ]
+    },
+    {
+      "id": "fury",
+      "name": "Fury",
+      "requirements": {
+        "spirit": 83,
+        "hp": 44
+      },
+      "costs": {
+        "spirit": 59.1
+      },
+      "cooldown": 96,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5.3,
+        "knockback": 1.6,
+        "damage": 26.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:rika_summon/fury",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rika_summon/training",
+          "hint": "Complete the quest 'Rika: Yuta's Partner — Training'."
+        }
+      ]
+    },
+    {
+      "id": "grab",
+      "name": "Grab",
+      "requirements": {
+        "spirit": 93,
+        "hp": 48
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "damage": 10.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:rika_summon/grab",
+      "tags": [
+        "category/shikigami"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rika_summon/awakening",
+          "hint": "Complete the quest 'Rika: Yuta's Partner — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "rika_unleashed",
+      "name": "Rika Unleashed",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:rika_summon/rika_unleashed",
+      "tags": [
+        "category/shikigami",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rika_summon/mastery",
+          "hint": "Complete the quest 'Rika: Yuta's Partner — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

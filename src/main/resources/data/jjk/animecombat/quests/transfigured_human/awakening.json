@@ -1,0 +1,40 @@
+{
+  "name": "Mutated Soul — Awakening",
+  "description": "Draw out the rest of Mutated Soul.",
+  "prerequisites": [
+    "jjk:transfigured_human/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:transfigured_human/wail",
+      "count": 5,
+      "description": "Use Wail 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:transfigured_human/spasm",
+      "count": 5,
+      "description": "Use Spasm 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 14,
+      "description": "Reach 14 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

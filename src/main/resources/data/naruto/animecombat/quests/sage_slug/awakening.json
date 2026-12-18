@@ -1,0 +1,47 @@
+{
+  "name": "Senjutsu: Shikkotsu Forest Slug Sage — Awakening",
+  "description": "Awaken the first stage of Senjutsu: Shikkotsu Forest Slug Sage's Mode.",
+  "prerequisites": [
+    "naruto:sage_slug/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:sage_slug/slug_split_healing",
+      "count": 5,
+      "description": "Use Slug Split Healing 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:sage_slug/corrosive_puddle",
+      "count": 5,
+      "description": "Use Corrosive Puddle 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:slime",
+      "count": 14,
+      "description": "Defeat 14 slimes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

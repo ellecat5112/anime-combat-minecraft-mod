@@ -1,0 +1,40 @@
+{
+  "name": "New Shadow Style — Awakening",
+  "description": "Draw out the rest of New Shadow Style.",
+  "prerequisites": [
+    "jjk:atsuya_kusakabe/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:atsuya_kusakabe/simple_domain",
+      "count": 5,
+      "description": "Use Simple Domain 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:atsuya_kusakabe/flash_cut",
+      "count": 5,
+      "description": "Use Flash Cut 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

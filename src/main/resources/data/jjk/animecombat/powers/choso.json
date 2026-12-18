@@ -1,0 +1,220 @@
+{
+  "name": "Blood Manipulation: Choso",
+  "description": "Choso, eldest of the Death Painting wombs, part cursed spirit, all big brother. His blood technique has no equal.",
+  "icon": "minecraft:painting",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/death_painting",
+    "tier/4",
+    "palette/blood"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:choso/trial",
+      "hint": "Complete the quest 'Blood Manipulation: Choso — Trial'."
+    },
+    {
+      "structure": "jjk:desert_pyramid",
+      "hint": "Discover a Desert Pyramid."
+    },
+    {
+      "craft": "jjk:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "piercing_blood",
+      "name": "Piercing Blood",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 31.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 32,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 16.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:choso/piercing_blood",
+      "tags": [
+        "category/death_painting"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:choso/trial",
+          "hint": "Complete the quest 'Blood Manipulation: Choso — Trial'."
+        },
+        {
+          "structure": "jjk:desert_pyramid",
+          "hint": "Discover a Desert Pyramid."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "supernova",
+      "name": "Supernova",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 50.1
+      },
+      "cooldown": 96,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5.3,
+        "knockback": 0.6,
+        "explode": 1,
+        "damage": 22.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:choso/supernova",
+      "tags": [
+        "category/death_painting"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:choso/trial",
+          "hint": "Complete the quest 'Blood Manipulation: Choso — Trial'."
+        },
+        {
+          "structure": "jjk:desert_pyramid",
+          "hint": "Discover a Desert Pyramid."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "convergence",
+      "name": "Convergence",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 50.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:10:1,speed:10:1"
+      },
+      "vfx": "jjk:choso/convergence",
+      "tags": [
+        "category/death_painting"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:choso/training",
+          "hint": "Complete the quest 'Blood Manipulation: Choso — Training'."
+        }
+      ]
+    },
+    {
+      "id": "blood_edge",
+      "name": "Blood Edge",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 38.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "damage": 33.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:choso/blood_edge",
+      "tags": [
+        "category/death_painting"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:choso/training",
+          "hint": "Complete the quest 'Blood Manipulation: Choso — Training'."
+        }
+      ]
+    },
+    {
+      "id": "slicing_exorcism",
+      "name": "Slicing Exorcism",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 30,
+        "range": 24,
+        "damage": 7.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:choso/slicing_exorcism",
+      "tags": [
+        "category/death_painting"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:choso/awakening",
+          "hint": "Complete the quest 'Blood Manipulation: Choso — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "piercing_blood_maximum",
+      "name": "Piercing Blood: Maximum",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:choso/piercing_blood_maximum",
+      "tags": [
+        "category/death_painting",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:choso/mastery",
+          "hint": "Complete the quest 'Blood Manipulation: Choso — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

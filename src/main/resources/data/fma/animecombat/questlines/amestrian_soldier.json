@@ -1,0 +1,15 @@
+{
+  "name": "Path of State Military Drill",
+  "description": "Every step of State Military Drill, from the trial to its mastery.",
+  "steps": [
+    "fma:amestrian_soldier/trial",
+    "fma:amestrian_soldier/training",
+    "fma:amestrian_soldier/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

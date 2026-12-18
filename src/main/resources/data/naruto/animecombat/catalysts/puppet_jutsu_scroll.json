@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Kugutsu no Jutsu: Puppet Jutsu",
+  "hint": "A sealed scroll holding all of Kugutsu no Jutsu: Puppet Jutsu. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:puppet_jutsu"
+    ],
+    "abilities": [
+      "naruto:puppet_jutsu/puppet_blade_barrage",
+      "naruto:puppet_jutsu/chakra_threads",
+      "naruto:puppet_jutsu/puppet_guard",
+      "naruto:puppet_jutsu/poison_fog_puppet",
+      "naruto:puppet_jutsu/iron_maiden",
+      "naruto:puppet_jutsu/red_secret_technique_puppet_pair",
+      "naruto:puppet_jutsu/black_secret_technique_machine",
+      "naruto:puppet_jutsu/hundred_puppet_performance"
+    ],
+    "modes": [
+      "naruto:puppet_jutsu/puppet_master",
+      "naruto:puppet_jutsu/human_puppet_body",
+      "naruto:puppet_jutsu/hundred_puppet_army"
+    ]
+  }
+}

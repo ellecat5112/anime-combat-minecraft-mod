@@ -1,0 +1,34 @@
+{
+  "name": "Senjutsu: Mount Myōboku Toad Sage — Training",
+  "description": "Drill the basics of Senjutsu: Mount Myōboku Toad Sage.",
+  "prerequisites": [
+    "naruto:sage_toad/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:sage_toad/frog_kata",
+      "count": 10,
+      "description": "Use Frog Kata 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:sage_toad/sage_art_rasengan",
+      "count": 6,
+      "description": "Use Sage Art: Rasengan 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

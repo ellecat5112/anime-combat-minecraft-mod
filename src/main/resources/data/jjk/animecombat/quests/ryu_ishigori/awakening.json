@@ -1,0 +1,40 @@
+{
+  "name": "Granite Blast — Awakening",
+  "description": "Draw out the rest of Granite Blast.",
+  "prerequisites": [
+    "jjk:ryu_ishigori/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:ryu_ishigori/output_surge",
+      "count": 5,
+      "description": "Use Output Surge 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:ryu_ishigori/scatter_blast",
+      "count": 5,
+      "description": "Use Scatter Blast 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

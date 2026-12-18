@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Hohenheim: Living Philosopher's Stone",
+  "hint": "Holds all of Hohenheim: Living Philosopher's Stone. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "fma:hohenheim"
+    ],
+    "abilities": [
+      "fma:hohenheim/instant_transmutation",
+      "fma:hohenheim/earth_lance",
+      "fma:hohenheim/stone_fuelled_beam",
+      "fma:hohenheim/talking_to_the_souls",
+      "fma:hohenheim/countercircle",
+      "fma:hohenheim/counter_transmutation_of_amestris"
+    ],
+    "modes": []
+  }
+}

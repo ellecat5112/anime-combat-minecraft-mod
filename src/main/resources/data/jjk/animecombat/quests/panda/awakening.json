@@ -1,0 +1,40 @@
+{
+  "name": "Cursed Corpse: Panda — Awakening",
+  "description": "Draw out the rest of Cursed Corpse: Panda.",
+  "prerequisites": [
+    "jjk:panda/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:panda/roll",
+      "count": 5,
+      "description": "Use Roll 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:panda/belly_bounce",
+      "count": 5,
+      "description": "Use Belly Bounce 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

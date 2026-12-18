@@ -1,0 +1,36 @@
+{
+  "name": "Séance — Mastery",
+  "description": "Master Séance and unlock its ultimate technique: Séance: Toji Fushiguro.",
+  "prerequisites": [
+    "jjk:ogami/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:ogami/medium_s_ward",
+      "count": 5,
+      "description": "Use Medium's Ward 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "again",
+      "type": "kill_entity",
+      "target": "#jjk:curses",
+      "count": 19,
+      "description": "Exorcise 19 cursed spirits"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

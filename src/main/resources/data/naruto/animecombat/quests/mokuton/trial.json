@@ -1,0 +1,47 @@
+{
+  "name": "Mokuton: Wood Release — Trial",
+  "description": "Prove you can wield Mokuton: Wood Release.",
+  "prerequisites": [
+    "naruto:doton/trial",
+    "naruto:suiton/trial"
+  ],
+  "requirements": {
+    "spirit": 18
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 22,
+      "description": "Reach 22 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:vindicator",
+      "count": 10,
+      "description": "Defeat 10 vindicators"
+    },
+    {
+      "id": "use_doton",
+      "type": "use_ability",
+      "target": "naruto:doton/earth_style_wall",
+      "count": 5,
+      "description": "Use Earth Style Wall 5 times"
+    },
+    {
+      "id": "use_suiton",
+      "type": "use_ability",
+      "target": "naruto:suiton/water_dragon_bullet",
+      "count": 5,
+      "description": "Use Water Dragon Bullet 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

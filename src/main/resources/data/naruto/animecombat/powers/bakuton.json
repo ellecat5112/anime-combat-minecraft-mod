@@ -1,0 +1,380 @@
+{
+  "name": "Bakuton: Explosion Release",
+  "description": "Earth and lightning joined into explosive chakra: clay bombs and blast fists.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/kekkei",
+    "tier/2",
+    "palette/explosion"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:bakuton/trial"
+    },
+    {
+      "structure": "naruto:desert_pyramid",
+      "hint": "Discover a Desert Pyramid."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "explosive_clay_birds",
+      "name": "Explosive Clay Birds",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 4,
+        "spread": 24,
+        "range": 24,
+        "explode": 1,
+        "damage": 3.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:bakuton/explosive_clay_birds",
+      "tags": [
+        "palette/explosion",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bakuton/trial"
+        },
+        {
+          "structure": "naruto:desert_pyramid",
+          "hint": "Discover a Desert Pyramid."
+        }
+      ]
+    },
+    {
+      "id": "landmine_fist",
+      "name": "Landmine Fist",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 27.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 3.5,
+        "knockback": 0.6,
+        "explode": 2,
+        "damage": 9.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:bakuton/landmine_fist",
+      "tags": [
+        "palette/explosion",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bakuton/trial"
+        },
+        {
+          "structure": "naruto:desert_pyramid",
+          "hint": "Discover a Desert Pyramid."
+        }
+      ]
+    },
+    {
+      "id": "c2_dragon",
+      "name": "C2 Dragon",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 22.8
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "explode": 2.5,
+        "damage": 15.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:bakuton/c2_dragon",
+      "tags": [
+        "palette/explosion",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bakuton/training",
+          "hint": "Complete the quest 'Bakuton: Explosion Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "explosive_spider_swarm",
+      "name": "Explosive Spider Swarm",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 37.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 15,
+        "explode": 1,
+        "damage": 2.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:bakuton/explosive_spider_swarm",
+      "tags": [
+        "palette/explosion",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bakuton/training",
+          "hint": "Complete the quest 'Bakuton: Explosion Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "explosive_kunai",
+      "name": "Explosive Kunai",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "explode": 1.5,
+        "pierce": 1,
+        "damage": 13.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:bakuton/explosive_kunai",
+      "tags": [
+        "palette/explosion",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bakuton/awakening",
+          "hint": "Complete the quest 'Bakuton: Explosion Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "c3_bomb",
+      "name": "C3 Bomb",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 10
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 6,
+        "launch": 0.5,
+        "explode": 4,
+        "damage": 28.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:bakuton/c3_bomb",
+      "tags": [
+        "palette/explosion",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bakuton/awakening"
+        }
+      ]
+    },
+    {
+      "id": "c4_karura",
+      "name": "C4 Karura",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 12
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 7,
+        "duration": 100,
+        "interval": 10,
+        "damage": 7,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "naruto:bakuton/c4_karura",
+      "tags": [
+        "palette/explosion",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bakuton/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "c0",
+      "name": "C0",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 10
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 9,
+        "knockback": 0.6,
+        "explode": 5,
+        "damage": 36.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:bakuton/c0",
+      "tags": [
+        "palette/explosion",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:bakuton/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "blast_chakra",
+      "name": "Blast Chakra",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 8
+        },
+        {
+          "stat": "stamina",
+          "add": 4
+        },
+        {
+          "stat": "defense",
+          "add": 2
+        }
+      ],
+      "aura_vfx": "naruto:bakuton/mode_1_aura",
+      "enter_vfx": "naruto:bakuton/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:bakuton/awakening",
+          "hint": "Complete the quest 'Bakuton: Explosion Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "c3_readiness",
+      "name": "C3 Readiness",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 14.0
+        },
+        {
+          "stat": "stamina",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:bakuton/mode_2_aura",
+      "enter_vfx": "naruto:bakuton/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:bakuton/stage_2",
+          "hint": "Complete the quest 'Bakuton: Explosion Release — C3 Readiness'."
+        }
+      ]
+    },
+    {
+      "id": "c0_self_destruct_stance",
+      "name": "C0 Self-Destruct Stance",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "stamina",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:bakuton/mode_3_aura",
+      "enter_vfx": "naruto:bakuton/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:bakuton/stage_3",
+          "hint": "Complete the quest 'Bakuton: Explosion Release — C0 Self-Destruct Stance'."
+        }
+      ]
+    }
+  ]
+}

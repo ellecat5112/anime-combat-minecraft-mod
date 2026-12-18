@@ -1,0 +1,28 @@
+{
+  "name": "Armstrong Gauntlets",
+  "description": "Spiked gauntlets carrying the Armstrong family's circle. Every punch sends its target flying.",
+  "icon": "fma:armstrong_gauntlets",
+  "requirements": {
+    "stamina": 45
+  },
+  "items": [
+    "fma:armstrong_gauntlets"
+  ],
+  "damage_bonus": 3.0,
+  "synergies": [
+    {
+      "power": "fma:armstrong",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "fma:weapons/armstrong_gauntlets",
+      "hint": "Complete the quest 'Weapon: Armstrong Gauntlets'."
+    },
+    {
+      "structure": "fma:stronghold",
+      "hint": "Discover a Stronghold."
+    }
+  ]
+}

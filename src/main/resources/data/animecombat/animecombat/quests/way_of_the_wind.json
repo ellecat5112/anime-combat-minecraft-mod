@@ -1,0 +1,28 @@
+{
+  "name": "Way of the Wind",
+  "objectives": [
+    {
+      "id": "learn_style",
+      "type": "unlock",
+      "target": "fighting_style/animecombat:wind_dance",
+      "description": "Learn Wind Dance"
+    },
+    {
+      "id": "finish_combos",
+      "type": "complete_combo",
+      "target": "animecombat:wind_dance",
+      "count": 5,
+      "description": "Land 5 Wind Dance finishers"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "catalyst",
+      "catalyst": "blade_oath"
+    },
+    {
+      "type": "stat_points",
+      "amount": 2
+    }
+  ]
+}

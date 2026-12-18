@@ -1,0 +1,194 @@
+{
+  "name": "Sweet Snare",
+  "description": "A Culling Game player. Their technique is not shown; this sticky, sugary kit is the pack's own. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/2",
+    "palette/comedy",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:rin_amai/trial",
+      "hint": "Complete the quest 'Sweet Snare — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "caramel_shot",
+      "name": "Caramel Shot",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 12.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 10.2,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "jjk:rin_amai/caramel_shot",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rin_amai/trial",
+          "hint": "Complete the quest 'Sweet Snare — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "sugar_rush",
+      "name": "Sugar Rush",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 33.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:12:1"
+      },
+      "vfx": "jjk:rin_amai/sugar_rush",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rin_amai/trial",
+          "hint": "Complete the quest 'Sweet Snare — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "taffy_pull",
+      "name": "Taffy Pull",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 25
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 7,
+        "pull": 1.2,
+        "damage": 5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:rin_amai/taffy_pull",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rin_amai/training",
+          "hint": "Complete the quest 'Sweet Snare — Training'."
+        }
+      ]
+    },
+    {
+      "id": "candy_shell",
+      "name": "Candy Shell",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 38.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 10
+      },
+      "vfx": "jjk:rin_amai/candy_shell",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rin_amai/training",
+          "hint": "Complete the quest 'Sweet Snare — Training'."
+        }
+      ]
+    },
+    {
+      "id": "sticky_floor",
+      "name": "Sticky Floor",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 40
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "damage": 2.9,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:2"
+      },
+      "vfx": "jjk:rin_amai/sticky_floor",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rin_amai/awakening",
+          "hint": "Complete the quest 'Sweet Snare — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "sugar_crash",
+      "name": "Sugar Crash",
+      "requirements": {
+        "spirit": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5.3,
+        "knockback": 0.6,
+        "damage": 20.1,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:3,weakness:3:0"
+      },
+      "vfx": "jjk:rin_amai/sugar_crash",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:rin_amai/mastery",
+          "hint": "Complete the quest 'Sweet Snare — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

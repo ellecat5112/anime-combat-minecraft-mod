@@ -1,0 +1,34 @@
+{
+  "name": "Pride: Shadow — Training",
+  "description": "Drill the basics of Pride: Shadow.",
+  "prerequisites": [
+    "fma:pride/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:pride/shadow_blades",
+      "count": 10,
+      "description": "Use Shadow Blades 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:pride/shadow_grasp",
+      "count": 6,
+      "description": "Use Shadow Grasp 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

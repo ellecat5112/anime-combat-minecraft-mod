@@ -1,0 +1,40 @@
+{
+  "loop": true,
+  "parts": [
+    {
+      "type": "aura",
+      "anchor": "source",
+      "radius": 0.96,
+      "height": 2.55,
+      "duration": 20,
+      "particle": "minecraft:witch",
+      "density": 5,
+      "follow": true
+    },
+    {
+      "type": "aura",
+      "anchor": "source",
+      "radius": 1.25,
+      "height": 2.9,
+      "duration": 20,
+      "particle": "minecraft:noxious_gas",
+      "density": 2,
+      "follow": true,
+      "color": "#69F0AE"
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "offset": [
+        0,
+        0.05,
+        0
+      ],
+      "start_radius": 1.1,
+      "end_radius": 1.7,
+      "duration": 20,
+      "segments": 12,
+      "color": "#FFF27A"
+    }
+  ]
+}

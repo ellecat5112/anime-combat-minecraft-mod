@@ -1,0 +1,47 @@
+{
+  "name": "Order Release: Pure Law — Awakening",
+  "description": "Awaken the first stage of Order Release: Pure Law's Mode.",
+  "prerequisites": [
+    "naruto:order_release/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:order_release/judgement_pillar",
+      "count": 5,
+      "description": "Use Judgement Pillar 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:order_release/restoring_light",
+      "count": 5,
+      "description": "Use Restoring Light 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:iron_golem",
+      "count": 16,
+      "description": "Defeat 16 iron golems"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

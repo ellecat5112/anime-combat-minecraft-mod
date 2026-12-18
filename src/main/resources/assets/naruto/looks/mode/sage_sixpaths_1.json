@@ -1,0 +1,29 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sage_sixpaths_1_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sage_sixpaths_1_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sage_sixpaths_1_2.png",
+      "inflate": 0.55,
+      "render": "emissive",
+      "pulse": 0.2
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/sage_sixpaths_1_3.png",
+      "inflate": 0.6,
+      "render": "cutout"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Alchemy: Understanding, Deconstruction, Reconstruction — Training",
+  "description": "Drill the basics of Alchemy: Understanding, Deconstruction, Reconstruction.",
+  "prerequisites": [
+    "fma:alchemy/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:alchemy/earth_spike",
+      "count": 10,
+      "description": "Use Earth Spike 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:alchemy/stone_wall",
+      "count": 6,
+      "description": "Use Stone Wall 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

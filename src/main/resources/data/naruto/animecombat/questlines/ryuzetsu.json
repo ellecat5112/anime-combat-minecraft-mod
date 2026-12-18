@@ -1,0 +1,17 @@
+{
+  "name": "Path of Ryūzetsu Clan",
+  "description": "Every step of Ryūzetsu Clan: Dragon Life Reincarnation, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:ryuzetsu/trial",
+    "naruto:ryuzetsu/training",
+    "naruto:ryuzetsu/awakening",
+    "naruto:ryuzetsu/stage_2",
+    "naruto:ryuzetsu/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

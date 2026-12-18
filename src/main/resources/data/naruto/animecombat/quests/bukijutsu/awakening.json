@@ -1,0 +1,47 @@
+{
+  "name": "Bukijutsu: Weapon Techniques — Awakening",
+  "description": "Awaken the first stage of Bukijutsu: Weapon Techniques's Mode.",
+  "prerequisites": [
+    "naruto:bukijutsu/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:bukijutsu/twin_rising_dragons",
+      "count": 5,
+      "description": "Use Twin Rising Dragons 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:bukijutsu/chakra_flow_blade",
+      "count": 5,
+      "description": "Use Chakra Flow Blade 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 14,
+      "description": "Reach 14 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:skeleton",
+      "count": 10,
+      "description": "Defeat 10 skeletons"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Path of Gestation",
+  "description": "Every step of Gestation, from the trial to its mastery.",
+  "steps": [
+    "jjk:cursed_womb_egg/trial",
+    "jjk:cursed_womb_egg/training",
+    "jjk:cursed_womb_egg/awakening",
+    "jjk:cursed_womb_egg/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

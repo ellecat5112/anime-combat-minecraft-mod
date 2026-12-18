@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "fma:rigs/armor/crimson_alchemist_shoes_0",
+      "texture": "fma:textures/look/armor/crimson_alchemist_shoes_0.png",
+      "render": "cutout"
+    }
+  ]
+}

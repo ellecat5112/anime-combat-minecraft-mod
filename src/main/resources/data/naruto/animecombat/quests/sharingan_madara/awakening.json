@@ -1,0 +1,47 @@
+{
+  "name": "Sharingan (Madara's Lineage): Eternal Mangekyō of the Founder — Awakening",
+  "description": "Awaken the first stage of Sharingan (Madara's Lineage): Eternal Mangekyō of the Founder's Mode.",
+  "prerequisites": [
+    "naruto:sharingan_madara/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:sharingan_madara/fire_release_dragon_flame_song",
+      "count": 5,
+      "description": "Use Fire Release: Dragon Flame Song 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:sharingan_madara/uchiha_return",
+      "count": 5,
+      "description": "Use Uchiha Return 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:wither_skeleton",
+      "count": 16,
+      "description": "Defeat 16 wither skeletons"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Divine Dog: Black",
+  "hint": "Holds all of Divine Dog: Black. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:divine_dog_black"
+    ],
+    "abilities": [
+      "jjk:divine_dog_black/fang",
+      "jjk:divine_dog_black/shadow_sink",
+      "jjk:divine_dog_black/growl",
+      "jjk:divine_dog_black/pounce",
+      "jjk:divine_dog_black/rend",
+      "jjk:divine_dog_black/shadow_ambush"
+    ],
+    "modes": []
+  }
+}

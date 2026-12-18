@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Senjutsu: Ryūchi Cave Snake Sage",
+  "hint": "A sealed scroll holding all of Senjutsu: Ryūchi Cave Snake Sage. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:sage_snake"
+    ],
+    "abilities": [
+      "naruto:sage_snake/hidden_shadow_snake_hands",
+      "naruto:sage_snake/sage_art_white_rage",
+      "naruto:sage_snake/snake_shedding",
+      "naruto:sage_snake/serpent_coil",
+      "naruto:sage_snake/venom_spit",
+      "naruto:sage_snake/sage_art_inorganic_reanimation",
+      "naruto:sage_snake/eight_headed_serpent",
+      "naruto:sage_snake/great_white_snake_summon"
+    ],
+    "modes": [
+      "naruto:sage_snake/snake_sage_mode",
+      "naruto:sage_snake/white_snake_scales",
+      "naruto:sage_snake/dragon_sage_mode"
+    ]
+  }
+}

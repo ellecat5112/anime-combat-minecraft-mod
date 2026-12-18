@@ -1,0 +1,39 @@
+{
+  "name": "One Is All, All Is One — Trial",
+  "description": "Prove you can wield One Is All, All Is One.",
+  "prerequisites": [
+    "fma:alchemy/trial"
+  ],
+  "requirements": {
+    "stamina": 18
+  },
+  "objectives": [
+    {
+      "id": "o0",
+      "type": "kill_entity",
+      "target": "minecraft:zombie",
+      "count": 20,
+      "description": "Defeat 20 zombie"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 22,
+      "description": "Reach 22 Stamina"
+    },
+    {
+      "id": "use_alchemy",
+      "type": "use_ability",
+      "target": "fma:alchemy/earth_spike",
+      "count": 5,
+      "description": "Use Earth Spike 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

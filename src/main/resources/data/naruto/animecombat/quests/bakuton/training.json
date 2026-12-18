@@ -1,0 +1,34 @@
+{
+  "name": "Bakuton: Explosion Release — Training",
+  "description": "Drill the basics of Bakuton: Explosion Release.",
+  "prerequisites": [
+    "naruto:bakuton/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:bakuton/explosive_clay_birds",
+      "count": 10,
+      "description": "Use Explosive Clay Birds 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:bakuton/landmine_fist",
+      "count": 6,
+      "description": "Use Landmine Fist 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

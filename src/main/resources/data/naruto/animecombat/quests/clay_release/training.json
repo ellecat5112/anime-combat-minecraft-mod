@@ -1,0 +1,34 @@
+{
+  "name": "Clay Release: Living Clay — Training",
+  "description": "Drill the basics of Clay Release: Living Clay.",
+  "prerequisites": [
+    "naruto:clay_release/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:clay_release/clay_bullet",
+      "count": 10,
+      "description": "Use Clay Bullet 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:clay_release/clay_bind",
+      "count": 6,
+      "description": "Use Clay Bind 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

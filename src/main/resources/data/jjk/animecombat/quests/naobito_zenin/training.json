@@ -1,0 +1,34 @@
+{
+  "name": "Projection Sorcery — Training",
+  "description": "Drill the basics of Projection Sorcery.",
+  "prerequisites": [
+    "jjk:naobito_zenin/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:naobito_zenin/frame_freeze",
+      "count": 10,
+      "description": "Use Frame Freeze 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:naobito_zenin/24_frames",
+      "count": 6,
+      "description": "Use 24 Frames 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

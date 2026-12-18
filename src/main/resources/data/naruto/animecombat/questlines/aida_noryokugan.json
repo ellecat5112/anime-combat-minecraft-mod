@@ -1,0 +1,17 @@
+{
+  "name": "Path of Aida Noryokugan",
+  "description": "Every step of Aida Noryokugan: Span Ability Eye, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:aida_noryokugan/trial",
+    "naruto:aida_noryokugan/training",
+    "naruto:aida_noryokugan/awakening",
+    "naruto:aida_noryokugan/stage_2",
+    "naruto:aida_noryokugan/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

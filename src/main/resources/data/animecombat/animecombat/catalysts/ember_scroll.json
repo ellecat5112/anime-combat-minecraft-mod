@@ -1,0 +1,13 @@
+{
+  "name": "Ember Scroll",
+  "hint": "Reward for the quest 'First Steps'.",
+  "icon": "minecraft:paper",
+  "unlocks": {
+    "powers": [
+      "flame_release"
+    ],
+    "abilities": [
+      "flame_release/fireball"
+    ]
+  }
+}

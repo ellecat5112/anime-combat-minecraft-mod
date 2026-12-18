@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Star Rage",
+  "hint": "Holds all of Star Rage. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:yuki_tsukumo"
+    ],
+    "abilities": [
+      "jjk:yuki_tsukumo/massive_punch",
+      "jjk:yuki_tsukumo/garuda",
+      "jjk:yuki_tsukumo/star_kick",
+      "jjk:yuki_tsukumo/bonbaye",
+      "jjk:yuki_tsukumo/virtual_mass",
+      "jjk:yuki_tsukumo/star_rage_black_hole"
+    ],
+    "modes": []
+  }
+}

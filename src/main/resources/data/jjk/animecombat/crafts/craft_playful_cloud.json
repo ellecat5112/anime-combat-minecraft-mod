@@ -1,0 +1,10 @@
+{
+  "name": "Craft Playful Cloud",
+  "item": "jjk:playful_cloud",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 1
+    }
+  ]
+}

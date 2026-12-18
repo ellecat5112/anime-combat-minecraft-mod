@@ -1,0 +1,34 @@
+{
+  "name": "Simurian Arts: Dabura — Training",
+  "description": "Drill the basics of Simurian Arts: Dabura.",
+  "prerequisites": [
+    "jjk:dabura/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:dabura/warrior_s_fist",
+      "count": 10,
+      "description": "Use Warrior's Fist 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:dabura/meteor_drop",
+      "count": 6,
+      "description": "Use Meteor Drop 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Path of Piercing Ox",
+  "description": "Every step of Piercing Ox, from the trial to its mastery.",
+  "steps": [
+    "jjk:piercing_ox/trial",
+    "jjk:piercing_ox/training",
+    "jjk:piercing_ox/awakening",
+    "jjk:piercing_ox/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

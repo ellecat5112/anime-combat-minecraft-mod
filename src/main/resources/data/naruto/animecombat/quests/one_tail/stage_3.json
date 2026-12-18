@@ -1,0 +1,43 @@
+{
+  "name": "Tailed Beast: Shukaku the One-Tail — Version 2",
+  "description": "Push Tailed Beast: Shukaku the One-Tail's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:one_tail/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:one_tail/version_1_sand_armour",
+      "count": 3,
+      "description": "Enter Version 1: Sand Armour 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:one_tail/imperial_funeral",
+      "count": 5,
+      "description": "Use Imperial Funeral 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:defense",
+      "count": 58,
+      "description": "Reach 58 Defense"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 38,
+      "description": "Reach 38 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 9
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Path of Reflection",
+  "description": "Every step of Reflection, from the trial to its mastery.",
+  "steps": [
+    "jjk:semigrade1_mirror/trial",
+    "jjk:semigrade1_mirror/training",
+    "jjk:semigrade1_mirror/awakening",
+    "jjk:semigrade1_mirror/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

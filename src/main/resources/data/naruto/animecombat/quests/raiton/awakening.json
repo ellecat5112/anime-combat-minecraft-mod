@@ -1,0 +1,47 @@
+{
+  "name": "Raiton: Lightning Release — Awakening",
+  "description": "Awaken the first stage of Raiton: Lightning Release's Mode.",
+  "prerequisites": [
+    "naruto:raiton/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:raiton/false_darkness",
+      "count": 5,
+      "description": "Use False Darkness 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:raiton/lightning_hound",
+      "count": 5,
+      "description": "Use Lightning Hound 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 14,
+      "description": "Reach 14 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:creeper",
+      "count": 10,
+      "description": "Defeat 10 creepers"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

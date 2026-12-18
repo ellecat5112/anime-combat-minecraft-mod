@@ -1,0 +1,139 @@
+{
+  "name": "Serpent Synthesis",
+  "description": "A human fused with a snake: a body flexible enough to hide coiled inside a suit of armour and strike from it.",
+  "icon": "minecraft:lead",
+  "requirements": {
+    "stamina": 10
+  },
+  "tags": [
+    "fma/chimera",
+    "tier/1",
+    "palette/chimera"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:chimera_snake/trial",
+      "hint": "Complete the quest 'Serpent Synthesis — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "venom_strike",
+      "name": "Venom Strike",
+      "requirements": {
+        "stamina": 10
+      },
+      "costs": {
+        "stamina": 12
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "damage": 6,
+        "scale_stamina": 0.012,
+        "effects": "poison:4:0"
+      },
+      "vfx": "fma:chimera_snake/venom_strike",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_snake/trial",
+          "hint": "Complete the quest 'Serpent Synthesis — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "constrict",
+      "name": "Constrict",
+      "requirements": {
+        "stamina": 12
+      },
+      "costs": {
+        "stamina": 18
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 6,
+        "pull": 1.2,
+        "damage": 3.2,
+        "scale_stamina": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "fma:chimera_snake/constrict",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_snake/trial",
+          "hint": "Complete the quest 'Serpent Synthesis — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "slither",
+      "name": "Slither",
+      "requirements": {
+        "stamina": 15
+      },
+      "costs": {
+        "stamina": 16
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:chimera_snake/slither",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_snake/training",
+          "hint": "Complete the quest 'Serpent Synthesis — Training'."
+        }
+      ]
+    },
+    {
+      "id": "ambush_from_within",
+      "name": "Ambush from Within",
+      "requirements": {
+        "stamina": 25,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 30
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 14,
+        "behind": 1,
+        "radius": 0,
+        "damage": 13.9,
+        "scale_stamina": 0.012,
+        "effects": "poison:5:0"
+      },
+      "vfx": "fma:chimera_snake/ambush_from_within",
+      "tags": [
+        "category/chimera",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_snake/mastery",
+          "hint": "Complete the quest 'Serpent Synthesis — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

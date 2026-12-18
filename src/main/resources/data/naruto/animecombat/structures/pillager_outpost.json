@@ -1,0 +1,10 @@
+{
+  "name": "Pillager Outpost",
+  "structure": "minecraft:pillager_outpost",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 2
+    }
+  ]
+}

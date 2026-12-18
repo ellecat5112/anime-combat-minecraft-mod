@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Grinning Fear",
+  "hint": "Holds all of Grinning Fear. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:semigrade2_mask"
+    ],
+    "abilities": [
+      "jjk:semigrade2_mask/grin",
+      "jjk:semigrade2_mask/mask_toss",
+      "jjk:semigrade2_mask/pounce",
+      "jjk:semigrade2_mask/laugh",
+      "jjk:semigrade2_mask/mirror_smile",
+      "jjk:semigrade2_mask/endless_grin"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "fma:item/armor/fullmetal_boots"
+  }
+}

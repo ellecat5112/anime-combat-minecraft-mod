@@ -1,0 +1,34 @@
+{
+  "name": "Simurian Arts: Cross — Training",
+  "description": "Drill the basics of Simurian Arts: Cross.",
+  "prerequisites": [
+    "jjk:cross/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:cross/cross_beam",
+      "count": 10,
+      "description": "Use Cross Beam 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:cross/x_slash",
+      "count": 6,
+      "description": "Use X-Slash 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

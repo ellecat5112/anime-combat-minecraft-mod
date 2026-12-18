@@ -1,0 +1,29 @@
+{
+  "name": "Homunculus: Puppet Making — Mastery",
+  "description": "Master Homunculus: Puppet Making and unlock its ultimate technique: Immortal Army.",
+  "prerequisites": [
+    "fma:homunculus/training"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:homunculus/ouroboros_seal",
+      "count": 5,
+      "description": "Use Ouroboros Seal 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Path of Rokurokubi",
+  "description": "Every step of Rokurokubi, from the trial to its mastery.",
+  "steps": [
+    "jjk:special_long_neck/trial",
+    "jjk:special_long_neck/training",
+    "jjk:special_long_neck/awakening",
+    "jjk:special_long_neck/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

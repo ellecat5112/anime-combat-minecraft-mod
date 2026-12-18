@@ -1,0 +1,34 @@
+{
+  "name": "Freezing Alchemy — Training",
+  "description": "Drill the basics of Freezing Alchemy.",
+  "prerequisites": [
+    "fma:freezing_alchemy/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:freezing_alchemy/ice_spike",
+      "count": 10,
+      "description": "Use Ice Spike 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:freezing_alchemy/ice_wall",
+      "count": 6,
+      "description": "Use Ice Wall 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

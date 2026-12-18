@@ -1,0 +1,40 @@
+{
+  "name": "Womb Domain — Awakening",
+  "description": "Draw out the rest of Womb Domain.",
+  "prerequisites": [
+    "jjk:cursed_womb/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:cursed_womb/flesh_rend",
+      "count": 5,
+      "description": "Use Flesh Rend 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:cursed_womb/curse_spray",
+      "count": 5,
+      "description": "Use Curse Spray 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

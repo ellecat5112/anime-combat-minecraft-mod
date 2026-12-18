@@ -1,0 +1,16 @@
+{
+  "name": "Path of Projection Sorcery",
+  "description": "Every step of Projection Sorcery: Naoya, from the trial to its mastery.",
+  "steps": [
+    "jjk:naoya_zenin/trial",
+    "jjk:naoya_zenin/training",
+    "jjk:naoya_zenin/awakening",
+    "jjk:naoya_zenin/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

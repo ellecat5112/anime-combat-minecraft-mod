@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "fma:item/egg/solf_j_kimblee_spawn_egg"
+  }
+}

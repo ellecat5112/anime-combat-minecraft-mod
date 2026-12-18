@@ -1,0 +1,34 @@
+{
+  "name": "Doton: Earth Release — Training",
+  "description": "Drill the basics of Doton: Earth Release.",
+  "prerequisites": [
+    "naruto:doton/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:doton/earth_style_wall",
+      "count": 10,
+      "description": "Use Earth Style Wall 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:doton/earth_spikes",
+      "count": 6,
+      "description": "Use Earth Spikes 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

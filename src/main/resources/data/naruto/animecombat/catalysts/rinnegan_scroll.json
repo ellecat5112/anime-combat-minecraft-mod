@@ -1,0 +1,30 @@
+{
+  "name": "Scroll: Rinnegan: Six Paths Eye",
+  "hint": "A sealed scroll holding all of Rinnegan: Six Paths Eye. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:rinnegan"
+    ],
+    "abilities": [
+      "naruto:rinnegan/deva_path_almighty_push",
+      "naruto:rinnegan/deva_path_universal_pull",
+      "naruto:rinnegan/asura_path_missile_barrage",
+      "naruto:rinnegan/human_path_soul_rip",
+      "naruto:rinnegan/preta_path_absorption",
+      "naruto:rinnegan/planetary_devastation",
+      "naruto:rinnegan/outer_path_samsara_revival",
+      "naruto:rinnegan/shinra_tensei",
+      "naruto:rinnegan/infinite_tsukuyomi",
+      "naruto:rinnegan/limbo_border_jail"
+    ],
+    "modes": [
+      "naruto:rinnegan/rinnegan",
+      "naruto:rinnegan/six_paths",
+      "naruto:rinnegan/rinne_sharingan"
+    ]
+  }
+}

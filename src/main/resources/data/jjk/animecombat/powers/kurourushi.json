@@ -1,0 +1,236 @@
+{
+  "name": "Cockroach Brood",
+  "description": "Kurourushi, a special grade curse of fear of cockroaches, which lays its brood in the bodies of its prey.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "stamina": 65
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/4",
+    "palette/bug"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:kurourushi/trial",
+      "hint": "Complete the quest 'Cockroach Brood — Trial'."
+    },
+    {
+      "structure": "jjk:ruined_portal",
+      "hint": "Discover a Ruined Portal."
+    },
+    {
+      "boss": "jjk:kurourushi",
+      "hint": "Exorcise Kurourushi (/function jjk:summon/kurourushi)."
+    },
+    {
+      "craft": "jjk:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "brood_spray",
+      "name": "Brood Spray",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {
+        "stamina": 28
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 40,
+        "range": 24,
+        "damage": 5.9,
+        "scale_stamina": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "jjk:kurourushi/brood_spray",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kurourushi/trial",
+          "hint": "Complete the quest 'Cockroach Brood — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        },
+        {
+          "boss": "jjk:kurourushi",
+          "hint": "Exorcise Kurourushi (/function jjk:summon/kurourushi)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "skitter",
+      "name": "Skitter",
+      "requirements": {
+        "stamina": 69
+      },
+      "costs": {
+        "stamina": 31.9
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 22.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:kurourushi/skitter",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kurourushi/trial",
+          "hint": "Complete the quest 'Cockroach Brood — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        },
+        {
+          "boss": "jjk:kurourushi",
+          "hint": "Exorcise Kurourushi (/function jjk:summon/kurourushi)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "devour",
+      "name": "Devour",
+      "requirements": {
+        "stamina": 75
+      },
+      "costs": {
+        "stamina": 35
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "lifesteal": 0.3,
+        "damage": 18.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:kurourushi/devour",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kurourushi/training",
+          "hint": "Complete the quest 'Cockroach Brood — Training'."
+        }
+      ]
+    },
+    {
+      "id": "infest",
+      "name": "Infest",
+      "requirements": {
+        "stamina": 83,
+        "hp": 44
+      },
+      "costs": {
+        "stamina": 28
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 23.4,
+        "scale_stamina": 0.012,
+        "effects": "infested:6:0"
+      },
+      "vfx": "jjk:kurourushi/infest",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kurourushi/training",
+          "hint": "Complete the quest 'Cockroach Brood — Training'."
+        }
+      ]
+    },
+    {
+      "id": "molt",
+      "name": "Molt",
+      "requirements": {
+        "stamina": 93,
+        "hp": 48
+      },
+      "costs": {
+        "stamina": 57.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 10,
+        "self_effects": "resistance:6:0"
+      },
+      "vfx": "jjk:kurourushi/molt",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kurourushi/awakening",
+          "hint": "Complete the quest 'Cockroach Brood — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "endless_brood",
+      "name": "Endless Brood",
+      "requirements": {
+        "stamina": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 6,
+        "duration": 160,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "damage": 7.2,
+        "scale_stamina": 0.012,
+        "effects": "poison:3:0,infested:4:0"
+      },
+      "vfx": "jjk:kurourushi/endless_brood",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kurourushi/mastery",
+          "hint": "Complete the quest 'Cockroach Brood — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

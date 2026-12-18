@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Blood Manipulation: Choso",
+  "hint": "Holds all of Blood Manipulation: Choso. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:choso"
+    ],
+    "abilities": [
+      "jjk:choso/piercing_blood",
+      "jjk:choso/supernova",
+      "jjk:choso/convergence",
+      "jjk:choso/blood_edge",
+      "jjk:choso/slicing_exorcism",
+      "jjk:choso/piercing_blood_maximum"
+    ],
+    "modes": []
+  }
+}

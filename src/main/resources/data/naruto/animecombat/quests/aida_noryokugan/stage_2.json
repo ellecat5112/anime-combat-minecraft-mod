@@ -1,0 +1,43 @@
+{
+  "name": "Aida Noryokugan: Span Ability Eye — Span Sight",
+  "description": "Push Aida Noryokugan: Span Ability Eye's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:aida_noryokugan/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:aida_noryokugan/noryokugan",
+      "count": 3,
+      "description": "Enter Noryokugan 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:aida_noryokugan/four_branches_technique",
+      "count": 5,
+      "description": "Use Four Branches Technique 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 52,
+      "description": "Reach 52 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 30,
+      "description": "Reach 30 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

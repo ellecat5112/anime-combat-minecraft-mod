@@ -1,0 +1,19 @@
+{
+  "name": "Path of Tailed Beast",
+  "description": "Every step of Tailed Beast: Kurama the Nine-Tails, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:nine_tails/trial",
+    "naruto:nine_tails/training",
+    "naruto:nine_tails/awakening",
+    "naruto:nine_tails/stage_2",
+    "naruto:nine_tails/stage_3",
+    "naruto:nine_tails/stage_4",
+    "naruto:nine_tails/stage_5"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "name": "Reflection",
+  "description": "A semi-grade 1 curse born of the fear of one's own reflection. It fights with your moves, reversed.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/3",
+    "palette/frost"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:semigrade1_mirror/trial",
+      "hint": "Complete the quest 'Reflection — Trial'."
+    },
+    {
+      "structure": "jjk:ruined_portal",
+      "hint": "Discover a Ruined Portal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shard_volley",
+      "name": "Shard Volley",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "damage": 4.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:semigrade1_mirror/shard_volley",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade1_mirror/trial",
+          "hint": "Complete the quest 'Reflection — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        }
+      ]
+    },
+    {
+      "id": "mirror_step",
+      "name": "Mirror Step",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 24,
+        "stamina": 12
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 8.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:semigrade1_mirror/mirror_step",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade1_mirror/trial",
+          "hint": "Complete the quest 'Reflection — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        }
+      ]
+    },
+    {
+      "id": "reflect",
+      "name": "Reflect",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 43.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 12
+      },
+      "vfx": "jjk:semigrade1_mirror/reflect",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade1_mirror/training",
+          "hint": "Complete the quest 'Reflection — Training'."
+        }
+      ]
+    },
+    {
+      "id": "glass_spike",
+      "name": "Glass Spike",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 39
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 2,
+        "height": 2,
+        "duration": 50,
+        "block": "minecraft:glass",
+        "damage": 12.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:semigrade1_mirror/glass_spike",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade1_mirror/training",
+          "hint": "Complete the quest 'Reflection — Training'."
+        }
+      ]
+    },
+    {
+      "id": "mimic",
+      "name": "Mimic",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 30,
+        "stamina": 12
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 15.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:semigrade1_mirror/mimic",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade1_mirror/awakening",
+          "hint": "Complete the quest 'Reflection — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "hall_of_mirrors",
+      "name": "Hall of Mirrors",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:glass",
+        "damage": 10.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:semigrade1_mirror/hall_of_mirrors",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:semigrade1_mirror/mastery",
+          "hint": "Complete the quest 'Reflection — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

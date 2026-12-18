@@ -1,0 +1,34 @@
+{
+  "name": "Boogie Woogie — Training",
+  "description": "Drill the basics of Boogie Woogie.",
+  "prerequisites": [
+    "jjk:aoi_todo/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:aoi_todo/boogie_woogie",
+      "count": 10,
+      "description": "Use Boogie Woogie 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:aoi_todo/clap_swap",
+      "count": 6,
+      "description": "Use Clap Swap 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Jujutsu: Curse Techniques — Ritual Avatar",
+  "description": "Push Jujutsu: Curse Techniques's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:jujutsu/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:jujutsu/curse_seal_stage_two",
+      "count": 3,
+      "description": "Enter Curse Seal Stage Two 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:jujutsu/cursed_seal_burst",
+      "count": 5,
+      "description": "Use Cursed Seal Burst 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 34,
+      "description": "Reach 34 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

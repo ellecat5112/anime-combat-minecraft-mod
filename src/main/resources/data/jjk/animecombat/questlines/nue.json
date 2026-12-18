@@ -1,0 +1,16 @@
+{
+  "name": "Path of Nue",
+  "description": "Every step of Nue, from the trial to its mastery.",
+  "steps": [
+    "jjk:nue/trial",
+    "jjk:nue/training",
+    "jjk:nue/awakening",
+    "jjk:nue/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

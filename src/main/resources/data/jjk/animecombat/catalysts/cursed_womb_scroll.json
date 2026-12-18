@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Womb Domain",
+  "hint": "Holds all of Womb Domain. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:cursed_womb"
+    ],
+    "abilities": [
+      "jjk:cursed_womb/severing_claw",
+      "jjk:cursed_womb/cursed_bloom",
+      "jjk:cursed_womb/flesh_rend",
+      "jjk:cursed_womb/curse_spray",
+      "jjk:cursed_womb/howl_of_the_unborn",
+      "jjk:cursed_womb/domain_expansion_incomplete_womb"
+    ],
+    "modes": []
+  }
+}

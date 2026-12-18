@@ -1,0 +1,56 @@
+Anime Combat Framework 0.1.0: first playable build
+Naruto pack + Jujutsu Kaisen pack + Fullmetal Alchemist pack included
+
+Requirements
+  - Minecraft Java Edition 26.4
+  - Fabric Loader 0.20.1 or newer (https://fabricmc.net/use/installer/)
+  - Fabric API for 26.4 (0.169.4+26.4 or newer; https://modrinth.com/mod/fabric-api)
+  - Java 25 (the official launcher ships it)
+
+Install
+  1. Install Fabric Loader for 26.4 with the Fabric installer.
+  2. Put animecombat-0.1.0.jar and the Fabric API jar into .minecraft/mods/.
+  3. Start the "fabric-loader-26.4" profile.
+  For a server: the same two jars in the server's mods/ folder.
+
+Getting started
+  - Toggle Combat Mode and open the menu with the mod's keybinds (Options > Controls > Anime Combat).
+  - Creative tabs: "Jujutsu Kaisen: Characters" (spawn eggs), "Cursed Tools & Objects",
+    "Technique Scrolls" (unlock a whole technique at once), plus the Naruto tabs.
+  - /function jjk:summon/<id> spawns any character, e.g. jjk:summon/satoru_gojo, jjk:summon/jogo.
+  - The Mode key fires a technique's ultimate (its Domain Expansion) when the technique has no Mode stages.
+  - Fullmetal Alchemist: tabs "Characters", "Stones, Automail & Relics", "Alchemy Notes";
+    /function fma:summon/<id>, e.g. fma:summon/edward_elric, fma:summon/lust.
+
+Character skins: change them any time by drag and drop
+  >>> Open the Skins screen: press K (player menu) and click "Skins" at the top right, or type /jjkskins.
+  >>> Click a character, then DRAG the skin PNG from your file manager ONTO THE GAME WINDOW. Done: it applies live.
+  - Dropping several files with no character selected matches them by file name (gojo.png, Satoru Gojo.png ...).
+  - Type the creator in the credit box and press Save. "Arms" switches Alex (slim) and Steve arms.
+    "Remove custom skin" restores the default.
+  - The drop spot is a folder: .minecraft/animecombat/skins/ ("Open Skins Folder" button). Copying
+    <character id>.png in there works too, even mid-game. README.txt in that folder lists every id;
+    credits.txt keeps the credits; replaced skins are moved to old/.
+  - 64x64, HD and old 64x32 skins all work. Get skins from Planet Minecraft or anywhere and credit their creators.
+  The 62 curse, shikigami and cursed corpse models are this build's detailed rigs (not skinnable).
+
+Allies
+  Sorcerer allies are neutral, like zombified piglins: attack one and it (and every ally within 16 blocks)
+  fights back for about 30 seconds. Get one below 20% health to win the spar and progress its technique quest.
+
+Fullmetal Alchemist
+  - Philosopher's Stone: keep one anywhere in your inventory and alchemy powers cost nothing (one soul per
+    transmutation instead). Right-click it to spend 20 souls and fully restore yourself.
+  - Automail: arm (chest slot), legs and feet in four tiers: Automail, Rush Valley, Briggs, God's Model.
+    Plus automail blades, a chainsaw arm and drill/saw/spade arms.
+  - Deities appear once in each structure of their kind: Truth (Stronghold), Children of the Gate (Ancient
+    City), Eye of God (End City), Ishvala (Desert Pyramid), Leto (desert village), Religion (Trail Ruins).
+    They drop netherite, one relic each and a chance of God's Model automail. Craft the six relics, a Philosopher's
+    Stone and two nether stars into the Vessel of God to unlock Godhood.
+  - Chimeras: activate a Chimera Transmutation Circle and win the fight to bind that chimera to you.
+
+Cosmetic transformations and character armour
+  - Every Mode stage now changes your look while it is active: cloaks, tails, eyes, marks, wings and forms.
+    Character mobs that enter a Mode transform the same way.
+  - Creative tab "Character Armour": 17 hand-modelled sets inspired by Naruto, JJK and FMA characters.
+    Wear a full set for its bonus effects (listed in each piece's tooltip).

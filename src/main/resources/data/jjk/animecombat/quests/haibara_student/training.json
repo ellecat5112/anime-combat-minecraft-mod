@@ -1,0 +1,34 @@
+{
+  "name": "Sunny Fist — Training",
+  "description": "Drill the basics of Sunny Fist.",
+  "prerequisites": [
+    "jjk:haibara_student/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:haibara_student/big_smile_punch",
+      "count": 10,
+      "description": "Use Big Smile Punch 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:haibara_student/rising_kick",
+      "count": 6,
+      "description": "Use Rising Kick 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

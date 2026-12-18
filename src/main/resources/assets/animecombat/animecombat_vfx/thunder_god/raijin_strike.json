@@ -1,0 +1,49 @@
+{
+  "parts": [
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.4,
+        0
+      ],
+      "speed": 3.0,
+      "lifetime": 14,
+      "head_particle": "minecraft:electric_spark",
+      "trail_particle": "minecraft:end_rod",
+      "trail_density": 4,
+      "size": 0.3
+    },
+    {
+      "type": "burst",
+      "anchor": "target",
+      "delay": 2,
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:electric_spark",
+      "count": 40,
+      "spread": 0.8,
+      "speed": 0.5
+    },
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.lightning_bolt.thunder",
+      "volume": 0.7,
+      "pitch": 1.3
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.35,
+      "shake_ticks": 6,
+      "hitstop": 2,
+      "fov_punch": 0.1,
+      "radius": 0
+    }
+  ]
+}

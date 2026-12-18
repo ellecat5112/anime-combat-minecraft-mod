@@ -1,0 +1,47 @@
+{
+  "name": "Shōton: Crystal Release — Trial",
+  "description": "Prove you can wield Shōton: Crystal Release.",
+  "prerequisites": [
+    "naruto:doton/trial",
+    "naruto:futon/trial"
+  ],
+  "requirements": {
+    "spirit": 18
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 22,
+      "description": "Reach 22 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:enderman",
+      "count": 10,
+      "description": "Defeat 10 endermans"
+    },
+    {
+      "id": "use_doton",
+      "type": "use_ability",
+      "target": "naruto:doton/earth_style_wall",
+      "count": 5,
+      "description": "Use Earth Style Wall 5 times"
+    },
+    {
+      "id": "use_futon",
+      "type": "use_ability",
+      "target": "naruto:futon/vacuum_wave",
+      "count": 5,
+      "description": "Use Vacuum Wave 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

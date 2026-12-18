@@ -1,0 +1,237 @@
+{
+  "name": "Projection Sorcery: Cursed Spirit",
+  "description": "Naoya Zen'in, reborn as a cursed spirit after his death. His Projection Sorcery is faster than ever.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "stamina": 65
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/4",
+    "palette/volt"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:naoya_curse/trial",
+      "hint": "Complete the quest 'Projection Sorcery: Cursed Spirit — Trial'."
+    },
+    {
+      "structure": "jjk:ruined_portal",
+      "hint": "Discover a Ruined Portal."
+    },
+    {
+      "boss": "jjk:naoya_curse",
+      "hint": "Exorcise Naoya Zen'in (Cursed Spirit) (/function jjk:summon/naoya_curse)."
+    },
+    {
+      "craft": "jjk:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "frame_lock",
+      "name": "Frame Lock",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {
+        "stamina": 24.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:freeze_frame",
+      "params": {
+        "range": 16,
+        "duration": 30,
+        "damage": 16.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:naoya_curse/frame_lock",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:naoya_curse/trial",
+          "hint": "Complete the quest 'Projection Sorcery: Cursed Spirit — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        },
+        {
+          "boss": "jjk:naoya_curse",
+          "hint": "Exorcise Naoya Zen'in (Cursed Spirit) (/function jjk:summon/naoya_curse)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "24_frame_rush",
+      "name": "24-Frame Rush",
+      "requirements": {
+        "stamina": 69
+      },
+      "costs": {
+        "stamina": 39.2
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 28,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:naoya_curse/24_frame_rush",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:naoya_curse/trial",
+          "hint": "Complete the quest 'Projection Sorcery: Cursed Spirit — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        },
+        {
+          "boss": "jjk:naoya_curse",
+          "hint": "Exorcise Naoya Zen'in (Cursed Spirit) (/function jjk:summon/naoya_curse)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "sonic_lunge",
+      "name": "Sonic Lunge",
+      "requirements": {
+        "stamina": 75
+      },
+      "costs": {
+        "stamina": 31.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 16,
+        "behind": 1,
+        "radius": 0,
+        "damage": 18.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:naoya_curse/sonic_lunge",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:naoya_curse/training",
+          "hint": "Complete the quest 'Projection Sorcery: Cursed Spirit — Training'."
+        }
+      ]
+    },
+    {
+      "id": "afterimage_barrage",
+      "name": "Afterimage Barrage",
+      "requirements": {
+        "stamina": 83,
+        "spirit": 44
+      },
+      "costs": {
+        "stamina": 38.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 30,
+        "range": 24,
+        "damage": 7.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:naoya_curse/afterimage_barrage",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:naoya_curse/training",
+          "hint": "Complete the quest 'Projection Sorcery: Cursed Spirit — Training'."
+        }
+      ]
+    },
+    {
+      "id": "mach_kick",
+      "name": "Mach Kick",
+      "requirements": {
+        "stamina": 93,
+        "spirit": 48
+      },
+      "costs": {
+        "stamina": 42
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "knockback": 1.8,
+        "damage": 21.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:naoya_curse/mach_kick",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:naoya_curse/awakening",
+          "hint": "Complete the quest 'Projection Sorcery: Cursed Spirit — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "domain_expansion_time_cell_moon_palace",
+      "name": "Domain Expansion: Time Cell Moon Palace",
+      "requirements": {
+        "stamina": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 52.5
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 9,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 400,
+        "block": "minecraft:white_concrete",
+        "damage": 7.4,
+        "scale_stamina": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "jjk:naoya_curse/domain_expansion_time_cell_moon_palace",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:naoya_curse/mastery",
+          "hint": "Complete the quest 'Projection Sorcery: Cursed Spirit — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

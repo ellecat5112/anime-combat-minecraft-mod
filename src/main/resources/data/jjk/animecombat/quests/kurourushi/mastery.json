@@ -1,0 +1,36 @@
+{
+  "name": "Cockroach Brood — Mastery",
+  "description": "Master Cockroach Brood and unlock its ultimate technique: Endless Brood.",
+  "prerequisites": [
+    "jjk:kurourushi/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:kurourushi/molt",
+      "count": 5,
+      "description": "Use Molt 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "again",
+      "type": "kill_entity",
+      "target": "#jjk:curses",
+      "count": 22,
+      "description": "Exorcise 22 cursed spirits"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Hyōton: Ice Release — Crystal Ice Mirrors",
+  "description": "Push Hyōton: Ice Release's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:hyoton/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:hyoton/frost_chakra",
+      "count": 3,
+      "description": "Enter Frost Chakra 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:hyoton/demonic_ice_mirrors",
+      "count": 5,
+      "description": "Use Demonic Ice Mirrors 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 34,
+      "description": "Reach 34 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    }
+  ]
+}

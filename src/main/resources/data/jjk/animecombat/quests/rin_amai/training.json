@@ -1,0 +1,34 @@
+{
+  "name": "Sweet Snare — Training",
+  "description": "Drill the basics of Sweet Snare.",
+  "prerequisites": [
+    "jjk:rin_amai/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:rin_amai/caramel_shot",
+      "count": 10,
+      "description": "Use Caramel Shot 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:rin_amai/sugar_rush",
+      "count": 6,
+      "description": "Use Sugar Rush 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

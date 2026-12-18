@@ -1,0 +1,40 @@
+{
+  "loop": true,
+  "parts": [
+    {
+      "type": "aura",
+      "anchor": "source",
+      "radius": 0.72,
+      "height": 2.25,
+      "duration": 20,
+      "particle": "minecraft:end_rod",
+      "density": 3,
+      "follow": true
+    },
+    {
+      "type": "aura",
+      "anchor": "source",
+      "radius": 0.95,
+      "height": 2.5,
+      "duration": 20,
+      "particle": "minecraft:enchant",
+      "density": 1,
+      "follow": true,
+      "color": "#FFD34D"
+    },
+    {
+      "type": "ring",
+      "anchor": "source",
+      "offset": [
+        0,
+        0.05,
+        0
+      ],
+      "start_radius": 0.9,
+      "end_radius": 1.3,
+      "duration": 20,
+      "segments": 8,
+      "color": "#FFD34D"
+    }
+  ]
+}

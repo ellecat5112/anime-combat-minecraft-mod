@@ -1,0 +1,211 @@
+{
+  "name": "Straw Doll Technique",
+  "description": "Nobara Kugisaki channels cursed energy through nails and a hammer — and through a straw doll, into her target's very soul.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/steel"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:nobara_kugisaki/trial",
+      "hint": "Complete the quest 'Straw Doll Technique — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hairpin",
+      "name": "Hairpin",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 27
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:resonance",
+      "params": {
+        "range": 64,
+        "radius": 3.5,
+        "consume": 1,
+        "knockback": 0.8,
+        "damage": 18,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:nobara_kugisaki/hairpin",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nobara_kugisaki/trial",
+          "hint": "Complete the quest 'Straw Doll Technique — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "nail_shot",
+      "name": "Nail Shot",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 18
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:mark",
+      "params": {
+        "range": 28,
+        "duration": 400,
+        "count": 3,
+        "spread": 12,
+        "damage": 10.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:nobara_kugisaki/nail_shot",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nobara_kugisaki/trial",
+          "hint": "Complete the quest 'Straw Doll Technique — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "resonance",
+      "name": "Resonance",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:resonance",
+      "params": {
+        "range": 64,
+        "damage": 32.5,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "jjk:nobara_kugisaki/resonance",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nobara_kugisaki/training",
+          "hint": "Complete the quest 'Straw Doll Technique — Training'."
+        }
+      ]
+    },
+    {
+      "id": "hammer_swing",
+      "name": "Hammer Swing",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "knockback": 1,
+        "damage": 14.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:nobara_kugisaki/hammer_swing",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nobara_kugisaki/training",
+          "hint": "Complete the quest 'Straw Doll Technique — Training'."
+        }
+      ]
+    },
+    {
+      "id": "straw_doll",
+      "name": "Straw Doll",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 49.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:8:1"
+      },
+      "vfx": "jjk:nobara_kugisaki/straw_doll",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nobara_kugisaki/awakening",
+          "hint": "Complete the quest 'Straw Doll Technique — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "resonance_total",
+      "name": "Resonance: Total",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:resonance",
+      "params": {
+        "range": 87,
+        "radius": 3,
+        "consume": 1,
+        "damage": 60,
+        "scale_spirit": 0.012,
+        "effects": "wither:5:0"
+      },
+      "vfx": "jjk:nobara_kugisaki/resonance_total",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nobara_kugisaki/mastery",
+          "hint": "Complete the quest 'Straw Doll Technique — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

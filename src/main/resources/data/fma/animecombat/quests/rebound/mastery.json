@@ -1,0 +1,29 @@
+{
+  "name": "Rebound — Mastery",
+  "description": "Master Rebound and unlock its ultimate technique: Torn by the Gate.",
+  "prerequisites": [
+    "fma:rebound/training"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:rebound/torn_circle",
+      "count": 5,
+      "description": "Use Torn Circle 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Pride (Shadow)",
+  "description": "Divine — Pride: Shadow.",
+  "entity": "fma:pride_shadow",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

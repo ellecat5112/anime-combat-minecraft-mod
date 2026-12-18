@@ -1,0 +1,16 @@
+{
+  "name": "Path of Moon Dregs",
+  "description": "Every step of Moon Dregs, from the trial to its mastery.",
+  "steps": [
+    "jjk:moon_dregs/trial",
+    "jjk:moon_dregs/training",
+    "jjk:moon_dregs/awakening",
+    "jjk:moon_dregs/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

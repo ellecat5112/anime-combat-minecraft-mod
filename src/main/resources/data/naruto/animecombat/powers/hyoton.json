@@ -1,0 +1,386 @@
+{
+  "name": "Hyōton: Ice Release",
+  "description": "Wind and water joined into ice: mirrors, spears and freezing domes.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/kekkei",
+    "tier/2",
+    "palette/ice"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:hyoton/trial"
+    },
+    {
+      "structure": "naruto:igloo",
+      "hint": "Discover a Igloo."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "ice_senbon",
+      "name": "Ice Senbon",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 7,
+        "spread": 24,
+        "range": 24,
+        "freeze_seconds": 2,
+        "damage": 3.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:hyoton/ice_senbon",
+      "tags": [
+        "palette/ice",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:hyoton/trial"
+        },
+        {
+          "structure": "naruto:igloo",
+          "hint": "Discover a Igloo."
+        }
+      ]
+    },
+    {
+      "id": "ice_spear",
+      "name": "Ice Spear",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 19.5
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "freeze_seconds": 3,
+        "damage": 14.3,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "naruto:hyoton/ice_spear",
+      "tags": [
+        "palette/ice",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:hyoton/trial"
+        },
+        {
+          "structure": "naruto:igloo",
+          "hint": "Discover a Igloo."
+        }
+      ]
+    },
+    {
+      "id": "frozen_prison",
+      "name": "Frozen Prison",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 32.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:packed_ice",
+        "freeze_seconds": 4,
+        "damage": 5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:hyoton/frozen_prison",
+      "tags": [
+        "palette/ice",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:hyoton/training",
+          "hint": "Complete the quest 'Hyōton: Ice Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "ice_wall",
+      "name": "Ice Wall",
+      "requirements": {
+        "spirit": 31,
+        "defense": 23
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 5,
+        "height": 4,
+        "duration": 100,
+        "block": "minecraft:packed_ice",
+        "damage": 3.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:hyoton/ice_wall",
+      "tags": [
+        "palette/ice",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:hyoton/training",
+          "hint": "Complete the quest 'Hyōton: Ice Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "black_dragon_blizzard",
+      "name": "Black Dragon Blizzard",
+      "requirements": {
+        "spirit": 36,
+        "defense": 27
+      },
+      "costs": {
+        "spirit": 42.2
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "freeze_seconds": 4,
+        "damage": 14.9,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "naruto:hyoton/black_dragon_blizzard",
+      "tags": [
+        "palette/ice",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:hyoton/awakening",
+          "hint": "Complete the quest 'Hyōton: Ice Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "demonic_ice_mirrors",
+      "name": "Demonic Ice Mirrors",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 11
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 4,
+        "duration": 80,
+        "block": "minecraft:packed_ice",
+        "freeze_seconds": 4
+      },
+      "vfx": "naruto:hyoton/demonic_ice_mirrors",
+      "tags": [
+        "palette/ice",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:hyoton/awakening"
+        }
+      ]
+    },
+    {
+      "id": "ice_dragon_rush",
+      "name": "Ice Dragon Rush",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 6
+      },
+      "cooldown": 57,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "freeze_seconds": 5,
+        "damage": 27.8,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "naruto:hyoton/ice_dragon_rush",
+      "tags": [
+        "palette/ice",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:hyoton/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "absolute_zero",
+      "name": "Absolute Zero",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 10
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 8,
+        "knockback": 0.6,
+        "freeze_seconds": 8,
+        "damage": 31.3,
+        "scale_spirit": 0.012,
+        "effects": "slowness:4:3"
+      },
+      "vfx": "naruto:hyoton/absolute_zero",
+      "tags": [
+        "palette/ice",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:hyoton/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "frost_chakra",
+      "name": "Frost Chakra",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 8
+        },
+        {
+          "stat": "defense",
+          "add": 4
+        },
+        {
+          "stat": "defense",
+          "add": 2
+        }
+      ],
+      "aura_vfx": "naruto:hyoton/mode_1_aura",
+      "enter_vfx": "naruto:hyoton/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:hyoton/awakening",
+          "hint": "Complete the quest 'Hyōton: Ice Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "crystal_ice_mirrors",
+      "name": "Crystal Ice Mirrors",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 14.0
+        },
+        {
+          "stat": "defense",
+          "add": 10.0
+        },
+        {
+          "stat": "stamina",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:hyoton/mode_2_aura",
+      "enter_vfx": "naruto:hyoton/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:hyoton/stage_2",
+          "hint": "Complete the quest 'Hyōton: Ice Release — Crystal Ice Mirrors'."
+        }
+      ]
+    },
+    {
+      "id": "glacial_sovereign",
+      "name": "Glacial Sovereign",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "defense",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:hyoton/mode_3_aura",
+      "enter_vfx": "naruto:hyoton/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:hyoton/stage_3",
+          "hint": "Complete the quest 'Hyōton: Ice Release — Glacial Sovereign'."
+        }
+      ]
+    }
+  ]
+}

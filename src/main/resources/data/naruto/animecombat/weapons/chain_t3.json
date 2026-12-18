@@ -1,0 +1,41 @@
+{
+  "name": "Chain Weapons (Legendary)",
+  "description": "Ninja tools of the chain weapons family, tier 3.",
+  "icon": "naruto:summoning_chains_of_fate",
+  "requirements": {
+    "stamina": 45,
+    "spirit": 30
+  },
+  "items": [
+    "#naruto:weapons/chain_t3"
+  ],
+  "damage_bonus": 2.0,
+  "synergies": [
+    {
+      "power": "naruto:bukijutsu",
+      "damage_multiplier": 1.2
+    },
+    {
+      "power": "naruto:puppet_jutsu",
+      "damage_multiplier": 1.2
+    },
+    {
+      "power": "naruto:fujutsu",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:academy/chain",
+      "hint": "Complete the Academy lesson: Chain Weapons."
+    },
+    {
+      "structure": "naruto:mansion",
+      "hint": "Discover a Woodland Mansion."
+    },
+    {
+      "boss": "naruto:missing_nin",
+      "hint": "Defeat the Missing-nin (/function naruto:summon/missing_nin)."
+    }
+  ]
+}

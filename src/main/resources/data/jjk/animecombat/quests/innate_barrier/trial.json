@@ -1,0 +1,29 @@
+{
+  "name": "Innate Barrier — Trial",
+  "description": "Prove you can wield Innate Barrier.",
+  "requirements": {
+    "spirit": 1
+  },
+  "objectives": [
+    {
+      "id": "o0",
+      "type": "trigger",
+      "target": "jjk:spar",
+      "count": 5,
+      "description": "Spar with sorcerers until they yield (5)"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

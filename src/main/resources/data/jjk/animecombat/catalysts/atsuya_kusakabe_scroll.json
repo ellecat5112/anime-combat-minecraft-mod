@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: New Shadow Style",
+  "hint": "Holds all of New Shadow Style. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:atsuya_kusakabe"
+    ],
+    "abilities": [
+      "jjk:atsuya_kusakabe/batto_sword_draw",
+      "jjk:atsuya_kusakabe/evening_moon",
+      "jjk:atsuya_kusakabe/simple_domain",
+      "jjk:atsuya_kusakabe/flash_cut",
+      "jjk:atsuya_kusakabe/counter_stance",
+      "jjk:atsuya_kusakabe/simple_domain_moon_cutter"
+    ],
+    "modes": []
+  }
+}

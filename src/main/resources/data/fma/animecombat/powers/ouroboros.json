@@ -1,0 +1,171 @@
+{
+  "name": "Ouroboros",
+  "description": "The serpent eating its own tail, the mark every homunculus bears. To carry it is to come back from wounds that should kill.",
+  "icon": "minecraft:brewing_stand",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "fma/alchemy",
+    "tier/3",
+    "palette/ouroboros",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:ouroboros/trial",
+      "hint": "Complete the quest 'Ouroboros — Trial'."
+    },
+    {
+      "structure": "fma:stronghold",
+      "hint": "Discover a Stronghold."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "ouroboros_mark",
+      "name": "Ouroboros Mark",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 37.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "regeneration:10:2,resistance:6:1"
+      },
+      "vfx": "fma:ouroboros/ouroboros_mark",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:ouroboros/trial",
+          "hint": "Complete the quest 'Ouroboros — Trial'."
+        },
+        {
+          "structure": "fma:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "coil_strike",
+      "name": "Coil Strike",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 21
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "damage": 19.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:ouroboros/coil_strike",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:ouroboros/trial",
+          "hint": "Complete the quest 'Ouroboros — Trial'."
+        },
+        {
+          "structure": "fma:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "endless_cycle",
+      "name": "Endless Cycle",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 43.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 18
+      },
+      "vfx": "fma:ouroboros/endless_cycle",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:ouroboros/training",
+          "hint": "Complete the quest 'Ouroboros — Training'."
+        }
+      ]
+    },
+    {
+      "id": "serpent_s_bite",
+      "name": "Serpent's Bite",
+      "requirements": {
+        "spirit": 58,
+        "hp": 32
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 14.9,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "fma:ouroboros/serpent_s_bite",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:ouroboros/training",
+          "hint": "Complete the quest 'Ouroboros — Training'."
+        }
+      ]
+    },
+    {
+      "id": "shed_the_skin",
+      "name": "Shed the Skin",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40,
+        "self_effects": "resistance:10:3,strength:10:2"
+      },
+      "vfx": "fma:ouroboros/shed_the_skin",
+      "tags": [
+        "category/alchemy",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:ouroboros/mastery",
+          "hint": "Complete the quest 'Ouroboros — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

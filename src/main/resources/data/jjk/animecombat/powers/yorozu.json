@@ -1,0 +1,225 @@
+{
+  "name": "Construction: Yorozu",
+  "description": "Yorozu, a Heian sorcerer who constructs anything from her cursed energy — insect armour, liquid metal, and the True Sphere.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/4",
+    "palette/liquid"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:yorozu/trial",
+      "hint": "Complete the quest 'Construction: Yorozu — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "craft": "jjk:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "insect_armour",
+      "name": "Insect Armour",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 43.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 20,
+        "self_effects": "resistance:6:1"
+      },
+      "vfx": "jjk:yorozu/insect_armour",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yorozu/trial",
+          "hint": "Complete the quest 'Construction: Yorozu — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "liquid_metal",
+      "name": "Liquid Metal",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 32,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 17.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:yorozu/liquid_metal",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yorozu/trial",
+          "hint": "Complete the quest 'Construction: Yorozu — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "construct_blades",
+      "name": "Construct Blades",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "damage": 6.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:yorozu/construct_blades",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yorozu/training",
+          "hint": "Complete the quest 'Construction: Yorozu — Training'."
+        }
+      ]
+    },
+    {
+      "id": "dragonfly_strike",
+      "name": "Dragonfly Strike",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 41,
+        "stamina": 14
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 26.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:yorozu/dragonfly_strike",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yorozu/training",
+          "hint": "Complete the quest 'Construction: Yorozu — Training'."
+        }
+      ]
+    },
+    {
+      "id": "metal_cage",
+      "name": "Metal Cage",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 52.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:iron_block",
+        "damage": 10.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:yorozu/metal_cage",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yorozu/awakening",
+          "hint": "Complete the quest 'Construction: Yorozu — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "domain_expansion_threefold_affliction",
+      "name": "Domain Expansion: Threefold Affliction",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 10,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 400,
+        "block": "minecraft:iron_block",
+        "damage": 8.9,
+        "scale_spirit": 0.012,
+        "scatter": "minecraft:white_concrete"
+      },
+      "vfx": "jjk:yorozu/domain_expansion_threefold_affliction",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:yorozu/mastery",
+          "hint": "Complete the quest 'Construction: Yorozu — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

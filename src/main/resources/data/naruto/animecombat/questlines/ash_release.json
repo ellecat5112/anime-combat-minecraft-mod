@@ -1,0 +1,17 @@
+{
+  "name": "Path of Ash Release",
+  "description": "Every step of Ash Release: Ashen Wood, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:ash_release/trial",
+    "naruto:ash_release/training",
+    "naruto:ash_release/awakening",
+    "naruto:ash_release/stage_2",
+    "naruto:ash_release/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

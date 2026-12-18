@@ -1,0 +1,39 @@
+{
+  "name": "Alkahestry — Trial",
+  "description": "Prove you can wield Alkahestry.",
+  "prerequisites": [
+    "fma:alchemy/trial"
+  ],
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "o0",
+      "type": "kill_entity",
+      "target": "#fma:enemies",
+      "count": 6,
+      "description": "Defeat 6 homunculi and monsters"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "use_alchemy",
+      "type": "use_ability",
+      "target": "fma:alchemy/earth_spike",
+      "count": 5,
+      "description": "Use Earth Spike 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

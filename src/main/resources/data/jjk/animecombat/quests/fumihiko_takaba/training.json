@@ -1,0 +1,34 @@
+{
+  "name": "Comedian — Training",
+  "description": "Drill the basics of Comedian.",
+  "prerequisites": [
+    "jjk:fumihiko_takaba/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:fumihiko_takaba/punchline",
+      "count": 10,
+      "description": "Use Punchline 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:fumihiko_takaba/slapstick",
+      "count": 6,
+      "description": "Use Slapstick 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Blue Flame Release: Azure Fire — Awakening",
+  "description": "Awaken the first stage of Blue Flame Release: Azure Fire's Mode.",
+  "prerequisites": [
+    "naruto:blue_flame_release/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:blue_flame_release/blue_flame_wall",
+      "count": 5,
+      "description": "Use Blue Flame Wall 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:blue_flame_release/blue_great_fireball",
+      "count": 5,
+      "description": "Use Blue Great Fireball 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:blaze",
+      "count": 12,
+      "description": "Defeat 12 blazes"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

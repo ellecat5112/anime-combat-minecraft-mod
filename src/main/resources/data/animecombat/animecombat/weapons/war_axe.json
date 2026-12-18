@@ -1,0 +1,28 @@
+{
+  "name": "War Axe",
+  "description": "Heavy and brutal. Earned by beating the Ember Warden and forging an iron axe.",
+  "icon": "minecraft:iron_axe",
+  "requirements": {
+    "hp": 16,
+    "defense": 14
+  },
+  "items": [
+    "#minecraft:axes"
+  ],
+  "damage_bonus": 2.5,
+  "synergies": [
+    {
+      "fighting_style": "iron_fist",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "boss": "ember_warden"
+    },
+    {
+      "craft": "war_axe_forge",
+      "hint": "Craft an iron axe."
+    }
+  ]
+}

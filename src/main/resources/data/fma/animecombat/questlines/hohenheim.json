@@ -1,0 +1,16 @@
+{
+  "name": "Path of Hohenheim",
+  "description": "Every step of Hohenheim: Living Philosopher's Stone, from the trial to its mastery.",
+  "steps": [
+    "fma:hohenheim/trial",
+    "fma:hohenheim/training",
+    "fma:hohenheim/awakening",
+    "fma:hohenheim/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

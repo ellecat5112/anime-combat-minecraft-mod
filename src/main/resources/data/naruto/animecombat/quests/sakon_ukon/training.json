@@ -1,0 +1,34 @@
+{
+  "name": "Sakon & Ukon's Clan: Molecular Fusion — Training",
+  "description": "Drill the basics of Sakon & Ukon's Clan: Molecular Fusion.",
+  "prerequisites": [
+    "naruto:sakon_ukon/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:sakon_ukon/parasite_strike",
+      "count": 10,
+      "description": "Use Parasite Strike 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:sakon_ukon/twin_fist_barrage",
+      "count": 6,
+      "description": "Use Twin Fist Barrage 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "naruto:item/tool/fanon/youkaiittou",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -14016717
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -14401492
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -5096449
+      }
+    ]
+  }
+}

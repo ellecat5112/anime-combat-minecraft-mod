@@ -1,0 +1,29 @@
+{
+  "name": "Star Plasma Vessel — Trial",
+  "description": "Prove you can wield Star Plasma Vessel.",
+  "requirements": {
+    "spirit": 6
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 10,
+      "description": "Reach 10 Spirit"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "jjk:spar/riko_amanai",
+      "count": 1,
+      "description": "Spar with Riko Amanai until they yield"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

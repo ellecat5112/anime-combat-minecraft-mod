@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CG"
+  ],
+  "key": {
+    "C": "minecraft:charcoal",
+    "G": "minecraft:gunpowder"
+  },
+  "result": {
+    "id": "naruto:smoke_bomb",
+    "count": 4
+  }
+}

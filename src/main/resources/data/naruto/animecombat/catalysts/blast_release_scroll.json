@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Blast Release: Superheated Air",
+  "hint": "A sealed scroll holding all of Blast Release: Superheated Air. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:blast_release"
+    ],
+    "abilities": [
+      "naruto:blast_release/pressure_blast",
+      "naruto:blast_release/heat_siphon",
+      "naruto:blast_release/detonating_gust",
+      "naruto:blast_release/thermal_burst",
+      "naruto:blast_release/shockwave_dash",
+      "naruto:blast_release/chain_blast",
+      "naruto:blast_release/vacuum_implosion",
+      "naruto:blast_release/thermobaric_detonation"
+    ],
+    "modes": [
+      "naruto:blast_release/hot_air",
+      "naruto:blast_release/overpressure",
+      "naruto:blast_release/thermobaric"
+    ]
+  }
+}

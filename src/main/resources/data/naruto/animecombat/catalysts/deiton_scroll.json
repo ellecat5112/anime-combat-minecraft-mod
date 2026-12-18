@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Deiton: Mud Release",
+  "hint": "A sealed scroll holding all of Deiton: Mud Release. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:deiton"
+    ],
+    "abilities": [
+      "naruto:deiton/mud_wall",
+      "naruto:deiton/swamp_of_the_underworld",
+      "naruto:deiton/mud_bullet",
+      "naruto:deiton/mud_golem",
+      "naruto:deiton/mudslide",
+      "naruto:deiton/mud_dragon",
+      "naruto:deiton/endless_swamp",
+      "naruto:deiton/mud_tsunami"
+    ],
+    "modes": [
+      "naruto:deiton/mud_chakra",
+      "naruto:deiton/bog_shroud",
+      "naruto:deiton/quagmire_titan"
+    ]
+  }
+}

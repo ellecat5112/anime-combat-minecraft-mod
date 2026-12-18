@@ -1,0 +1,29 @@
+{
+  "name": "Freezing Alchemy — Trial",
+  "description": "Prove you can wield Freezing Alchemy.",
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "fma:spar/isaac_mcdougal",
+      "count": 1,
+      "description": "Spar with Isaac McDougal until they yield"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

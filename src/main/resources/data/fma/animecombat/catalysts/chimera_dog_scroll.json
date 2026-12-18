@@ -1,0 +1,20 @@
+{
+  "name": "Technique Scroll: Hound Synthesis",
+  "hint": "Holds all of Hound Synthesis. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 10
+  },
+  "unlocks": {
+    "powers": [
+      "fma:chimera_dog"
+    ],
+    "abilities": [
+      "fma:chimera_dog/savage_bite",
+      "fma:chimera_dog/follow_the_scent",
+      "fma:chimera_dog/pounce",
+      "fma:chimera_dog/pack_howl"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Scroll: Sharingan (Shisui's Lineage): Kotoamatsukami",
+  "hint": "A sealed scroll holding all of Sharingan (Shisui's Lineage): Kotoamatsukami. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:sharingan_shisui"
+    ],
+    "abilities": [
+      "naruto:sharingan_shisui/body_flicker_strike",
+      "naruto:sharingan_shisui/afterimage_clones",
+      "naruto:sharingan_shisui/sharingan_genjutsu",
+      "naruto:sharingan_shisui/crow_guidance",
+      "naruto:sharingan_shisui/shunshin_rush",
+      "naruto:sharingan_shisui/flicker_of_ten_thousand",
+      "naruto:sharingan_shisui/kotoamatsukami",
+      "naruto:sharingan_shisui/susanoo_shisui_s_guard",
+      "naruto:sharingan_shisui/susanoo_shuriken_storm"
+    ],
+    "modes": [
+      "naruto:sharingan_shisui/sharingan",
+      "naruto:sharingan_shisui/mangekyo_sharingan",
+      "naruto:sharingan_shisui/eternal_mangekyo_sharingan"
+    ]
+  }
+}

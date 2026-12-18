@@ -1,0 +1,43 @@
+{
+  "name": "Tailed Beast: Son Gokū the Four-Tails — Version 1: Lava Cloak",
+  "description": "Push Tailed Beast: Son Gokū the Four-Tails's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:four_tails/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:four_tails/jinchuriki_cloak",
+      "count": 3,
+      "description": "Enter Jinchūriki Cloak 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:four_tails/lava_release_rubber_wall",
+      "count": 5,
+      "description": "Use Lava Release: Rubber Wall 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 52,
+      "description": "Reach 52 Stamina"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 30,
+      "description": "Reach 30 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

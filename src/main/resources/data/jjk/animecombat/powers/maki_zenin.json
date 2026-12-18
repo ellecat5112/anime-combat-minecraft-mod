@@ -1,0 +1,249 @@
+{
+  "name": "Heavenly Restriction: Maki",
+  "description": "Maki Zen'in, born with almost no cursed energy. After the Zen'in incident her Heavenly Restriction is complete, like Toji's before her.",
+  "icon": "minecraft:iron_sword",
+  "requirements": {
+    "stamina": 65
+  },
+  "tags": [
+    "jjk/heavenly",
+    "tier/4",
+    "palette/steel"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:maki_zenin/trial",
+      "hint": "Complete the quest 'Heavenly Restriction: Maki — Trial'."
+    },
+    {
+      "structure": "jjk:trial_chambers",
+      "hint": "Discover a Trial Chambers."
+    },
+    {
+      "craft": "jjk:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "dragon_bone",
+      "name": "Dragon-Bone",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {
+        "stamina": 28
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 32.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:maki_zenin/dragon_bone",
+      "tags": [
+        "category/heavenly"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:maki_zenin/trial",
+          "hint": "Complete the quest 'Heavenly Restriction: Maki — Trial'."
+        },
+        {
+          "structure": "jjk:trial_chambers",
+          "hint": "Discover a Trial Chambers."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "split_soul_strike",
+      "name": "Split Soul Strike",
+      "requirements": {
+        "stamina": 69
+      },
+      "costs": {
+        "stamina": 21
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "pierce": 1,
+        "damage": 20.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:maki_zenin/split_soul_strike",
+      "tags": [
+        "category/heavenly"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:maki_zenin/trial",
+          "hint": "Complete the quest 'Heavenly Restriction: Maki — Trial'."
+        },
+        {
+          "structure": "jjk:trial_chambers",
+          "hint": "Discover a Trial Chambers."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "playful_cloud",
+      "name": "Playful Cloud",
+      "requirements": {
+        "stamina": 75
+      },
+      "costs": {
+        "stamina": 35
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "knockback": 2,
+        "damage": 18.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:maki_zenin/playful_cloud",
+      "tags": [
+        "category/heavenly"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:maki_zenin/training",
+          "hint": "Complete the quest 'Heavenly Restriction: Maki — Training'."
+        }
+      ]
+    },
+    {
+      "id": "slaughter_demon",
+      "name": "Slaughter Demon",
+      "requirements": {
+        "stamina": 83,
+        "hp": 44
+      },
+      "costs": {
+        "stamina": 41
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 26.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:maki_zenin/slaughter_demon",
+      "tags": [
+        "category/heavenly"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:maki_zenin/training",
+          "hint": "Complete the quest 'Heavenly Restriction: Maki — Training'."
+        }
+      ]
+    },
+    {
+      "id": "spear_throw",
+      "name": "Spear Throw",
+      "requirements": {
+        "stamina": 93,
+        "hp": 48
+      },
+      "costs": {
+        "stamina": 41
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "damage": 32.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:maki_zenin/spear_throw",
+      "tags": [
+        "category/heavenly"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:maki_zenin/awakening",
+          "hint": "Complete the quest 'Heavenly Restriction: Maki — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "heavenly_body",
+      "name": "Heavenly Body",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {},
+      "cooldown": 0,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:6:1,strength:6:0"
+      },
+      "tags": [
+        "category/heavenly",
+        "animecombat:passive"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:maki_zenin/trial",
+          "hint": "Complete the quest 'Heavenly Restriction: Maki — Trial'."
+        },
+        {
+          "structure": "jjk:trial_chambers",
+          "hint": "Discover a Trial Chambers."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "complete_heavenly_restriction",
+      "name": "Complete Heavenly Restriction",
+      "requirements": {
+        "stamina": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "knockback": 1.8,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:maki_zenin/complete_heavenly_restriction",
+      "tags": [
+        "category/heavenly",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:maki_zenin/mastery",
+          "hint": "Complete the quest 'Heavenly Restriction: Maki — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

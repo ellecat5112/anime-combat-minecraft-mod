@@ -1,0 +1,136 @@
+{
+  "name": "Gorilla Synthesis",
+  "description": "A soldier fused with a gorilla: the arms of the beast and a soldier's head for fighting.",
+  "icon": "minecraft:lead",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "fma/chimera",
+    "tier/2",
+    "palette/chimera"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:chimera_gorilla/trial",
+      "hint": "Complete the quest 'Gorilla Synthesis — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "pound",
+      "name": "Pound",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 22.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 10,
+        "radius": 3,
+        "damage": 11.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:chimera_gorilla/pound",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_gorilla/trial",
+          "hint": "Complete the quest 'Gorilla Synthesis — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "hurled_rubble",
+      "name": "Hurled Rubble",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 19.5
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "knockback": 1.2,
+        "damage": 14.3,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:chimera_gorilla/hurled_rubble",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_gorilla/trial",
+          "hint": "Complete the quest 'Gorilla Synthesis — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "chest_beat",
+      "name": "Chest Beat",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 36.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:10:1"
+      },
+      "vfx": "fma:chimera_gorilla/chest_beat",
+      "tags": [
+        "category/chimera"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_gorilla/training",
+          "hint": "Complete the quest 'Gorilla Synthesis — Training'."
+        }
+      ]
+    },
+    {
+      "id": "rampage",
+      "name": "Rampage",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 30,
+        "range": 28.3,
+        "knockback": 1.2,
+        "damage": 7.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:chimera_gorilla/rampage",
+      "tags": [
+        "category/chimera",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:chimera_gorilla/mastery",
+          "hint": "Complete the quest 'Gorilla Synthesis — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

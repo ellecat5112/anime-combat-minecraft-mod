@@ -1,0 +1,16 @@
+{
+  "name": "Path of Gnawing Hunger",
+  "description": "Every step of Gnawing Hunger, from the trial to its mastery.",
+  "steps": [
+    "jjk:grade4_mouth/trial",
+    "jjk:grade4_mouth/training",
+    "jjk:grade4_mouth/awakening",
+    "jjk:grade4_mouth/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Alphonse: Soul-Bound Armour — Awakening",
+  "description": "Draw out the rest of Alphonse: Soul-Bound Armour.",
+  "prerequisites": [
+    "fma:alphonse/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "fma:alphonse/alkahestry_knives",
+      "count": 5,
+      "description": "Use Alkahestry Knives 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "fma:alphonse/remote_transmutation",
+      "count": 5,
+      "description": "Use Remote Transmutation 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

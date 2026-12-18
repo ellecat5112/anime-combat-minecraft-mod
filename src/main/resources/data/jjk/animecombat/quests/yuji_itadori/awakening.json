@@ -1,0 +1,40 @@
+{
+  "name": "Divergent Fist — Awakening",
+  "description": "Draw out the rest of Divergent Fist.",
+  "prerequisites": [
+    "jjk:yuji_itadori/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:yuji_itadori/manji_kick",
+      "count": 5,
+      "description": "Use Manji Kick 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:yuji_itadori/piercing_blood",
+      "count": 5,
+      "description": "Use Piercing Blood 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

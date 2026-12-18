@@ -1,0 +1,36 @@
+{
+  "name": "Alphonse: Soul-Bound Armour — Mastery",
+  "description": "Master Alphonse: Soul-Bound Armour and unlock its ultimate technique: Blood Seal Overdrive.",
+  "prerequisites": [
+    "fma:alphonse/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:alphonse/stone_golem_fist",
+      "count": 5,
+      "description": "Use Stone Golem Fist 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "fma:spar",
+      "count": 3,
+      "description": "Spar with alchemists or soldiers until they yield (3)"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

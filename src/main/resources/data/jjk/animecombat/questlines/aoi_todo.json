@@ -1,0 +1,16 @@
+{
+  "name": "Path of Boogie Woogie",
+  "description": "Every step of Boogie Woogie, from the trial to its mastery.",
+  "steps": [
+    "jjk:aoi_todo/trial",
+    "jjk:aoi_todo/training",
+    "jjk:aoi_todo/awakening",
+    "jjk:aoi_todo/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

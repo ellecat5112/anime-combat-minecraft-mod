@@ -1,0 +1,197 @@
+{
+  "name": "Broom Flight",
+  "description": "Momo Nishimiya rides her broom through the sky and cuts the air into blades.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/2",
+    "palette/wind"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:momo_nishimiya/trial",
+      "hint": "Complete the quest 'Broom Flight — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "wind_blade",
+      "name": "Wind Blade",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 12.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "pierce": 1,
+        "damage": 10.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:momo_nishimiya/wind_blade",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:momo_nishimiya/trial",
+          "hint": "Complete the quest 'Broom Flight — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "gust",
+      "name": "Gust",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 7,
+        "angle": 70,
+        "knockback": 1.4,
+        "damage": 9.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:momo_nishimiya/gust",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:momo_nishimiya/trial",
+          "hint": "Complete the quest 'Broom Flight — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "air_dash",
+      "name": "Air Dash",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 22.5,
+        "stamina": 10
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 14,
+        "radius": 2.5,
+        "damage": 6.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:momo_nishimiya/air_dash",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:momo_nishimiya/training",
+          "hint": "Complete the quest 'Broom Flight — Training'."
+        }
+      ]
+    },
+    {
+      "id": "broom_sweep",
+      "name": "Broom Sweep",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 27.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "knockback": 1,
+        "damage": 10.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:momo_nishimiya/broom_sweep",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:momo_nishimiya/training",
+          "hint": "Complete the quest 'Broom Flight — Training'."
+        }
+      ]
+    },
+    {
+      "id": "sky_lookout",
+      "name": "Sky Lookout",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 41.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "slow_falling:15:0,speed:10:1"
+      },
+      "vfx": "jjk:momo_nishimiya/sky_lookout",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:momo_nishimiya/awakening",
+          "hint": "Complete the quest 'Broom Flight — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "broom_storm",
+      "name": "Broom Storm",
+      "requirements": {
+        "spirit": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 40,
+        "range": 24,
+        "knockback": 0.8,
+        "damage": 5.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:momo_nishimiya/broom_storm",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:momo_nishimiya/mastery",
+          "hint": "Complete the quest 'Broom Flight — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

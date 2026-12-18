@@ -1,0 +1,381 @@
+{
+  "name": "Ranton: Storm Release",
+  "description": "Lightning and water joined into bending beams of light.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/kekkei",
+    "tier/2",
+    "palette/storm"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:ranton/trial"
+    },
+    {
+      "structure": "naruto:monument",
+      "hint": "Discover a Monument."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "laser_circus",
+      "name": "Laser Circus",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 40,
+        "range": 24,
+        "damage": 3.2,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:0"
+      },
+      "vfx": "naruto:ranton/laser_circus",
+      "tags": [
+        "palette/storm",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ranton/trial"
+        },
+        {
+          "structure": "naruto:monument",
+          "hint": "Discover a Monument."
+        }
+      ]
+    },
+    {
+      "id": "storm_beam",
+      "name": "Storm Beam",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 32.5
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 12.2,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:1"
+      },
+      "vfx": "naruto:ranton/storm_beam",
+      "tags": [
+        "palette/storm",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ranton/trial"
+        },
+        {
+          "structure": "naruto:monument",
+          "hint": "Discover a Monument."
+        }
+      ]
+    },
+    {
+      "id": "black_panther",
+      "name": "Black Panther",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 20,
+        "stamina": 10
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 12,
+        "damage": 10.1,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:2"
+      },
+      "vfx": "naruto:ranton/black_panther",
+      "tags": [
+        "palette/storm",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ranton/training",
+          "hint": "Complete the quest 'Ranton: Storm Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "thunder_cloud",
+      "name": "Thunder Cloud",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 37.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 10,
+        "damage": 2.7,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "naruto:ranton/thunder_cloud",
+      "tags": [
+        "palette/storm",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ranton/training",
+          "hint": "Complete the quest 'Ranton: Storm Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "light_fang",
+      "name": "Light Fang",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "pierce": 1,
+        "damage": 13.4,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:1"
+      },
+      "vfx": "naruto:ranton/light_fang",
+      "tags": [
+        "palette/storm",
+        "category/kekkei"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ranton/awakening",
+          "hint": "Complete the quest 'Ranton: Storm Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "laser_barrage",
+      "name": "Laser Barrage",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 8
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 12,
+        "spread": 50,
+        "range": 32.6,
+        "damage": 8.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:ranton/laser_barrage",
+      "tags": [
+        "palette/storm",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ranton/awakening"
+        }
+      ]
+    },
+    {
+      "id": "typhoon_beam",
+      "name": "Typhoon Beam",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 9
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "damage": 27.8,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "naruto:ranton/typhoon_beam",
+      "tags": [
+        "palette/storm",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ranton/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "thunderstorm_annihilation",
+      "name": "Thunderstorm Annihilation",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 10
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 7,
+        "launch": 0.5,
+        "explode": 1.5,
+        "damage": 36.5,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:3"
+      },
+      "vfx": "naruto:ranton/thunderstorm_annihilation",
+      "tags": [
+        "palette/storm",
+        "category/kekkei",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:ranton/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "storm_chakra",
+      "name": "Storm Chakra",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 8
+        },
+        {
+          "stat": "stamina",
+          "add": 4
+        },
+        {
+          "stat": "defense",
+          "add": 2
+        }
+      ],
+      "aura_vfx": "naruto:ranton/mode_1_aura",
+      "enter_vfx": "naruto:ranton/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ranton/awakening",
+          "hint": "Complete the quest 'Ranton: Storm Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "thundercloud_shroud",
+      "name": "Thundercloud Shroud",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 14.0
+        },
+        {
+          "stat": "stamina",
+          "add": 12.0
+        }
+      ],
+      "aura_vfx": "naruto:ranton/mode_2_aura",
+      "enter_vfx": "naruto:ranton/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ranton/stage_2",
+          "hint": "Complete the quest 'Ranton: Storm Release — Thundercloud Shroud'."
+        }
+      ]
+    },
+    {
+      "id": "tempest_lord",
+      "name": "Tempest Lord",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "stamina",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:ranton/mode_3_aura",
+      "enter_vfx": "naruto:ranton/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:ranton/stage_3",
+          "hint": "Complete the quest 'Ranton: Storm Release — Tempest Lord'."
+        }
+      ]
+    }
+  ]
+}

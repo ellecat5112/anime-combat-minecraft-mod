@@ -1,0 +1,12 @@
+{
+  "name": "Sukuna (Vessel: Megumi, Twenty Fingers)",
+  "description": "Special Grade — Shrine: King of Curses.",
+  "entity": "jjk:sukuna_megumi_full",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

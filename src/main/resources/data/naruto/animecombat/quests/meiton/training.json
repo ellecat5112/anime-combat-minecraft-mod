@@ -1,0 +1,34 @@
+{
+  "name": "Meiton: Dark Release — Training",
+  "description": "Drill the basics of Meiton: Dark Release.",
+  "prerequisites": [
+    "naruto:meiton/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:meiton/chakra_absorption",
+      "count": 10,
+      "description": "Use Chakra Absorption 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:meiton/shadow_void",
+      "count": 6,
+      "description": "Use Shadow Void 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

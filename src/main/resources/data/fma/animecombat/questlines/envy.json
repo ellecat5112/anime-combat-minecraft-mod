@@ -1,0 +1,15 @@
+{
+  "name": "Path of Envy",
+  "description": "Every step of Envy: The Shapeshifter, from the trial to its mastery.",
+  "steps": [
+    "fma:envy/trial",
+    "fma:envy/training",
+    "fma:envy/awakening"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

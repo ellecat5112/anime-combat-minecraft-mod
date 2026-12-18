@@ -1,0 +1,368 @@
+{
+  "name": "Yanaru Clan: Shared Consciousness",
+  "description": "Yanaru's clan shares memories between clones and kin, so every copy fights with everything all of them know.",
+  "icon": "minecraft:name_tag",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/clan",
+    "tier/2",
+    "palette/chakra"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:yanaru/trial"
+    },
+    {
+      "structure": "naruto:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "linked_clones",
+      "name": "Linked Clones",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 37.5
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:wolf",
+        "count": 3,
+        "duration": 300
+      },
+      "vfx": "naruto:yanaru/linked_clones",
+      "tags": [
+        "palette/chakra",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yanaru/trial"
+        },
+        {
+          "structure": "naruto:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "clone_ambush",
+      "name": "Clone Ambush",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 80,
+        "range": 24,
+        "damage": 3.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:yanaru/clone_ambush",
+      "tags": [
+        "palette/chakra",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yanaru/trial"
+        },
+        {
+          "structure": "naruto:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "memory_flash",
+      "name": "Memory Flash",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 25
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 9,
+        "angle": 70,
+        "damage": 10.1,
+        "scale_spirit": 0.012,
+        "effects": "nausea:4:0,slowness:3:1"
+      },
+      "vfx": "naruto:yanaru/memory_flash",
+      "tags": [
+        "palette/chakra",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yanaru/training",
+          "hint": "Complete the quest 'Yanaru Clan: Shared Consciousness — Training'."
+        }
+      ]
+    },
+    {
+      "id": "pooled_senses",
+      "name": "Pooled Senses",
+      "requirements": {
+        "spirit": 31,
+        "mode": 23
+      },
+      "costs": {
+        "spirit": 38.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:8:1,night_vision:20:0,resistance:4:0"
+      },
+      "vfx": "naruto:yanaru/pooled_senses",
+      "tags": [
+        "palette/chakra",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yanaru/training",
+          "hint": "Complete the quest 'Yanaru Clan: Shared Consciousness — Training'."
+        }
+      ]
+    },
+    {
+      "id": "coordinated_strike",
+      "name": "Coordinated Strike",
+      "requirements": {
+        "spirit": 36,
+        "mode": 27
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 4,
+        "launch": 0.5,
+        "damage": 13.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:yanaru/coordinated_strike",
+      "tags": [
+        "palette/chakra",
+        "category/clan"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yanaru/awakening",
+          "hint": "Complete the quest 'Yanaru Clan: Shared Consciousness — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "mirror_formation",
+      "name": "Mirror Formation",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 8
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 90,
+        "range": 28.3,
+        "damage": 7.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:yanaru/mirror_formation",
+      "tags": [
+        "palette/chakra",
+        "category/clan",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yanaru/awakening"
+        }
+      ]
+    },
+    {
+      "id": "clone_swarm",
+      "name": "Clone Swarm",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 15
+      },
+      "cooldown": 720,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:wolf",
+        "count": 5,
+        "duration": 400
+      },
+      "vfx": "naruto:yanaru/clone_swarm",
+      "tags": [
+        "palette/chakra",
+        "category/clan",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yanaru/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "collective_assault",
+      "name": "Collective Assault",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 10
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 8,
+        "launch": 0.5,
+        "explode": 2,
+        "damage": 36.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:yanaru/collective_assault",
+      "tags": [
+        "palette/chakra",
+        "category/clan",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:yanaru/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "shared_mind",
+      "name": "Shared Mind",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 12.0
+        },
+        {
+          "stat": "mode",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:yanaru/mode_1_aura",
+      "enter_vfx": "naruto:yanaru/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:yanaru/awakening",
+          "hint": "Complete the quest 'Yanaru Clan: Shared Consciousness — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "hive_link",
+      "name": "Hive Link",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20.0
+        },
+        {
+          "stat": "mode",
+          "add": 12.0
+        },
+        {
+          "stat": "defense",
+          "add": 6.0
+        }
+      ],
+      "aura_vfx": "naruto:yanaru/mode_2_aura",
+      "enter_vfx": "naruto:yanaru/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:yanaru/stage_2",
+          "hint": "Complete the quest 'Yanaru Clan: Shared Consciousness — Hive Link'."
+        }
+      ]
+    },
+    {
+      "id": "one_thousand_minds",
+      "name": "One Thousand Minds",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 30.0
+        },
+        {
+          "stat": "mode",
+          "add": 18.0
+        },
+        {
+          "stat": "defense",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:yanaru/mode_3_aura",
+      "enter_vfx": "naruto:yanaru/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:yanaru/stage_3",
+          "hint": "Complete the quest 'Yanaru Clan: Shared Consciousness — One Thousand Minds'."
+        }
+      ]
+    }
+  ]
+}

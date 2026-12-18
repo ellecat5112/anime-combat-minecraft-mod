@@ -1,0 +1,43 @@
+{
+  "name": "Fūinjutsu: Sealing Techniques — Sage of Seals",
+  "description": "Push Fūinjutsu: Sealing Techniques's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:fujutsu/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:fujutsu/adamantine_sealing_chains",
+      "count": 3,
+      "description": "Enter Adamantine Sealing Chains 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:fujutsu/reaper_death_seal",
+      "count": 5,
+      "description": "Use Reaper Death Seal 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 34,
+      "description": "Reach 34 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

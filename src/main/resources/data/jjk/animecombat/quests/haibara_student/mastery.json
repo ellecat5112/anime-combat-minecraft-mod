@@ -1,0 +1,36 @@
+{
+  "name": "Sunny Fist — Mastery",
+  "description": "Master Sunny Fist and unlock its ultimate technique: Never Give Up.",
+  "prerequisites": [
+    "jjk:haibara_student/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:haibara_student/bright_burst",
+      "count": 5,
+      "description": "Use Bright Burst 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "jjk:spar",
+      "count": 3,
+      "description": "Spar with sorcerers until they yield (3)"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

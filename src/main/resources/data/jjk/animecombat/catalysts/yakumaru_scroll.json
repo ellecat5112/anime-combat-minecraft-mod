@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Medicine Seller",
+  "hint": "Holds all of Medicine Seller. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:yakumaru"
+    ],
+    "abilities": [
+      "jjk:yakumaru/poison_dart",
+      "jjk:yakumaru/remedy",
+      "jjk:yakumaru/smoke_pellet",
+      "jjk:yakumaru/numbing_needle",
+      "jjk:yakumaru/tonic",
+      "jjk:yakumaru/panacea"
+    ],
+    "modes": []
+  }
+}

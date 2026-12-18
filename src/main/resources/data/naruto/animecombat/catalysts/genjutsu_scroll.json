@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Genjutsu: Illusions",
+  "hint": "A sealed scroll holding all of Genjutsu: Illusions. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:genjutsu"
+    ],
+    "abilities": [
+      "naruto:genjutsu/demonic_illusion_tree_binding",
+      "naruto:genjutsu/hell_viewing",
+      "naruto:genjutsu/temple_of_nirvana",
+      "naruto:genjutsu/false_surroundings",
+      "naruto:genjutsu/mirror_heaven_and_earth_change",
+      "naruto:genjutsu/bringer_of_darkness",
+      "naruto:genjutsu/shackling_stakes",
+      "naruto:genjutsu/infinite_nightmare"
+    ],
+    "modes": [
+      "naruto:genjutsu/illusory_focus",
+      "naruto:genjutsu/dream_weaver",
+      "naruto:genjutsu/lord_of_illusions"
+    ]
+  }
+}

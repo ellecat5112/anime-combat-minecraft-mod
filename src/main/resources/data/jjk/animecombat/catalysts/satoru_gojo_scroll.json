@@ -1,0 +1,23 @@
+{
+  "name": "Technique Scroll: Limitless",
+  "hint": "Holds all of Limitless. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:satoru_gojo"
+    ],
+    "abilities": [
+      "jjk:satoru_gojo/cursed_technique_lapse_blue",
+      "jjk:satoru_gojo/cursed_technique_reversal_red",
+      "jjk:satoru_gojo/hollow_technique_purple",
+      "jjk:satoru_gojo/infinity",
+      "jjk:satoru_gojo/blink",
+      "jjk:satoru_gojo/six_eyes",
+      "jjk:satoru_gojo/domain_expansion_unlimited_void"
+    ],
+    "modes": []
+  }
+}

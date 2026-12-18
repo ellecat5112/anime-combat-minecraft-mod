@@ -1,0 +1,36 @@
+{
+  "name": "Mythical Beast Amber — Mastery",
+  "description": "Master Mythical Beast Amber and unlock its ultimate technique: Mythical Beast Amber.",
+  "prerequisites": [
+    "jjk:hajime_kashimo/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:hajime_kashimo/bolt_step",
+      "count": 5,
+      "description": "Use Bolt Step 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "jjk:spar",
+      "count": 3,
+      "description": "Spar with sorcerers until they yield (3)"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

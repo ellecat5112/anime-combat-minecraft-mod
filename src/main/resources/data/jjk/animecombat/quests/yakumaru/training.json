@@ -1,0 +1,34 @@
+{
+  "name": "Medicine Seller — Training",
+  "description": "Drill the basics of Medicine Seller.",
+  "prerequisites": [
+    "jjk:yakumaru/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:yakumaru/poison_dart",
+      "count": 10,
+      "description": "Use Poison Dart 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:yakumaru/remedy",
+      "count": 6,
+      "description": "Use Remedy 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

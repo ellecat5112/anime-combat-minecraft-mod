@@ -1,0 +1,15 @@
+{
+  "name": "Path of Flamel",
+  "description": "Every step of Flamel, from the trial to its mastery.",
+  "steps": [
+    "fma:flamel/trial",
+    "fma:flamel/training",
+    "fma:flamel/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

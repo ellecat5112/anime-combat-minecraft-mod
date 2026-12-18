@@ -1,0 +1,197 @@
+{
+  "name": "Cursed Brawl",
+  "description": "A curse user who chases bounties on sorcerers. His technique was never shown; this one — brutal cursed-energy brawling — is the pack's own. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:ender_eye",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "jjk/curse_user",
+    "tier/2",
+    "palette/blood",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:juzo_kumiya/trial",
+      "hint": "Complete the quest 'Cursed Brawl — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "brass_strike",
+      "name": "Brass Strike",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 15
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 8.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:juzo_kumiya/brass_strike",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:juzo_kumiya/trial",
+          "hint": "Complete the quest 'Cursed Brawl — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "gut_punch",
+      "name": "Gut Punch",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 22.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 9.4,
+        "scale_stamina": 0.012,
+        "effects": "nausea:2:0"
+      },
+      "vfx": "jjk:juzo_kumiya/gut_punch",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:juzo_kumiya/trial",
+          "hint": "Complete the quest 'Cursed Brawl — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "bounty_rush",
+      "name": "Bounty Rush",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 22.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 14,
+        "behind": 1,
+        "radius": 0,
+        "damage": 10.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:juzo_kumiya/bounty_rush",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:juzo_kumiya/training",
+          "hint": "Complete the quest 'Cursed Brawl — Training'."
+        }
+      ]
+    },
+    {
+      "id": "iron_fist_volley",
+      "name": "Iron Fist Volley",
+      "requirements": {
+        "stamina": 31,
+        "spirit": 23
+      },
+      "costs": {
+        "stamina": 27.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 4,
+        "spread": 15,
+        "range": 24,
+        "damage": 4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:juzo_kumiya/iron_fist_volley",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:juzo_kumiya/training",
+          "hint": "Complete the quest 'Cursed Brawl — Training'."
+        }
+      ]
+    },
+    {
+      "id": "cursed_knee",
+      "name": "Cursed Knee",
+      "requirements": {
+        "stamina": 36,
+        "spirit": 27
+      },
+      "costs": {
+        "stamina": 26.2
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 3.8,
+        "knockback": 1,
+        "damage": 8.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:juzo_kumiya/cursed_knee",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:juzo_kumiya/awakening",
+          "hint": "Complete the quest 'Cursed Brawl — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "hitman_s_finish",
+      "name": "Hitman's Finish",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:juzo_kumiya/hitman_s_finish",
+      "tags": [
+        "category/curse_user",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:juzo_kumiya/mastery",
+          "hint": "Complete the quest 'Cursed Brawl — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

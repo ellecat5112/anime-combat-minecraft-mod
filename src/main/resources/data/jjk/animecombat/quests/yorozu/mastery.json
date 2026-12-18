@@ -1,0 +1,36 @@
+{
+  "name": "Construction: Yorozu — Mastery",
+  "description": "Master Construction: Yorozu and unlock its Domain Expansion: Domain Expansion: Threefold Affliction.",
+  "prerequisites": [
+    "jjk:yorozu/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:yorozu/metal_cage",
+      "count": 5,
+      "description": "Use Metal Cage 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "jjk:spar",
+      "count": 3,
+      "description": "Spar with sorcerers until they yield (3)"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

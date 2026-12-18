@@ -1,0 +1,19 @@
+{
+  "name": "Technique Scroll: Innate Barrier",
+  "hint": "Holds all of Innate Barrier. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 5
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:innate_barrier"
+    ],
+    "abilities": [
+      "jjk:innate_barrier/domain_amplification",
+      "jjk:innate_barrier/hollow_wicker_basket",
+      "jjk:innate_barrier/falling_blossom_emotion"
+    ],
+    "modes": []
+  }
+}

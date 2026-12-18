@@ -1,0 +1,16 @@
+{
+  "name": "Path of Leto's Radiance",
+  "description": "Every step of Leto's Radiance, from the trial to its mastery.",
+  "steps": [
+    "fma:leto/trial",
+    "fma:leto/training",
+    "fma:leto/awakening",
+    "fma:leto/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

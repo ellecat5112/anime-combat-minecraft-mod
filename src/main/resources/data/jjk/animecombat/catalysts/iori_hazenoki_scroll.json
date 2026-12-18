@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Explosive Teeth",
+  "hint": "Holds all of Explosive Teeth. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:iori_hazenoki"
+    ],
+    "abilities": [
+      "jjk:iori_hazenoki/tooth_bomb",
+      "jjk:iori_hazenoki/bite_blast",
+      "jjk:iori_hazenoki/scatter_shot",
+      "jjk:iori_hazenoki/mine",
+      "jjk:iori_hazenoki/regrow",
+      "jjk:iori_hazenoki/dental_barrage"
+    ],
+    "modes": []
+  }
+}

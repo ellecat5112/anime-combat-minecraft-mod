@@ -1,0 +1,213 @@
+{
+  "name": "Hawk's Eye",
+  "description": "Not an alchemist at all: the Hawk's Eye of Ishval, a sniper who never misses and the one person Roy Mustang trusts to shoot him if he loses his way.",
+  "icon": "minecraft:iron_sword",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "fma/military",
+    "tier/3",
+    "palette/military"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:hawkeye/trial",
+      "hint": "Complete the quest 'Hawk's Eye — Trial'."
+    },
+    {
+      "structure": "fma:pillager_outpost",
+      "hint": "Discover a Pillager Outpost."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "pinpoint_shot",
+      "name": "Pinpoint Shot",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 11.2
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 48,
+        "pierce": 1,
+        "damage": 15,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:hawkeye/pinpoint_shot",
+      "tags": [
+        "category/military"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:hawkeye/trial",
+          "hint": "Complete the quest 'Hawk's Eye — Trial'."
+        },
+        {
+          "structure": "fma:pillager_outpost",
+          "hint": "Discover a Pillager Outpost."
+        }
+      ]
+    },
+    {
+      "id": "covering_fire",
+      "name": "Covering Fire",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 27
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 10,
+        "range": 30,
+        "damage": 4.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:hawkeye/covering_fire",
+      "tags": [
+        "category/military"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:hawkeye/trial",
+          "hint": "Complete the quest 'Hawk's Eye — Trial'."
+        },
+        {
+          "structure": "fma:pillager_outpost",
+          "hint": "Discover a Pillager Outpost."
+        }
+      ]
+    },
+    {
+      "id": "rifle_line",
+      "name": "Rifle Line",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 33
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 48,
+        "width": 0.4,
+        "pierce": 1,
+        "damage": 27.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:hawkeye/rifle_line",
+      "tags": [
+        "category/military"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:hawkeye/training",
+          "hint": "Complete the quest 'Hawk's Eye — Training'."
+        }
+      ]
+    },
+    {
+      "id": "flash_grenade",
+      "name": "Flash Grenade",
+      "requirements": {
+        "stamina": 58,
+        "hp": 32
+      },
+      "costs": {
+        "stamina": 39
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 0.6,
+        "damage": 14.9,
+        "scale_stamina": 0.012,
+        "effects": "blindness:3:0"
+      },
+      "vfx": "fma:hawkeye/flash_grenade",
+      "tags": [
+        "category/military"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:hawkeye/training",
+          "hint": "Complete the quest 'Hawk's Eye — Training'."
+        }
+      ]
+    },
+    {
+      "id": "take_aim",
+      "name": "Take Aim",
+      "requirements": {
+        "stamina": 68,
+        "hp": 36
+      },
+      "costs": {
+        "stamina": 27
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:mark",
+      "params": {
+        "range": 28,
+        "duration": 300,
+        "count": 1,
+        "damage": 13.2,
+        "scale_stamina": 0.012,
+        "effects": "glowing:10:0"
+      },
+      "vfx": "fma:hawkeye/take_aim",
+      "tags": [
+        "category/military"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:hawkeye/awakening",
+          "hint": "Complete the quest 'Hawk's Eye — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "perfect_aim",
+      "name": "Perfect Aim",
+      "requirements": {
+        "stamina": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 6,
+        "range": 40,
+        "damage": 12.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:hawkeye/perfect_aim",
+      "tags": [
+        "category/military",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:hawkeye/mastery",
+          "hint": "Complete the quest 'Hawk's Eye — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

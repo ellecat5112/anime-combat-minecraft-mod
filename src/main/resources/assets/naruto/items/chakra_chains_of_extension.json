@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "naruto:item/tool/fanon/chakra_chains_of_extension",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -9448449
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -14734780
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -1
+      }
+    ]
+  }
+}

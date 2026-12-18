@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Chemical Release: Alchemy",
+  "hint": "A sealed scroll holding all of Chemical Release: Alchemy. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:chemical_release"
+    ],
+    "abilities": [
+      "naruto:chemical_release/toxic_flask",
+      "naruto:chemical_release/solvent_spray",
+      "naruto:chemical_release/reactive_cloud",
+      "naruto:chemical_release/catalyst_burst",
+      "naruto:chemical_release/antidote_brew",
+      "naruto:chemical_release/volatile_barrage",
+      "naruto:chemical_release/plague_cloud",
+      "naruto:chemical_release/thermite_reaction"
+    ],
+    "modes": [
+      "naruto:chemical_release/chemist",
+      "naruto:chemical_release/reactive_body",
+      "naruto:chemical_release/grand_alchemist"
+    ]
+  }
+}

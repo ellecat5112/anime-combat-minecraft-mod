@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Jūgo Clan: Natural Energy Body",
+  "hint": "A sealed scroll holding all of Jūgo Clan: Natural Energy Body. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:jugo"
+    ],
+    "abilities": [
+      "naruto:jugo/transformation_fist",
+      "naruto:jugo/cell_jet_burst",
+      "naruto:jugo/spike_arm",
+      "naruto:jugo/natural_energy_cannon",
+      "naruto:jugo/frenzy_roar",
+      "naruto:jugo/hammer_arm",
+      "naruto:jugo/flesh_cannon_barrage",
+      "naruto:jugo/sage_transformation_ultimate_fist"
+    ],
+    "modes": [
+      "naruto:jugo/partial_transformation",
+      "naruto:jugo/cursed_seal_origin",
+      "naruto:jugo/full_sage_frenzy"
+    ]
+  }
+}

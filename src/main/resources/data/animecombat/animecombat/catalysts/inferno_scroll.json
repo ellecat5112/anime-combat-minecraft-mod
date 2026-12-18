@@ -1,0 +1,12 @@
+{
+  "name": "Inferno Scroll",
+  "hint": "Reward for the Path of Embers questline.",
+  "requirements": {
+    "spirit": 15
+  },
+  "unlocks": {
+    "abilities": [
+      "flame_release/inferno_burst"
+    ]
+  }
+}

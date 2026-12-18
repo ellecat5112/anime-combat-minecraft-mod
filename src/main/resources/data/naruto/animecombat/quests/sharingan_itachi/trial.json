@@ -1,0 +1,29 @@
+{
+  "name": "Sharingan (Itachi's Lineage): Tsukuyomi & Amaterasu — Trial",
+  "description": "Prove you can wield Sharingan (Itachi's Lineage): Tsukuyomi & Amaterasu.",
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:witch",
+      "count": 13,
+      "description": "Defeat 13 witchs"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

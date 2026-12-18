@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Occult Ape Demonic Transformation",
+  "hint": "A sealed scroll holding all of Occult Ape Demonic Transformation. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:ozaru"
+    ],
+    "abilities": [
+      "naruto:ozaru/ape_fist",
+      "naruto:ozaru/ground_pound",
+      "naruto:ozaru/primal_roar",
+      "naruto:ozaru/boulder_hurl",
+      "naruto:ozaru/chest_drum",
+      "naruto:ozaru/titan_slam",
+      "naruto:ozaru/rampage",
+      "naruto:ozaru/ape_king_s_rush"
+    ],
+    "modes": [
+      "naruto:ozaru/ape_blood",
+      "naruto:ozaru/great_ape_form",
+      "naruto:ozaru/second_form_sage_ape"
+    ]
+  }
+}

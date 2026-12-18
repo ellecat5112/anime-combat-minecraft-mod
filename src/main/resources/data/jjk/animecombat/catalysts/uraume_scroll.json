@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Ice Formation",
+  "hint": "Holds all of Ice Formation. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:uraume"
+    ],
+    "abilities": [
+      "jjk:uraume/icefall",
+      "jjk:uraume/frost_calm",
+      "jjk:uraume/ice_spear",
+      "jjk:uraume/glacier_wall",
+      "jjk:uraume/direct_cold",
+      "jjk:uraume/ultimate_frost_calm"
+    ],
+    "modes": []
+  }
+}

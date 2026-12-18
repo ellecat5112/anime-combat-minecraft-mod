@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Piercing Ox",
+  "hint": "Holds all of Piercing Ox. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:piercing_ox"
+    ],
+    "abilities": [
+      "jjk:piercing_ox/piercing_charge",
+      "jjk:piercing_ox/horn_toss",
+      "jjk:piercing_ox/stampede",
+      "jjk:piercing_ox/snort",
+      "jjk:piercing_ox/stomp",
+      "jjk:piercing_ox/unstoppable_charge"
+    ],
+    "modes": []
+  }
+}

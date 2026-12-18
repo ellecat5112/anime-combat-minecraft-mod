@@ -1,0 +1,34 @@
+{
+  "name": "Acid Release: Corrosion — Training",
+  "description": "Drill the basics of Acid Release: Corrosion.",
+  "prerequisites": [
+    "naruto:acid_release/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:acid_release/acid_spit",
+      "count": 10,
+      "description": "Use Acid Spit 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:acid_release/corrosive_spray",
+      "count": 6,
+      "description": "Use Corrosive Spray 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

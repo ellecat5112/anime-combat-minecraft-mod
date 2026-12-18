@@ -1,0 +1,19 @@
+{
+  "name": "Path of Taijutsu",
+  "description": "Every step of Taijutsu: Body Techniques & the Eight Gates, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:taijutsu/trial",
+    "naruto:taijutsu/training",
+    "naruto:taijutsu/awakening",
+    "naruto:taijutsu/stage_2",
+    "naruto:taijutsu/stage_3",
+    "naruto:taijutsu/stage_4",
+    "naruto:taijutsu/stage_5"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

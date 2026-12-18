@@ -1,0 +1,40 @@
+{
+  "name": "Hei Drill — Awakening",
+  "description": "Draw out the rest of Hei Drill.",
+  "prerequisites": [
+    "jjk:nobuaki_zenin/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:nobuaki_zenin/sweep",
+      "count": 5,
+      "description": "Use Sweep 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:nobuaki_zenin/formation_guard",
+      "count": 5,
+      "description": "Use Formation Guard 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

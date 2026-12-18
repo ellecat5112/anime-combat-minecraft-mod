@@ -1,0 +1,376 @@
+{
+  "name": "Shrine: King of Curses",
+  "description": "Ryomen Sukuna's technique. Absorbing his fingers restores it piece by piece; at twenty you wield all of the King of Curses.",
+  "icon": "minecraft:nether_star",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/vessel",
+    "tier/4",
+    "palette/shrine"
+  ],
+  "abilities": [
+    {
+      "id": "dismantle",
+      "name": "Dismantle",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 24.5
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 22,
+        "count": 2,
+        "width": 0.6,
+        "damage": 16.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:king_of_curses/dismantle",
+      "tags": [
+        "category/vessel",
+        "jjk:fingers/1"
+      ]
+    },
+    {
+      "id": "cleave",
+      "name": "Cleave",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 5,
+        "count": 1,
+        "percent": 0.12,
+        "width": 1,
+        "damage": 29.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:king_of_curses/cleave",
+      "tags": [
+        "category/vessel",
+        "jjk:fingers/2"
+      ]
+    },
+    {
+      "id": "spiderweb",
+      "name": "Spiderweb",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 45.5
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 18,
+        "radius": 5,
+        "count": 4,
+        "damage": 15.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:king_of_curses/spiderweb",
+      "tags": [
+        "category/vessel",
+        "jjk:fingers/4"
+      ]
+    },
+    {
+      "id": "dismantle_barrage",
+      "name": "Dismantle Barrage",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 26,
+        "count": 8,
+        "width": 1.2,
+        "damage": 20.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:king_of_curses/dismantle_barrage",
+      "tags": [
+        "category/vessel",
+        "jjk:fingers/8"
+      ]
+    },
+    {
+      "id": "fuga_open",
+      "name": "Fuga: Open",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 72.8
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "fire_seconds": 8,
+        "explode": 2,
+        "damage": 34.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:king_of_curses/fuga_open",
+      "tags": [
+        "category/vessel",
+        "jjk:fingers/12"
+      ]
+    },
+    {
+      "id": "world_cutting_slash",
+      "name": "World-Cutting Slash",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 61.6
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 40,
+        "count": 1,
+        "width": 2,
+        "percent": 0.2,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:king_of_curses/world_cutting_slash",
+      "tags": [
+        "category/vessel",
+        "jjk:fingers/20"
+      ]
+    },
+    {
+      "id": "domain_expansion_malevolent_shrine",
+      "name": "Domain Expansion: Malevolent Shrine",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 16,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 400,
+        "barrier": 0,
+        "damage": 10.4,
+        "scale_spirit": 0.012,
+        "scatter": "minecraft:bone_block"
+      },
+      "vfx": "jjk:king_of_curses/domain_expansion_malevolent_shrine",
+      "tags": [
+        "category/vessel",
+        "jjk:fingers/15",
+        "animecombat:ultimate"
+      ]
+    },
+    {
+      "id": "finger_1",
+      "name": "Sukuna's Finger 1",
+      "cooldown": 0,
+      "behavior": "animecombat:none",
+      "tags": [
+        "animecombat:hidden"
+      ]
+    },
+    {
+      "id": "finger_2",
+      "name": "Sukuna's Finger 2",
+      "cooldown": 0,
+      "behavior": "animecombat:none",
+      "tags": [
+        "animecombat:hidden"
+      ]
+    },
+    {
+      "id": "finger_3",
+      "name": "Sukuna's Finger 3",
+      "cooldown": 0,
+      "behavior": "animecombat:none",
+      "tags": [
+        "animecombat:hidden"
+      ]
+    },
+    {
+      "id": "finger_4",
+      "name": "Sukuna's Finger 4",
+      "cooldown": 0,
+      "behavior": "animecombat:none",
+      "tags": [
+        "animecombat:hidden"
+      ]
+    },
+    {
+      "id": "finger_5",
+      "name": "Sukuna's Finger 5",
+      "cooldown": 0,
+      "behavior": "animecombat:none",
+      "tags": [
+        "animecombat:hidden"
+      ]
+    },
+    {
+      "id": "finger_6",
+      "name": "Sukuna's Finger 6",
+      "cooldown": 0,
+      "behavior": "animecombat:none",
+      "tags": [
+        "animecombat:hidden"
+      ]
+    },
+    {
+      "id": "finger_7",
+      "name": "Sukuna's Finger 7",
+      "cooldown": 0,
+      "behavior": "animecombat:none",
+      "tags": [
+        "animecombat:hidden"
+      ]
+    },
+    {
+      "id": "finger_8",
+      "name": "Sukuna's Finger 8",
+      "cooldown": 0,
+      "behavior": "animecombat:none",
+      "tags": [
+        "animecombat:hidden"
+      ]
+    },
+    {
+      "id": "finger_9",
+      "name": "Sukuna's Finger 9",
+      "cooldown": 0,
+      "behavior": "animecombat:none",
+      "tags": [
+        "animecombat:hidden"
+      ]
+    },
+    {
+      "id": "finger_10",
+      "name": "Sukuna's Finger 10",
+      "cooldown": 0,
+      "behavior": "animecombat:none",
+      "tags": [
+        "animecombat:hidden"
+      ]
+    },
+    {
+      "id": "finger_11",
+      "name": "Sukuna's Finger 11",
+      "cooldown": 0,
+      "behavior": "animecombat:none",
+      "tags": [
+        "animecombat:hidden"
+      ]
+    },
+    {
+      "id": "finger_12",
+      "name": "Sukuna's Finger 12",
+      "cooldown": 0,
+      "behavior": "animecombat:none",
+      "tags": [
+        "animecombat:hidden"
+      ]
+    },
+    {
+      "id": "finger_13",
+      "name": "Sukuna's Finger 13",
+      "cooldown": 0,
+      "behavior": "animecombat:none",
+      "tags": [
+        "animecombat:hidden"
+      ]
+    },
+    {
+      "id": "finger_14",
+      "name": "Sukuna's Finger 14",
+      "cooldown": 0,
+      "behavior": "animecombat:none",
+      "tags": [
+        "animecombat:hidden"
+      ]
+    },
+    {
+      "id": "finger_15",
+      "name": "Sukuna's Finger 15",
+      "cooldown": 0,
+      "behavior": "animecombat:none",
+      "tags": [
+        "animecombat:hidden"
+      ]
+    },
+    {
+      "id": "finger_16",
+      "name": "Sukuna's Finger 16",
+      "cooldown": 0,
+      "behavior": "animecombat:none",
+      "tags": [
+        "animecombat:hidden"
+      ]
+    },
+    {
+      "id": "finger_17",
+      "name": "Sukuna's Finger 17",
+      "cooldown": 0,
+      "behavior": "animecombat:none",
+      "tags": [
+        "animecombat:hidden"
+      ]
+    },
+    {
+      "id": "finger_18",
+      "name": "Sukuna's Finger 18",
+      "cooldown": 0,
+      "behavior": "animecombat:none",
+      "tags": [
+        "animecombat:hidden"
+      ]
+    },
+    {
+      "id": "finger_19",
+      "name": "Sukuna's Finger 19",
+      "cooldown": 0,
+      "behavior": "animecombat:none",
+      "tags": [
+        "animecombat:hidden"
+      ]
+    },
+    {
+      "id": "finger_20",
+      "name": "Sukuna's Finger 20",
+      "cooldown": 0,
+      "behavior": "animecombat:none",
+      "tags": [
+        "animecombat:hidden"
+      ]
+    }
+  ],
+  "modes": []
+}

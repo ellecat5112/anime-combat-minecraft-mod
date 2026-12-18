@@ -1,0 +1,13 @@
+{
+  "name": "Kokuō the Five-Tails",
+  "description": "The steam horse-dolphin.",
+  "entity": "minecraft:ravager",
+  "tag": "naruto_kokuo",
+  "min_damage_share": 0.2,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Max Elephant — Training",
+  "description": "Drill the basics of Max Elephant.",
+  "prerequisites": [
+    "jjk:max_elephant/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:max_elephant/water_cannon",
+      "count": 10,
+      "description": "Use Water Cannon 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:max_elephant/trunk_slam",
+      "count": 6,
+      "description": "Use Trunk Slam 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "hp",
+      "amount": 1
+    }
+  ]
+}

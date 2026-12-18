@@ -1,0 +1,15 @@
+{
+  "name": "Path of Human Sacrifice",
+  "description": "Every step of Human Sacrifice, from the trial to its mastery.",
+  "steps": [
+    "fma:human_sacrifice/trial",
+    "fma:human_sacrifice/training",
+    "fma:human_sacrifice/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

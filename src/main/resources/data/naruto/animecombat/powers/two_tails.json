@@ -1,0 +1,494 @@
+{
+  "name": "Tailed Beast: Matatabi the Two-Tails",
+  "description": "The cat of blue flames: claws of fire that burn hotter than any natural flame.",
+  "icon": "minecraft:dragon_breath",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/beast",
+    "tier/3",
+    "palette/beast2"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:two_tails/trial"
+    },
+    {
+      "structure": "naruto:fortress",
+      "hint": "Discover a Fortress."
+    },
+    {
+      "boss": "naruto:matatabi",
+      "hint": "Defeat Matatabi the Two-Tails (/function naruto:summon/matatabi)."
+    },
+    {
+      "craft": "naruto:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "blue_flame_claws",
+      "name": "Blue Flame Claws",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "fire_seconds": 6,
+        "damage": 12,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:two_tails/blue_flame_claws",
+      "tags": [
+        "palette/beast2",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:two_tails/trial"
+        },
+        {
+          "structure": "naruto:fortress",
+          "hint": "Discover a Fortress."
+        },
+        {
+          "boss": "naruto:matatabi",
+          "hint": "Defeat Matatabi the Two-Tails (/function naruto:summon/matatabi)."
+        },
+        {
+          "craft": "naruto:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "cat_fireballs",
+      "name": "Cat Fireballs",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 27
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 5,
+        "spread": 24,
+        "range": 24,
+        "fire_seconds": 5,
+        "damage": 4.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:two_tails/cat_fireballs",
+      "tags": [
+        "palette/beast2",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:two_tails/trial"
+        },
+        {
+          "structure": "naruto:fortress",
+          "hint": "Discover a Fortress."
+        },
+        {
+          "boss": "naruto:matatabi",
+          "hint": "Defeat Matatabi the Two-Tails (/function naruto:summon/matatabi)."
+        },
+        {
+          "craft": "naruto:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "pounce",
+      "name": "Pounce",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 24,
+        "stamina": 12
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 12,
+        "fire_seconds": 4,
+        "damage": 13.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:two_tails/pounce",
+      "tags": [
+        "palette/beast2",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:two_tails/training",
+          "hint": "Complete the quest 'Tailed Beast: Matatabi the Two-Tails — Training'."
+        }
+      ]
+    },
+    {
+      "id": "mouse_hairball",
+      "name": "Mouse Hairball",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 31.2
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "fire_seconds": 6,
+        "explode": 1,
+        "damage": 22.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:two_tails/mouse_hairball",
+      "tags": [
+        "palette/beast2",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:two_tails/training",
+          "hint": "Complete the quest 'Tailed Beast: Matatabi the Two-Tails — Training'."
+        }
+      ]
+    },
+    {
+      "id": "phantom_flames",
+      "name": "Phantom Flames",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 48
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "fire_seconds": 4,
+        "damage": 4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:two_tails/phantom_flames",
+      "tags": [
+        "palette/beast2",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:two_tails/awakening",
+          "hint": "Complete the quest 'Tailed Beast: Matatabi the Two-Tails — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "blue_fire_hurricane",
+      "name": "Blue Fire Hurricane",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 12
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 7,
+        "knockback": 0.6,
+        "fire_seconds": 8,
+        "damage": 33.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:two_tails/blue_fire_hurricane",
+      "tags": [
+        "palette/beast2",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:two_tails/awakening"
+        }
+      ]
+    },
+    {
+      "id": "flame_cat_rush",
+      "name": "Flame Cat Rush",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 7.2
+      },
+      "cooldown": 57,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 16,
+        "fire_seconds": 8,
+        "damage": 38.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:two_tails/flame_cat_rush",
+      "tags": [
+        "palette/beast2",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:two_tails/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "ghostfire_field",
+      "name": "Ghostfire Field",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 14.4
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 8,
+        "duration": 140,
+        "interval": 20,
+        "fire_seconds": 6,
+        "damage": 10.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:two_tails/ghostfire_field",
+      "tags": [
+        "palette/beast2",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:two_tails/stage_3"
+        }
+      ]
+    },
+    {
+      "id": "tailed_beast_ball_blue_flame",
+      "name": "Tailed Beast Ball: Blue Flame",
+      "mode_stage": 4,
+      "requirements": {
+        "spirit": 62,
+        "mode": 46
+      },
+      "costs": {
+        "mode": 42,
+        "spirit": 6
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 4,
+        "fire_seconds": 10,
+        "radius": 6,
+        "damage": 56,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:two_tails/tailed_beast_ball_blue_flame",
+      "tags": [
+        "palette/beast2",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:two_tails/stage_4"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "jinchuriki_cloak",
+      "name": "Jinchūriki Cloak",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 11
+        },
+        {
+          "stat": "stamina",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        },
+        {
+          "stat": "hp",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:two_tails/mode_1_aura",
+      "enter_vfx": "naruto:two_tails/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:two_tails/awakening",
+          "hint": "Complete the quest 'Tailed Beast: Matatabi the Two-Tails — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "version_1_blue_flame_cloak",
+      "name": "Version 1: Blue Flame Cloak",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "stamina",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 12
+        },
+        {
+          "stat": "hp",
+          "add": 12
+        }
+      ],
+      "aura_vfx": "naruto:two_tails/mode_2_aura",
+      "enter_vfx": "naruto:two_tails/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:two_tails/stage_2",
+          "hint": "Complete the quest 'Tailed Beast: Matatabi the Two-Tails — Version 1: Blue Flame Cloak'."
+        }
+      ]
+    },
+    {
+      "id": "version_2",
+      "name": "Version 2",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 29
+        },
+        {
+          "stat": "stamina",
+          "add": 18
+        },
+        {
+          "stat": "defense",
+          "add": 18
+        },
+        {
+          "stat": "hp",
+          "add": 18
+        }
+      ],
+      "aura_vfx": "naruto:two_tails/mode_3_aura",
+      "enter_vfx": "naruto:two_tails/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:two_tails/stage_3",
+          "hint": "Complete the quest 'Tailed Beast: Matatabi the Two-Tails — Version 2'."
+        }
+      ]
+    },
+    {
+      "id": "matatabi_full_release",
+      "name": "Matatabi Full Release",
+      "requirements": {
+        "mode": 46,
+        "spirit": 64
+      },
+      "entry_cost": 50,
+      "drain": 7.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 38
+        },
+        {
+          "stat": "stamina",
+          "add": 24
+        },
+        {
+          "stat": "defense",
+          "add": 24
+        },
+        {
+          "stat": "hp",
+          "add": 24
+        }
+      ],
+      "aura_vfx": "naruto:two_tails/mode_4_aura",
+      "enter_vfx": "naruto:two_tails/mode_4_enter",
+      "unlock": [
+        {
+          "quest": "naruto:two_tails/stage_4",
+          "hint": "Complete the quest 'Tailed Beast: Matatabi the Two-Tails — Matatabi Full Release'."
+        },
+        {
+          "boss": "naruto:matatabi",
+          "count": 2,
+          "hint": "Defeat Matatabi the Two-Tails twice."
+        }
+      ]
+    }
+  ]
+}

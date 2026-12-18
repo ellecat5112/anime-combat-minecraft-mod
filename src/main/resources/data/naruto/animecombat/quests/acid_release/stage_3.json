@@ -1,0 +1,43 @@
+{
+  "name": "Acid Release: Corrosion — Deadly Upheaval",
+  "description": "Push Acid Release: Corrosion's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:acid_release/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:acid_release/acid_veins",
+      "count": 3,
+      "description": "Enter Acid Veins 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:acid_release/dissolving_mist",
+      "count": 5,
+      "description": "Use Dissolving Mist 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 34,
+      "description": "Reach 34 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Hound Synthesis — Training",
+  "description": "Drill the basics of Hound Synthesis.",
+  "prerequisites": [
+    "fma:chimera_dog/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:chimera_dog/savage_bite",
+      "count": 10,
+      "description": "Use Savage Bite 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:chimera_dog/follow_the_scent",
+      "count": 6,
+      "description": "Use Follow the Scent 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

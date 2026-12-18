@@ -1,0 +1,40 @@
+{
+  "name": "Rabbit Escape — Awakening",
+  "description": "Draw out the rest of Rabbit Escape.",
+  "prerequisites": [
+    "jjk:rabbit_escape/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:rabbit_escape/distract",
+      "count": 5,
+      "description": "Use Distract 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:rabbit_escape/nibble",
+      "count": 5,
+      "description": "Use Nibble 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 14,
+      "description": "Reach 14 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

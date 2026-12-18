@@ -1,0 +1,36 @@
+{
+  "name": "Automail Arm Blade",
+  "description": "Edward's trick: clap, and the automail forearm becomes a blade. Hits ignore part of the armour they strike.",
+  "icon": "fma:automail_arm_blade",
+  "requirements": {
+    "stamina": 35
+  },
+  "items": [
+    "fma:automail_arm_blade"
+  ],
+  "damage_bonus": 2.0,
+  "synergies": [
+    {
+      "power": "fma:edward",
+      "damage_multiplier": 1.2
+    },
+    {
+      "power": "fma:alchemy",
+      "damage_multiplier": 1.2
+    },
+    {
+      "power": "fma:one_is_all",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "fma:weapons/automail_arm_blade",
+      "hint": "Complete the quest 'Weapon: Automail Arm Blade'."
+    },
+    {
+      "structure": "fma:trial_chambers",
+      "hint": "Discover Trial Chambers."
+    }
+  ]
+}

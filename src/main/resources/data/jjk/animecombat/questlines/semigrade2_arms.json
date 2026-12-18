@@ -1,0 +1,16 @@
+{
+  "name": "Path of Grasping Crowd",
+  "description": "Every step of Grasping Crowd, from the trial to its mastery.",
+  "steps": [
+    "jjk:semigrade2_arms/trial",
+    "jjk:semigrade2_arms/training",
+    "jjk:semigrade2_arms/awakening",
+    "jjk:semigrade2_arms/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

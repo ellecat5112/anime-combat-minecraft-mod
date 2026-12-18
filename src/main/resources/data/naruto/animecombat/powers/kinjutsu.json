@@ -1,0 +1,399 @@
+{
+  "name": "Kinjutsu: Forbidden Techniques",
+  "description": "Techniques banned for their price: reanimation, stolen hearts and life-for-power trades.",
+  "icon": "minecraft:book",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/jutsu",
+    "tier/3",
+    "palette/forbidden"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:kinjutsu/trial"
+    },
+    {
+      "structure": "naruto:ancient_city",
+      "hint": "Discover a Ancient City."
+    },
+    {
+      "boss": "naruto:reanimated_shinobi",
+      "hint": "Defeat Reanimated Shinobi (/function naruto:summon/reanimated_shinobi)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "reanimation_summon",
+      "name": "Reanimation Summon",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 45
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:wolf",
+        "count": 2,
+        "duration": 400,
+        "health": 30
+      },
+      "vfx": "naruto:kinjutsu/reanimation_summon",
+      "tags": [
+        "palette/forbidden",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:kinjutsu/trial"
+        },
+        {
+          "structure": "naruto:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "naruto:reanimated_shinobi",
+          "hint": "Defeat Reanimated Shinobi (/function naruto:summon/reanimated_shinobi)."
+        }
+      ]
+    },
+    {
+      "id": "earth_grudge_fear",
+      "name": "Earth Grudge Fear",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 21,
+        "stamina": 12
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "lifesteal": 0.5,
+        "damage": 13,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "naruto:kinjutsu/earth_grudge_fear",
+      "tags": [
+        "palette/forbidden",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:kinjutsu/trial"
+        },
+        {
+          "structure": "naruto:ancient_city",
+          "hint": "Discover a Ancient City."
+        },
+        {
+          "boss": "naruto:reanimated_shinobi",
+          "hint": "Defeat Reanimated Shinobi (/function naruto:summon/reanimated_shinobi)."
+        }
+      ]
+    },
+    {
+      "id": "lightning_cutter_kamui_variant",
+      "name": "Lightning Cutter: Kamui Variant",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 42.9
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 18.1,
+        "scale_spirit": 0.012,
+        "effects": "wither:2:0"
+      },
+      "vfx": "naruto:kinjutsu/lightning_cutter_kamui_variant",
+      "tags": [
+        "palette/forbidden",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:kinjutsu/training",
+          "hint": "Complete the quest 'Kinjutsu: Forbidden Techniques — Training'."
+        }
+      ]
+    },
+    {
+      "id": "flying_thunder_god_slash",
+      "name": "Flying Thunder God Slash",
+      "requirements": {
+        "spirit": 58,
+        "hp": 32
+      },
+      "costs": {
+        "spirit": 30,
+        "stamina": 12
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 18,
+        "behind": 1,
+        "radius": 3,
+        "damage": 14.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:kinjutsu/flying_thunder_god_slash",
+      "tags": [
+        "palette/forbidden",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:kinjutsu/training",
+          "hint": "Complete the quest 'Kinjutsu: Forbidden Techniques — Training'."
+        }
+      ]
+    },
+    {
+      "id": "mind_destruction",
+      "name": "Mind Destruction",
+      "requirements": {
+        "spirit": 68,
+        "hp": 36
+      },
+      "costs": {
+        "spirit": 27
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 18.5,
+        "scale_spirit": 0.012,
+        "effects": "nausea:6:0,weakness:6:0,wither:2:0"
+      },
+      "vfx": "naruto:kinjutsu/mind_destruction",
+      "tags": [
+        "palette/forbidden",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:kinjutsu/awakening",
+          "hint": "Complete the quest 'Kinjutsu: Forbidden Techniques — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "eight_gates_release_hirudora",
+      "name": "Eight Gates Release: Hirudora",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 6
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 3,
+        "knockback": 2.4,
+        "damage": 39.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:kinjutsu/eight_gates_release_hirudora",
+      "tags": [
+        "palette/forbidden",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:kinjutsu/awakening"
+        }
+      ]
+    },
+    {
+      "id": "reaper_s_toll",
+      "name": "Reaper's Toll",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 14.4
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 7,
+        "duration": 100,
+        "interval": 20,
+        "lifesteal": 0.4,
+        "damage": 9.6,
+        "scale_spirit": 0.012,
+        "effects": "wither:6:1"
+      },
+      "vfx": "naruto:kinjutsu/reaper_s_toll",
+      "tags": [
+        "palette/forbidden",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:kinjutsu/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "impure_world_reincarnation_army",
+      "name": "Impure World Reincarnation Army",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 18
+      },
+      "cooldown": 720,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:iron_golem",
+        "count": 3,
+        "duration": 600,
+        "health": 100
+      },
+      "vfx": "naruto:kinjutsu/impure_world_reincarnation_army",
+      "tags": [
+        "palette/forbidden",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:kinjutsu/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "forbidden_chakra",
+      "name": "Forbidden Chakra",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 11
+        },
+        {
+          "stat": "hp",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 3
+        }
+      ],
+      "aura_vfx": "naruto:kinjutsu/mode_1_aura",
+      "enter_vfx": "naruto:kinjutsu/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:kinjutsu/awakening",
+          "hint": "Complete the quest 'Kinjutsu: Forbidden Techniques — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "reanimated_body",
+      "name": "Reanimated Body",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "hp",
+          "add": 24.0
+        },
+        {
+          "stat": "defense",
+          "add": 14.0
+        },
+        {
+          "stat": "spirit",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:kinjutsu/mode_2_aura",
+      "enter_vfx": "naruto:kinjutsu/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:kinjutsu/stage_2",
+          "hint": "Complete the quest 'Kinjutsu: Forbidden Techniques — Reanimated Body'."
+        }
+      ]
+    },
+    {
+      "id": "forbidden_apotheosis",
+      "name": "Forbidden Apotheosis",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 29
+        },
+        {
+          "stat": "hp",
+          "add": 18
+        },
+        {
+          "stat": "defense",
+          "add": 9
+        }
+      ],
+      "aura_vfx": "naruto:kinjutsu/mode_3_aura",
+      "enter_vfx": "naruto:kinjutsu/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:kinjutsu/stage_3",
+          "hint": "Complete the quest 'Kinjutsu: Forbidden Techniques — Forbidden Apotheosis'."
+        },
+        {
+          "boss": "naruto:reanimated_shinobi",
+          "count": 2,
+          "hint": "Defeat Reanimated Shinobi twice."
+        }
+      ]
+    }
+  ]
+}

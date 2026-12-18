@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "naruto:item/tool/fanon/yellow_lotus_teleportation_swords",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -8760784
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -13948109
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -9649590
+      }
+    ]
+  }
+}

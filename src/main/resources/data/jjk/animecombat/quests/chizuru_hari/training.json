@@ -1,0 +1,34 @@
+{
+  "name": "Needlework — Training",
+  "description": "Drill the basics of Needlework.",
+  "prerequisites": [
+    "jjk:chizuru_hari/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:chizuru_hari/needle_volley",
+      "count": 10,
+      "description": "Use Needle Volley 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:chizuru_hari/stitch_up",
+      "count": 6,
+      "description": "Use Stitch Up 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

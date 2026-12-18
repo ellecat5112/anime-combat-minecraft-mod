@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Jinton: Dust Release",
+  "hint": "A sealed scroll holding all of Jinton: Dust Release. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:jinton_dust"
+    ],
+    "abilities": [
+      "naruto:jinton_dust/detachment_of_the_primitive_world",
+      "naruto:jinton_dust/dust_cube",
+      "naruto:jinton_dust/dust_cone",
+      "naruto:jinton_dust/atomic_dismantling",
+      "naruto:jinton_dust/dust_shield",
+      "naruto:jinton_dust/detachment_prism",
+      "naruto:jinton_dust/great_dismantling",
+      "naruto:jinton_dust/primitive_world_total_detachment"
+    ],
+    "modes": [
+      "naruto:jinton_dust/dust_chakra",
+      "naruto:jinton_dust/primitive_world",
+      "naruto:jinton_dust/onoki_s_resolve"
+    ]
+  }
+}

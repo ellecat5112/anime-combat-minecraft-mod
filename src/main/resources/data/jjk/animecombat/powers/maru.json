@@ -1,0 +1,207 @@
+{
+  "name": "Simurian Arts: Maru",
+  "description": "A Simurian visitor to Earth in Modulo. His technique is the pack's own: alien energy that hardens and bends around him. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:end_crystal",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/simurian",
+    "tier/3",
+    "palette/alien",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:maru/trial",
+      "hint": "Complete the quest 'Simurian Arts: Maru — Trial'."
+    },
+    {
+      "structure": "jjk:end_city",
+      "hint": "Discover a End City."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "star_pulse",
+      "name": "Star Pulse",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 14,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:maru/star_pulse",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:maru/trial",
+          "hint": "Complete the quest 'Simurian Arts: Maru — Trial'."
+        },
+        {
+          "structure": "jjk:end_city",
+          "hint": "Discover a End City."
+        }
+      ]
+    },
+    {
+      "id": "alien_shell",
+      "name": "Alien Shell",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 40.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 12
+      },
+      "vfx": "jjk:maru/alien_shell",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:maru/trial",
+          "hint": "Complete the quest 'Simurian Arts: Maru — Trial'."
+        },
+        {
+          "structure": "jjk:end_city",
+          "hint": "Discover a End City."
+        }
+      ]
+    },
+    {
+      "id": "gravity_lift",
+      "name": "Gravity Lift",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 3.5,
+        "launch": 1,
+        "damage": 16.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:maru/gravity_lift",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:maru/training",
+          "hint": "Complete the quest 'Simurian Arts: Maru — Training'."
+        }
+      ]
+    },
+    {
+      "id": "phase_step",
+      "name": "Phase Step",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 30,
+        "stamina": 12
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 9.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:maru/phase_step",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:maru/training",
+          "hint": "Complete the quest 'Simurian Arts: Maru — Training'."
+        }
+      ]
+    },
+    {
+      "id": "pulse_wave",
+      "name": "Pulse Wave",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1.2,
+        "damage": 15.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:maru/pulse_wave",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:maru/awakening",
+          "hint": "Complete the quest 'Simurian Arts: Maru — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "simurian_overdrive",
+      "name": "Simurian Overdrive",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:maru/simurian_overdrive",
+      "tags": [
+        "category/simurian",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:maru/mastery",
+          "hint": "Complete the quest 'Simurian Arts: Maru — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

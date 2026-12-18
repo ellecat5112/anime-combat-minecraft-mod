@@ -1,0 +1,43 @@
+{
+  "name": "Tailed Beast: Matatabi the Two-Tails — Version 1: Blue Flame Cloak",
+  "description": "Push Tailed Beast: Matatabi the Two-Tails's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:two_tails/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:two_tails/jinchuriki_cloak",
+      "count": 3,
+      "description": "Enter Jinchūriki Cloak 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:two_tails/blue_fire_hurricane",
+      "count": 5,
+      "description": "Use Blue Fire Hurricane 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 52,
+      "description": "Reach 52 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 30,
+      "description": "Reach 30 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

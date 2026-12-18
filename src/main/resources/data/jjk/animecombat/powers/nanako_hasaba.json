@@ -1,0 +1,196 @@
+{
+  "name": "Cursed Camera",
+  "description": "The other Hasaba twin, who curses whatever she catches through her phone's camera.",
+  "icon": "minecraft:ender_eye",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "jjk/curse_user",
+    "tier/2",
+    "palette/judge"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:nanako_hasaba/trial",
+      "hint": "Complete the quest 'Cursed Camera — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "snapshot",
+      "name": "Snapshot",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 12.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 10.2,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:1"
+      },
+      "vfx": "jjk:nanako_hasaba/snapshot",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nanako_hasaba/trial",
+          "hint": "Complete the quest 'Cursed Camera — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "flash",
+      "name": "Flash",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 7,
+        "angle": 70,
+        "damage": 9.4,
+        "scale_spirit": 0.012,
+        "effects": "blindness:3:0"
+      },
+      "vfx": "jjk:nanako_hasaba/flash",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nanako_hasaba/trial",
+          "hint": "Complete the quest 'Cursed Camera — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "burst_mode",
+      "name": "Burst Mode",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 25
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 5,
+        "spread": 24,
+        "range": 24,
+        "damage": 3.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:nanako_hasaba/burst_mode",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nanako_hasaba/training",
+          "hint": "Complete the quest 'Cursed Camera — Training'."
+        }
+      ]
+    },
+    {
+      "id": "selfie_step",
+      "name": "Selfie Step",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 25,
+        "stamina": 10
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 7.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:nanako_hasaba/selfie_step",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nanako_hasaba/training",
+          "hint": "Complete the quest 'Cursed Camera — Training'."
+        }
+      ]
+    },
+    {
+      "id": "filter",
+      "name": "Filter",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 41.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 6
+      },
+      "vfx": "jjk:nanako_hasaba/filter",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nanako_hasaba/awakening",
+          "hint": "Complete the quest 'Cursed Camera — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "cursed_album",
+      "name": "Cursed Album",
+      "requirements": {
+        "spirit": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "damage": 20.1,
+        "scale_spirit": 0.012,
+        "effects": "weakness:4:0,slowness:3:2"
+      },
+      "vfx": "jjk:nanako_hasaba/cursed_album",
+      "tags": [
+        "category/curse_user",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nanako_hasaba/mastery",
+          "hint": "Complete the quest 'Cursed Camera — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

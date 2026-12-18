@@ -1,0 +1,17 @@
+{
+  "name": "Path of Tailed Beast",
+  "description": "Every step of Tailed Beast: Zero-Tails, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:zero_tails/trial",
+    "naruto:zero_tails/training",
+    "naruto:zero_tails/awakening",
+    "naruto:zero_tails/stage_2",
+    "naruto:zero_tails/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Path of Dragon's Pulse",
+  "description": "Every step of Dragon's Pulse, from the trial to its mastery.",
+  "steps": [
+    "fma:dragons_pulse/trial",
+    "fma:dragons_pulse/training",
+    "fma:dragons_pulse/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

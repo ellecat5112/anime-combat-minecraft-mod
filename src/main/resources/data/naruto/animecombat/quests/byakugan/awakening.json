@@ -1,0 +1,47 @@
+{
+  "name": "Byakugan: All-Seeing White Eye — Awakening",
+  "description": "Awaken the first stage of Byakugan: All-Seeing White Eye's Mode.",
+  "prerequisites": [
+    "naruto:byakugan/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:byakugan/air_palm",
+      "count": 5,
+      "description": "Use Air Palm 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:byakugan/sixty_four_palms",
+      "count": 5,
+      "description": "Use Sixty-Four Palms 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:vindicator",
+      "count": 12,
+      "description": "Defeat 12 vindicators"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

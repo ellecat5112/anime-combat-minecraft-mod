@@ -1,0 +1,195 @@
+{
+  "name": "Hei Drill",
+  "description": "A Zen'in Hei member. His technique is not shown; this disciplined spear drill is the pack's own. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/2",
+    "palette/steel",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:nobuaki_zenin/trial",
+      "hint": "Complete the quest 'Hei Drill — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "spear_thrust",
+      "name": "Spear Thrust",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 12.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "pierce": 1,
+        "damage": 10.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:nobuaki_zenin/spear_thrust",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nobuaki_zenin/trial",
+          "hint": "Complete the quest 'Hei Drill — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "drill_step",
+      "name": "Drill Step",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 17.5
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 9.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:nobuaki_zenin/drill_step",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nobuaki_zenin/trial",
+          "hint": "Complete the quest 'Hei Drill — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "sweep",
+      "name": "Sweep",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 25
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 10.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:nobuaki_zenin/sweep",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nobuaki_zenin/training",
+          "hint": "Complete the quest 'Hei Drill — Training'."
+        }
+      ]
+    },
+    {
+      "id": "formation_guard",
+      "name": "Formation Guard",
+      "requirements": {
+        "stamina": 31,
+        "spirit": 23
+      },
+      "costs": {
+        "stamina": 38.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 8
+      },
+      "vfx": "jjk:nobuaki_zenin/formation_guard",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nobuaki_zenin/training",
+          "hint": "Complete the quest 'Hei Drill — Training'."
+        }
+      ]
+    },
+    {
+      "id": "volley",
+      "name": "Volley",
+      "requirements": {
+        "stamina": 36,
+        "spirit": 27
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 4,
+        "spread": 24,
+        "range": 24,
+        "damage": 4.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:nobuaki_zenin/volley",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nobuaki_zenin/awakening",
+          "hint": "Complete the quest 'Hei Drill — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "hei_discipline",
+      "name": "Hei Discipline",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "pierce": 1,
+        "damage": 5.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:nobuaki_zenin/hei_discipline",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:nobuaki_zenin/mastery",
+          "hint": "Complete the quest 'Hei Drill — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

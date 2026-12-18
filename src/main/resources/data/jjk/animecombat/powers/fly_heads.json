@@ -1,0 +1,202 @@
+{
+  "name": "Buzzing Swarm",
+  "description": "The lowest of grade 4 curses: buzzing fly-headed vermin that drift wherever people are.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "stamina": 10
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/1",
+    "palette/bug"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:fly_heads/trial",
+      "hint": "Complete the quest 'Buzzing Swarm — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "buzz_bite",
+      "name": "Buzz Bite",
+      "requirements": {
+        "stamina": 10
+      },
+      "costs": {
+        "stamina": 7.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 23.8,
+        "damage": 3,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:fly_heads/buzz_bite",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:fly_heads/trial",
+          "hint": "Complete the quest 'Buzzing Swarm — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "swarm_cloud",
+      "name": "Swarm Cloud",
+      "requirements": {
+        "stamina": 12
+      },
+      "costs": {
+        "stamina": 19.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 13.6,
+        "radius": 2.5,
+        "duration": 100,
+        "interval": 20,
+        "damage": 1.2,
+        "scale_stamina": 0.012,
+        "effects": "poison:2:0"
+      },
+      "vfx": "jjk:fly_heads/swarm_cloud",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:fly_heads/trial",
+          "hint": "Complete the quest 'Buzzing Swarm — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "dive",
+      "name": "Dive",
+      "requirements": {
+        "stamina": 15
+      },
+      "costs": {
+        "stamina": 12
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 5.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:fly_heads/dive",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:fly_heads/training",
+          "hint": "Complete the quest 'Buzzing Swarm — Training'."
+        }
+      ]
+    },
+    {
+      "id": "drone",
+      "name": "Drone",
+      "requirements": {
+        "stamina": 19,
+        "spirit": 17
+      },
+      "costs": {
+        "stamina": 22
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 7.4,
+        "scale_stamina": 0.012,
+        "effects": "nausea:2:0"
+      },
+      "vfx": "jjk:fly_heads/drone",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:fly_heads/training",
+          "hint": "Complete the quest 'Buzzing Swarm — Training'."
+        }
+      ]
+    },
+    {
+      "id": "scatter",
+      "name": "Scatter",
+      "requirements": {
+        "stamina": 24,
+        "spirit": 21
+      },
+      "costs": {
+        "stamina": 16.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.1,
+        "damage": 4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:fly_heads/scatter",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:fly_heads/awakening",
+          "hint": "Complete the quest 'Buzzing Swarm — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "plague_of_flies",
+      "name": "Plague of Flies",
+      "requirements": {
+        "stamina": 25,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 30
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 80,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "damage": 2.7,
+        "scale_stamina": 0.012,
+        "effects": "poison:3:0"
+      },
+      "vfx": "jjk:fly_heads/plague_of_flies",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:fly_heads/mastery",
+          "hint": "Complete the quest 'Buzzing Swarm — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

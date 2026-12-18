@@ -1,0 +1,12 @@
+{
+  "name": "Special Grade Curse: Disaster Wind",
+  "description": "Special Grade — Disaster Wind.",
+  "entity": "jjk:special_wind",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

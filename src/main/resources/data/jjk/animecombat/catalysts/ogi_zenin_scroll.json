@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Blazing Courage",
+  "hint": "Holds all of Blazing Courage. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:ogi_zenin"
+    ],
+    "abilities": [
+      "jjk:ogi_zenin/blazing_slash",
+      "jjk:ogi_zenin/flame_draw",
+      "jjk:ogi_zenin/fire_arc",
+      "jjk:ogi_zenin/heat_shimmer",
+      "jjk:ogi_zenin/kindling",
+      "jjk:ogi_zenin/blazing_courage"
+    ],
+    "modes": []
+  }
+}

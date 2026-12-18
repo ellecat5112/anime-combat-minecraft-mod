@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Waterlogged",
+  "hint": "Holds all of Waterlogged. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "hp": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:semigrade2_drowned"
+    ],
+    "abilities": [
+      "jjk:semigrade2_drowned/waterlogged_grip",
+      "jjk:semigrade2_drowned/brine_spit",
+      "jjk:semigrade2_drowned/undertow",
+      "jjk:semigrade2_drowned/bloat_burst",
+      "jjk:semigrade2_drowned/sink",
+      "jjk:semigrade2_drowned/drowning_pool"
+    ],
+    "modes": []
+  }
+}

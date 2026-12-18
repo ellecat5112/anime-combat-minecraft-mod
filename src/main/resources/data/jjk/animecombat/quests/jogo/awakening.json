@@ -1,0 +1,40 @@
+{
+  "name": "Disaster Flames — Awakening",
+  "description": "Draw out the rest of Disaster Flames.",
+  "prerequisites": [
+    "jjk:jogo/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:jogo/flame_burst",
+      "count": 5,
+      "description": "Use Flame Burst 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:jogo/magma_pillar",
+      "count": 5,
+      "description": "Use Magma Pillar 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

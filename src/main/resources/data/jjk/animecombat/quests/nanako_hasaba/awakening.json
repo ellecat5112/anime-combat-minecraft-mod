@@ -1,0 +1,40 @@
+{
+  "name": "Cursed Camera — Awakening",
+  "description": "Draw out the rest of Cursed Camera.",
+  "prerequisites": [
+    "jjk:nanako_hasaba/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:nanako_hasaba/burst_mode",
+      "count": 5,
+      "description": "Use Burst Mode 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:nanako_hasaba/selfie_step",
+      "count": 5,
+      "description": "Use Selfie Step 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

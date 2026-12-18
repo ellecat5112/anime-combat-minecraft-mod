@@ -1,0 +1,29 @@
+{
+  "name": "Rope's End — Trial",
+  "description": "Prove you can wield Rope's End.",
+  "requirements": {
+    "spirit": 18
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 22,
+      "description": "Reach 22 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "jjk:grade2_hanging",
+      "count": 5,
+      "description": "Defeat Grade 2 Curse: Hanged Wraith ×5"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

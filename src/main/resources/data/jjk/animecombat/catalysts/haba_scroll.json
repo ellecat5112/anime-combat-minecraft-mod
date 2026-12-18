@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Mudslide",
+  "hint": "Holds all of Mudslide. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:haba"
+    ],
+    "abilities": [
+      "jjk:haba/mud_ball",
+      "jjk:haba/earth_fist",
+      "jjk:haba/quagmire",
+      "jjk:haba/stone_skin",
+      "jjk:haba/landslide",
+      "jjk:haba/mudslide"
+    ],
+    "modes": []
+  }
+}

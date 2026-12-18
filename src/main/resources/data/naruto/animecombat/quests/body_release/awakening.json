@@ -1,0 +1,47 @@
+{
+  "name": "Body Release: Flesh Shaping — Awakening",
+  "description": "Awaken the first stage of Body Release: Flesh Shaping's Mode.",
+  "prerequisites": [
+    "naruto:body_release/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:body_release/limb_whip",
+      "count": 5,
+      "description": "Use Limb Whip 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:body_release/elastic_slam",
+      "count": 5,
+      "description": "Use Elastic Slam 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 18,
+      "description": "Reach 18 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:husk",
+      "count": 12,
+      "description": "Defeat 12 husks"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

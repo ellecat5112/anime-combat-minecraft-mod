@@ -1,0 +1,16 @@
+{
+  "name": "Path of Greedling",
+  "description": "Every step of Greedling: Shield and Sword, from the trial to its mastery.",
+  "steps": [
+    "fma:greedling/trial",
+    "fma:greedling/training",
+    "fma:greedling/awakening",
+    "fma:greedling/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

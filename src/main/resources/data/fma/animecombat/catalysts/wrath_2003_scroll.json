@@ -1,0 +1,21 @@
+{
+  "name": "Technique Scroll: Wrath (2003): The Stolen Gate",
+  "hint": "Holds all of Wrath (2003): The Stolen Gate. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "fma:wrath_2003"
+    ],
+    "abilities": [
+      "fma:wrath_2003/clapless_spikes",
+      "fma:wrath_2003/earthen_fist",
+      "fma:wrath_2003/stolen_arm",
+      "fma:wrath_2003/tantrum",
+      "fma:wrath_2003/the_other_side_of_the_gate"
+    ],
+    "modes": []
+  }
+}

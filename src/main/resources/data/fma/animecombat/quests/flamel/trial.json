@@ -1,0 +1,39 @@
+{
+  "name": "Flamel — Trial",
+  "description": "Prove you can wield Flamel.",
+  "prerequisites": [
+    "fma:alchemy/trial"
+  ],
+  "requirements": {
+    "spirit": 18
+  },
+  "objectives": [
+    {
+      "id": "o0",
+      "type": "kill_entity",
+      "target": "minecraft:spider",
+      "count": 8,
+      "description": "Defeat 8 spider"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 22,
+      "description": "Reach 22 Spirit"
+    },
+    {
+      "id": "use_alchemy",
+      "type": "use_ability",
+      "target": "fma:alchemy/earth_spike",
+      "count": 5,
+      "description": "Use Earth Spike 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

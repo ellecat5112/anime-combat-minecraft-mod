@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Artificial Sharingan > Artificial Rinnegan",
+  "hint": "A sealed scroll holding all of Artificial Sharingan > Artificial Rinnegan. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:artificial_sharingan"
+    ],
+    "abilities": [
+      "naruto:artificial_sharingan/copy_scan",
+      "naruto:artificial_sharingan/replicated_fireball",
+      "naruto:artificial_sharingan/synthetic_genjutsu",
+      "naruto:artificial_sharingan/predictive_strike",
+      "naruto:artificial_sharingan/shinobi_ware_pulse",
+      "naruto:artificial_sharingan/mass_produced_genjutsu",
+      "naruto:artificial_sharingan/copied_chidori_stream",
+      "naruto:artificial_sharingan/synthetic_almighty_push"
+    ],
+    "modes": [
+      "naruto:artificial_sharingan/artificial_sharingan",
+      "naruto:artificial_sharingan/upgraded_optics",
+      "naruto:artificial_sharingan/artificial_rinnegan"
+    ]
+  }
+}

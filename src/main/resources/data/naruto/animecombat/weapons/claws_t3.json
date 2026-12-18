@@ -1,0 +1,37 @@
+{
+  "name": "Claws & Knuckle Blades (Legendary)",
+  "description": "Ninja tools of the claws & knuckle blades family, tier 3.",
+  "icon": "naruto:rosary_gauntlet",
+  "requirements": {
+    "stamina": 45,
+    "spirit": 30
+  },
+  "items": [
+    "#naruto:weapons/claws_t3"
+  ],
+  "damage_bonus": 2.0,
+  "synergies": [
+    {
+      "power": "naruto:taijutsu",
+      "damage_multiplier": 1.2
+    },
+    {
+      "power": "naruto:raiton",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:academy/claws",
+      "hint": "Complete the Academy lesson: Claws & Knuckle Blades."
+    },
+    {
+      "structure": "naruto:mansion",
+      "hint": "Discover a Woodland Mansion."
+    },
+    {
+      "boss": "naruto:missing_nin",
+      "hint": "Defeat the Missing-nin (/function naruto:summon/missing_nin)."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Tailed Beast: Zero-Tails",
+  "hint": "A sealed scroll holding all of Tailed Beast: Zero-Tails. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:zero_tails"
+    ],
+    "abilities": [
+      "naruto:zero_tails/shadow_arms",
+      "naruto:zero_tails/despair_feast",
+      "naruto:zero_tails/dark_sphere",
+      "naruto:zero_tails/shade_coil",
+      "naruto:zero_tails/grudge_wave",
+      "naruto:zero_tails/shadow_arms_barrage",
+      "naruto:zero_tails/darkness_feast",
+      "naruto:zero_tails/tailed_beast_ball_of_despair"
+    ],
+    "modes": [
+      "naruto:zero_tails/jinchuriki_cloak",
+      "naruto:zero_tails/shadow_hunger",
+      "naruto:zero_tails/zero_tails_unleashed"
+    ]
+  }
+}

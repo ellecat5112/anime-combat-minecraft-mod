@@ -1,0 +1,16 @@
+{
+  "name": "Path of Divine General Mahoraga",
+  "description": "Every step of Divine General Mahoraga, from the trial to its mastery.",
+  "steps": [
+    "jjk:mahoraga/trial",
+    "jjk:mahoraga/training",
+    "jjk:mahoraga/awakening",
+    "jjk:mahoraga/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

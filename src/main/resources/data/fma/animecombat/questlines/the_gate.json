@@ -1,0 +1,16 @@
+{
+  "name": "Path of The Gate",
+  "description": "Every step of The Gate, from the trial to its mastery.",
+  "steps": [
+    "fma:the_gate/trial",
+    "fma:the_gate/training",
+    "fma:the_gate/awakening",
+    "fma:the_gate/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

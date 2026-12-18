@@ -1,0 +1,232 @@
+{
+  "name": "Inversion",
+  "description": "Jiro Awasaka's technique turns force around: the harder you hit him, the less it does.",
+  "icon": "minecraft:ender_eye",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "jjk/curse_user",
+    "tier/3",
+    "palette/sky"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:jiro_awasaka/trial",
+      "hint": "Complete the quest 'Inversion — Trial'."
+    },
+    {
+      "structure": "jjk:pillager_outpost",
+      "hint": "Discover a Pillager Outpost."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "upside_down_punch",
+      "name": "Upside-Down Punch",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 18
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 12,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:jiro_awasaka/upside_down_punch",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:jiro_awasaka/trial",
+          "hint": "Complete the quest 'Inversion — Trial'."
+        },
+        {
+          "structure": "jjk:pillager_outpost",
+          "hint": "Discover a Pillager Outpost."
+        }
+      ]
+    },
+    {
+      "id": "reversed_impact",
+      "name": "Reversed Impact",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 33
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 4.5,
+        "knockback": 1.5,
+        "damage": 13,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:jiro_awasaka/reversed_impact",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:jiro_awasaka/trial",
+          "hint": "Complete the quest 'Inversion — Trial'."
+        },
+        {
+          "structure": "jjk:pillager_outpost",
+          "hint": "Discover a Pillager Outpost."
+        }
+      ]
+    },
+    {
+      "id": "counter_throw",
+      "name": "Counter Throw",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 5,
+        "pull": 1.2,
+        "launch": 0.8,
+        "damage": 7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:jiro_awasaka/counter_throw",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:jiro_awasaka/training",
+          "hint": "Complete the quest 'Inversion — Training'."
+        }
+      ]
+    },
+    {
+      "id": "head_bash",
+      "name": "Head Bash",
+      "requirements": {
+        "stamina": 58,
+        "hp": 32
+      },
+      "costs": {
+        "stamina": 33
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 3,
+        "angle": 70,
+        "damage": 19.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:jiro_awasaka/head_bash",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:jiro_awasaka/training",
+          "hint": "Complete the quest 'Inversion — Training'."
+        }
+      ]
+    },
+    {
+      "id": "reverse_guard",
+      "name": "Reverse Guard",
+      "requirements": {
+        "stamina": 68,
+        "hp": 36
+      },
+      "costs": {
+        "stamina": 49.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "resistance:10:3"
+      },
+      "vfx": "jjk:jiro_awasaka/reverse_guard",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:jiro_awasaka/awakening",
+          "hint": "Complete the quest 'Inversion — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "inverted_body",
+      "name": "Inverted Body",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {},
+      "cooldown": 0,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "resistance:6:0"
+      },
+      "tags": [
+        "category/curse_user",
+        "animecombat:passive"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:jiro_awasaka/trial",
+          "hint": "Complete the quest 'Inversion — Trial'."
+        },
+        {
+          "structure": "jjk:pillager_outpost",
+          "hint": "Discover a Pillager Outpost."
+        }
+      ]
+    },
+    {
+      "id": "total_inversion",
+      "name": "Total Inversion",
+      "requirements": {
+        "stamina": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5.3,
+        "knockback": 1.8,
+        "launch": 1.2,
+        "damage": 27.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:jiro_awasaka/total_inversion",
+      "tags": [
+        "category/curse_user",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:jiro_awasaka/mastery",
+          "hint": "Complete the quest 'Inversion — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

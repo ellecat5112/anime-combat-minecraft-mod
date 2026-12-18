@@ -1,0 +1,358 @@
+{
+  "name": "Inton: Yin Release",
+  "description": "The spiritual nature. Imagination given form: illusions, spirit chains and mind attacks.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "tags": [
+    "naruto/nature",
+    "tier/1",
+    "palette/yin"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:inton/trial"
+    }
+  ],
+  "abilities": [
+    {
+      "id": "spirit_lash",
+      "name": "Spirit Lash",
+      "requirements": {
+        "spirit": 10
+      },
+      "costs": {
+        "spirit": 10
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 7,
+        "scale_spirit": 0.012,
+        "effects": "blindness:2:0"
+      },
+      "vfx": "naruto:inton/spirit_lash",
+      "tags": [
+        "palette/yin",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:inton/trial"
+        }
+      ]
+    },
+    {
+      "id": "shadow_bind",
+      "name": "Shadow Bind",
+      "requirements": {
+        "spirit": 12
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:obsidian",
+        "damage": 3.2,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "naruto:inton/shadow_bind",
+      "tags": [
+        "palette/yin",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:inton/trial"
+        }
+      ]
+    },
+    {
+      "id": "phantom_chains",
+      "name": "Phantom Chains",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 20
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 4,
+        "spread": 24,
+        "range": 24,
+        "damage": 2.6,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:1"
+      },
+      "vfx": "naruto:inton/phantom_chains",
+      "tags": [
+        "palette/yin",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:inton/training",
+          "hint": "Complete the quest 'Inton: Yin Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "nightmare_vision",
+      "name": "Nightmare Vision",
+      "requirements": {
+        "spirit": 19
+      },
+      "costs": {
+        "spirit": 22
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 7,
+        "angle": 70,
+        "damage": 7.4,
+        "scale_spirit": 0.012,
+        "effects": "nausea:5:0,darkness:4:0"
+      },
+      "vfx": "naruto:inton/nightmare_vision",
+      "tags": [
+        "palette/yin",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:inton/training",
+          "hint": "Complete the quest 'Inton: Yin Release — Training'."
+        }
+      ]
+    },
+    {
+      "id": "mind_body_disturbance",
+      "name": "Mind Body Disturbance",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 28
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 3.5,
+        "launch": 0.5,
+        "damage": 9.2,
+        "scale_spirit": 0.012,
+        "effects": "nausea:4:0,weakness:4:0"
+      },
+      "vfx": "naruto:inton/mind_body_disturbance",
+      "tags": [
+        "palette/yin",
+        "category/nature"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:inton/awakening",
+          "hint": "Complete the quest 'Inton: Yin Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "soul_severance",
+      "name": "Soul Severance",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 16,
+        "mode": 14
+      },
+      "costs": {
+        "mode": 20,
+        "spirit": 7.2
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 32,
+        "width": 0.8,
+        "damage": 10.5,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "naruto:inton/soul_severance",
+      "tags": [
+        "palette/yin",
+        "category/nature",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:inton/awakening"
+        }
+      ]
+    },
+    {
+      "id": "dreamscape",
+      "name": "Dreamscape",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 20,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 26,
+        "spirit": 9.6
+      },
+      "cooldown": 192,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 6,
+        "duration": 100,
+        "interval": 20,
+        "damage": 3,
+        "scale_spirit": 0.012,
+        "effects": "nausea:3:0,darkness:3:0"
+      },
+      "vfx": "naruto:inton/dreamscape",
+      "tags": [
+        "palette/yin",
+        "category/nature",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:inton/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "yin_annihilation",
+      "name": "Yin Annihilation",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 24,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 32,
+        "spirit": 8
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 6.1,
+        "knockback": 0.6,
+        "damage": 21.6,
+        "scale_spirit": 0.012,
+        "effects": "wither:4:1,darkness:4:0"
+      },
+      "vfx": "naruto:inton/yin_annihilation",
+      "tags": [
+        "palette/yin",
+        "category/nature",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:inton/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "spirit_awakening",
+      "name": "Spirit Awakening",
+      "requirements": {
+        "mode": 14,
+        "spirit": 16
+      },
+      "entry_cost": 22,
+      "drain": 3.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 5
+        },
+        {
+          "stat": "defense",
+          "add": 1
+        }
+      ],
+      "aura_vfx": "naruto:inton/mode_1_aura",
+      "enter_vfx": "naruto:inton/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:inton/awakening",
+          "hint": "Complete the quest 'Inton: Yin Release — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "shade_form",
+      "name": "Shade Form",
+      "requirements": {
+        "mode": 22,
+        "spirit": 22
+      },
+      "entry_cost": 30,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 8
+        },
+        {
+          "stat": "defense",
+          "add": 2
+        }
+      ],
+      "aura_vfx": "naruto:inton/mode_2_aura",
+      "enter_vfx": "naruto:inton/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:inton/stage_2",
+          "hint": "Complete the quest 'Inton: Yin Release — Shade Form'."
+        }
+      ]
+    },
+    {
+      "id": "yin_seal_release",
+      "name": "Yin Seal Release",
+      "requirements": {
+        "mode": 30,
+        "spirit": 28
+      },
+      "entry_cost": 38,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 11
+        },
+        {
+          "stat": "defense",
+          "add": 3
+        }
+      ],
+      "aura_vfx": "naruto:inton/mode_3_aura",
+      "enter_vfx": "naruto:inton/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:inton/stage_3",
+          "hint": "Complete the quest 'Inton: Yin Release — Yin Seal Release'."
+        }
+      ]
+    }
+  ]
+}

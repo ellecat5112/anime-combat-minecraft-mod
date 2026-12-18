@@ -1,0 +1,29 @@
+{
+  "name": "Technique Scroll: Every Shikigami Contract",
+  "hint": "Binds every contractable shikigami to you at once. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {},
+  "unlocks": {
+    "powers": [
+      "jjk:shikigami_contracts"
+    ],
+    "abilities": [
+      "jjk:shikigami_contracts/divine_dog_white",
+      "jjk:shikigami_contracts/divine_dog_black",
+      "jjk:shikigami_contracts/divine_dog_totality",
+      "jjk:shikigami_contracts/nue",
+      "jjk:shikigami_contracts/toad",
+      "jjk:shikigami_contracts/great_serpent",
+      "jjk:shikigami_contracts/max_elephant",
+      "jjk:shikigami_contracts/rabbit_escape",
+      "jjk:shikigami_contracts/round_deer",
+      "jjk:shikigami_contracts/piercing_ox",
+      "jjk:shikigami_contracts/tiger_funeral",
+      "jjk:shikigami_contracts/agito",
+      "jjk:shikigami_contracts/mahoraga",
+      "jjk:shikigami_contracts/garuda",
+      "jjk:shikigami_contracts/kogane",
+      "jjk:shikigami_contracts/moon_dregs"
+    ]
+  }
+}

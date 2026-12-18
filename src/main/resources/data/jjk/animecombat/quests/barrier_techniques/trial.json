@@ -1,0 +1,29 @@
+{
+  "name": "Barrier Techniques — Trial",
+  "description": "Prove you can wield Barrier Techniques.",
+  "requirements": {
+    "spirit": 1
+  },
+  "objectives": [
+    {
+      "id": "o0",
+      "type": "use_ability",
+      "target": "#jjk:any",
+      "count": 30,
+      "description": "Use 30 any"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 22,
+      "description": "Reach 22 Spirit"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

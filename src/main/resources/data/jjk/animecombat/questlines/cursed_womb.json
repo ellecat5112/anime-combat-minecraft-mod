@@ -1,0 +1,16 @@
+{
+  "name": "Path of Womb Domain",
+  "description": "Every step of Womb Domain, from the trial to its mastery.",
+  "steps": [
+    "jjk:cursed_womb/trial",
+    "jjk:cursed_womb/training",
+    "jjk:cursed_womb/awakening",
+    "jjk:cursed_womb/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

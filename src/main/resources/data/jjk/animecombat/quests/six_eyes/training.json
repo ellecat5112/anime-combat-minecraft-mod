@@ -1,0 +1,34 @@
+{
+  "name": "Six Eyes — Training",
+  "description": "Drill the basics of Six Eyes.",
+  "prerequisites": [
+    "jjk:six_eyes/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:six_eyes/cursed_energy_sight",
+      "count": 10,
+      "description": "Use Cursed Energy Sight 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:six_eyes/perfect_efficiency",
+      "count": 6,
+      "description": "Use Perfect Efficiency 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

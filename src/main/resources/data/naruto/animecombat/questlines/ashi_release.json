@@ -1,0 +1,17 @@
+{
+  "name": "Path of Ashi Release",
+  "description": "Every step of Ashi Release: Reeds & Roots, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:ashi_release/trial",
+    "naruto:ashi_release/training",
+    "naruto:ashi_release/awakening",
+    "naruto:ashi_release/stage_2",
+    "naruto:ashi_release/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

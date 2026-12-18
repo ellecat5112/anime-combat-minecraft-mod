@@ -1,0 +1,15 @@
+{
+  "name": "Path of Bio-Alchemy",
+  "description": "Every step of Bio-Alchemy: Synthesis, from the trial to its mastery.",
+  "steps": [
+    "fma:bio_alchemy/trial",
+    "fma:bio_alchemy/training",
+    "fma:bio_alchemy/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

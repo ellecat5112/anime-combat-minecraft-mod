@@ -1,0 +1,34 @@
+{
+  "name": "Occult Ape Demonic Transformation — Training",
+  "description": "Drill the basics of Occult Ape Demonic Transformation.",
+  "prerequisites": [
+    "naruto:ozaru/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:ozaru/ape_fist",
+      "count": 10,
+      "description": "Use Ape Fist 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:ozaru/ground_pound",
+      "count": 6,
+      "description": "Use Ground Pound 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

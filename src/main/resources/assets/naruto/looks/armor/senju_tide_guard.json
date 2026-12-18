@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/armor/senju_tide_guard_0",
+      "texture": "naruto:textures/look/armor/senju_tide_guard_0.png",
+      "render": "cutout"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/ryuzetsu_3_0.png",
+      "inflate": 0.02,
+      "render": "cutout"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/ryuzetsu_3_1.png",
+      "inflate": 0.03,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/ryuzetsu_3_2.png",
+      "slim_texture": "naruto:textures/look/mode/ryuzetsu_3_2_slim.png",
+      "inflate": 0.05,
+      "render": "glow"
+    },
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/mode/ryuzetsu_3_3.png",
+      "inflate": 0.8,
+      "render": "emissive",
+      "pulse": 0.2
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/mode/ryuzetsu_3_4",
+      "texture": "naruto:textures/look/mode/ryuzetsu_3_4.png",
+      "render": "translucent"
+    }
+  ]
+}

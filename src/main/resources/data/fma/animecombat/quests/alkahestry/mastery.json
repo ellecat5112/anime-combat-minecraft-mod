@@ -1,0 +1,29 @@
+{
+  "name": "Alkahestry — Mastery",
+  "description": "Master Alkahestry and unlock its ultimate technique: Five-Point Array.",
+  "prerequisites": [
+    "fma:alkahestry/training"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:alkahestry/dragon_vein_spikes",
+      "count": 5,
+      "description": "Use Dragon Vein Spikes 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

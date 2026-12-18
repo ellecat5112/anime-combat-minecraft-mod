@@ -1,0 +1,389 @@
+{
+  "name": "Grand Arcanum: The Great Work",
+  "description": "The Magnum Opus of old alchemy: blackening, whitening, yellowing and reddening, the four stages that end in the philosopher's stone. Each Mode stage is one of them. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:brewing_stand",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "fma/alchemy",
+    "tier/4",
+    "palette/arcanum",
+    "fma/invented",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:grand_arcanum/trial",
+      "hint": "Complete the quest 'Grand Arcanum: The Great Work — Trial'."
+    },
+    {
+      "structure": "fma:stronghold",
+      "hint": "Discover a Stronghold."
+    },
+    {
+      "craft": "fma:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "prima_materia",
+      "name": "Prima Materia",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 110,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "radius": 2,
+        "height": 2,
+        "duration": 50,
+        "block": "minecraft:coal_block",
+        "damage": 13.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:grand_arcanum/prima_materia",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:grand_arcanum/trial",
+          "hint": "Complete the quest 'Grand Arcanum: The Great Work — Trial'."
+        },
+        {
+          "structure": "fma:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "solve",
+      "name": "Solve",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 45.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "damage": 4.4,
+        "scale_spirit": 0.012,
+        "effects": "weakness:3:0"
+      },
+      "vfx": "fma:grand_arcanum/solve",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:grand_arcanum/trial",
+          "hint": "Complete the quest 'Grand Arcanum: The Great Work — Trial'."
+        },
+        {
+          "structure": "fma:stronghold",
+          "hint": "Discover a Stronghold."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "coagula",
+      "name": "Coagula",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 45.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:quartz_block",
+        "damage": 9.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:grand_arcanum/coagula",
+      "tags": [
+        "category/alchemy"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:grand_arcanum/training",
+          "hint": "Complete the quest 'Grand Arcanum: The Great Work — Training'."
+        }
+      ]
+    },
+    {
+      "id": "blackening",
+      "name": "Blackening",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 77,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 26,
+        "spirit": 16.8
+      },
+      "cooldown": 192,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 6,
+        "duration": 100,
+        "interval": 20,
+        "damage": 7.1,
+        "scale_spirit": 0.012,
+        "effects": "wither:3:0"
+      },
+      "vfx": "fma:grand_arcanum/blackening",
+      "tags": [
+        "category/alchemy",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:grand_arcanum/awakening"
+        }
+      ]
+    },
+    {
+      "id": "whitening",
+      "name": "Whitening",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 81,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 32,
+        "spirit": 17.5
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 24,
+        "self_effects": "regeneration:8:2"
+      },
+      "vfx": "fma:grand_arcanum/whitening",
+      "tags": [
+        "category/alchemy",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:grand_arcanum/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "yellowing",
+      "name": "Yellowing",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 85,
+        "mode": 42
+      },
+      "costs": {
+        "mode": 38,
+        "spirit": 12.6
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "damage": 47.4,
+        "scale_spirit": 0.012,
+        "effects": "blindness:2:0"
+      },
+      "vfx": "fma:grand_arcanum/yellowing",
+      "tags": [
+        "category/alchemy",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:grand_arcanum/stage_3"
+        }
+      ]
+    },
+    {
+      "id": "reddening",
+      "name": "Reddening",
+      "mode_stage": 4,
+      "requirements": {
+        "spirit": 89,
+        "mode": 50
+      },
+      "costs": {
+        "mode": 44,
+        "spirit": 14
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 9,
+        "knockback": 0.6,
+        "explode": 2,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:grand_arcanum/reddening",
+      "tags": [
+        "category/alchemy",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:grand_arcanum/stage_4"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "nigredo",
+      "name": "Nigredo",
+      "requirements": {
+        "mode": 26,
+        "spirit": 71
+      },
+      "entry_cost": 28,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 8.0
+        },
+        {
+          "stat": "hp",
+          "add": 4.0
+        }
+      ],
+      "aura_vfx": "fma:grand_arcanum/mode_1_aura",
+      "enter_vfx": "fma:grand_arcanum/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "fma:grand_arcanum/awakening"
+        }
+      ]
+    },
+    {
+      "id": "albedo",
+      "name": "Albedo",
+      "requirements": {
+        "mode": 34,
+        "spirit": 77
+      },
+      "entry_cost": 36,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 12.0
+        },
+        {
+          "stat": "hp",
+          "add": 8.0
+        },
+        {
+          "stat": "defense",
+          "add": 4.0
+        }
+      ],
+      "aura_vfx": "fma:grand_arcanum/mode_2_aura",
+      "enter_vfx": "fma:grand_arcanum/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "fma:grand_arcanum/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "citrinitas",
+      "name": "Citrinitas",
+      "requirements": {
+        "mode": 42,
+        "spirit": 83
+      },
+      "entry_cost": 44,
+      "drain": 7,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 16.0
+        },
+        {
+          "stat": "hp",
+          "add": 10.0
+        },
+        {
+          "stat": "defense",
+          "add": 6.0
+        }
+      ],
+      "aura_vfx": "fma:grand_arcanum/mode_3_aura",
+      "enter_vfx": "fma:grand_arcanum/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "fma:grand_arcanum/stage_3"
+        }
+      ]
+    },
+    {
+      "id": "rubedo",
+      "name": "Rubedo",
+      "requirements": {
+        "mode": 50,
+        "spirit": 89
+      },
+      "entry_cost": 52,
+      "drain": 8,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 22.0
+        },
+        {
+          "stat": "hp",
+          "add": 14.0
+        },
+        {
+          "stat": "defense",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "fma:grand_arcanum/mode_4_aura",
+      "enter_vfx": "fma:grand_arcanum/mode_4_enter",
+      "unlock": [
+        {
+          "quest": "fma:grand_arcanum/stage_4"
+        }
+      ]
+    }
+  ]
+}

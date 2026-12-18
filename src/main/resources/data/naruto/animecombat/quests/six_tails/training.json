@@ -1,0 +1,34 @@
+{
+  "name": "Tailed Beast: Saiken the Six-Tails — Training",
+  "description": "Drill the basics of Tailed Beast: Saiken the Six-Tails.",
+  "prerequisites": [
+    "naruto:six_tails/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "naruto:six_tails/acid_bubbles",
+      "count": 10,
+      "description": "Use Acid Bubbles 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "naruto:six_tails/corrosive_slime",
+      "count": 6,
+      "description": "Use Corrosive Slime 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "hp",
+      "amount": 1
+    }
+  ]
+}

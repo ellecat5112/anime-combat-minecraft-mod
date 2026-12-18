@@ -1,0 +1,40 @@
+{
+  "name": "Explosive Teeth — Awakening",
+  "description": "Draw out the rest of Explosive Teeth.",
+  "prerequisites": [
+    "jjk:iori_hazenoki/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:iori_hazenoki/scatter_shot",
+      "count": 5,
+      "description": "Use Scatter Shot 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:iori_hazenoki/mine",
+      "count": 5,
+      "description": "Use Mine 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

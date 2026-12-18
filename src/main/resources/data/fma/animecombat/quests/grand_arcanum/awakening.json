@@ -1,0 +1,33 @@
+{
+  "name": "Grand Arcanum: The Great Work — Awakening",
+  "description": "Draw out the rest of Grand Arcanum: The Great Work.",
+  "prerequisites": [
+    "fma:grand_arcanum/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "fma:grand_arcanum/coagula",
+      "count": 5,
+      "description": "Use Coagula 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

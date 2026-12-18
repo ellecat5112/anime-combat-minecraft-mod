@@ -1,0 +1,34 @@
+{
+  "name": "Cockroach Brood — Training",
+  "description": "Drill the basics of Cockroach Brood.",
+  "prerequisites": [
+    "jjk:kurourushi/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:kurourushi/brood_spray",
+      "count": 10,
+      "description": "Use Brood Spray 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:kurourushi/skitter",
+      "count": 6,
+      "description": "Use Skitter 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

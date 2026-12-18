@@ -1,0 +1,27 @@
+{
+  "name": "First Steps",
+  "description": "Prove yourself against the undead.",
+  "objectives": [
+    {
+      "id": "slay_undead",
+      "type": "kill_entity",
+      "target": "#minecraft:undead",
+      "count": 5,
+      "description": "Defeat 5 undead"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "catalyst",
+      "catalyst": "ember_scroll"
+    },
+    {
+      "type": "catalyst",
+      "catalyst": "wind_manual"
+    }
+  ]
+}

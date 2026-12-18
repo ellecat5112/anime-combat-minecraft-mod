@@ -1,0 +1,34 @@
+{
+  "name": "Binding Vow — Training",
+  "description": "Drill the basics of Binding Vow.",
+  "prerequisites": [
+    "jjk:binding_vow/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:binding_vow/vow_reveal_the_technique",
+      "count": 10,
+      "description": "Use Vow: Reveal the Technique 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:binding_vow/vow_restriction",
+      "count": 6,
+      "description": "Use Vow: Restriction 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

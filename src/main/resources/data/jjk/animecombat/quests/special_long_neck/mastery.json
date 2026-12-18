@@ -1,0 +1,36 @@
+{
+  "name": "Rokurokubi — Mastery",
+  "description": "Master Rokurokubi and unlock its Domain Expansion: Domain Expansion: Endless Corridor.",
+  "prerequisites": [
+    "jjk:special_long_neck/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "jjk:special_long_neck/shriek",
+      "count": 5,
+      "description": "Use Shriek 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "again",
+      "type": "kill_entity",
+      "target": "#jjk:curses",
+      "count": 22,
+      "description": "Exorcise 22 cursed spirits"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

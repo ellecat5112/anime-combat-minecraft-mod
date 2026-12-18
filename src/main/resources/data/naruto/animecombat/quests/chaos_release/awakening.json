@@ -1,0 +1,47 @@
+{
+  "name": "Chaos Release: Dark Scorch — Awakening",
+  "description": "Awaken the first stage of Chaos Release: Dark Scorch's Mode.",
+  "prerequisites": [
+    "naruto:chaos_release/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "naruto:chaos_release/entropy_field",
+      "count": 5,
+      "description": "Use Entropy Field 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "naruto:chaos_release/chaos_flare",
+      "count": 5,
+      "description": "Use Chaos Flare 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:wither_skeleton",
+      "count": 16,
+      "description": "Defeat 16 wither skeletons"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

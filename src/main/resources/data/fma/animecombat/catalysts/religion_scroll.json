@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Religion",
+  "hint": "Holds all of Religion. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "fma:religion"
+    ],
+    "abilities": [
+      "fma:religion/sermon",
+      "fma:religion/pilgrim_s_shield",
+      "fma:religion/divine_light",
+      "fma:religion/zealot_s_fervour",
+      "fma:religion/excommunication",
+      "fma:religion/revelation"
+    ],
+    "modes": []
+  }
+}

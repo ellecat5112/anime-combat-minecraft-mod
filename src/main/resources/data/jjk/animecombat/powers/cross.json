@@ -1,0 +1,215 @@
+{
+  "name": "Simurian Arts: Cross",
+  "description": "A Simurian from Modulo. His technique is the pack's own: crossing beams of alien energy. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:end_crystal",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/simurian",
+    "tier/3",
+    "palette/alien",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:cross/trial",
+      "hint": "Complete the quest 'Simurian Arts: Cross — Trial'."
+    },
+    {
+      "structure": "jjk:end_city",
+      "hint": "Discover a End City."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "cross_beam",
+      "name": "Cross Beam",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 27
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 32,
+        "width": 0.8,
+        "damage": 12,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:cross/cross_beam",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:cross/trial",
+          "hint": "Complete the quest 'Simurian Arts: Cross — Trial'."
+        },
+        {
+          "structure": "jjk:end_city",
+          "hint": "Discover a End City."
+        }
+      ]
+    },
+    {
+      "id": "x_slash",
+      "name": "X-Slash",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 27
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 70,
+        "damage": 13,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:cross/x_slash",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:cross/trial",
+          "hint": "Complete the quest 'Simurian Arts: Cross — Trial'."
+        },
+        {
+          "structure": "jjk:end_city",
+          "hint": "Discover a End City."
+        }
+      ]
+    },
+    {
+      "id": "crossfire",
+      "name": "Crossfire",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 30,
+        "range": 24,
+        "damage": 5.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:cross/crossfire",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:cross/training",
+          "hint": "Complete the quest 'Simurian Arts: Cross — Training'."
+        }
+      ]
+    },
+    {
+      "id": "phase_step",
+      "name": "Phase Step",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 30,
+        "stamina": 12
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 9.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:cross/phase_step",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:cross/training",
+          "hint": "Complete the quest 'Simurian Arts: Cross — Training'."
+        }
+      ]
+    },
+    {
+      "id": "lattice",
+      "name": "Lattice",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 39
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 5,
+        "height": 3,
+        "duration": 100,
+        "block": "minecraft:green_stained_glass",
+        "damage": 5.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:cross/lattice",
+      "tags": [
+        "category/simurian"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:cross/awakening",
+          "hint": "Complete the quest 'Simurian Arts: Cross — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "grand_cross",
+      "name": "Grand Cross",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "pierce": 1,
+        "explode": 1,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:cross/grand_cross",
+      "tags": [
+        "category/simurian",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:cross/mastery",
+          "hint": "Complete the quest 'Simurian Arts: Cross — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Grinning Fear — Training",
+  "description": "Drill the basics of Grinning Fear.",
+  "prerequisites": [
+    "jjk:semigrade2_mask/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:semigrade2_mask/grin",
+      "count": 10,
+      "description": "Use Grin 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:semigrade2_mask/mask_toss",
+      "count": 6,
+      "description": "Use Mask Toss 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

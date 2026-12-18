@@ -1,0 +1,43 @@
+{
+  "name": "Tailed Beast: Saiken the Six-Tails — Version 2",
+  "description": "Push Tailed Beast: Saiken the Six-Tails's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:six_tails/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:six_tails/version_1_slime_cloak",
+      "count": 3,
+      "description": "Enter Version 1: Slime Cloak 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:six_tails/melting_flood",
+      "count": 5,
+      "description": "Use Melting Flood 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:hp",
+      "count": 58,
+      "description": "Reach 58 Hp"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 38,
+      "description": "Reach 38 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 9
+    }
+  ]
+}

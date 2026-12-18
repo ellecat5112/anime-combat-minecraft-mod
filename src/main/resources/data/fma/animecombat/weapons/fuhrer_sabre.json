@@ -1,0 +1,28 @@
+{
+  "name": "Führer's Sabre",
+  "description": "One of King Bradley's sabres. In the right hand it finds the one opening that ends a fight.",
+  "icon": "fma:fuhrer_sabre",
+  "requirements": {
+    "stamina": 45
+  },
+  "items": [
+    "fma:fuhrer_sabre"
+  ],
+  "damage_bonus": 3.0,
+  "synergies": [
+    {
+      "power": "fma:wrath",
+      "damage_multiplier": 1.2
+    }
+  ],
+  "unlock": [
+    {
+      "quest": "fma:weapons/fuhrer_sabre",
+      "hint": "Complete the quest 'Weapon: Führer's Sabre'."
+    },
+    {
+      "structure": "fma:stronghold",
+      "hint": "Discover a Stronghold."
+    }
+  ]
+}

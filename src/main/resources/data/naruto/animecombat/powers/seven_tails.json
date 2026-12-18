@@ -1,0 +1,478 @@
+{
+  "name": "Tailed Beast: Chōmei the Seven-Tails",
+  "description": "The flying beetle: flight, blinding scales and insect armies.",
+  "icon": "minecraft:dragon_breath",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "naruto/beast",
+    "tier/3",
+    "palette/beast7"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:seven_tails/trial"
+    },
+    {
+      "structure": "naruto:jungle_pyramid",
+      "hint": "Discover a Jungle Pyramid."
+    },
+    {
+      "boss": "naruto:chomei",
+      "hint": "Defeat Chōmei the Seven-Tails (/function naruto:summon/chomei)."
+    },
+    {
+      "craft": "naruto:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "scale_powder",
+      "name": "Scale Powder",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 24
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 70,
+        "damage": 12,
+        "scale_stamina": 0.012,
+        "effects": "blindness:4:0"
+      },
+      "vfx": "naruto:seven_tails/scale_powder",
+      "tags": [
+        "palette/beast7",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:seven_tails/trial"
+        },
+        {
+          "structure": "naruto:jungle_pyramid",
+          "hint": "Discover a Jungle Pyramid."
+        },
+        {
+          "boss": "naruto:chomei",
+          "hint": "Defeat Chōmei the Seven-Tails (/function naruto:summon/chomei)."
+        },
+        {
+          "craft": "naruto:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "beetle_dive",
+      "name": "Beetle Dive",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 21
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 14,
+        "knockback": 1.2,
+        "damage": 13,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:seven_tails/beetle_dive",
+      "tags": [
+        "palette/beast7",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:seven_tails/trial"
+        },
+        {
+          "structure": "naruto:jungle_pyramid",
+          "hint": "Discover a Jungle Pyramid."
+        },
+        {
+          "boss": "naruto:chomei",
+          "hint": "Defeat Chōmei the Seven-Tails (/function naruto:summon/chomei)."
+        },
+        {
+          "craft": "naruto:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "insect_swarm",
+      "name": "Insect Swarm",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 42
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "damage": 3.5,
+        "scale_stamina": 0.012,
+        "effects": "poison:3:0,hunger:4:0"
+      },
+      "vfx": "naruto:seven_tails/insect_swarm",
+      "tags": [
+        "palette/beast7",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:seven_tails/training",
+          "hint": "Complete the quest 'Tailed Beast: Chōmei the Seven-Tails — Training'."
+        }
+      ]
+    },
+    {
+      "id": "wing_gust",
+      "name": "Wing Gust",
+      "requirements": {
+        "stamina": 58,
+        "spirit": 32
+      },
+      "costs": {
+        "stamina": 39
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 6,
+        "knockback": 1.6,
+        "damage": 14.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:seven_tails/wing_gust",
+      "tags": [
+        "palette/beast7",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:seven_tails/training",
+          "hint": "Complete the quest 'Tailed Beast: Chōmei the Seven-Tails — Training'."
+        }
+      ]
+    },
+    {
+      "id": "silk_cocoon",
+      "name": "Silk Cocoon",
+      "requirements": {
+        "stamina": 68,
+        "spirit": 36
+      },
+      "costs": {
+        "stamina": 45
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:white_wool",
+        "damage": 7.9,
+        "scale_stamina": 0.012,
+        "effects": "slowness:4:3"
+      },
+      "vfx": "naruto:seven_tails/silk_cocoon",
+      "tags": [
+        "palette/beast7",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:seven_tails/awakening",
+          "hint": "Complete the quest 'Tailed Beast: Chōmei the Seven-Tails — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "seven_tailed_flight",
+      "name": "Seven-Tailed Flight",
+      "mode_stage": 1,
+      "requirements": {
+        "stamina": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "stamina": 15
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "slow_falling:20:0,speed:20:2,jump_boost:20:2"
+      },
+      "vfx": "naruto:seven_tails/seven_tailed_flight",
+      "tags": [
+        "palette/beast7",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:seven_tails/awakening"
+        }
+      ]
+    },
+    {
+      "id": "blinding_scale_storm",
+      "name": "Blinding Scale Storm",
+      "mode_stage": 2,
+      "requirements": {
+        "stamina": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "stamina": 14.4
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 9,
+        "duration": 120,
+        "interval": 20,
+        "damage": 9.6,
+        "scale_stamina": 0.012,
+        "effects": "blindness:6:0,slowness:3:1"
+      },
+      "vfx": "naruto:seven_tails/blinding_scale_storm",
+      "tags": [
+        "palette/beast7",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:seven_tails/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "hornet_barrage",
+      "name": "Hornet Barrage",
+      "mode_stage": 3,
+      "requirements": {
+        "stamina": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "stamina": 9.6
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 12,
+        "spread": 24,
+        "range": 32.6,
+        "damage": 15.8,
+        "scale_stamina": 0.012,
+        "effects": "poison:4:0"
+      },
+      "vfx": "naruto:seven_tails/hornet_barrage",
+      "tags": [
+        "palette/beast7",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:seven_tails/stage_3"
+        }
+      ]
+    },
+    {
+      "id": "tailed_beast_ball_wing",
+      "name": "Tailed Beast Ball: Wing",
+      "mode_stage": 4,
+      "requirements": {
+        "stamina": 62,
+        "mode": 46
+      },
+      "costs": {
+        "mode": 42,
+        "stamina": 6
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 4,
+        "damage": 56,
+        "scale_stamina": 0.012,
+        "effects": "blindness:5:0"
+      },
+      "vfx": "naruto:seven_tails/tailed_beast_ball_wing",
+      "tags": [
+        "palette/beast7",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:seven_tails/stage_4"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "jinchuriki_cloak",
+      "name": "Jinchūriki Cloak",
+      "requirements": {
+        "mode": 22,
+        "stamina": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 11
+        },
+        {
+          "stat": "spirit",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        },
+        {
+          "stat": "hp",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:seven_tails/mode_1_aura",
+      "enter_vfx": "naruto:seven_tails/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:seven_tails/awakening",
+          "hint": "Complete the quest 'Tailed Beast: Chōmei the Seven-Tails — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "version_1_wing_cloak",
+      "name": "Version 1: Wing Cloak",
+      "requirements": {
+        "mode": 30,
+        "stamina": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 24.0
+        },
+        {
+          "stat": "spirit",
+          "add": 14.0
+        },
+        {
+          "stat": "defense",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:seven_tails/mode_2_aura",
+      "enter_vfx": "naruto:seven_tails/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:seven_tails/stage_2",
+          "hint": "Complete the quest 'Tailed Beast: Chōmei the Seven-Tails — Version 1: Wing Cloak'."
+        }
+      ]
+    },
+    {
+      "id": "version_2",
+      "name": "Version 2",
+      "requirements": {
+        "mode": 38,
+        "stamina": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 34.0
+        },
+        {
+          "stat": "spirit",
+          "add": 20.0
+        },
+        {
+          "stat": "defense",
+          "add": 14.0
+        }
+      ],
+      "aura_vfx": "naruto:seven_tails/mode_3_aura",
+      "enter_vfx": "naruto:seven_tails/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:seven_tails/stage_3",
+          "hint": "Complete the quest 'Tailed Beast: Chōmei the Seven-Tails — Version 2'."
+        }
+      ]
+    },
+    {
+      "id": "chomei_full_release",
+      "name": "Chōmei Full Release",
+      "requirements": {
+        "mode": 46,
+        "stamina": 64
+      },
+      "entry_cost": 50,
+      "drain": 7.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 46.0
+        },
+        {
+          "stat": "spirit",
+          "add": 28.0
+        },
+        {
+          "stat": "defense",
+          "add": 20.0
+        }
+      ],
+      "aura_vfx": "naruto:seven_tails/mode_4_aura",
+      "enter_vfx": "naruto:seven_tails/mode_4_enter",
+      "unlock": [
+        {
+          "quest": "naruto:seven_tails/stage_4",
+          "hint": "Complete the quest 'Tailed Beast: Chōmei the Seven-Tails — Chōmei Full Release'."
+        },
+        {
+          "boss": "naruto:chomei",
+          "count": 2,
+          "hint": "Defeat Chōmei the Seven-Tails twice."
+        }
+      ]
+    }
+  ]
+}

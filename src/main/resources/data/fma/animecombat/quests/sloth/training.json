@@ -1,0 +1,34 @@
+{
+  "name": "Sloth: The Fastest Homunculus — Training",
+  "description": "Drill the basics of Sloth: The Fastest Homunculus.",
+  "prerequisites": [
+    "fma:sloth/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "fma:sloth/fastest_charge",
+      "count": 10,
+      "description": "Use Fastest Charge 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "fma:sloth/lazy_smash",
+      "count": 6,
+      "description": "Use Lazy Smash 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "stamina",
+      "amount": 1
+    }
+  ]
+}

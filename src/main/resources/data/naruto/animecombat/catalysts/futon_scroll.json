@@ -1,0 +1,28 @@
+{
+  "name": "Scroll: Fūton: Wind Release",
+  "hint": "A sealed scroll holding all of Fūton: Wind Release. Found in the Jutsu Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 10
+  },
+  "unlocks": {
+    "powers": [
+      "naruto:futon"
+    ],
+    "abilities": [
+      "naruto:futon/vacuum_wave",
+      "naruto:futon/vacuum_bullets",
+      "naruto:futon/great_breakthrough",
+      "naruto:futon/pressure_damage",
+      "naruto:futon/wind_cutter",
+      "naruto:futon/rasengan_wind_spiral",
+      "naruto:futon/rasenshuriken",
+      "naruto:futon/tornado_of_annihilation"
+    ],
+    "modes": [
+      "naruto:futon/wind_chakra_flow",
+      "naruto:futon/gale_shroud",
+      "naruto:futon/tempest_form"
+    ]
+  }
+}

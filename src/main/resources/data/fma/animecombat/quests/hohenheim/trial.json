@@ -1,0 +1,29 @@
+{
+  "name": "Hohenheim: Living Philosopher's Stone — Trial",
+  "description": "Prove you can wield Hohenheim: Living Philosopher's Stone.",
+  "requirements": {
+    "spirit": 61
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 65,
+      "description": "Reach 65 Spirit"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "fma:spar/van_hohenheim",
+      "count": 1,
+      "description": "Spar with Van Hohenheim until they yield"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

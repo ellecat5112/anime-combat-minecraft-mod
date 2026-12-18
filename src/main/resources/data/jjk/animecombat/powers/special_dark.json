@@ -1,0 +1,243 @@
+{
+  "name": "Endless Night",
+  "description": "A special grade curse born of the oldest fear there is: what waits in the dark.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/4",
+    "palette/shadow"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:special_dark/trial",
+      "hint": "Complete the quest 'Endless Night — Trial'."
+    },
+    {
+      "structure": "jjk:ruined_portal",
+      "hint": "Discover a Ruined Portal."
+    },
+    {
+      "boss": "jjk:special_dark",
+      "hint": "Exorcise Special Grade Curse: Fear of the Dark (/function jjk:summon/special_dark)."
+    },
+    {
+      "craft": "jjk:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "night_falls",
+      "name": "Night Falls",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 100,
+        "interval": 20,
+        "damage": 4.1,
+        "scale_spirit": 0.012,
+        "effects": "darkness:6:0,blindness:3:0"
+      },
+      "vfx": "jjk:special_dark/night_falls",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:special_dark/trial",
+          "hint": "Complete the quest 'Endless Night — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        },
+        {
+          "boss": "jjk:special_dark",
+          "hint": "Exorcise Special Grade Curse: Fear of the Dark (/function jjk:summon/special_dark)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "shadow_hands",
+      "name": "Shadow Hands",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 31.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 10,
+        "pull": 1.2,
+        "damage": 8.7,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:0"
+      },
+      "vfx": "jjk:special_dark/shadow_hands",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:special_dark/trial",
+          "hint": "Complete the quest 'Endless Night — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        },
+        {
+          "boss": "jjk:special_dark",
+          "hint": "Exorcise Special Grade Curse: Fear of the Dark (/function jjk:summon/special_dark)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "umbral_lance",
+      "name": "Umbral Lance",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 38.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 32,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 18.8,
+        "scale_spirit": 0.012,
+        "effects": "blindness:2:0"
+      },
+      "vfx": "jjk:special_dark/umbral_lance",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:special_dark/training",
+          "hint": "Complete the quest 'Endless Night — Training'."
+        }
+      ]
+    },
+    {
+      "id": "nightmare",
+      "name": "Nightmare",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 38.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 70,
+        "damage": 20.1,
+        "scale_spirit": 0.012,
+        "effects": "nausea:4:0,weakness:3:0"
+      },
+      "vfx": "jjk:special_dark/nightmare",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:special_dark/training",
+          "hint": "Complete the quest 'Endless Night — Training'."
+        }
+      ]
+    },
+    {
+      "id": "step_through_shadow",
+      "name": "Step Through Shadow",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 38.5,
+        "stamina": 14
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 14.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:special_dark/step_through_shadow",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:special_dark/awakening",
+          "hint": "Complete the quest 'Endless Night — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "domain_expansion_lightless_abyss",
+      "name": "Domain Expansion: Lightless Abyss",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 9,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 400,
+        "block": "minecraft:black_concrete",
+        "damage": 7.4,
+        "scale_spirit": 0.012,
+        "effects": "blindness:3:0,darkness:4:0"
+      },
+      "vfx": "jjk:special_dark/domain_expansion_lightless_abyss",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:special_dark/mastery",
+          "hint": "Complete the quest 'Endless Night — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

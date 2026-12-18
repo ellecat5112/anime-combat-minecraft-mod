@@ -1,0 +1,39 @@
+{
+  "name": "Sharingan (Sasuke's Lineage): Blaze Release & Susanoo — Trial",
+  "description": "Prove you can wield Sharingan (Sasuke's Lineage): Blaze Release & Susanoo.",
+  "prerequisites": [
+    "naruto:raiton/trial"
+  ],
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "minecraft:blaze",
+      "count": 13,
+      "description": "Defeat 13 blazes"
+    },
+    {
+      "id": "use_raiton",
+      "type": "use_ability",
+      "target": "naruto:raiton/chidori_stream",
+      "count": 5,
+      "description": "Use Chidori Stream 5 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

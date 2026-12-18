@@ -1,0 +1,21 @@
+{
+  "name": "Technique Scroll: Sloth: The Fastest Homunculus",
+  "hint": "Holds all of Sloth: The Fastest Homunculus. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 65
+  },
+  "unlocks": {
+    "powers": [
+      "fma:sloth"
+    ],
+    "abilities": [
+      "fma:sloth/fastest_charge",
+      "fma:sloth/lazy_smash",
+      "fma:sloth/dig",
+      "fma:sloth/shackle_swing",
+      "fma:sloth/speed_beyond_sight"
+    ],
+    "modes": []
+  }
+}

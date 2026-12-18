@@ -1,0 +1,287 @@
+{
+  "name": "Private Pure Love Train",
+  "description": "Kinji Hakari, the third-year who gambles in a fight. His domain plays a pachinko round, and a jackpot makes him all but unkillable for four minutes and eleven seconds.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 65
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/4",
+    "palette/jackpot"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:kinji_hakari/trial",
+      "hint": "Complete the quest 'Private Pure Love Train — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "craft": "jjk:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "rough_energy",
+      "name": "Rough Energy",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {
+        "stamina": 28
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 5,
+        "spread": 20,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 5.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:kinji_hakari/rough_energy",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kinji_hakari/trial",
+          "hint": "Complete the quest 'Private Pure Love Train — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "shutter_doors",
+      "name": "Shutter Doors",
+      "requirements": {
+        "stamina": 69
+      },
+      "costs": {
+        "stamina": 35
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 5,
+        "height": 3,
+        "duration": 100,
+        "block": "minecraft:iron_block",
+        "damage": 5.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:kinji_hakari/shutter_doors",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kinji_hakari/trial",
+          "hint": "Complete the quest 'Private Pure Love Train — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "pachinko_ball_volley",
+      "name": "Pachinko Ball Volley",
+      "requirements": {
+        "stamina": 75
+      },
+      "costs": {
+        "stamina": 31.9
+      },
+      "cooldown": 36,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 33,
+        "knockback": 1.2,
+        "damage": 28.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:kinji_hakari/pachinko_ball_volley",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kinji_hakari/training",
+          "hint": "Complete the quest 'Private Pure Love Train — Training'."
+        }
+      ]
+    },
+    {
+      "id": "jab_rush",
+      "name": "Jab Rush",
+      "requirements": {
+        "stamina": 83,
+        "spirit": 44
+      },
+      "costs": {
+        "stamina": 41
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 26.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:kinji_hakari/jab_rush",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kinji_hakari/training",
+          "hint": "Complete the quest 'Private Pure Love Train — Training'."
+        }
+      ]
+    },
+    {
+      "id": "pierced_soul_strike",
+      "name": "Pierced Soul Strike",
+      "requirements": {
+        "stamina": 93,
+        "spirit": 48
+      },
+      "costs": {
+        "stamina": 35
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "damage": 42.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:kinji_hakari/pierced_soul_strike",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kinji_hakari/awakening",
+          "hint": "Complete the quest 'Private Pure Love Train — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "jackpot_roll",
+      "name": "Jackpot Roll",
+      "requirements": {
+        "stamina": 93,
+        "spirit": 48
+      },
+      "costs": {
+        "stamina": 49
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:gamble",
+      "params": {
+        "chance": 0.2,
+        "duration": 300
+      },
+      "vfx": "jjk:kinji_hakari/jackpot_roll",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kinji_hakari/awakening",
+          "hint": "Complete the quest 'Private Pure Love Train — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "gambler_s_body",
+      "name": "Gambler's Body",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {},
+      "cooldown": 0,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "resistance:6:0,speed:6:0"
+      },
+      "tags": [
+        "category/sorcerer",
+        "animecombat:passive"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kinji_hakari/trial",
+          "hint": "Complete the quest 'Private Pure Love Train — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "jjk:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "domain_expansion_idle_death_gamble",
+      "name": "Domain Expansion: Idle Death Gamble",
+      "requirements": {
+        "stamina": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 52.5
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 10,
+        "duration": 240,
+        "interval": 20,
+        "burnout": 400,
+        "block": "minecraft:gold_block",
+        "barrier": 1,
+        "heal": 6,
+        "damage": 4.5,
+        "scale_stamina": 0.012,
+        "self_effects": "regeneration:10:4,resistance:10:2,strength:10:1",
+        "scatter": "minecraft:green_concrete"
+      },
+      "vfx": "jjk:kinji_hakari/domain_expansion_idle_death_gamble",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kinji_hakari/mastery",
+          "hint": "Complete the quest 'Private Pure Love Train — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

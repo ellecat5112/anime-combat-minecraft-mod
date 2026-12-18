@@ -1,0 +1,29 @@
+{
+  "name": "Binding Vow — Trial",
+  "description": "Prove you can wield Binding Vow.",
+  "requirements": {
+    "spirit": 1
+  },
+  "objectives": [
+    {
+      "id": "o0",
+      "type": "trigger",
+      "target": "jjk:spar",
+      "count": 3,
+      "description": "Spar with sorcerers until they yield (3)"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 22,
+      "description": "Reach 22 Spirit"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

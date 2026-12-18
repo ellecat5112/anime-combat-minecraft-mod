@@ -1,0 +1,16 @@
+{
+  "name": "Path of Wound Lock",
+  "description": "Every step of Wound Lock, from the trial to its mastery.",
+  "steps": [
+    "jjk:arata_nitta/trial",
+    "jjk:arata_nitta/training",
+    "jjk:arata_nitta/awakening",
+    "jjk:arata_nitta/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

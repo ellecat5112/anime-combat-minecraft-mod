@@ -1,0 +1,43 @@
+{
+  "name": "Kurama Clan: Illusions Made Real — Unrestrained Imagination",
+  "description": "Push Kurama Clan: Illusions Made Real's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:kurama_clan/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:kurama_clan/kurama_sight",
+      "count": 3,
+      "description": "Enter Kurama Sight 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:kurama_clan/painted_inferno",
+      "count": 5,
+      "description": "Use Painted Inferno 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 52,
+      "description": "Reach 52 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 30,
+      "description": "Reach 30 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

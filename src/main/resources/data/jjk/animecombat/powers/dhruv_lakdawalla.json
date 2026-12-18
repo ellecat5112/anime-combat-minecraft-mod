@@ -1,0 +1,208 @@
+{
+  "name": "Shikigami Trail",
+  "description": "Dhruv Lakdawalla, a Heian sorcerer whose two shikigami, one on the ground and one in the air, cut down whatever crosses their trail.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/3",
+    "palette/bird"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:dhruv_lakdawalla/trial",
+      "hint": "Complete the quest 'Shikigami Trail — Trial'."
+    },
+    {
+      "structure": "jjk:village",
+      "hint": "Discover a Village."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sky_shikigami",
+      "name": "Sky Shikigami",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 24
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "damage": 4.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:dhruv_lakdawalla/sky_shikigami",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:dhruv_lakdawalla/trial",
+          "hint": "Complete the quest 'Shikigami Trail — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "ground_shikigami",
+      "name": "Ground Shikigami",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 27.3,
+        "stamina": 12
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 16.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:dhruv_lakdawalla/ground_shikigami",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:dhruv_lakdawalla/trial",
+          "hint": "Complete the quest 'Shikigami Trail — Trial'."
+        },
+        {
+          "structure": "jjk:village",
+          "hint": "Discover a Village."
+        }
+      ]
+    },
+    {
+      "id": "trail_cut",
+      "name": "Trail Cut",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 33
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 32,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 13.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:dhruv_lakdawalla/trail_cut",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:dhruv_lakdawalla/training",
+          "hint": "Complete the quest 'Shikigami Trail — Training'."
+        }
+      ]
+    },
+    {
+      "id": "swoop",
+      "name": "Swoop",
+      "requirements": {
+        "spirit": 58,
+        "stamina": 32
+      },
+      "costs": {
+        "spirit": 39
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 3.5,
+        "launch": 0.5,
+        "damage": 17.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:dhruv_lakdawalla/swoop",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:dhruv_lakdawalla/training",
+          "hint": "Complete the quest 'Shikigami Trail — Training'."
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "name": "Watch",
+      "requirements": {
+        "spirit": 68,
+        "stamina": 36
+      },
+      "costs": {
+        "spirit": 49.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "night_vision:20:0,speed:8:0"
+      },
+      "vfx": "jjk:dhruv_lakdawalla/watch",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:dhruv_lakdawalla/awakening",
+          "hint": "Complete the quest 'Shikigami Trail — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "twin_trail",
+      "name": "Twin Trail",
+      "requirements": {
+        "spirit": 55,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 45
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 12,
+        "spread": 30,
+        "range": 32.6,
+        "damage": 12.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:dhruv_lakdawalla/twin_trail",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:dhruv_lakdawalla/mastery",
+          "hint": "Complete the quest 'Shikigami Trail — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,238 @@
+{
+  "name": "Religion",
+  "description": "Faith itself, given shape by every prayer said in Amestris, Ishval, Lior and Xing: the alchemy of belief, which moves crowds the way transmutation moves stone. The pack's own design.",
+  "icon": "minecraft:nether_star",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "fma/deity",
+    "tier/4",
+    "palette/faith",
+    "fma/invented",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:religion/trial",
+      "hint": "Complete the quest 'Religion — Trial'."
+    },
+    {
+      "structure": "fma:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    },
+    {
+      "boss": "fma:religion",
+      "hint": "Defeat Religion (/function fma:summon/religion)."
+    },
+    {
+      "craft": "fma:craft_end_crystal",
+      "hint": "Craft a end crystal."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sermon",
+      "name": "Sermon",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 31.5
+      },
+      "cooldown": 90,
+      "behavior": "animecombat:command",
+      "params": {
+        "range": 10,
+        "angle": 80,
+        "duration": 50,
+        "recoil": 1,
+        "word": "sleep",
+        "damage": 10.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:religion/sermon",
+      "tags": [
+        "category/deity"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:religion/trial",
+          "hint": "Complete the quest 'Religion — Trial'."
+        },
+        {
+          "structure": "fma:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        },
+        {
+          "boss": "fma:religion",
+          "hint": "Defeat Religion (/function fma:summon/religion)."
+        },
+        {
+          "craft": "fma:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "pilgrim_s_shield",
+      "name": "Pilgrim's Shield",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 4,
+        "duration": 80,
+        "block": "minecraft:white_stained_glass"
+      },
+      "vfx": "fma:religion/pilgrim_s_shield",
+      "tags": [
+        "category/deity"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:religion/trial",
+          "hint": "Complete the quest 'Religion — Trial'."
+        },
+        {
+          "structure": "fma:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        },
+        {
+          "boss": "fma:religion",
+          "hint": "Defeat Religion (/function fma:summon/religion)."
+        },
+        {
+          "craft": "fma:craft_end_crystal",
+          "hint": "Craft a end crystal."
+        }
+      ]
+    },
+    {
+      "id": "divine_light",
+      "name": "Divine Light",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 50.1
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 37.8,
+        "width": 0.8,
+        "damage": 24.4,
+        "scale_spirit": 0.012,
+        "effects": "blindness:2:0"
+      },
+      "vfx": "fma:religion/divine_light",
+      "tags": [
+        "category/deity"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:religion/training",
+          "hint": "Complete the quest 'Religion — Training'."
+        }
+      ]
+    },
+    {
+      "id": "zealot_s_fervour",
+      "name": "Zealot's Fervour",
+      "requirements": {
+        "spirit": 83,
+        "hp": 44
+      },
+      "costs": {
+        "spirit": 54.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:10:2,speed:10:1"
+      },
+      "vfx": "fma:religion/zealot_s_fervour",
+      "tags": [
+        "category/deity"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:religion/training",
+          "hint": "Complete the quest 'Religion — Training'."
+        }
+      ]
+    },
+    {
+      "id": "excommunication",
+      "name": "Excommunication",
+      "requirements": {
+        "spirit": 93,
+        "hp": 48
+      },
+      "costs": {
+        "spirit": 45.5
+      },
+      "cooldown": 90,
+      "behavior": "animecombat:command",
+      "params": {
+        "range": 10,
+        "angle": 80,
+        "duration": 50,
+        "recoil": 1,
+        "word": "blast",
+        "damage": 14.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "fma:religion/excommunication",
+      "tags": [
+        "category/deity"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:religion/awakening",
+          "hint": "Complete the quest 'Religion — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "revelation",
+      "name": "Revelation",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 10,
+        "knockback": 2,
+        "damage": 46.2,
+        "scale_spirit": 0.012,
+        "effects": "blindness:4:0,wither:3:0"
+      },
+      "vfx": "fma:religion/revelation",
+      "tags": [
+        "category/deity",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:religion/mastery",
+          "hint": "Complete the quest 'Religion — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

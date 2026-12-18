@@ -1,0 +1,371 @@
+{
+  "name": "Aida Noryokugan: Span Ability Eye",
+  "description": "The final, fixed form of the Noryokugan. It perceives the span between things and strikes across it.",
+  "icon": "minecraft:written_book",
+  "requirements": {
+    "spirit": 40
+  },
+  "tags": [
+    "naruto/fanon",
+    "tier/3",
+    "palette/eye"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:aida_noryokugan/trial"
+    },
+    {
+      "structure": "naruto:trail_ruins",
+      "hint": "Discover a Trail Ruins."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "span_strike",
+      "name": "Span Strike",
+      "requirements": {
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 21,
+        "stamina": 12
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 14,
+        "radius": 2.5,
+        "damage": 8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:aida_noryokugan/span_strike",
+      "tags": [
+        "palette/eye",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aida_noryokugan/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "gap_lance",
+      "name": "Gap Lance",
+      "requirements": {
+        "spirit": 44
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 36,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 13,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:aida_noryokugan/gap_lance",
+      "tags": [
+        "palette/eye",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aida_noryokugan/trial"
+        },
+        {
+          "structure": "naruto:trail_ruins",
+          "hint": "Discover a Trail Ruins."
+        }
+      ]
+    },
+    {
+      "id": "interval_cut",
+      "name": "Interval Cut",
+      "requirements": {
+        "spirit": 50
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 40,
+        "knockback": 1,
+        "damage": 13.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:aida_noryokugan/interval_cut",
+      "tags": [
+        "palette/eye",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aida_noryokugan/training",
+          "hint": "Complete the quest 'Aida Noryokugan: Span Ability Eye — Training'."
+        }
+      ]
+    },
+    {
+      "id": "measured_guard",
+      "name": "Measured Guard",
+      "requirements": {
+        "spirit": 58,
+        "mode": 32
+      },
+      "costs": {
+        "spirit": 46.5
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 8,
+        "self_effects": "resistance:6:1"
+      },
+      "vfx": "naruto:aida_noryokugan/measured_guard",
+      "tags": [
+        "palette/eye",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aida_noryokugan/training",
+          "hint": "Complete the quest 'Aida Noryokugan: Span Ability Eye — Training'."
+        }
+      ]
+    },
+    {
+      "id": "four_branches",
+      "name": "Four Branches",
+      "requirements": {
+        "spirit": 68,
+        "mode": 36
+      },
+      "costs": {
+        "spirit": 36
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 4,
+        "spread": 40,
+        "range": 24,
+        "damage": 5.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:aida_noryokugan/four_branches",
+      "tags": [
+        "palette/eye",
+        "category/fanon"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aida_noryokugan/awakening",
+          "hint": "Complete the quest 'Aida Noryokugan: Span Ability Eye — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "four_branches_technique",
+      "name": "Four Branches Technique",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "spirit": 9.6
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 50,
+        "range": 32.6,
+        "pierce": 1,
+        "damage": 12.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:aida_noryokugan/four_branches_technique",
+      "tags": [
+        "palette/eye",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aida_noryokugan/awakening"
+        }
+      ]
+    },
+    {
+      "id": "closing_the_span",
+      "name": "Closing the Span",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "spirit": 9.6
+      },
+      "cooldown": 115,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 12,
+        "pull": 1.2,
+        "damage": 19.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:aida_noryokugan/closing_the_span",
+      "tags": [
+        "palette/eye",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aida_noryokugan/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "infinite_interval",
+      "name": "Infinite Interval",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "spirit": 8.4
+      },
+      "cooldown": 72,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 20,
+        "radius": 4,
+        "damage": 43.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:aida_noryokugan/infinite_interval",
+      "tags": [
+        "palette/eye",
+        "category/fanon",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:aida_noryokugan/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "noryokugan",
+      "name": "Noryokugan",
+      "requirements": {
+        "mode": 22,
+        "spirit": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 16.0
+        },
+        {
+          "stat": "mode",
+          "add": 10.0
+        }
+      ],
+      "aura_vfx": "naruto:aida_noryokugan/mode_1_aura",
+      "enter_vfx": "naruto:aida_noryokugan/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:aida_noryokugan/awakening",
+          "hint": "Complete the quest 'Aida Noryokugan: Span Ability Eye — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "span_sight",
+      "name": "Span Sight",
+      "requirements": {
+        "mode": 30,
+        "spirit": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 26.0
+        },
+        {
+          "stat": "mode",
+          "add": 16.0
+        },
+        {
+          "stat": "defense",
+          "add": 8.0
+        }
+      ],
+      "aura_vfx": "naruto:aida_noryokugan/mode_2_aura",
+      "enter_vfx": "naruto:aida_noryokugan/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:aida_noryokugan/stage_2",
+          "hint": "Complete the quest 'Aida Noryokugan: Span Ability Eye — Span Sight'."
+        }
+      ]
+    },
+    {
+      "id": "aida_noryokugan",
+      "name": "Aida Noryokugan",
+      "requirements": {
+        "mode": 38,
+        "spirit": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 38.0
+        },
+        {
+          "stat": "mode",
+          "add": 24.0
+        },
+        {
+          "stat": "defense",
+          "add": 12.0
+        }
+      ],
+      "aura_vfx": "naruto:aida_noryokugan/mode_3_aura",
+      "enter_vfx": "naruto:aida_noryokugan/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:aida_noryokugan/stage_3",
+          "hint": "Complete the quest 'Aida Noryokugan: Span Ability Eye — Aida Noryokugan'."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Garuda",
+  "hint": "Holds all of Garuda. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:garuda"
+    ],
+    "abilities": [
+      "jjk:garuda/mass_slam",
+      "jjk:garuda/tail_whip",
+      "jjk:garuda/dive",
+      "jjk:garuda/coil",
+      "jjk:garuda/spin",
+      "jjk:garuda/star_mass_strike"
+    ],
+    "modes": []
+  }
+}

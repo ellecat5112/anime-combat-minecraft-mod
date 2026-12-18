@@ -1,0 +1,16 @@
+{
+  "layers": [
+    {
+      "kind": "skin",
+      "texture": "naruto:textures/look/armor/senju_tide_cuirass_0.png",
+      "inflate": 0.34,
+      "render": "cutout"
+    },
+    {
+      "kind": "rig",
+      "rig": "naruto:rigs/armor/senju_tide_cuirass_1",
+      "texture": "naruto:textures/look/armor/senju_tide_cuirass_1.png",
+      "render": "cutout"
+    }
+  ]
+}

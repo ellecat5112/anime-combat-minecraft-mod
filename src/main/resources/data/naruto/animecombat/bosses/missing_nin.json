@@ -1,0 +1,13 @@
+{
+  "name": "S-Rank Missing-nin",
+  "description": "A bingo-book listed swordsman.",
+  "entity": "minecraft:vindicator",
+  "tag": "naruto_missing_nin",
+  "min_damage_share": 0.2,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "name": "Doll Curse",
+  "description": "One of the Hasaba twins, devoted to Geto. Her technique is barely shown; this doll-based curse is the pack's own. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:ender_eye",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "jjk/curse_user",
+    "tier/2",
+    "palette/puppet",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:mimiko_hasaba/trial",
+      "hint": "Complete the quest 'Doll Curse — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "doll_strike",
+      "name": "Doll Strike",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 12.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 10.2,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:mimiko_hasaba/doll_strike",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mimiko_hasaba/trial",
+          "hint": "Complete the quest 'Doll Curse — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "hanging_doll",
+      "name": "Hanging Doll",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 6,
+        "pull": 1.2,
+        "damage": 4.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:mimiko_hasaba/hanging_doll",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mimiko_hasaba/trial",
+          "hint": "Complete the quest 'Doll Curse — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "curse_doll",
+      "name": "Curse Doll",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 42.5
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:grade4_rag",
+        "count": 2,
+        "duration": 300
+      },
+      "vfx": "jjk:mimiko_hasaba/curse_doll",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mimiko_hasaba/training",
+          "hint": "Complete the quest 'Doll Curse — Training'."
+        }
+      ]
+    },
+    {
+      "id": "needle",
+      "name": "Needle",
+      "requirements": {
+        "spirit": 31,
+        "stamina": 23
+      },
+      "costs": {
+        "spirit": 15
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 23.8,
+        "damage": 9.4,
+        "scale_spirit": 0.012,
+        "effects": "slowness:2:0"
+      },
+      "vfx": "jjk:mimiko_hasaba/needle",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mimiko_hasaba/training",
+          "hint": "Complete the quest 'Doll Curse — Training'."
+        }
+      ]
+    },
+    {
+      "id": "twin_bond",
+      "name": "Twin Bond",
+      "requirements": {
+        "spirit": 36,
+        "stamina": 27
+      },
+      "costs": {
+        "spirit": 41.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 6
+      },
+      "vfx": "jjk:mimiko_hasaba/twin_bond",
+      "tags": [
+        "category/curse_user"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mimiko_hasaba/awakening",
+          "hint": "Complete the quest 'Doll Curse — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "doll_parade",
+      "name": "Doll Parade",
+      "requirements": {
+        "spirit": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "jjk:grade3_doll",
+        "count": 2,
+        "duration": 400
+      },
+      "vfx": "jjk:mimiko_hasaba/doll_parade",
+      "tags": [
+        "category/curse_user",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:mimiko_hasaba/mastery",
+          "hint": "Complete the quest 'Doll Curse — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

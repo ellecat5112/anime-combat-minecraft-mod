@@ -1,0 +1,40 @@
+{
+  "name": "Queen of Curses — Awakening",
+  "description": "Draw out the rest of Queen of Curses.",
+  "prerequisites": [
+    "jjk:rika/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:rika/rika_s_fury",
+      "count": 5,
+      "description": "Use Rika's Fury 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:rika/crushing_embrace",
+      "count": 5,
+      "description": "Use Crushing Embrace 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

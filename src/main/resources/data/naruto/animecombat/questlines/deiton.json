@@ -1,0 +1,17 @@
+{
+  "name": "Path of Deiton",
+  "description": "Every step of Deiton: Mud Release, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:deiton/trial",
+    "naruto:deiton/training",
+    "naruto:deiton/awakening",
+    "naruto:deiton/stage_2",
+    "naruto:deiton/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

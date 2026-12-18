@@ -1,0 +1,29 @@
+{
+  "name": "Sloth (2003): Liquid Body — Trial",
+  "description": "Prove you can wield Sloth (2003): Liquid Body.",
+  "requirements": {
+    "spirit": 36
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "fma:sloth_2003",
+      "count": 3,
+      "description": "Defeat Sloth (2003) ×3"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    }
+  ]
+}

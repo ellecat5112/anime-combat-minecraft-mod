@@ -1,0 +1,20 @@
+{
+  "name": "Technique Scroll: Rebounded Flesh",
+  "hint": "Holds all of Rebounded Flesh. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 22
+  },
+  "unlocks": {
+    "powers": [
+      "fma:failed_transmutation"
+    ],
+    "abilities": [
+      "fma:failed_transmutation/grasp",
+      "fma:failed_transmutation/wail",
+      "fma:failed_transmutation/writhe",
+      "fma:failed_transmutation/rebound_spasm"
+    ],
+    "modes": []
+  }
+}

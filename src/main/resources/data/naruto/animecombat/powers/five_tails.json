@@ -1,0 +1,492 @@
+{
+  "name": "Tailed Beast: Kokuō the Five-Tails",
+  "description": "The steam horse-dolphin: Boil Release and unstoppable charges.",
+  "icon": "minecraft:dragon_breath",
+  "requirements": {
+    "stamina": 40
+  },
+  "tags": [
+    "naruto/beast",
+    "tier/3",
+    "palette/beast5"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:five_tails/trial"
+    },
+    {
+      "structure": "naruto:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "boss": "naruto:kokuo",
+      "hint": "Defeat Kokuō the Five-Tails (/function naruto:summon/kokuo)."
+    },
+    {
+      "craft": "naruto:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "steam_charge",
+      "name": "Steam Charge",
+      "requirements": {
+        "stamina": 40
+      },
+      "costs": {
+        "stamina": 23.4
+      },
+      "cooldown": 48,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 14,
+        "knockback": 2,
+        "damage": 15.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:five_tails/steam_charge",
+      "tags": [
+        "palette/beast5",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:five_tails/trial"
+        },
+        {
+          "structure": "naruto:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "boss": "naruto:kokuo",
+          "hint": "Defeat Kokuō the Five-Tails (/function naruto:summon/kokuo)."
+        },
+        {
+          "craft": "naruto:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "horn_thrust",
+      "name": "Horn Thrust",
+      "requirements": {
+        "stamina": 44
+      },
+      "costs": {
+        "stamina": 27
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 50,
+        "knockback": 2.2,
+        "damage": 13,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:five_tails/horn_thrust",
+      "tags": [
+        "palette/beast5",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:five_tails/trial"
+        },
+        {
+          "structure": "naruto:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "boss": "naruto:kokuo",
+          "hint": "Defeat Kokuō the Five-Tails (/function naruto:summon/kokuo)."
+        },
+        {
+          "craft": "naruto:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "steam_burst",
+      "name": "Steam Burst",
+      "requirements": {
+        "stamina": 50
+      },
+      "costs": {
+        "stamina": 36
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.6,
+        "damage": 13.9,
+        "scale_stamina": 0.012,
+        "effects": "weakness:4:0"
+      },
+      "vfx": "naruto:five_tails/steam_burst",
+      "tags": [
+        "palette/beast5",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:five_tails/training",
+          "hint": "Complete the quest 'Tailed Beast: Kokuō the Five-Tails — Training'."
+        }
+      ]
+    },
+    {
+      "id": "boiling_mist",
+      "name": "Boiling Mist",
+      "requirements": {
+        "stamina": 58,
+        "hp": 32
+      },
+      "costs": {
+        "stamina": 45
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "damage": 3.7,
+        "scale_stamina": 0.012,
+        "effects": "weakness:3:0,poison:3:0"
+      },
+      "vfx": "naruto:five_tails/boiling_mist",
+      "tags": [
+        "palette/beast5",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:five_tails/training",
+          "hint": "Complete the quest 'Tailed Beast: Kokuō the Five-Tails — Training'."
+        }
+      ]
+    },
+    {
+      "id": "hoof_quake",
+      "name": "Hoof Quake",
+      "requirements": {
+        "stamina": 68,
+        "hp": 36
+      },
+      "costs": {
+        "stamina": 42
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 22,
+        "radius": 4,
+        "launch": 1,
+        "damage": 18.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:five_tails/hoof_quake",
+      "tags": [
+        "palette/beast5",
+        "category/beast"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:five_tails/awakening",
+          "hint": "Complete the quest 'Tailed Beast: Kokuō the Five-Tails — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "boil_release_unrivalled_charge",
+      "name": "Boil Release: Unrivalled Charge",
+      "mode_stage": 1,
+      "requirements": {
+        "stamina": 50,
+        "mode": 22
+      },
+      "costs": {
+        "mode": 24,
+        "stamina": 7.2
+      },
+      "cooldown": 57,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 20,
+        "knockback": 2.6,
+        "explode": 1.5,
+        "damage": 33.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:five_tails/boil_release_unrivalled_charge",
+      "tags": [
+        "palette/beast5",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:five_tails/awakening"
+        }
+      ]
+    },
+    {
+      "id": "scalding_typhoon",
+      "name": "Scalding Typhoon",
+      "mode_stage": 2,
+      "requirements": {
+        "stamina": 54,
+        "mode": 30
+      },
+      "costs": {
+        "mode": 30,
+        "stamina": 14.4
+      },
+      "cooldown": 230,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 21.8,
+        "radius": 8,
+        "duration": 120,
+        "interval": 20,
+        "damage": 9.6,
+        "scale_stamina": 0.012,
+        "effects": "weakness:6:0,poison:4:1"
+      },
+      "vfx": "naruto:five_tails/scalding_typhoon",
+      "tags": [
+        "palette/beast5",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:five_tails/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "five_tailed_stampede",
+      "name": "Five-Tailed Stampede",
+      "mode_stage": 3,
+      "requirements": {
+        "stamina": 58,
+        "mode": 38
+      },
+      "costs": {
+        "mode": 36,
+        "stamina": 12
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 29.9,
+        "radius": 7,
+        "launch": 1.6,
+        "damage": 50.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "naruto:five_tails/five_tailed_stampede",
+      "tags": [
+        "palette/beast5",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:five_tails/stage_3"
+        }
+      ]
+    },
+    {
+      "id": "tailed_beast_ball_steam",
+      "name": "Tailed Beast Ball: Steam",
+      "mode_stage": 4,
+      "requirements": {
+        "stamina": 62,
+        "mode": 46
+      },
+      "costs": {
+        "mode": 42,
+        "stamina": 6
+      },
+      "cooldown": 43,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 38.1,
+        "explode": 4,
+        "damage": 56,
+        "scale_stamina": 0.012,
+        "effects": "weakness:6:0"
+      },
+      "vfx": "naruto:five_tails/tailed_beast_ball_steam",
+      "tags": [
+        "palette/beast5",
+        "category/beast",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:five_tails/stage_4"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "jinchuriki_cloak",
+      "name": "Jinchūriki Cloak",
+      "requirements": {
+        "mode": 22,
+        "stamina": 46
+      },
+      "entry_cost": 26,
+      "drain": 4.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 11
+        },
+        {
+          "stat": "hp",
+          "add": 6
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        },
+        {
+          "stat": "hp",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:five_tails/mode_1_aura",
+      "enter_vfx": "naruto:five_tails/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:five_tails/awakening",
+          "hint": "Complete the quest 'Tailed Beast: Kokuō the Five-Tails — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "version_1_steam_armour",
+      "name": "Version 1: Steam Armour",
+      "requirements": {
+        "mode": 30,
+        "stamina": 52
+      },
+      "entry_cost": 34,
+      "drain": 5.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 20
+        },
+        {
+          "stat": "hp",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 12
+        },
+        {
+          "stat": "hp",
+          "add": 12
+        }
+      ],
+      "aura_vfx": "naruto:five_tails/mode_2_aura",
+      "enter_vfx": "naruto:five_tails/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:five_tails/stage_2",
+          "hint": "Complete the quest 'Tailed Beast: Kokuō the Five-Tails — Version 1: Steam Armour'."
+        }
+      ]
+    },
+    {
+      "id": "version_2",
+      "name": "Version 2",
+      "requirements": {
+        "mode": 38,
+        "stamina": 58
+      },
+      "entry_cost": 42,
+      "drain": 6.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 29
+        },
+        {
+          "stat": "hp",
+          "add": 18
+        },
+        {
+          "stat": "defense",
+          "add": 18
+        },
+        {
+          "stat": "hp",
+          "add": 18
+        }
+      ],
+      "aura_vfx": "naruto:five_tails/mode_3_aura",
+      "enter_vfx": "naruto:five_tails/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:five_tails/stage_3",
+          "hint": "Complete the quest 'Tailed Beast: Kokuō the Five-Tails — Version 2'."
+        }
+      ]
+    },
+    {
+      "id": "kokuo_full_release",
+      "name": "Kokuō Full Release",
+      "requirements": {
+        "mode": 46,
+        "stamina": 64
+      },
+      "entry_cost": 50,
+      "drain": 7.5,
+      "modifiers": [
+        {
+          "stat": "stamina",
+          "add": 38
+        },
+        {
+          "stat": "hp",
+          "add": 24
+        },
+        {
+          "stat": "defense",
+          "add": 24
+        },
+        {
+          "stat": "hp",
+          "add": 24
+        }
+      ],
+      "aura_vfx": "naruto:five_tails/mode_4_aura",
+      "enter_vfx": "naruto:five_tails/mode_4_enter",
+      "unlock": [
+        {
+          "quest": "naruto:five_tails/stage_4",
+          "hint": "Complete the quest 'Tailed Beast: Kokuō the Five-Tails — Kokuō Full Release'."
+        },
+        {
+          "boss": "naruto:kokuo",
+          "count": 2,
+          "hint": "Defeat Kokuō the Five-Tails twice."
+        }
+      ]
+    }
+  ]
+}

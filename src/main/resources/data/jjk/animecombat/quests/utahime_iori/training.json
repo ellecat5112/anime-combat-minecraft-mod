@@ -1,0 +1,34 @@
+{
+  "name": "Solo Forbidden Area — Training",
+  "description": "Drill the basics of Solo Forbidden Area.",
+  "prerequisites": [
+    "jjk:utahime_iori/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:utahime_iori/sacred_dance",
+      "count": 10,
+      "description": "Use Sacred Dance 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:utahime_iori/chant",
+      "count": 6,
+      "description": "Use Chant 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}

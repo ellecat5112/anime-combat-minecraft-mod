@@ -1,0 +1,195 @@
+{
+  "name": "Rabbit's Foot",
+  "description": "A jujutsu sorcerer whose technique the series has not shown; this quick, luck-bending kit is the pack's own. (Canon shows little of this technique; its abilities are this pack's own design.)",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/2",
+    "palette/jackpot",
+    "jjk/invented"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:kou_usami/trial",
+      "hint": "Complete the quest 'Rabbit's Foot — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hop_kick",
+      "name": "Hop Kick",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 15
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 8.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:kou_usami/hop_kick",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kou_usami/trial",
+          "hint": "Complete the quest 'Rabbit's Foot — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "lucky_charm",
+      "name": "Lucky Charm",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 33.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 6,
+        "self_effects": "luck:20:0"
+      },
+      "vfx": "jjk:kou_usami/lucky_charm",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kou_usami/trial",
+          "hint": "Complete the quest 'Rabbit's Foot — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "bounce",
+      "name": "Bounce",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 22.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 6.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:kou_usami/bounce",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kou_usami/training",
+          "hint": "Complete the quest 'Rabbit's Foot — Training'."
+        }
+      ]
+    },
+    {
+      "id": "rabbit_punch",
+      "name": "Rabbit Punch",
+      "requirements": {
+        "stamina": 31,
+        "spirit": 23
+      },
+      "costs": {
+        "stamina": 27.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 3,
+        "angle": 70,
+        "damage": 10.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:kou_usami/rabbit_punch",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kou_usami/training",
+          "hint": "Complete the quest 'Rabbit's Foot — Training'."
+        }
+      ]
+    },
+    {
+      "id": "hare_rush",
+      "name": "Hare Rush",
+      "requirements": {
+        "stamina": 36,
+        "spirit": 27
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 4,
+        "spread": 24,
+        "range": 24,
+        "damage": 4.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:kou_usami/hare_rush",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kou_usami/awakening",
+          "hint": "Complete the quest 'Rabbit's Foot — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "moon_rabbit",
+      "name": "Moon Rabbit",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 26,
+        "radius": 4.1,
+        "launch": 0.8,
+        "damage": 23.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:kou_usami/moon_rabbit",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kou_usami/mastery",
+          "hint": "Complete the quest 'Rabbit's Foot — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

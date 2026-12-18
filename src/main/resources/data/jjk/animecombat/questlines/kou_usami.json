@@ -1,0 +1,16 @@
+{
+  "name": "Path of Rabbit's Foot",
+  "description": "Every step of Rabbit's Foot, from the trial to its mastery.",
+  "steps": [
+    "jjk:kou_usami/trial",
+    "jjk:kou_usami/training",
+    "jjk:kou_usami/awakening",
+    "jjk:kou_usami/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

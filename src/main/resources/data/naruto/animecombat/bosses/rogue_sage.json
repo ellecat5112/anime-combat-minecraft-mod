@@ -1,0 +1,13 @@
+{
+  "name": "Rogue Sage",
+  "description": "A hermit who absorbed too much natural energy.",
+  "entity": "minecraft:witch",
+  "tag": "naruto_rogue_sage",
+  "min_damage_share": 0.2,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

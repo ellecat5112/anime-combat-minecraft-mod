@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Endless Night",
+  "hint": "Holds all of Endless Night. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 65
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:special_dark"
+    ],
+    "abilities": [
+      "jjk:special_dark/night_falls",
+      "jjk:special_dark/shadow_hands",
+      "jjk:special_dark/umbral_lance",
+      "jjk:special_dark/nightmare",
+      "jjk:special_dark/step_through_shadow",
+      "jjk:special_dark/domain_expansion_lightless_abyss"
+    ],
+    "modes": []
+  }
+}

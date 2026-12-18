@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Gnawing Hunger",
+  "hint": "Holds all of Gnawing Hunger. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 10
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:grade4_mouth"
+    ],
+    "abilities": [
+      "jjk:grade4_mouth/bite",
+      "jjk:grade4_mouth/spit",
+      "jjk:grade4_mouth/chatter",
+      "jjk:grade4_mouth/gulp",
+      "jjk:grade4_mouth/scurry",
+      "jjk:grade4_mouth/frenzy"
+    ],
+    "modes": []
+  }
+}

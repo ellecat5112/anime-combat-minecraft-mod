@@ -1,0 +1,226 @@
+{
+  "name": "Strong Arm Alchemy",
+  "description": "The Strong Arm Alchemist. Transmutation circles on his spiked gauntlets let him punch stone into whatever shape he likes, a technique passed down the Armstrong line for generations, delivered with a great deal of sparkle.",
+  "icon": "minecraft:blaze_powder",
+  "requirements": {
+    "stamina": 65
+  },
+  "tags": [
+    "fma/alchemist",
+    "tier/4",
+    "palette/sparkle",
+    "fma:alchemy"
+  ],
+  "unlock": [
+    {
+      "quest": "fma:armstrong/trial",
+      "hint": "Complete the quest 'Strong Arm Alchemy — Trial'."
+    },
+    {
+      "structure": "fma:village",
+      "hint": "Discover a Village."
+    },
+    {
+      "craft": "fma:craft_lodestone",
+      "hint": "Craft a lodestone."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "strong_arm_punch",
+      "name": "Strong Arm Punch",
+      "requirements": {
+        "stamina": 65
+      },
+      "costs": {
+        "stamina": 21
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "knockback": 1.8,
+        "damage": 32.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:armstrong/strong_arm_punch",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:armstrong/trial",
+          "hint": "Complete the quest 'Strong Arm Alchemy — Trial'."
+        },
+        {
+          "structure": "fma:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "stone_spear_barrage",
+      "name": "Stone Spear Barrage",
+      "requirements": {
+        "stamina": 69
+      },
+      "costs": {
+        "stamina": 31.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 12,
+        "range": 24,
+        "damage": 6.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:armstrong/stone_spear_barrage",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:armstrong/trial",
+          "hint": "Complete the quest 'Strong Arm Alchemy — Trial'."
+        },
+        {
+          "structure": "fma:village",
+          "hint": "Discover a Village."
+        },
+        {
+          "craft": "fma:craft_lodestone",
+          "hint": "Craft a lodestone."
+        }
+      ]
+    },
+    {
+      "id": "armstrong_pillar",
+      "name": "Armstrong Pillar",
+      "requirements": {
+        "stamina": 75
+      },
+      "costs": {
+        "stamina": 38.5
+      },
+      "cooldown": 90,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "pillar",
+        "range": 18,
+        "height": 3,
+        "duration": 60,
+        "launch": 1.4,
+        "block": "minecraft:polished_andesite",
+        "damage": 15.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:armstrong/armstrong_pillar",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:armstrong/training",
+          "hint": "Complete the quest 'Strong Arm Alchemy — Training'."
+        }
+      ]
+    },
+    {
+      "id": "sparkling_flex",
+      "name": "Sparkling Flex",
+      "requirements": {
+        "stamina": 83,
+        "hp": 44
+      },
+      "costs": {
+        "stamina": 54.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:10:1,resistance:8:1"
+      },
+      "vfx": "fma:armstrong/sparkling_flex",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:armstrong/training",
+          "hint": "Complete the quest 'Strong Arm Alchemy — Training'."
+        }
+      ]
+    },
+    {
+      "id": "art_passed_down_the_line",
+      "name": "Art Passed Down the Line",
+      "requirements": {
+        "stamina": 93,
+        "hp": 48
+      },
+      "costs": {
+        "stamina": 63.7
+      },
+      "cooldown": 84,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 26,
+        "radius": 4.1,
+        "launch": 1.2,
+        "damage": 32.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:armstrong/art_passed_down_the_line",
+      "tags": [
+        "category/alchemist"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:armstrong/awakening",
+          "hint": "Complete the quest 'Strong Arm Alchemy — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "armstrong_family_secret_technique",
+      "name": "Armstrong Family Secret Technique",
+      "requirements": {
+        "stamina": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 52.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 12,
+        "spread": 20,
+        "range": 32.6,
+        "knockback": 1.2,
+        "explode": 0.5,
+        "damage": 16.9,
+        "scale_stamina": 0.012
+      },
+      "vfx": "fma:armstrong/armstrong_family_secret_technique",
+      "tags": [
+        "category/alchemist",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "fma:armstrong/mastery",
+          "hint": "Complete the quest 'Strong Arm Alchemy — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

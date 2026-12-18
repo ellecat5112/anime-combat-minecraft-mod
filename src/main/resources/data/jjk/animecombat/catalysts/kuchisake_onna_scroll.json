@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Am I Pretty?",
+  "hint": "Holds all of Am I Pretty?. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:kuchisake_onna"
+    ],
+    "abilities": [
+      "jjk:kuchisake_onna/scissor_snip",
+      "jjk:kuchisake_onna/mouth_splitter",
+      "jjk:kuchisake_onna/follow_me_home",
+      "jjk:kuchisake_onna/mask_off",
+      "jjk:kuchisake_onna/thrown_shears",
+      "jjk:kuchisake_onna/am_i_pretty"
+    ],
+    "modes": []
+  }
+}

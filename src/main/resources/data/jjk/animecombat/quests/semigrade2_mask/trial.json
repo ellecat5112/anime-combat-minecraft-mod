@@ -1,0 +1,29 @@
+{
+  "name": "Grinning Fear — Trial",
+  "description": "Prove you can wield Grinning Fear.",
+  "requirements": {
+    "spirit": 18
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 22,
+      "description": "Reach 22 Spirit"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "jjk:semigrade2_mask",
+      "count": 6,
+      "description": "Defeat Semi-Grade 2 Curse: Smiling Mask ×6"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 4
+    }
+  ]
+}

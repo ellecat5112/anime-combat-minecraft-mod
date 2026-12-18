@@ -1,0 +1,20 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "naruto:item/tool/fanon/flying_thunder_god_kunai_paradoxprimecadet",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -528278
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -11915491
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -11544321
+      }
+    ]
+  }
+}

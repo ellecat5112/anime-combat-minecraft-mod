@@ -1,0 +1,40 @@
+{
+  "name": "Eye of God — Awakening",
+  "description": "Draw out the rest of Eye of God.",
+  "prerequisites": [
+    "fma:eye_of_god/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "fma:eye_of_god/judgement",
+      "count": 5,
+      "description": "Use Judgement 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "fma:eye_of_god/weight_of_heaven",
+      "count": 5,
+      "description": "Use Weight of Heaven 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 26,
+      "description": "Reach 26 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 7
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

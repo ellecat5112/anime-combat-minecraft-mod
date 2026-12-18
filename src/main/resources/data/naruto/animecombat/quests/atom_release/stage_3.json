@@ -1,0 +1,43 @@
+{
+  "name": "Atom Release: Transmutation — Critical Mass",
+  "description": "Push Atom Release: Transmutation's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:atom_release/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:atom_release/nuclear_chakra",
+      "count": 3,
+      "description": "Enter Nuclear Chakra 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:atom_release/matter_rewrite",
+      "count": 5,
+      "description": "Use Matter Rewrite 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 83,
+      "description": "Reach 83 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 42,
+      "description": "Reach 42 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Kenjaku (Vessel: Noritoshi Kamo)",
+  "description": "Special Grade — Body Swap: Kenjaku.",
+  "entity": "jjk:kenjaku_kamo",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

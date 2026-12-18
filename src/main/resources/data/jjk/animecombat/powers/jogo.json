@@ -1,0 +1,249 @@
+{
+  "name": "Disaster Flames",
+  "description": "Jogo, the curse of humanity's fear of the earth: volcanoes, magma and insects of fire.",
+  "icon": "minecraft:echo_shard",
+  "requirements": {
+    "spirit": 65
+  },
+  "tags": [
+    "jjk/curse",
+    "tier/4",
+    "palette/volcano"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:jogo/trial",
+      "hint": "Complete the quest 'Disaster Flames — Trial'."
+    },
+    {
+      "structure": "jjk:ruined_portal",
+      "hint": "Discover a Ruined Portal."
+    },
+    {
+      "boss": "jjk:jogo",
+      "hint": "Exorcise Jogo (/function jjk:summon/jogo)."
+    },
+    {
+      "craft": "jjk:craft_respawn_anchor",
+      "hint": "Craft a respawn anchor."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "ember_insects",
+      "name": "Ember Insects",
+      "requirements": {
+        "spirit": 65
+      },
+      "costs": {
+        "spirit": 28
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "fire_seconds": 4,
+        "explode": 0.5,
+        "damage": 5.9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:jogo/ember_insects",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:jogo/trial",
+          "hint": "Complete the quest 'Disaster Flames — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        },
+        {
+          "boss": "jjk:jogo",
+          "hint": "Exorcise Jogo (/function jjk:summon/jogo)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "volcano",
+      "name": "Volcano",
+      "requirements": {
+        "spirit": 69
+      },
+      "costs": {
+        "spirit": 50.1
+      },
+      "cooldown": 84,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 26,
+        "radius": 4.1,
+        "launch": 0.8,
+        "fire_seconds": 5,
+        "damage": 26.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:jogo/volcano",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:jogo/trial",
+          "hint": "Complete the quest 'Disaster Flames — Trial'."
+        },
+        {
+          "structure": "jjk:ruined_portal",
+          "hint": "Discover a Ruined Portal."
+        },
+        {
+          "boss": "jjk:jogo",
+          "hint": "Exorcise Jogo (/function jjk:summon/jogo)."
+        },
+        {
+          "craft": "jjk:craft_respawn_anchor",
+          "hint": "Craft a respawn anchor."
+        }
+      ]
+    },
+    {
+      "id": "flame_burst",
+      "name": "Flame Burst",
+      "requirements": {
+        "spirit": 75
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 70,
+        "fire_seconds": 4,
+        "damage": 18.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:jogo/flame_burst",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:jogo/training",
+          "hint": "Complete the quest 'Disaster Flames — Training'."
+        }
+      ]
+    },
+    {
+      "id": "magma_pillar",
+      "name": "Magma Pillar",
+      "requirements": {
+        "spirit": 83,
+        "stamina": 44
+      },
+      "costs": {
+        "spirit": 42
+      },
+      "cooldown": 90,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "pillar",
+        "range": 18,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.9,
+        "block": "minecraft:magma_block",
+        "fire_seconds": 3,
+        "damage": 16.7,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:jogo/magma_pillar",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:jogo/training",
+          "hint": "Complete the quest 'Disaster Flames — Training'."
+        }
+      ]
+    },
+    {
+      "id": "fire_arrow",
+      "name": "Fire Arrow",
+      "requirements": {
+        "spirit": 93,
+        "stamina": 48
+      },
+      "costs": {
+        "spirit": 45.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 32,
+        "width": 0.8,
+        "fire_seconds": 5,
+        "damage": 21.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "jjk:jogo/fire_arrow",
+      "tags": [
+        "category/curse"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:jogo/awakening",
+          "hint": "Complete the quest 'Disaster Flames — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "domain_expansion_coffin_of_the_iron_mountain",
+      "name": "Domain Expansion: Coffin of the Iron Mountain",
+      "requirements": {
+        "spirit": 80,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "spirit": 52.5
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 9,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 400,
+        "block": "minecraft:magma_block",
+        "fire_seconds": 4,
+        "damage": 7.4,
+        "scale_spirit": 0.012,
+        "self_effects": "fire_resistance:10:0",
+        "scatter": "minecraft:magma_block"
+      },
+      "vfx": "jjk:jogo/domain_expansion_coffin_of_the_iron_mountain",
+      "tags": [
+        "category/curse",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:jogo/mastery",
+          "hint": "Complete the quest 'Disaster Flames — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

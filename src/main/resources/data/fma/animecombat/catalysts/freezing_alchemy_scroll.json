@@ -1,0 +1,21 @@
+{
+  "name": "Technique Scroll: Freezing Alchemy",
+  "hint": "Holds all of Freezing Alchemy. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "fma:freezing_alchemy"
+    ],
+    "abilities": [
+      "fma:freezing_alchemy/ice_spike",
+      "fma:freezing_alchemy/ice_wall",
+      "fma:freezing_alchemy/boiling_grip",
+      "fma:freezing_alchemy/frozen_blood",
+      "fma:freezing_alchemy/glacier_over_central"
+    ],
+    "modes": []
+  }
+}

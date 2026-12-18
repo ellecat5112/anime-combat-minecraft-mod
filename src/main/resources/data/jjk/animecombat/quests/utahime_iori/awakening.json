@@ -1,0 +1,40 @@
+{
+  "name": "Solo Forbidden Area — Awakening",
+  "description": "Draw out the rest of Solo Forbidden Area.",
+  "prerequisites": [
+    "jjk:utahime_iori/training"
+  ],
+  "objectives": [
+    {
+      "id": "a2",
+      "type": "use_ability",
+      "target": "jjk:utahime_iori/purifying_note",
+      "count": 5,
+      "description": "Use Purifying Note 5 times"
+    },
+    {
+      "id": "a3",
+      "type": "use_ability",
+      "target": "jjk:utahime_iori/shrine_bell",
+      "count": 5,
+      "description": "Use Shrine Bell 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:mode"
+    }
+  ]
+}

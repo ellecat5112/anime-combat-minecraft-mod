@@ -1,0 +1,382 @@
+{
+  "name": "Fūinjutsu: Sealing Techniques",
+  "description": "Seals that bind, store and suppress chakra: barriers, tags and the Reaper's seal.",
+  "icon": "minecraft:book",
+  "requirements": {
+    "spirit": 22
+  },
+  "tags": [
+    "naruto/jutsu",
+    "tier/2",
+    "palette/seal"
+  ],
+  "unlock": [
+    {
+      "quest": "naruto:fujutsu/trial"
+    },
+    {
+      "structure": "naruto:stronghold",
+      "hint": "Discover a Stronghold."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "five_elements_seal",
+      "name": "Five Elements Seal",
+      "requirements": {
+        "spirit": 22
+      },
+      "costs": {
+        "spirit": 27.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "prison",
+        "range": 16,
+        "duration": 60,
+        "block": "minecraft:chiseled_stone_bricks",
+        "damage": 4.3,
+        "scale_spirit": 0.012,
+        "effects": "weakness:6:0,slowness:4:2"
+      },
+      "vfx": "naruto:fujutsu/five_elements_seal",
+      "tags": [
+        "palette/seal",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:fujutsu/trial"
+        },
+        {
+          "structure": "naruto:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "barrier_wall",
+      "name": "Barrier Wall",
+      "requirements": {
+        "spirit": 24
+      },
+      "costs": {
+        "spirit": 25
+      },
+      "cooldown": 140,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "width": 7,
+        "height": 3,
+        "duration": 100,
+        "block": "minecraft:chiseled_stone_bricks",
+        "damage": 3.1,
+        "scale_spirit": 0.012
+      },
+      "vfx": "naruto:fujutsu/barrier_wall",
+      "tags": [
+        "palette/seal",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:fujutsu/trial"
+        },
+        {
+          "structure": "naruto:stronghold",
+          "hint": "Discover a Stronghold."
+        }
+      ]
+    },
+    {
+      "id": "sealing_chains",
+      "name": "Sealing Chains",
+      "requirements": {
+        "spirit": 27
+      },
+      "costs": {
+        "spirit": 25
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 9,
+        "pull": 1.2,
+        "damage": 5,
+        "scale_spirit": 0.012,
+        "effects": "slowness:3:2"
+      },
+      "vfx": "naruto:fujutsu/sealing_chains",
+      "tags": [
+        "palette/seal",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:fujutsu/training",
+          "hint": "Complete the quest 'Fūinjutsu: Sealing Techniques — Training'."
+        }
+      ]
+    },
+    {
+      "id": "four_violet_flames_formation",
+      "name": "Four Violet Flames Formation",
+      "requirements": {
+        "spirit": 31,
+        "mode": 23
+      },
+      "costs": {
+        "spirit": 35
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 4,
+        "duration": 80,
+        "block": "minecraft:purple_stained_glass"
+      },
+      "vfx": "naruto:fujutsu/four_violet_flames_formation",
+      "tags": [
+        "palette/seal",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:fujutsu/training",
+          "hint": "Complete the quest 'Fūinjutsu: Sealing Techniques — Training'."
+        }
+      ]
+    },
+    {
+      "id": "chakra_suppression_tag",
+      "name": "Chakra Suppression Tag",
+      "requirements": {
+        "spirit": 36,
+        "mode": 27
+      },
+      "costs": {
+        "spirit": 22.5
+      },
+      "cooldown": 30,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 13.4,
+        "scale_spirit": 0.012,
+        "effects": "weakness:6:0,mining_fatigue:6:0"
+      },
+      "vfx": "naruto:fujutsu/chakra_suppression_tag",
+      "tags": [
+        "palette/seal",
+        "category/jutsu"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:fujutsu/awakening",
+          "hint": "Complete the quest 'Fūinjutsu: Sealing Techniques — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "eight_trigrams_sealing_style",
+      "name": "Eight Trigrams Sealing Style",
+      "mode_stage": 1,
+      "requirements": {
+        "spirit": 30,
+        "mode": 18
+      },
+      "costs": {
+        "mode": 22,
+        "spirit": 12
+      },
+      "cooldown": 192,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 6,
+        "duration": 100,
+        "interval": 20,
+        "damage": 3.8,
+        "scale_spirit": 0.012,
+        "effects": "weakness:6:1,slowness:3:2"
+      },
+      "vfx": "naruto:fujutsu/eight_trigrams_sealing_style",
+      "tags": [
+        "palette/seal",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:fujutsu/awakening"
+        }
+      ]
+    },
+    {
+      "id": "reaper_death_seal",
+      "name": "Reaper Death Seal",
+      "mode_stage": 2,
+      "requirements": {
+        "spirit": 34,
+        "mode": 26
+      },
+      "costs": {
+        "mode": 28,
+        "spirit": 9
+      },
+      "cooldown": 86,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 43.5,
+        "width": 0.8,
+        "damage": 27.8,
+        "scale_spirit": 0.012,
+        "effects": "wither:6:1,weakness:8:0"
+      },
+      "vfx": "naruto:fujutsu/reaper_death_seal",
+      "tags": [
+        "palette/seal",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:fujutsu/stage_2"
+        }
+      ]
+    },
+    {
+      "id": "ultimate_seal_mountain_of_barriers",
+      "name": "Ultimate Seal: Mountain of Barriers",
+      "mode_stage": 3,
+      "requirements": {
+        "spirit": 38,
+        "mode": 34
+      },
+      "costs": {
+        "mode": 34,
+        "spirit": 11
+      },
+      "cooldown": 288,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "dome",
+        "radius": 6,
+        "duration": 140,
+        "block": "minecraft:chiseled_stone_bricks"
+      },
+      "vfx": "naruto:fujutsu/ultimate_seal_mountain_of_barriers",
+      "tags": [
+        "palette/seal",
+        "category/jutsu",
+        "mode_skill"
+      ],
+      "unlock": [
+        {
+          "quest": "naruto:fujutsu/stage_3"
+        }
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "seal_formation",
+      "name": "Seal Formation",
+      "requirements": {
+        "mode": 18,
+        "spirit": 28
+      },
+      "entry_cost": 24,
+      "drain": 4,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 8
+        },
+        {
+          "stat": "mode",
+          "add": 4
+        },
+        {
+          "stat": "defense",
+          "add": 2
+        }
+      ],
+      "aura_vfx": "naruto:fujutsu/mode_1_aura",
+      "enter_vfx": "naruto:fujutsu/mode_1_enter",
+      "unlock": [
+        {
+          "quest": "naruto:fujutsu/awakening",
+          "hint": "Complete the quest 'Fūinjutsu: Sealing Techniques — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "adamantine_sealing_chains",
+      "name": "Adamantine Sealing Chains",
+      "requirements": {
+        "mode": 26,
+        "spirit": 34
+      },
+      "entry_cost": 32,
+      "drain": 5,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 16.0
+        },
+        {
+          "stat": "mode",
+          "add": 10.0
+        },
+        {
+          "stat": "defense",
+          "add": 6.0
+        }
+      ],
+      "aura_vfx": "naruto:fujutsu/mode_2_aura",
+      "enter_vfx": "naruto:fujutsu/mode_2_enter",
+      "unlock": [
+        {
+          "quest": "naruto:fujutsu/stage_2",
+          "hint": "Complete the quest 'Fūinjutsu: Sealing Techniques — Adamantine Sealing Chains'."
+        }
+      ]
+    },
+    {
+      "id": "sage_of_seals",
+      "name": "Sage of Seals",
+      "requirements": {
+        "mode": 34,
+        "spirit": 40
+      },
+      "entry_cost": 40,
+      "drain": 6,
+      "modifiers": [
+        {
+          "stat": "spirit",
+          "add": 20
+        },
+        {
+          "stat": "mode",
+          "add": 12
+        },
+        {
+          "stat": "defense",
+          "add": 6
+        }
+      ],
+      "aura_vfx": "naruto:fujutsu/mode_3_aura",
+      "enter_vfx": "naruto:fujutsu/mode_3_enter",
+      "unlock": [
+        {
+          "quest": "naruto:fujutsu/stage_3",
+          "hint": "Complete the quest 'Fūinjutsu: Sealing Techniques — Sage of Seals'."
+        }
+      ]
+    }
+  ]
+}

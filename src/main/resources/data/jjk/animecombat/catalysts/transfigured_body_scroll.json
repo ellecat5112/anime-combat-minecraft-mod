@@ -1,0 +1,20 @@
+{
+  "name": "Technique Scroll: Transfigured Human",
+  "hint": "Holds all of Transfigured Human. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 5
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:transfigured_body"
+    ],
+    "abilities": [
+      "jjk:transfigured_body/release_transfigured",
+      "jjk:transfigured_body/soul_reshape",
+      "jjk:transfigured_body/malformed_grip",
+      "jjk:transfigured_body/reshaped_body"
+    ],
+    "modes": []
+  }
+}

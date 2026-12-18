@@ -1,0 +1,21 @@
+{
+  "name": "Technique Scroll: Rebound",
+  "hint": "Holds all of Rebound. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 40
+  },
+  "unlocks": {
+    "powers": [
+      "fma:rebound"
+    ],
+    "abilities": [
+      "fma:rebound/backlash",
+      "fma:rebound/recoil_field",
+      "fma:rebound/rebound_surge",
+      "fma:rebound/torn_circle",
+      "fma:rebound/torn_by_the_gate"
+    ],
+    "modes": []
+  }
+}

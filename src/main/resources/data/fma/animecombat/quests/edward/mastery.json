@@ -1,0 +1,36 @@
+{
+  "name": "Fullmetal: Hand-Clap Alchemy — Mastery",
+  "description": "Master Fullmetal: Hand-Clap Alchemy and unlock its ultimate technique: Grand Earth Upheaval.",
+  "prerequisites": [
+    "fma:edward/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "last",
+      "type": "use_ability",
+      "target": "fma:edward/clap_wall",
+      "count": 5,
+      "description": "Use Clap Wall 5 times"
+    },
+    {
+      "id": "mode",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 50,
+      "description": "Reach 50 Mode"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "fma:spar",
+      "count": 3,
+      "description": "Spar with alchemists or soldiers until they yield (3)"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

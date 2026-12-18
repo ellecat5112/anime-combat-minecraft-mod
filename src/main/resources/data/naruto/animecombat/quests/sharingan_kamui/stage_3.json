@@ -1,0 +1,43 @@
+{
+  "name": "Sharingan (Obito & Kakashi's Lineage): Kamui — Eternal Mangekyō Sharingan",
+  "description": "Push Sharingan (Obito & Kakashi's Lineage): Kamui's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:sharingan_kamui/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:sharingan_kamui/mangekyo_sharingan",
+      "count": 3,
+      "description": "Enter Mangekyō Sharingan 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:sharingan_kamui/kamui_vortex",
+      "count": 5,
+      "description": "Use Kamui Vortex 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 58,
+      "description": "Reach 58 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 38,
+      "description": "Reach 38 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 9
+    }
+  ]
+}

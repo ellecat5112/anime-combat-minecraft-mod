@@ -1,0 +1,12 @@
+{
+  "name": "Cursed Womb (Hatched)",
+  "description": "Special Grade — Womb Domain.",
+  "entity": "jjk:cursed_womb",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

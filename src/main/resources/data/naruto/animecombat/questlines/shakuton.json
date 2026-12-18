@@ -1,0 +1,17 @@
+{
+  "name": "Path of Shakuton",
+  "description": "Every step of Shakuton: Scorch Release, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:shakuton/trial",
+    "naruto:shakuton/training",
+    "naruto:shakuton/awakening",
+    "naruto:shakuton/stage_2",
+    "naruto:shakuton/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

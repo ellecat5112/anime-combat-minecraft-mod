@@ -1,0 +1,16 @@
+{
+  "name": "Path of Doll Curse",
+  "description": "Every step of Doll Curse, from the trial to its mastery.",
+  "steps": [
+    "jjk:mimiko_hasaba/trial",
+    "jjk:mimiko_hasaba/training",
+    "jjk:mimiko_hasaba/awakening",
+    "jjk:mimiko_hasaba/mastery"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    }
+  ]
+}

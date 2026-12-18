@@ -1,0 +1,22 @@
+{
+  "name": "Technique Scroll: Moon Dregs",
+  "hint": "Holds all of Moon Dregs. Found in the Technique Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "spirit": 22
+  },
+  "unlocks": {
+    "powers": [
+      "jjk:junpei_yoshino"
+    ],
+    "abilities": [
+      "jjk:junpei_yoshino/moon_dregs",
+      "jjk:junpei_yoshino/poison_sting",
+      "jjk:junpei_yoshino/tentacle_lash",
+      "jjk:junpei_yoshino/jellyfish_shield",
+      "jjk:junpei_yoshino/toxic_cloud",
+      "jjk:junpei_yoshino/moon_dregs_full_venom"
+    ],
+    "modes": []
+  }
+}

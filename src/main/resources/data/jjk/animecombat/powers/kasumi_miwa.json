@@ -1,0 +1,189 @@
+{
+  "name": "New Shadow Style: Miwa",
+  "description": "Kasumi Miwa of the Kyoto school, whose Simple Domain and quick draw cut anything that steps inside her reach.",
+  "icon": "minecraft:amethyst_shard",
+  "requirements": {
+    "stamina": 22
+  },
+  "tags": [
+    "jjk/sorcerer",
+    "tier/2",
+    "palette/steel"
+  ],
+  "unlock": [
+    {
+      "quest": "jjk:kasumi_miwa/trial",
+      "hint": "Complete the quest 'New Shadow Style: Miwa — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "simple_domain",
+      "name": "Simple Domain",
+      "requirements": {
+        "stamina": 22
+      },
+      "costs": {
+        "stamina": 31.2
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "simple_domain": 6,
+        "self_effects": "resistance:4:0"
+      },
+      "vfx": "jjk:kasumi_miwa/simple_domain",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kasumi_miwa/trial",
+          "hint": "Complete the quest 'New Shadow Style: Miwa — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "batto",
+      "name": "Batto",
+      "requirements": {
+        "stamina": 24
+      },
+      "costs": {
+        "stamina": 17.5
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 9,
+        "damage": 9.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:kasumi_miwa/batto",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kasumi_miwa/trial",
+          "hint": "Complete the quest 'New Shadow Style: Miwa — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "quick_draw",
+      "name": "Quick Draw",
+      "requirements": {
+        "stamina": 27
+      },
+      "costs": {
+        "stamina": 25
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 4,
+        "angle": 70,
+        "damage": 15.1,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:kasumi_miwa/quick_draw",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kasumi_miwa/training",
+          "hint": "Complete the quest 'New Shadow Style: Miwa — Training'."
+        }
+      ]
+    },
+    {
+      "id": "parry",
+      "name": "Parry",
+      "requirements": {
+        "stamina": 31,
+        "spirit": 23
+      },
+      "costs": {
+        "stamina": 38.8
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 8
+      },
+      "vfx": "jjk:kasumi_miwa/parry",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kasumi_miwa/training",
+          "hint": "Complete the quest 'New Shadow Style: Miwa — Training'."
+        }
+      ]
+    },
+    {
+      "id": "feint",
+      "name": "Feint",
+      "requirements": {
+        "stamina": 36,
+        "spirit": 27
+      },
+      "costs": {
+        "stamina": 27.5
+      },
+      "cooldown": 50,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 2.5,
+        "damage": 7.7,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:kasumi_miwa/feint",
+      "tags": [
+        "category/sorcerer"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kasumi_miwa/awakening",
+          "hint": "Complete the quest 'New Shadow Style: Miwa — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "simple_domain_batto_sword_drawing",
+      "name": "Simple Domain: Batto Sword Drawing",
+      "requirements": {
+        "stamina": 37,
+        "mode": 20
+      },
+      "costs": {
+        "mode": 50,
+        "stamina": 37.5
+      },
+      "cooldown": 900,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5.3,
+        "knockback": 0.6,
+        "damage": 40.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "jjk:kasumi_miwa/simple_domain_batto_sword_drawing",
+      "tags": [
+        "category/sorcerer",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "jjk:kasumi_miwa/mastery",
+          "hint": "Complete the quest 'New Shadow Style: Miwa — Mastery'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

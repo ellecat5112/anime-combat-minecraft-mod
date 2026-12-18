@@ -1,0 +1,43 @@
+{
+  "name": "Jinton: Dust Release — Ōnoki's Resolve",
+  "description": "Push Jinton: Dust Release's Mode to stage 3.",
+  "prerequisites": [
+    "naruto:jinton_dust/stage_2"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:jinton_dust/primitive_world",
+      "count": 3,
+      "description": "Enter Primitive World 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:jinton_dust/great_dismantling",
+      "count": 5,
+      "description": "Use Great Dismantling 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 58,
+      "description": "Reach 58 Spirit"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 38,
+      "description": "Reach 38 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 9
+    }
+  ]
+}

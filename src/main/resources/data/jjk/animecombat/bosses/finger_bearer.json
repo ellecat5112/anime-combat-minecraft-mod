@@ -1,0 +1,12 @@
+{
+  "name": "Finger Bearer",
+  "description": "Special Grade — Finger's Hunger.",
+  "entity": "jjk:finger_bearer",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    }
+  ]
+}

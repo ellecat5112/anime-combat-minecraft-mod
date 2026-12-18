@@ -1,0 +1,17 @@
+{
+  "name": "Path of Chaos Release",
+  "description": "Every step of Chaos Release: Dark Scorch, from the trial to its final Mode stage.",
+  "steps": [
+    "naruto:chaos_release/trial",
+    "naruto:chaos_release/training",
+    "naruto:chaos_release/awakening",
+    "naruto:chaos_release/stage_2",
+    "naruto:chaos_release/stage_3"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

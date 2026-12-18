@@ -1,0 +1,43 @@
+{
+  "name": "Bukijutsu: Weapon Techniques — Blade Dancer",
+  "description": "Push Bukijutsu: Weapon Techniques's Mode to stage 2.",
+  "prerequisites": [
+    "naruto:bukijutsu/awakening"
+  ],
+  "objectives": [
+    {
+      "id": "enter",
+      "type": "enter_mode",
+      "target": "naruto:bukijutsu/weapon_focus",
+      "count": 3,
+      "description": "Enter Weapon Focus 3 times"
+    },
+    {
+      "id": "skill",
+      "type": "use_ability",
+      "target": "naruto:bukijutsu/manipulated_tools_chain_shot",
+      "count": 5,
+      "description": "Use Manipulated Tools: Chain Shot 5 times"
+    },
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 22,
+      "description": "Reach 22 Stamina"
+    },
+    {
+      "id": "modestat",
+      "type": "reach_stat",
+      "target": "animecombat:mode",
+      "count": 22,
+      "description": "Reach 22 Mode"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Judgeman — Training",
+  "description": "Drill the basics of Judgeman.",
+  "prerequisites": [
+    "jjk:judgeman/trial"
+  ],
+  "objectives": [
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "jjk:judgeman/verdict_guilty",
+      "count": 10,
+      "description": "Use Verdict: Guilty 10 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "jjk:judgeman/confiscation",
+      "count": 6,
+      "description": "Use Confiscation 6 times"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 6
+    },
+    {
+      "type": "base_stat",
+      "stat": "spirit",
+      "amount": 1
+    }
+  ]
+}
