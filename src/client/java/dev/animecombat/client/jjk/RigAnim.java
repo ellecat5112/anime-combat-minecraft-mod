@@ -64,6 +64,22 @@ public final class RigAnim {
             p.xScale *= 2.0F - k;
             break;
          }
+         case "wheel":
+            p.xRot = p.xRot + pos * 1.6F * a;
+            break;
+         case "turret":
+            p.yRot = p.yRot + s.yRot() * (float) (Math.PI / 180.0) * a;
+            break;
+         case "thrust": {
+            float k = s.airborne() ? 1.0F + Mth.sin(t * 1.7F + phase) * 0.25F * a : 0.25F;
+            p.xScale *= k;
+            p.yScale *= k;
+            p.zScale *= k;
+            break;
+         }
+         case "rotor":
+            p.yRot += t * 0.9F * a;
+            break;
          case "breathe": {
             float k = 1.0F + Mth.sin(t * 0.08F + phase) * 0.03F * a;
             p.xScale *= k;

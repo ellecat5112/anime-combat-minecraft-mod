@@ -19,7 +19,7 @@ import net.minecraft.client.renderer.entity.state.HumanoidRenderState;
 import net.minecraft.resources.Identifier;
 
 public final class Looks {
-   static final String[] NAMESPACES = new String[]{"animecombat", "naruto", "jjk", "fma", "bleach", "sds"};
+   static final String[] NAMESPACES = new String[]{"animecombat", "naruto", "jjk", "fma", "bleach", "sds", "codegeass"};
    private static Map<String, String> modes;
    private static Map<String, String> armor;
    private static final Map<String, Looks.Look> LOOKS = new HashMap<>();
