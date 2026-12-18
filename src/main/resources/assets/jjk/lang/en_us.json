@@ -429,5 +429,9 @@
   "entity.jjk.ultimate_mechamaru": "Ultimate Mechamaru",
   "item.jjk.ultimate_mechamaru_spawn_egg": "Ultimate Mechamaru Spawn Egg",
   "entity.jjk.takeru": "Takeru",
-  "item.jjk.takeru_spawn_egg": "Takeru Spawn Egg"
+  "item.jjk.takeru_spawn_egg": "Takeru Spawn Egg",
+  "item.jjk.bound_blunt_cleaver": "Bound Blunt Cleaver",
+  "item.jjk.bound_blunt_cleaver.desc": "A blunt, square-ended blade bound in a spotted cloth. It strikes weak points it divides by ratio.",
+  "item.jjk.zenin_heirloom_katana": "Zenin Heirloom Katana",
+  "item.jjk.zenin_heirloom_katana.desc": "A clan blade with a gold-ringed guard, handed down to whoever the head deems worthy."
 }

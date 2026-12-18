@@ -880,5 +880,9 @@
   "naruto.tool.element.holy": "Holy: reveals and heals you",
   "naruto.tool.element.chakra": "Chakra: weakens",
   "naruto.tool.element.water": "Water: slows",
-  "naruto.tool.element.earth": "Earth: tires"
+  "naruto.tool.element.earth": "Earth: tires",
+  "item.naruto.mist_executioner_cleaver": "Mist Executioner's Cleaver",
+  "item.naruto.mist_executioner_cleaver.desc": "A huge cleaver with a ring hole near the tip. It mends its chips with the blood it spills.",
+  "item.naruto.chakra_trident_kunai": "Chakra Trident Kunai",
+  "item.naruto.chakra_trident_kunai.desc": "A three-pronged kunai with a sealing formula on the grip. Throw it, and you can follow."
 }
