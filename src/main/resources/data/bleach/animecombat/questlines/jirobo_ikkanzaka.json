@@ -1,0 +1,14 @@
+{
+  "name": "Path of Jirōbō Ikkanzaka",
+  "description": "Every stage of Jirōbō Ikkanzaka: Sealed > Shikai.",
+  "steps": [
+    "bleach:jirobo_ikkanzaka/trial",
+    "bleach:jirobo_ikkanzaka/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

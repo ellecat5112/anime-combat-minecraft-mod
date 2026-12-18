@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Wonderweiss Margela",
+  "hint": "Holds all of Wonderweiss Margela. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:wonderweiss_margela"
+    ],
+    "abilities": [
+      "bleach:wonderweiss_margela/sonido",
+      "bleach:wonderweiss_margela/bala",
+      "bleach:wonderweiss_margela/cero",
+      "bleach:wonderweiss_margela/ryujin_jakka_seal"
+    ],
+    "modes": []
+  }
+}

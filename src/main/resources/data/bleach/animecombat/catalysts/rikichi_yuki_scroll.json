@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Rikichi Yuki",
+  "hint": "Holds all of Rikichi Yuki. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:rikichi_yuki"
+    ],
+    "abilities": [
+      "bleach:rikichi_yuki/shunpo",
+      "bleach:rikichi_yuki/hado_31_shakkaho",
+      "bleach:rikichi_yuki/zanjutsu"
+    ],
+    "modes": []
+  }
+}

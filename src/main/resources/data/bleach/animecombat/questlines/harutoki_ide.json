@@ -1,0 +1,13 @@
+{
+  "name": "Path of Harutoki Ide",
+  "description": "Every stage of Harutoki Ide: Trial.",
+  "steps": [
+    "bleach:harutoki_ide/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

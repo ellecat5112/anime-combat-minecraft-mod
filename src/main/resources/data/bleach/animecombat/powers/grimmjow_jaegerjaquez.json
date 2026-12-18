@@ -1,0 +1,148 @@
+{
+  "name": "Grimmjow Jaegerjaquez",
+  "description": "Grimmjow Jaegerjaquez, Sexta Espada",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:grimmjow_jaegerjaquez/trial",
+      "hint": "Complete the quest 'Grimmjow Jaegerjaquez — Sealed'."
+    },
+    {
+      "boss": "bleach:grimmjow_jaegerjaquez",
+      "hint": "Defeat Grimmjow Jaegerjaquez (/function bleach:summon/grimmjow_jaegerjaquez)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sonido",
+      "name": "Sonido",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.9
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 14,
+        "radius": 0,
+        "damage": 14,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:grimmjow_jaegerjaquez/sonido",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:grimmjow_jaegerjaquez/trial",
+          "hint": "Complete the quest 'Grimmjow Jaegerjaquez — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "gran_rey_cero",
+      "name": "Gran Rey Cero",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 29.0
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "explode": 2,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:grimmjow_jaegerjaquez/gran_rey_cero",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:grimmjow_jaegerjaquez/trial",
+          "hint": "Complete the quest 'Grimmjow Jaegerjaquez — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "garra",
+      "name": "Garra de la Pantera",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15.7
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 26,
+        "range": 30,
+        "knockback": 0.6,
+        "damage": 22,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:grimmjow_jaegerjaquez/garra",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:grimmjow_jaegerjaquez/release",
+          "hint": "Complete the quest 'Grimmjow Jaegerjaquez — Resurreccion'."
+        }
+      ]
+    },
+    {
+      "id": "desgarron",
+      "name": "Desgarron",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 14,
+        "count": 5,
+        "percent": 0.1,
+        "width": 1.5,
+        "knockback": 1.2,
+        "damage": 90,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:grimmjow_jaegerjaquez/desgarron",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:grimmjow_jaegerjaquez/release",
+          "hint": "Complete the quest 'Grimmjow Jaegerjaquez — Resurreccion'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

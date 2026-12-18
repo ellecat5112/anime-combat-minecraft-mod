@@ -1,0 +1,23 @@
+{
+  "name": "Soul Scroll: Suì-Fēng",
+  "hint": "Holds all of Suì-Fēng. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:sui_feng"
+    ],
+    "abilities": [
+      "bleach:sui_feng/shunpo",
+      "bleach:sui_feng/hado_31_shakkaho",
+      "bleach:sui_feng/zanjutsu",
+      "bleach:sui_feng/speed_clones",
+      "bleach:sui_feng/masterful_reiatsu_control",
+      "bleach:sui_feng/shikai_released_strike",
+      "bleach:sui_feng/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

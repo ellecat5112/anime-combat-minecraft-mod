@@ -1,0 +1,43 @@
+{
+  "name": "Fujimaru Kudō — Bankai",
+  "description": "Draw out Bankai. Unlocks: Bankai: Released Strike.",
+  "requirements": {
+    "stamina": 70
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 70,
+      "description": "Reach 70 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:fujimaru_kudo/shikai_released_strike",
+      "count": 16,
+      "description": "Use Shikai: Released Strike 16 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:hollows",
+      "count": 30,
+      "description": "Defeat 30 Hollows"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:fujimaru_kudo/release"
+  ]
+}

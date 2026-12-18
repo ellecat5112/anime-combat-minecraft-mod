@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Tenjirō Kirinji",
+  "hint": "Holds all of Tenjirō Kirinji. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:tenjiro_kirinji"
+    ],
+    "abilities": [
+      "bleach:tenjiro_kirinji/shunpo",
+      "bleach:tenjiro_kirinji/hado_31_shakkaho",
+      "bleach:tenjiro_kirinji/zanjutsu",
+      "bleach:tenjiro_kirinji/oken",
+      "bleach:tenjiro_kirinji/shikai_released_strike",
+      "bleach:tenjiro_kirinji/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

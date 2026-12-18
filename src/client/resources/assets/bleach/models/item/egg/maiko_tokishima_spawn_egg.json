@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bleach:item/egg/maiko_tokishima_spawn_egg"
+  }
+}

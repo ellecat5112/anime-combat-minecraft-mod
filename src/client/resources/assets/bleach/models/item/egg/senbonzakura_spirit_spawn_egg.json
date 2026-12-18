@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bleach:item/egg/senbonzakura_spirit_spawn_egg"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Rin Tsubokura",
+  "description": "Every stage of Rin Tsubokura: Trial.",
+  "steps": [
+    "bleach:rin_tsubokura/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

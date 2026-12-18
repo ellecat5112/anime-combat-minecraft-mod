@@ -1,0 +1,14 @@
+{
+  "name": "Path of Jugram Haschwalth",
+  "description": "Every stage of Jugram Haschwalth: Quincy Cross > Spirit Weapon.",
+  "steps": [
+    "bleach:jugram_haschwalth/trial",
+    "bleach:jugram_haschwalth/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

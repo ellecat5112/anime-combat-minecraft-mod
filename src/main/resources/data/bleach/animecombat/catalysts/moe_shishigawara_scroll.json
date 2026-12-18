@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Moe Shishigawara",
+  "hint": "Holds all of Moe Shishigawara. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:moe_shishigawara"
+    ],
+    "abilities": [
+      "bleach:moe_shishigawara/bringer_light",
+      "bleach:moe_shishigawara/fullbring_strike",
+      "bleach:moe_shishigawara/fullbring_released_strike"
+    ],
+    "modes": []
+  }
+}

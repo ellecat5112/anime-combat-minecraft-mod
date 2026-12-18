@@ -1,0 +1,13 @@
+{
+  "name": "Path of Goteitaishi",
+  "description": "Every stage of Goteitaishi: Trial.",
+  "steps": [
+    "bleach:goteitaishi/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

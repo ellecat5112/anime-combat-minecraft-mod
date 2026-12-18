@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "bleach:rigs/armor/onmitsukido_hood_3d",
+      "texture": "bleach:textures/look/armor/onmitsukido_hood_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

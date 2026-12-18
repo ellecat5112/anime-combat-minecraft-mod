@@ -1,0 +1,15 @@
+{
+  "name": "Path of Masayoshi",
+  "description": "Every stage of Masayoshi: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:masayoshi/trial",
+    "bleach:masayoshi/release",
+    "bleach:masayoshi/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

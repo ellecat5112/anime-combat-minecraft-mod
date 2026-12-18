@@ -1,0 +1,13 @@
+{
+  "name": "Path of Seizo Harugasaki",
+  "description": "Every stage of Seizo Harugasaki: Trial.",
+  "steps": [
+    "bleach:seizo_harugasaki/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

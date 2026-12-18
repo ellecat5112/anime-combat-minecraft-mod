@@ -1,0 +1,14 @@
+{
+  "name": "Path of Algora Lallau",
+  "description": "Every stage of Algora Lallau: Quincy Cross > Spirit Weapon.",
+  "steps": [
+    "bleach:algora_lallau/trial",
+    "bleach:algora_lallau/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

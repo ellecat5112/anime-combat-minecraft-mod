@@ -1,0 +1,13 @@
+{
+  "name": "Path of Sawatari",
+  "description": "Every stage of Sawatari: Trial.",
+  "steps": [
+    "bleach:sawatari/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

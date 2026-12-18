@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Kazeshini (Spirit)",
+  "hint": "Holds all of Kazeshini (Spirit). Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:kazeshini_spirit"
+    ],
+    "abilities": [
+      "bleach:kazeshini_spirit/spirit_form",
+      "bleach:kazeshini_spirit/spirit_blade",
+      "bleach:kazeshini_spirit/tornado_transformation",
+      "bleach:kazeshini_spirit/shadow_blades"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Nobutsune Seike",
+  "hint": "Holds all of Nobutsune Seike. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:nobutsune_seike"
+    ],
+    "abilities": [
+      "bleach:nobutsune_seike/spirit_strike",
+      "bleach:nobutsune_seike/reiatsu_flare"
+    ],
+    "modes": []
+  }
+}

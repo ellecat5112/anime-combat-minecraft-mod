@@ -1,0 +1,13 @@
+{
+  "name": "Path of Sugama",
+  "description": "Every stage of Sugama: Trial.",
+  "steps": [
+    "bleach:sugama/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

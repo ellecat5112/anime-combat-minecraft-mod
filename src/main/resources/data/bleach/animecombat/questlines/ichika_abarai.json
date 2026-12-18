@@ -1,0 +1,15 @@
+{
+  "name": "Path of Ichika Abarai",
+  "description": "Every stage of Ichika Abarai: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:ichika_abarai/trial",
+    "bleach:ichika_abarai/release",
+    "bleach:ichika_abarai/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Heizō Kasaki",
+  "description": "Every stage of Heizō Kasaki: Trial.",
+  "steps": [
+    "bleach:heizo_kasaki/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

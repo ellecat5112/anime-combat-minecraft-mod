@@ -1,0 +1,114 @@
+{
+  "name": "Szayelaporro Granz",
+  "description": "Szayelaporro Granz, Octava Espada",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:szayelaporro_granz/trial",
+      "hint": "Complete the quest 'Szayelaporro Granz — Sealed'."
+    },
+    {
+      "boss": "bleach:szayelaporro_granz",
+      "hint": "Defeat Szayelaporro Granz (/function bleach:summon/szayelaporro_granz)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "cero_szayel",
+      "name": "Cero",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 20.6
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 34,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 36,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:szayelaporro_granz/cero_szayel",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:szayelaporro_granz/trial",
+          "hint": "Complete the quest 'Szayelaporro Granz — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "voodoo_doll",
+      "name": "Voodoo Doll",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 18.5
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:mark",
+      "params": {
+        "range": 28,
+        "duration": 160,
+        "count": 1,
+        "spread": 10,
+        "effects": "glowing:15:0",
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:szayelaporro_granz/voodoo_doll",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:szayelaporro_granz/release",
+          "hint": "Complete the quest 'Szayelaporro Granz — Resurreccion'."
+        }
+      ]
+    },
+    {
+      "id": "gabriel",
+      "name": "Gabriel: Rebirth",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 120
+      },
+      "vfx": "bleach:szayelaporro_granz/gabriel",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:szayelaporro_granz/release",
+          "hint": "Complete the quest 'Szayelaporro Granz — Resurreccion'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

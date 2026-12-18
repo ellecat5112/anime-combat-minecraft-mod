@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Kenpachi Kuruyashiki",
+  "hint": "Holds all of Kenpachi Kuruyashiki. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:kenpachi_kuruyashiki"
+    ],
+    "abilities": [
+      "bleach:kenpachi_kuruyashiki/shunpo",
+      "bleach:kenpachi_kuruyashiki/hado_31_shakkaho",
+      "bleach:kenpachi_kuruyashiki/zanjutsu",
+      "bleach:kenpachi_kuruyashiki/shikai_released_strike",
+      "bleach:kenpachi_kuruyashiki/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

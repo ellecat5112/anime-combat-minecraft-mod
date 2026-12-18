@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Big Mouth",
+  "hint": "Holds all of Big Mouth. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:big_mouth"
+    ],
+    "abilities": [
+      "bleach:big_mouth/spirit_strike",
+      "bleach:big_mouth/reiatsu_flare"
+    ],
+    "modes": []
+  }
+}

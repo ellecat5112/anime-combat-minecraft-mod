@@ -2,8 +2,8 @@
   "layers": [
     {
       "kind": "rig",
-      "rig": "jjk:rigs/armor/jujutsu_high_sneakers_0",
-      "texture": "jjk:textures/look/armor/jujutsu_high_sneakers_0.png",
+      "rig": "jjk:rigs/armor/jujutsu_high_sneakers_3d",
+      "texture": "jjk:textures/look/armor/jujutsu_high_sneakers_3d.png",
       "render": "cutout"
     }
   ]

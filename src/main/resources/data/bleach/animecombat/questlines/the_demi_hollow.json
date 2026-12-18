@@ -1,0 +1,14 @@
+{
+  "name": "Path of The Demi-Hollow",
+  "description": "Every stage of The Demi-Hollow: Hunt > Evolve.",
+  "steps": [
+    "bleach:the_demi_hollow/trial",
+    "bleach:the_demi_hollow/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Medazeppi",
+  "description": "Every stage of Medazeppi: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:medazeppi/trial",
+    "bleach:medazeppi/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

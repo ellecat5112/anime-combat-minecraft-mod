@@ -1,0 +1,15 @@
+{
+  "name": "Path of Yachiru Kusajishi",
+  "description": "Every stage of Yachiru Kusajishi: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:yachiru_kusajishi/trial",
+    "bleach:yachiru_kusajishi/release",
+    "bleach:yachiru_kusajishi/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

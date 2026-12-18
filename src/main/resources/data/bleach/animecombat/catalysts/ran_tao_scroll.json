@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Ran'Tao",
+  "hint": "Holds all of Ran'Tao. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:ran_tao"
+    ],
+    "abilities": [
+      "bleach:ran_tao/shunpo",
+      "bleach:ran_tao/hado_31_shakkaho",
+      "bleach:ran_tao/zanjutsu"
+    ],
+    "modes": []
+  }
+}

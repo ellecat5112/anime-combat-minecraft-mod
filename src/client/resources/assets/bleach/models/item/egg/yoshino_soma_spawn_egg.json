@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bleach:item/egg/yoshino_soma_spawn_egg"
+  }
+}

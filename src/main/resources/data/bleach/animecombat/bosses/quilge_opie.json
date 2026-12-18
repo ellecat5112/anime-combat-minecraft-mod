@@ -1,0 +1,12 @@
+{
+  "name": "Quilge Opie",
+  "description": "Quilge Opie",
+  "entity": "bleach:quilge_opie",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

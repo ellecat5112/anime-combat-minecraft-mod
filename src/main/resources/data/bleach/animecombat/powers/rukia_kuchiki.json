@@ -1,0 +1,212 @@
+{
+  "name": "Rukia Kuchiki",
+  "description": "Rukia Kuchiki, Lieutenant of the 13th Division",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:rukia_kuchiki/trial",
+      "hint": "Complete the quest 'Rukia Kuchiki — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hado_33",
+      "name": "Hado #33: Sokatsui",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "explode": 1,
+        "damage": 18,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:rukia_kuchiki/hado_33",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:rukia_kuchiki/trial",
+          "hint": "Complete the quest 'Rukia Kuchiki — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "bakudo_61",
+      "name": "Bakudo #61: Rikujokoro",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 10.1
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:freeze_frame",
+      "params": {
+        "range": 12,
+        "duration": 40,
+        "freeze_seconds": 4,
+        "damage": 6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:rukia_kuchiki/bakudo_61",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:rukia_kuchiki/trial",
+          "hint": "Complete the quest 'Rukia Kuchiki — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "tsukishiro",
+      "name": "Some no Mai: Tsukishiro",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "pillar",
+        "range": 16,
+        "height": 4,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:packed_ice",
+        "freeze_seconds": 5,
+        "damage": 28,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:rukia_kuchiki/tsukishiro",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:rukia_kuchiki/release",
+          "hint": "Complete the quest 'Rukia Kuchiki — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "hakuren",
+      "name": "Tsugi no Mai: Hakuren",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 19.2
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 10,
+        "angle": 40,
+        "knockback": 1.2,
+        "freeze_seconds": 6,
+        "damage": 32,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:rukia_kuchiki/hakuren",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:rukia_kuchiki/release",
+          "hint": "Complete the quest 'Rukia Kuchiki — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "shirafune",
+      "name": "San no Mai: Shirafune",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 17.1
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 8,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 26,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:rukia_kuchiki/shirafune",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:rukia_kuchiki/release",
+          "hint": "Complete the quest 'Rukia Kuchiki — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "absolute_zero",
+      "name": "Hakka no Togame",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 6,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "freeze_seconds": 8,
+        "effects": "slowness:5:3",
+        "damage": 14,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:rukia_kuchiki/absolute_zero",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:rukia_kuchiki/final",
+          "hint": "Complete the quest 'Rukia Kuchiki — Bankai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

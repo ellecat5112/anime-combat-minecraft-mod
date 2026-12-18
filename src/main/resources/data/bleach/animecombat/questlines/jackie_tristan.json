@@ -1,0 +1,14 @@
+{
+  "name": "Path of Jackie Tristan",
+  "description": "Every stage of Jackie Tristan: Base > Fullbring.",
+  "steps": [
+    "bleach:jackie_tristan/trial",
+    "bleach:jackie_tristan/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

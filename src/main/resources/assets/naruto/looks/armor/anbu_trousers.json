@@ -1,9 +1,9 @@
 {
   "layers": [
     {
-      "kind": "skin",
-      "texture": "naruto:textures/look/armor/anbu_trousers_0.png",
-      "inflate": 0.28,
+      "kind": "rig",
+      "rig": "naruto:rigs/armor/anbu_trousers_3d",
+      "texture": "naruto:textures/look/armor/anbu_trousers_3d.png",
       "render": "cutout"
     }
   ]

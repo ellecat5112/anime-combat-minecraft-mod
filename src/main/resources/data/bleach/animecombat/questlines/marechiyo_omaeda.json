@@ -1,0 +1,15 @@
+{
+  "name": "Path of Marechiyo Ōmaeda",
+  "description": "Every stage of Marechiyo Ōmaeda: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:marechiyo_omaeda/trial",
+    "bleach:marechiyo_omaeda/release",
+    "bleach:marechiyo_omaeda/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

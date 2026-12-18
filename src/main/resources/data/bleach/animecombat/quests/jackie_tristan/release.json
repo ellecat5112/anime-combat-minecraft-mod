@@ -1,0 +1,50 @@
+{
+  "name": "Jackie Tristan — Fullbring",
+  "description": "Draw out Fullbring. Unlocks: Fullbring: Released Strike.",
+  "requirements": {
+    "stamina": 40
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:jackie_tristan/bringer_light",
+      "count": 12,
+      "description": "Use Bringer Light 12 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "bleach:jackie_tristan/fullbring_strike",
+      "count": 12,
+      "description": "Use Fullbring Strike 12 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:enemies",
+      "count": 15,
+      "description": "Defeat 15 enemies"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:jackie_tristan/trial"
+  ]
+}

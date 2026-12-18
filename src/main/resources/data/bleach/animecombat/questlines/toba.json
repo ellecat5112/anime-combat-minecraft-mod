@@ -1,0 +1,13 @@
+{
+  "name": "Path of Tōba",
+  "description": "Every stage of Tōba: Trial.",
+  "steps": [
+    "bleach:toba/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

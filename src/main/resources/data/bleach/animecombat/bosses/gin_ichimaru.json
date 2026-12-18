@@ -1,0 +1,12 @@
+{
+  "name": "Gin Ichimaru",
+  "description": "Gin Ichimaru, former Captain of the 3rd Division",
+  "entity": "bleach:gin_ichimaru",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

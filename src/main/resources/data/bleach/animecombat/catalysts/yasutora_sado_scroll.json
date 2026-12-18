@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Yasutora 'Chad' Sado",
+  "hint": "Holds all of Yasutora 'Chad' Sado. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:yasutora_sado"
+    ],
+    "abilities": [
+      "bleach:yasutora_sado/el_directo",
+      "bleach:yasutora_sado/brazo_derecha",
+      "bleach:yasutora_sado/la_muerte",
+      "bleach:yasutora_sado/brazo_izquierda",
+      "bleach:yasutora_sado/el_diablo"
+    ],
+    "modes": []
+  }
+}

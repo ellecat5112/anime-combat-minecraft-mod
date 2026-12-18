@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Shinobu Eishima",
+  "hint": "Holds all of Shinobu Eishima. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:shinobu_eishima"
+    ],
+    "abilities": [
+      "bleach:shinobu_eishima/shunpo",
+      "bleach:shinobu_eishima/hado_31_shakkaho",
+      "bleach:shinobu_eishima/zanjutsu"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "name": "Hollow Ichigo",
+  "description": "The Hollow living inside Ichigo's soul, who wants to be the King.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:hollow_ichigo/trial",
+      "hint": "Complete the quest 'Hollow Ichigo — White Zangetsu'."
+    },
+    {
+      "boss": "bleach:hollow_ichigo",
+      "hint": "Defeat Hollow Ichigo (/function bleach:summon/hollow_ichigo)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sonido",
+      "name": "Sonido",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.9
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 14,
+        "radius": 0,
+        "damage": 14,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:hollow_ichigo/sonido",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:hollow_ichigo/trial",
+          "hint": "Complete the quest 'Hollow Ichigo — White Zangetsu'."
+        }
+      ]
+    },
+    {
+      "id": "white_cleave",
+      "name": "White Cleave",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.7
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 22,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:hollow_ichigo/white_cleave",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:hollow_ichigo/trial",
+          "hint": "Complete the quest 'Hollow Ichigo — White Zangetsu'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 23.8
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 45,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:hollow_ichigo/cero",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:hollow_ichigo/release",
+          "hint": "Complete the quest 'Hollow Ichigo — Bankai'."
+        }
+      ]
+    },
+    {
+      "id": "getsuga_hollow",
+      "name": "Hollow Getsuga Tensho",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 21.3
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 34,
+        "explode": 2,
+        "damage": 38,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:hollow_ichigo/getsuga_hollow",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:hollow_ichigo/release",
+          "hint": "Complete the quest 'Hollow Ichigo — Bankai'."
+        }
+      ]
+    },
+    {
+      "id": "high_speed_regen",
+      "name": "High-Speed Regeneration",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "bleach:hollow_ichigo/high_speed_regen",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:hollow_ichigo/release",
+          "hint": "Complete the quest 'Hollow Ichigo — Bankai'."
+        }
+      ]
+    },
+    {
+      "id": "white_tensa",
+      "name": "White Tensa Zangetsu",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "stamina": 22.0
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 14,
+        "knockback": 1.2,
+        "damage": 40,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:hollow_ichigo/white_tensa",
+      "tags": [
+        "category/final"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:hollow_ichigo/release",
+          "hint": "Complete the quest 'Hollow Ichigo — Bankai'."
+        }
+      ]
+    },
+    {
+      "id": "cero_oscuras",
+      "name": "Hollow Getsuga Cero",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 55,
+        "width": 2.0,
+        "pierce": 1,
+        "explode": 3,
+        "damage": 90,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:hollow_ichigo/cero_oscuras",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:hollow_ichigo/release",
+          "hint": "Complete the quest 'Hollow Ichigo — Bankai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

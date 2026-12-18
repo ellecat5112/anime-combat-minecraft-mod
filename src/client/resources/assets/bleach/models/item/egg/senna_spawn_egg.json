@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bleach:item/egg/senna_spawn_egg"
+  }
+}

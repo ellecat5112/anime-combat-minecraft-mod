@@ -1,0 +1,15 @@
+{
+  "name": "Path of Mashiro Kuna",
+  "description": "Every stage of Mashiro Kuna: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:mashiro_kuna/trial",
+    "bleach:mashiro_kuna/release",
+    "bleach:mashiro_kuna/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Path of Taketsuna Gori",
+  "description": "Every stage of Taketsuna Gori: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:taketsuna_gori/trial",
+    "bleach:taketsuna_gori/release",
+    "bleach:taketsuna_gori/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

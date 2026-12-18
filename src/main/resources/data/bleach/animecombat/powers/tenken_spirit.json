@@ -1,0 +1,137 @@
+{
+  "name": "Tenken (Spirit)",
+  "description": "Tenken (Spirit)",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:tenken_spirit/trial",
+      "hint": "Complete the quest 'Tenken (Spirit) — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "spirit_form",
+      "name": "Spirit Form",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:10:1"
+      },
+      "vfx": "bleach:tenken_spirit/spirit_form",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:tenken_spirit/trial",
+          "hint": "Complete the quest 'Tenken (Spirit) — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "spirit_blade",
+      "name": "Spirit Blade",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.0
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 23.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:tenken_spirit/spirit_blade",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:tenken_spirit/trial",
+          "hint": "Complete the quest 'Tenken (Spirit) — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "fire_generation",
+      "name": "Fire Generation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:tenken_spirit/fire_generation",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:tenken_spirit/trial",
+          "hint": "Complete the quest 'Tenken (Spirit) — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "energy_wave",
+      "name": "Energy Wave",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:tenken_spirit/energy_wave",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:tenken_spirit/trial",
+          "hint": "Complete the quest 'Tenken (Spirit) — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

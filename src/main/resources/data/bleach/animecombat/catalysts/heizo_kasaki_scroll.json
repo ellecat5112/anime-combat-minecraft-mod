@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Heizō Kasaki",
+  "hint": "Holds all of Heizō Kasaki. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:heizo_kasaki"
+    ],
+    "abilities": [
+      "bleach:heizo_kasaki/shunpo",
+      "bleach:heizo_kasaki/hado_31_shakkaho",
+      "bleach:heizo_kasaki/zanjutsu"
+    ],
+    "modes": []
+  }
+}

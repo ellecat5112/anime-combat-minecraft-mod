@@ -1,0 +1,14 @@
+{
+  "name": "Path of NaNaNa Najahkoop",
+  "description": "Every stage of NaNaNa Najahkoop: Quincy Cross > Spirit Weapon.",
+  "steps": [
+    "bleach:nanana_najahkoop/trial",
+    "bleach:nanana_najahkoop/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "name": "Yoshino Sōma",
+  "description": "Yoshino Sōma",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:yoshino_soma/trial",
+      "hint": "Complete the quest 'Yoshino Sōma — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "doll_strike",
+      "name": "Doll Strike",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:yoshino_soma/doll_strike",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yoshino_soma/trial",
+          "hint": "Complete the quest 'Yoshino Sōma — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "soul_absorption",
+      "name": "Soul Absorption",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "lifesteal": 0.6,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:yoshino_soma/soul_absorption",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yoshino_soma/trial",
+          "hint": "Complete the quest 'Yoshino Sōma — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "hypnosis",
+      "name": "Hypnosis",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 180,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 24,
+        "others": 1,
+        "effects": "nausea:5:0",
+        "damage": 22.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:yoshino_soma/hypnosis",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yoshino_soma/trial",
+          "hint": "Complete the quest 'Yoshino Sōma — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

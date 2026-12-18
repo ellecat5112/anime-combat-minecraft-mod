@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Dordoni Alessandro Del Socaccio",
+  "hint": "Holds all of Dordoni Alessandro Del Socaccio. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:dordoni_alessandro_del_socaccio"
+    ],
+    "abilities": [
+      "bleach:dordoni_alessandro_del_socaccio/sonido",
+      "bleach:dordoni_alessandro_del_socaccio/bala",
+      "bleach:dordoni_alessandro_del_socaccio/cero",
+      "bleach:dordoni_alessandro_del_socaccio/body_modification",
+      "bleach:dordoni_alessandro_del_socaccio/postcognition_drug",
+      "bleach:dordoni_alessandro_del_socaccio/cyclones"
+    ],
+    "modes": []
+  }
+}

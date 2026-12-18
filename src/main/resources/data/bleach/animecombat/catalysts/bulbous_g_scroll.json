@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Bulbous G",
+  "hint": "Holds all of Bulbous G. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:bulbous_g"
+    ],
+    "abilities": [
+      "bleach:bulbous_g/devour",
+      "bleach:bulbous_g/cero"
+    ],
+    "modes": []
+  }
+}

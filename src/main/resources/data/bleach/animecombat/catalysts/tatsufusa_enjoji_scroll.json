@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Tatsufusa Enjōji",
+  "hint": "Holds all of Tatsufusa Enjōji. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:tatsufusa_enjoji"
+    ],
+    "abilities": [
+      "bleach:tatsufusa_enjoji/shunpo",
+      "bleach:tatsufusa_enjoji/hado_31_shakkaho",
+      "bleach:tatsufusa_enjoji/zanjutsu",
+      "bleach:tatsufusa_enjoji/shikai_released_strike",
+      "bleach:tatsufusa_enjoji/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

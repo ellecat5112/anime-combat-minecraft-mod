@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Mask De Masculine",
+  "hint": "Holds all of Mask De Masculine. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:mask_de_masculine"
+    ],
+    "abilities": [
+      "bleach:mask_de_masculine/hirenkyaku",
+      "bleach:mask_de_masculine/heilig_pfeil",
+      "bleach:mask_de_masculine/blut_vene",
+      "bleach:mask_de_masculine/shadow",
+      "bleach:mask_de_masculine/life_link",
+      "bleach:mask_de_masculine/flight"
+    ],
+    "modes": []
+  }
+}

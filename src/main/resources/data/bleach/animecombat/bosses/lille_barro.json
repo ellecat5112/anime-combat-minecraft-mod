@@ -1,0 +1,12 @@
+{
+  "name": "Lille Barro",
+  "description": "Lille Barro is a Quincy, one of the Wandenreich's Sternritter with the designation X: The X-Axis, and the leader of Yhwach's elite guard: the Schutzstaffel. He was the first Quincy Sternritter onto whom Yhwach bestowed a Schrift.",
+  "entity": "bleach:lille_barro",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Jerome Guizbatt",
+  "description": "Every stage of Jerome Guizbatt: Quincy Cross > Spirit Weapon.",
+  "steps": [
+    "bleach:jerome_guizbatt/trial",
+    "bleach:jerome_guizbatt/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

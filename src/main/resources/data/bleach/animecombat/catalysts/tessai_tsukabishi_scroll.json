@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Tessai Tsukabishi",
+  "hint": "Holds all of Tessai Tsukabishi. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:tessai_tsukabishi"
+    ],
+    "abilities": [
+      "bleach:tessai_tsukabishi/shunpo",
+      "bleach:tessai_tsukabishi/hado_31_shakkaho",
+      "bleach:tessai_tsukabishi/zanjutsu",
+      "bleach:tessai_tsukabishi/forbidden_kido"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Narunosuke",
+  "description": "Every stage of Narunosuke: Trial.",
+  "steps": [
+    "bleach:narunosuke/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

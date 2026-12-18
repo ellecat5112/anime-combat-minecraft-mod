@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "bleach:rigs/armor/urahara_pants_3d",
+      "texture": "bleach:textures/look/armor/urahara_pants_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

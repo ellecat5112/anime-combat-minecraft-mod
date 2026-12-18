@@ -1,0 +1,23 @@
+{
+  "name": "Soul Scroll: Askin Nakk Le Vaar",
+  "hint": "Holds all of Askin Nakk Le Vaar. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:askin_nakk_le_vaar"
+    ],
+    "abilities": [
+      "bleach:askin_nakk_le_vaar/hirenkyaku",
+      "bleach:askin_nakk_le_vaar/heilig_pfeil",
+      "bleach:askin_nakk_le_vaar/blut_vene",
+      "bleach:askin_nakk_le_vaar/healing_factor",
+      "bleach:askin_nakk_le_vaar/flight",
+      "bleach:askin_nakk_le_vaar/reishi_staff",
+      "bleach:askin_nakk_le_vaar/the_deathdealing"
+    ],
+    "modes": []
+  }
+}

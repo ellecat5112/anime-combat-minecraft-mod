@@ -1,0 +1,12 @@
+{
+  "name": "Pernida Parnkgjas",
+  "description": "Pernida Parnkgjas is a Quincy, one of the Wandenreich's Sternritter with the designation C: The Compulsory, and part of Yhwach's elite guard: the Schutzstaffel. As the Soul King#Sentient Body Parts, Pernida governs \"Progress\", and its counterpart is [[Mimihagi.",
+  "entity": "bleach:pernida_parnkgjas",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

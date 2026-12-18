@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Grimmjow Jaegerjaquez",
+  "hint": "Holds all of Grimmjow Jaegerjaquez. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:grimmjow_jaegerjaquez"
+    ],
+    "abilities": [
+      "bleach:grimmjow_jaegerjaquez/sonido",
+      "bleach:grimmjow_jaegerjaquez/gran_rey_cero",
+      "bleach:grimmjow_jaegerjaquez/garra",
+      "bleach:grimmjow_jaegerjaquez/desgarron"
+    ],
+    "modes": []
+  }
+}

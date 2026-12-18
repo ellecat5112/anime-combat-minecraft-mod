@@ -1,0 +1,115 @@
+{
+  "name": "Shinji Hirako",
+  "description": "Shinji Hirako, Captain of the 5th Division",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:shinji_hirako/trial",
+      "hint": "Complete the quest 'Shinji Hirako — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "cero_vizard",
+      "name": "Vizard Cero",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 19.2
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 36,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 32,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:shinji_hirako/cero_vizard",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shinji_hirako/trial",
+          "hint": "Complete the quest 'Shinji Hirako — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "collapse",
+      "name": "Collapse, Sakanade",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 10.8
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 7,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "nausea:6:0,blindness:3:0",
+        "damage": 8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:shinji_hirako/collapse",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shinji_hirako/release",
+          "hint": "Complete the quest 'Shinji Hirako — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "inverted_world",
+      "name": "The Inverted World",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 180,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 20,
+        "others": 1,
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:shinji_hirako/inverted_world",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shinji_hirako/release",
+          "hint": "Complete the quest 'Shinji Hirako — Shikai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

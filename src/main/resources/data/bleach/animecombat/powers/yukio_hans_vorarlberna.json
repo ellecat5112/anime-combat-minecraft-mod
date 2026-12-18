@@ -1,0 +1,205 @@
+{
+  "name": "Yukio Hans Vorarlberna",
+  "description": "Yukio Hans Vorarlberna is a Fullbringer and formerly member No. 005 of the organization known as Xcution. He is also the president of his family's company, Y. Hans Enterprise.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:yukio_hans_vorarlberna/trial",
+      "hint": "Complete the quest 'Yukio Hans Vorarlberna — Base'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "bringer_light",
+      "name": "Bringer Light",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:yukio_hans_vorarlberna/bringer_light",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yukio_hans_vorarlberna/trial",
+          "hint": "Complete the quest 'Yukio Hans Vorarlberna — Base'."
+        }
+      ]
+    },
+    {
+      "id": "fullbring_strike",
+      "name": "Fullbring Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:yukio_hans_vorarlberna/fullbring_strike",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yukio_hans_vorarlberna/trial",
+          "hint": "Complete the quest 'Yukio Hans Vorarlberna — Base'."
+        }
+      ]
+    },
+    {
+      "id": "sealing",
+      "name": "Sealing",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 21.1
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:freeze_frame",
+      "params": {
+        "range": 10,
+        "duration": 40,
+        "freeze_seconds": 4,
+        "damage": 37.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:yukio_hans_vorarlberna/sealing",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yukio_hans_vorarlberna/release",
+          "hint": "Complete the quest 'Yukio Hans Vorarlberna — Fullbring'."
+        }
+      ]
+    },
+    {
+      "id": "internal_pocket_dimension",
+      "name": "Internal Pocket Dimension",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 21.1
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 37.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:yukio_hans_vorarlberna/internal_pocket_dimension",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yukio_hans_vorarlberna/release",
+          "hint": "Complete the quest 'Yukio Hans Vorarlberna — Fullbring'."
+        }
+      ]
+    },
+    {
+      "id": "fast_forward_option",
+      "name": "Fast-Forward Option",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 21.1
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 37.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:yukio_hans_vorarlberna/fast_forward_option",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yukio_hans_vorarlberna/release",
+          "hint": "Complete the quest 'Yukio Hans Vorarlberna — Fullbring'."
+        }
+      ]
+    },
+    {
+      "id": "tracking_bug",
+      "name": "Tracking Bug",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 37.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:yukio_hans_vorarlberna/tracking_bug",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yukio_hans_vorarlberna/release",
+          "hint": "Complete the quest 'Yukio Hans Vorarlberna — Fullbring'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

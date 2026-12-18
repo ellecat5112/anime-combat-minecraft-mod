@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Masaki Kurosaki",
+  "hint": "Holds all of Masaki Kurosaki. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:masaki_kurosaki"
+    ],
+    "abilities": [
+      "bleach:masaki_kurosaki/hirenkyaku",
+      "bleach:masaki_kurosaki/heilig_pfeil",
+      "bleach:masaki_kurosaki/blut_vene",
+      "bleach:masaki_kurosaki/unnamed_healing_ability",
+      "bleach:masaki_kurosaki/spirit_weapon_released_strike"
+    ],
+    "modes": []
+  }
+}

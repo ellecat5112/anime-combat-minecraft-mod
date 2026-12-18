@@ -1,0 +1,175 @@
+{
+  "name": "Coyote Starrk",
+  "description": "Coyote Starrk, Primera Espada",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:coyote_starrk/trial",
+      "hint": "Complete the quest 'Coyote Starrk — Sealed'."
+    },
+    {
+      "boss": "bleach:coyote_starrk",
+      "hint": "Defeat Coyote Starrk (/function bleach:summon/coyote_starrk)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sonido",
+      "name": "Sonido",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.9
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 14,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:coyote_starrk/sonido",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:coyote_starrk/trial",
+          "hint": "Complete the quest 'Coyote Starrk — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "cero_metralleta",
+      "name": "Cero Metralleta",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 12.9
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 12,
+        "spread": 26,
+        "range": 34,
+        "knockback": 0.6,
+        "damage": 14,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:coyote_starrk/cero_metralleta",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:coyote_starrk/trial",
+          "hint": "Complete the quest 'Coyote Starrk — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "cero_starrk",
+      "name": "Cero",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 25.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 50,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:coyote_starrk/cero_starrk",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:coyote_starrk/release",
+          "hint": "Complete the quest 'Coyote Starrk — Resurreccion'."
+        }
+      ]
+    },
+    {
+      "id": "los_lobos_wolves",
+      "name": "Los Lobos: Wolf Pack",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:wolf",
+        "count": 6,
+        "duration": 300,
+        "health": 30
+      },
+      "vfx": "bleach:coyote_starrk/los_lobos_wolves",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:coyote_starrk/release",
+          "hint": "Complete the quest 'Coyote Starrk — Resurreccion'."
+        }
+      ]
+    },
+    {
+      "id": "la_manada",
+      "name": "La Manada",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 32,
+        "radius": 6,
+        "launch": 0.5,
+        "explode": 4,
+        "damage": 80,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:coyote_starrk/la_manada",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:coyote_starrk/release",
+          "hint": "Complete the quest 'Coyote Starrk — Resurreccion'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

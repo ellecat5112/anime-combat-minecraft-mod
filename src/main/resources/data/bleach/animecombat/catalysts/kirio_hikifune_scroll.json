@@ -1,0 +1,23 @@
+{
+  "name": "Soul Scroll: Kirio Hikifune",
+  "hint": "Holds all of Kirio Hikifune. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:kirio_hikifune"
+    ],
+    "abilities": [
+      "bleach:kirio_hikifune/shunpo",
+      "bleach:kirio_hikifune/hado_31_shakkaho",
+      "bleach:kirio_hikifune/zanjutsu",
+      "bleach:kirio_hikifune/reishi_enhanced_cuisine",
+      "bleach:kirio_hikifune/oken",
+      "bleach:kirio_hikifune/shikai_released_strike",
+      "bleach:kirio_hikifune/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

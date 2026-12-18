@@ -1,0 +1,13 @@
+{
+  "name": "Path of Higanbana }}",
+  "description": "Every stage of Higanbana }}: Trial.",
+  "steps": [
+    "bleach:higanbana/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

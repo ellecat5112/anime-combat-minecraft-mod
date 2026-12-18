@@ -1,0 +1,15 @@
+{
+  "name": "Path of Yoruichi Shihoin",
+  "description": "Every stage of Yoruichi Shihoin: Hakuda > Shunko > Raiju Senkei.",
+  "steps": [
+    "bleach:yoruichi_shihoin/trial",
+    "bleach:yoruichi_shihoin/release",
+    "bleach:yoruichi_shihoin/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

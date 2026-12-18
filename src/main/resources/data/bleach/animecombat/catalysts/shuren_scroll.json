@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Shuren",
+  "hint": "Holds all of Shuren. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:shuren"
+    ],
+    "abilities": [
+      "bleach:shuren/kushanada_chains",
+      "bleach:shuren/hellfire",
+      "bleach:shuren/pyromancy"
+    ],
+    "modes": []
+  }
+}

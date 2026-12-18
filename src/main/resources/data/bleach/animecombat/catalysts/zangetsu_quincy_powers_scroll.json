@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Zangetsu",
+  "hint": "Holds all of Zangetsu. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:zangetsu_quincy_powers"
+    ],
+    "abilities": [
+      "bleach:zangetsu_quincy_powers/hirenkyaku",
+      "bleach:zangetsu_quincy_powers/heilig_pfeil",
+      "bleach:zangetsu_quincy_powers/blut_vene",
+      "bleach:zangetsu_quincy_powers/blut_activation",
+      "bleach:zangetsu_quincy_powers/shadow",
+      "bleach:zangetsu_quincy_powers/spirit_weapon_released_strike"
+    ],
+    "modes": []
+  }
+}

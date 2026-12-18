@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Adjuchas Lizard",
+  "hint": "Holds all of Adjuchas Lizard. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:adjuchas_lizard"
+    ],
+    "abilities": [
+      "bleach:adjuchas_lizard/tail_sweep",
+      "bleach:adjuchas_lizard/venom",
+      "bleach:adjuchas_lizard/cero"
+    ],
+    "modes": []
+  }
+}

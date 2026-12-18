@@ -1,0 +1,211 @@
+{
+  "name": "Mayuri Kurotsuchi",
+  "description": "Mayuri Kurotsuchi, Captain of the 12th Division",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:mayuri_kurotsuchi/trial",
+      "hint": "Complete the quest 'Mayuri Kurotsuchi — Sealed'."
+    },
+    {
+      "boss": "bleach:mayuri_kurotsuchi",
+      "hint": "Defeat Mayuri Kurotsuchi (/function bleach:summon/mayuri_kurotsuchi)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "nerve_gas",
+      "name": "Nerve Gas",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 10.1
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 6,
+        "duration": 80,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "poison:6:1",
+        "damage": 6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:mayuri_kurotsuchi/nerve_gas",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:mayuri_kurotsuchi/trial",
+          "hint": "Complete the quest 'Mayuri Kurotsuchi — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "drug_upgrade",
+      "name": "Super-Human Drug",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:10:2,regeneration:10:1"
+      },
+      "vfx": "bleach:mayuri_kurotsuchi/drug_upgrade",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:mayuri_kurotsuchi/trial",
+          "hint": "Complete the quest 'Mayuri Kurotsuchi — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "rip",
+      "name": "Rip, Ashisogi Jizo",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 18.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "effects": "slowness:8:4",
+        "damage": 30,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:mayuri_kurotsuchi/rip",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:mayuri_kurotsuchi/release",
+          "hint": "Complete the quest 'Mayuri Kurotsuchi — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "paralysis",
+      "name": "Paralysis Poison",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 13.6
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 60,
+        "knockback": 1.2,
+        "effects": "slowness:8:5,weakness:8:2",
+        "damage": 16,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:mayuri_kurotsuchi/paralysis",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:mayuri_kurotsuchi/release",
+          "hint": "Complete the quest 'Mayuri Kurotsuchi — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "konjiki",
+      "name": "Konjiki Ashisogi Jizo",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:silverfish",
+        "count": 4,
+        "duration": 300,
+        "health": 40
+      },
+      "vfx": "bleach:mayuri_kurotsuchi/konjiki",
+      "tags": [
+        "category/final"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:mayuri_kurotsuchi/final",
+          "hint": "Complete the quest 'Mayuri Kurotsuchi — Bankai'."
+        }
+      ]
+    },
+    {
+      "id": "death_poison",
+      "name": "Konjiki Ashisogi Jizo: Death Mist",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 8,
+        "duration": 160,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "wither:6:2,poison:6:2",
+        "damage": 22,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:mayuri_kurotsuchi/death_poison",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:mayuri_kurotsuchi/final",
+          "hint": "Complete the quest 'Mayuri Kurotsuchi — Bankai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

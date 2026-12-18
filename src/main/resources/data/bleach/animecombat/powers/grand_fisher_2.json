@@ -1,0 +1,163 @@
+{
+  "name": "Grand Fisher",
+  "description": "Grand Fisher is a Hollow that had evaded Shinigami for 54 years and is responsible for the death of Ichigo Kurosaki's mother, Masaki Kurosaki. He later transformed into an imperfect Arrancar following his defeat at the hands of Ichigo, but was killed by Isshin Kurosaki.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:grand_fisher_2/trial",
+      "hint": "Complete the quest 'Grand Fisher — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sonido",
+      "name": "Sonido",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:grand_fisher_2/sonido",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:grand_fisher_2/trial",
+          "hint": "Complete the quest 'Grand Fisher — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "bala",
+      "name": "Bala",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:grand_fisher_2/bala",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:grand_fisher_2/trial",
+          "hint": "Complete the quest 'Grand Fisher — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:grand_fisher_2/cero",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:grand_fisher_2/trial",
+          "hint": "Complete the quest 'Grand Fisher — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "tentacles",
+      "name": "Tentacles",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 37.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:grand_fisher_2/tentacles",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:grand_fisher_2/release",
+          "hint": "Complete the quest 'Grand Fisher — Resurreccion'."
+        }
+      ]
+    },
+    {
+      "id": "transformation",
+      "name": "Transformation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:grand_fisher_2/transformation",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:grand_fisher_2/trial",
+          "hint": "Complete the quest 'Grand Fisher — Sealed'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

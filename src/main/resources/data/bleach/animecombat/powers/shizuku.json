@@ -1,0 +1,138 @@
+{
+  "name": "Shizuku",
+  "description": "The powers of the Shizuku, a Hollow.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/hollow",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:shizuku/trial",
+      "hint": "Complete the quest 'Shizuku — Hunt'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "devour",
+      "name": "Devour",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.6
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 19,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:shizuku/devour",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shizuku/trial",
+          "hint": "Complete the quest 'Shizuku — Hunt'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 21.3
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 38,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:shizuku/cero",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shizuku/release",
+          "hint": "Complete the quest 'Shizuku — Evolve'."
+        }
+      ]
+    },
+    {
+      "id": "teleportation",
+      "name": "Teleportation",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 18.9
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 31,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:shizuku/teleportation",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shizuku/release",
+          "hint": "Complete the quest 'Shizuku — Evolve'."
+        }
+      ]
+    },
+    {
+      "id": "hollowfication",
+      "name": "Hollowfication",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:shizuku/hollowfication",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shizuku/release",
+          "hint": "Complete the quest 'Shizuku — Evolve'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

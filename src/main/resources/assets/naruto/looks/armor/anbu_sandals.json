@@ -2,8 +2,8 @@
   "layers": [
     {
       "kind": "rig",
-      "rig": "naruto:rigs/armor/anbu_sandals_0",
-      "texture": "naruto:textures/look/armor/anbu_sandals_0.png",
+      "rig": "naruto:rigs/armor/anbu_sandals_3d",
+      "texture": "naruto:textures/look/armor/anbu_sandals_3d.png",
       "render": "cutout"
     }
   ]

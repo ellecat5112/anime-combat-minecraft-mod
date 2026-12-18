@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bleach:item/egg/nelliel_tu_odelschwanck_spawn_egg"
+  }
+}

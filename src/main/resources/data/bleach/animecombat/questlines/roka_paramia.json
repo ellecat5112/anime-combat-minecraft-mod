@@ -1,0 +1,14 @@
+{
+  "name": "Path of Roka Paramia",
+  "description": "Every stage of Roka Paramia: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:roka_paramia/trial",
+    "bleach:roka_paramia/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

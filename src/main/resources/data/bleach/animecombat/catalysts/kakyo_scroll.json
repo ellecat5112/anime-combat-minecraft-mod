@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Kakyō",
+  "hint": "Holds all of Kakyō. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:kakyo"
+    ],
+    "abilities": [
+      "bleach:kakyo/shunpo",
+      "bleach:kakyo/hado_31_shakkaho",
+      "bleach:kakyo/zanjutsu"
+    ],
+    "modes": []
+  }
+}

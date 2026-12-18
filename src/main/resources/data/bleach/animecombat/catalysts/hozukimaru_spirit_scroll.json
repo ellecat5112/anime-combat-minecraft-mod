@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Hōzukimaru (Spirit)",
+  "hint": "Holds all of Hōzukimaru (Spirit). Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:hozukimaru_spirit"
+    ],
+    "abilities": [
+      "bleach:hozukimaru_spirit/spirit_form",
+      "bleach:hozukimaru_spirit/spirit_blade",
+      "bleach:hozukimaru_spirit/reiatsu_explosion"
+    ],
+    "modes": []
+  }
+}

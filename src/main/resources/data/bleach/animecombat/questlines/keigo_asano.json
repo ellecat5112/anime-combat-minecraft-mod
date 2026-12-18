@@ -1,0 +1,13 @@
+{
+  "name": "Path of Keigo Asano",
+  "description": "Every stage of Keigo Asano: Trial.",
+  "steps": [
+    "bleach:keigo_asano/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

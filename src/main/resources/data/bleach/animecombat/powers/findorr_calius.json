@@ -1,0 +1,138 @@
+{
+  "name": "Findorr Calius",
+  "description": "Findorr Calius is the 24th Arrancar in Sousuke Aizen's army and one of Baraggan Louisenbairn's six Fracción.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:findorr_calius/trial",
+      "hint": "Complete the quest 'Findorr Calius — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sonido",
+      "name": "Sonido",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.0
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 23.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:findorr_calius/sonido",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:findorr_calius/trial",
+          "hint": "Complete the quest 'Findorr Calius — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "bala",
+      "name": "Bala",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.0
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 23.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:findorr_calius/bala",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:findorr_calius/trial",
+          "hint": "Complete the quest 'Findorr Calius — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.0
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 23.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:findorr_calius/cero",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:findorr_calius/trial",
+          "hint": "Complete the quest 'Findorr Calius — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "crushing_water_sphere",
+      "name": "Crushing Water Sphere",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 47.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:findorr_calius/crushing_water_sphere",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:findorr_calius/release",
+          "hint": "Complete the quest 'Findorr Calius — Resurreccion'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

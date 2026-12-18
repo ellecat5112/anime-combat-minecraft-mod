@@ -1,0 +1,197 @@
+{
+  "name": "Kenpachi Zaraki",
+  "description": "Kenpachi Zaraki, Captain of the 11th Division",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:kenpachi_zaraki/trial",
+      "hint": "Complete the quest 'Kenpachi Zaraki — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "kendo_strike",
+      "name": "Kendo: Two-Handed Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 25.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 5,
+        "chance": 0.3,
+        "crit": 2,
+        "knockback": 0.8,
+        "damage": 50,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:kenpachi_zaraki/kendo_strike",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kenpachi_zaraki/trial",
+          "hint": "Complete the quest 'Kenpachi Zaraki — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "reiatsu_flare",
+      "name": "Reiatsu Flare",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.0
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "damage": 20,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:kenpachi_zaraki/reiatsu_flare",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kenpachi_zaraki/trial",
+          "hint": "Complete the quest 'Kenpachi Zaraki — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "drink_nozarashi",
+      "name": "Drink, Nozarashi",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 32.5
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 12,
+        "count": 1,
+        "percent": 0.1,
+        "width": 2.5,
+        "knockback": 1.2,
+        "damage": 70,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:kenpachi_zaraki/drink_nozarashi",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kenpachi_zaraki/release",
+          "hint": "Complete the quest 'Kenpachi Zaraki — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "eyepatch_off",
+      "name": "Remove the Eyepatch",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:15:3,speed:12:1"
+      },
+      "vfx": "bleach:kenpachi_zaraki/eyepatch_off",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kenpachi_zaraki/release",
+          "hint": "Complete the quest 'Kenpachi Zaraki — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "kenpachi_bankai",
+      "name": "Kenpachi's Bankai",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 60,
+        "self_effects": "strength:20:4,resistance:20:1"
+      },
+      "vfx": "bleach:kenpachi_zaraki/kenpachi_bankai",
+      "tags": [
+        "category/final"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kenpachi_zaraki/final",
+          "hint": "Complete the quest 'Kenpachi Zaraki — Kenpachi's Bankai'."
+        }
+      ]
+    },
+    {
+      "id": "world_split",
+      "name": "Nozarashi: World-Splitting Slash",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 57.0,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 34,
+        "radius": 6,
+        "launch": 0.5,
+        "explode": 5,
+        "damage": 140,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:kenpachi_zaraki/world_split",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kenpachi_zaraki/final",
+          "hint": "Complete the quest 'Kenpachi Zaraki — Kenpachi's Bankai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

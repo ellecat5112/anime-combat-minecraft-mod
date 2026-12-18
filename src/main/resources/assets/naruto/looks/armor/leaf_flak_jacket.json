@@ -1,15 +1,9 @@
 {
   "layers": [
     {
-      "kind": "skin",
-      "texture": "naruto:textures/look/armor/leaf_flak_jacket_0.png",
-      "inflate": 0.34,
-      "render": "cutout"
-    },
-    {
       "kind": "rig",
-      "rig": "naruto:rigs/armor/leaf_flak_jacket_1",
-      "texture": "naruto:textures/look/armor/leaf_flak_jacket_1.png",
+      "rig": "naruto:rigs/armor/leaf_flak_jacket_3d",
+      "texture": "naruto:textures/look/armor/leaf_flak_jacket_3d.png",
       "render": "cutout"
     }
   ]

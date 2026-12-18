@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Ririn",
+  "hint": "Holds all of Ririn. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:ririn"
+    ],
+    "abilities": [
+      "bleach:ririn/enhanced_leap",
+      "bleach:ririn/mod_soul_kick",
+      "bleach:ririn/illusions",
+      "bleach:ririn/advanced_reishi_sensors"
+    ],
+    "modes": []
+  }
+}

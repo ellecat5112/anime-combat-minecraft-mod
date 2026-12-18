@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Kūgo Ginjō",
+  "hint": "Holds all of Kūgo Ginjō. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:kugo_ginjo"
+    ],
+    "abilities": [
+      "bleach:kugo_ginjo/bringer_light",
+      "bleach:kugo_ginjo/fullbring_strike",
+      "bleach:kugo_ginjo/energy_blade",
+      "bleach:kugo_ginjo/fullbring_absorption",
+      "bleach:kugo_ginjo/ability_replication",
+      "bleach:kugo_ginjo/fullbring_transference"
+    ],
+    "modes": []
+  }
+}

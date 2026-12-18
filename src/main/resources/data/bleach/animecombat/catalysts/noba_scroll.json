@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Noba",
+  "hint": "Holds all of Noba. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:noba"
+    ],
+    "abilities": [
+      "bleach:noba/enhanced_leap",
+      "bleach:noba/mod_soul_kick",
+      "bleach:noba/advanced_reishi_sensors",
+      "bleach:noba/teleportation"
+    ],
+    "modes": []
+  }
+}

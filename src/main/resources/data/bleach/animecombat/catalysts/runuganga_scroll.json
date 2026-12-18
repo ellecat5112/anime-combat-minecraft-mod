@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Runuganga",
+  "hint": "Holds all of Runuganga. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:runuganga"
+    ],
+    "abilities": [
+      "bleach:runuganga/devour",
+      "bleach:runuganga/cero",
+      "bleach:runuganga/unhinged_jaw",
+      "bleach:runuganga/multiple_bodies"
+    ],
+    "modes": []
+  }
+}

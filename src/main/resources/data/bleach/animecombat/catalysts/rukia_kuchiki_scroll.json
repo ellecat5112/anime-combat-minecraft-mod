@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Rukia Kuchiki",
+  "hint": "Holds all of Rukia Kuchiki. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:rukia_kuchiki"
+    ],
+    "abilities": [
+      "bleach:rukia_kuchiki/hado_33",
+      "bleach:rukia_kuchiki/bakudo_61",
+      "bleach:rukia_kuchiki/tsukishiro",
+      "bleach:rukia_kuchiki/hakuren",
+      "bleach:rukia_kuchiki/shirafune",
+      "bleach:rukia_kuchiki/absolute_zero"
+    ],
+    "modes": []
+  }
+}

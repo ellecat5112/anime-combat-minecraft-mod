@@ -1,0 +1,15 @@
+{
+  "name": "Path of Renji Abarai",
+  "description": "Every stage of Renji Abarai: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:renji_abarai/trial",
+    "bleach:renji_abarai/release",
+    "bleach:renji_abarai/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

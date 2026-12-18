@@ -1,0 +1,137 @@
+{
+  "name": "Nirgge Parduoc",
+  "description": "Nirgge Parduoc is the 27th Arrancar in Sousuke Aizen's army and one of Baraggan Louisenbairn's six Fracción.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:nirgge_parduoc/trial",
+      "hint": "Complete the quest 'Nirgge Parduoc — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sonido",
+      "name": "Sonido",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:nirgge_parduoc/sonido",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:nirgge_parduoc/trial",
+          "hint": "Complete the quest 'Nirgge Parduoc — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "bala",
+      "name": "Bala",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:nirgge_parduoc/bala",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:nirgge_parduoc/trial",
+          "hint": "Complete the quest 'Nirgge Parduoc — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:nirgge_parduoc/cero",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:nirgge_parduoc/trial",
+          "hint": "Complete the quest 'Nirgge Parduoc — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "extendable_trunk",
+      "name": "Extendable Trunk",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:freeze_frame",
+      "params": {
+        "range": 10,
+        "duration": 40,
+        "freeze_seconds": 4,
+        "damage": 37.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:nirgge_parduoc/extendable_trunk",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:nirgge_parduoc/release",
+          "hint": "Complete the quest 'Nirgge Parduoc — Resurreccion'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Tobiume (Spirit)",
+  "description": "Every stage of Tobiume (Spirit): Trial.",
+  "steps": [
+    "bleach:tobiume_spirit/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

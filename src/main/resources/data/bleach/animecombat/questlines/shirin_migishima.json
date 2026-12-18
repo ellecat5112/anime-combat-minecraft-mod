@@ -1,0 +1,15 @@
+{
+  "name": "Path of Shirin Migishima",
+  "description": "Every stage of Shirin Migishima: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:shirin_migishima/trial",
+    "bleach:shirin_migishima/release",
+    "bleach:shirin_migishima/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

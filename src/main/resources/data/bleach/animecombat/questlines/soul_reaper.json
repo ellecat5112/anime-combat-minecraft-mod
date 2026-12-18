@@ -1,0 +1,14 @@
+{
+  "name": "Path of Soul Reaper",
+  "description": "Every stage of Soul Reaper: Asauchi > Shikai.",
+  "steps": [
+    "bleach:soul_reaper/trial",
+    "bleach:soul_reaper/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

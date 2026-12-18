@@ -1,0 +1,14 @@
+{
+  "name": "Path of Lumina and Verona",
+  "description": "Every stage of Lumina and Verona: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:lumina_and_verona/trial",
+    "bleach:lumina_and_verona/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

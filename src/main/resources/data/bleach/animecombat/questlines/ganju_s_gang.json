@@ -1,0 +1,13 @@
+{
+  "name": "Path of Kenji Yamashita 'Top'",
+  "description": "Every stage of Kenji Yamashita 'Top': Trial.",
+  "steps": [
+    "bleach:ganju_s_gang/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

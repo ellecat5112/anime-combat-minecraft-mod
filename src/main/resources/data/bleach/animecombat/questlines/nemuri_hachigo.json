@@ -1,0 +1,13 @@
+{
+  "name": "Path of Nemuri Hachigō",
+  "description": "Every stage of Nemuri Hachigō: Trial.",
+  "steps": [
+    "bleach:nemuri_hachigo/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

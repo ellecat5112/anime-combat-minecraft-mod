@@ -1,0 +1,131 @@
+{
+  "name": "Jin Kariya",
+  "description": "Jin Kariya",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:jin_kariya/trial",
+      "hint": "Complete the quest 'Jin Kariya — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "doll_strike",
+      "name": "Doll Strike",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:jin_kariya/doll_strike",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:jin_kariya/trial",
+          "hint": "Complete the quest 'Jin Kariya — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "soul_absorption",
+      "name": "Soul Absorption",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "lifesteal": 0.6,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:jin_kariya/soul_absorption",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:jin_kariya/trial",
+          "hint": "Complete the quest 'Jin Kariya — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "reishi_absorption",
+      "name": "Reishi Absorption",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "bleach:jin_kariya/reishi_absorption",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:jin_kariya/trial",
+          "hint": "Complete the quest 'Jin Kariya — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "wind_barrier",
+      "name": "Wind Barrier",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 120,
+        "radius": 3.5,
+        "absorption": 20
+      },
+      "vfx": "bleach:jin_kariya/wind_barrier",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:jin_kariya/trial",
+          "hint": "Complete the quest 'Jin Kariya — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

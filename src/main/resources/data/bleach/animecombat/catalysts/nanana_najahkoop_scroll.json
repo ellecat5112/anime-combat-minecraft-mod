@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: NaNaNa Najahkoop",
+  "hint": "Holds all of NaNaNa Najahkoop. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:nanana_najahkoop"
+    ],
+    "abilities": [
+      "bleach:nanana_najahkoop/hirenkyaku",
+      "bleach:nanana_najahkoop/heilig_pfeil",
+      "bleach:nanana_najahkoop/blut_vene",
+      "bleach:nanana_najahkoop/flight"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Shaz Domino",
+  "hint": "Holds all of Shaz Domino. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:shaz_domino"
+    ],
+    "abilities": [
+      "bleach:shaz_domino/hirenkyaku",
+      "bleach:shaz_domino/heilig_pfeil",
+      "bleach:shaz_domino/blut_vene",
+      "bleach:shaz_domino/reishi_knives"
+    ],
+    "modes": []
+  }
+}

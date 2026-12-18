@@ -1,0 +1,165 @@
+{
+  "name": "White",
+  "description": "The powers of the White, a Hollow.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/hollow",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:white/trial",
+      "hint": "Complete the quest 'White — Hunt'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "devour",
+      "name": "Devour",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.6
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 19,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:white/devour",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:white/trial",
+          "hint": "Complete the quest 'White — Hunt'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 21.3
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 38,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:white/cero",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:white/release",
+          "hint": "Complete the quest 'White — Evolve'."
+        }
+      ]
+    },
+    {
+      "id": "combat_empowerment",
+      "name": "Combat Empowerment",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:white/combat_empowerment",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:white/release",
+          "hint": "Complete the quest 'White — Evolve'."
+        }
+      ]
+    },
+    {
+      "id": "self_destruct_mechanism",
+      "name": "Self-Destruct Mechanism",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 18.9
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "explode": 2,
+        "damage": 31,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:white/self_destruct_mechanism",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:white/release",
+          "hint": "Complete the quest 'White — Evolve'."
+        }
+      ]
+    },
+    {
+      "id": "hollowfication_venom",
+      "name": "Hollowfication Venom",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:white/hollowfication_venom",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:white/release",
+          "hint": "Complete the quest 'White — Evolve'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

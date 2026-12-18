@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Choe Neng Poww",
+  "hint": "Holds all of Choe Neng Poww. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:choe_neng_poww"
+    ],
+    "abilities": [
+      "bleach:choe_neng_poww/sonido",
+      "bleach:choe_neng_poww/bala",
+      "bleach:choe_neng_poww/cero",
+      "bleach:choe_neng_poww/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Mayuri Kurotsuchi",
+  "hint": "Holds all of Mayuri Kurotsuchi. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:mayuri_kurotsuchi"
+    ],
+    "abilities": [
+      "bleach:mayuri_kurotsuchi/nerve_gas",
+      "bleach:mayuri_kurotsuchi/drug_upgrade",
+      "bleach:mayuri_kurotsuchi/rip",
+      "bleach:mayuri_kurotsuchi/paralysis",
+      "bleach:mayuri_kurotsuchi/konjiki",
+      "bleach:mayuri_kurotsuchi/death_poison"
+    ],
+    "modes": []
+  }
+}

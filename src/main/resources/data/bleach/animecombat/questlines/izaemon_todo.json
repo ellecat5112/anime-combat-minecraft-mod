@@ -1,0 +1,13 @@
+{
+  "name": "Path of Izaemon Tōdō",
+  "description": "Every stage of Izaemon Tōdō: Trial.",
+  "steps": [
+    "bleach:izaemon_todo/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

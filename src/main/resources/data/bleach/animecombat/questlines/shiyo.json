@@ -1,0 +1,13 @@
+{
+  "name": "Path of Shiyo",
+  "description": "Every stage of Shiyo: Trial.",
+  "steps": [
+    "bleach:shiyo/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

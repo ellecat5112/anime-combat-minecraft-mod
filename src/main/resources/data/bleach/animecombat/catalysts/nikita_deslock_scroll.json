@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Nikita Deslock",
+  "hint": "Holds all of Nikita Deslock. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:nikita_deslock"
+    ],
+    "abilities": [
+      "bleach:nikita_deslock/hirenkyaku",
+      "bleach:nikita_deslock/heilig_pfeil",
+      "bleach:nikita_deslock/blut_vene",
+      "bleach:nikita_deslock/reishi_rifle"
+    ],
+    "modes": []
+  }
+}

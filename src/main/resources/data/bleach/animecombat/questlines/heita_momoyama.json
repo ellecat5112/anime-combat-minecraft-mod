@@ -1,0 +1,13 @@
+{
+  "name": "Path of Heita Momoyama",
+  "description": "Every stage of Heita Momoyama: Trial.",
+  "steps": [
+    "bleach:heita_momoyama/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

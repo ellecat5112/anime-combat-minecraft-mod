@@ -1,0 +1,13 @@
+{
+  "name": "Path of Shinta Seko",
+  "description": "Every stage of Shinta Seko: Trial.",
+  "steps": [
+    "bleach:shinta_seko/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

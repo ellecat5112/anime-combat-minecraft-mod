@@ -1,0 +1,13 @@
+{
+  "name": "Path of Gō Koga",
+  "description": "Every stage of Gō Koga: Trial.",
+  "steps": [
+    "bleach:go_koga/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

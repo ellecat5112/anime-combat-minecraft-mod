@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Suzumebachi (Spirit)",
+  "hint": "Holds all of Suzumebachi (Spirit). Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:suzumebachi_spirit"
+    ],
+    "abilities": [
+      "bleach:suzumebachi_spirit/spirit_form",
+      "bleach:suzumebachi_spirit/spirit_blade",
+      "bleach:suzumebachi_spirit/flight"
+    ],
+    "modes": []
+  }
+}

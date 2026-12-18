@@ -2,8 +2,8 @@
   "layers": [
     {
       "kind": "rig",
-      "rig": "fma:rigs/armor/northern_wall_cap_0",
-      "texture": "fma:textures/look/armor/northern_wall_cap_0.png",
+      "rig": "fma:rigs/armor/northern_wall_cap_3d",
+      "texture": "fma:textures/look/armor/northern_wall_cap_3d.png",
       "render": "cutout"
     }
   ]

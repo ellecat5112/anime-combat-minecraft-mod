@@ -1,0 +1,12 @@
+{
+  "name": "Vasto Lorde",
+  "description": "The powers of the Vasto Lorde, a Hollow.",
+  "entity": "bleach:vasto_lorde",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

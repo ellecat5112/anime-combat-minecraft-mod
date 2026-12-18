@@ -1,0 +1,14 @@
+{
+  "name": "Path of Dondochakka Birstanne",
+  "description": "Every stage of Dondochakka Birstanne: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:dondochakka_birstanne/trial",
+    "bleach:dondochakka_birstanne/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

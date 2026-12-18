@@ -1,0 +1,15 @@
+{
+  "name": "Path of Kazui Kurosaki",
+  "description": "Every stage of Kazui Kurosaki: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:kazui_kurosaki/trial",
+    "bleach:kazui_kurosaki/release",
+    "bleach:kazui_kurosaki/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

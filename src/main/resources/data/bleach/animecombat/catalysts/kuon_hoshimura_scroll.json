@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Kuon Hoshimura",
+  "hint": "Holds all of Kuon Hoshimura. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:kuon_hoshimura"
+    ],
+    "abilities": [
+      "bleach:kuon_hoshimura/shunpo",
+      "bleach:kuon_hoshimura/hado_31_shakkaho",
+      "bleach:kuon_hoshimura/zanjutsu",
+      "bleach:kuon_hoshimura/shikai_released_strike",
+      "bleach:kuon_hoshimura/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

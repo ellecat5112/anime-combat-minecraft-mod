@@ -1,0 +1,79 @@
+{
+  "name": "Cain",
+  "description": "Cain",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:cain/trial",
+      "hint": "Complete the quest 'Cain — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "doll_strike",
+      "name": "Doll Strike",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:cain/doll_strike",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:cain/trial",
+          "hint": "Complete the quest 'Cain — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "soul_absorption",
+      "name": "Soul Absorption",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "lifesteal": 0.6,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:cain/soul_absorption",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:cain/trial",
+          "hint": "Complete the quest 'Cain — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

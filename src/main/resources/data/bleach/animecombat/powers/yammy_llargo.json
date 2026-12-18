@@ -1,0 +1,144 @@
+{
+  "name": "Yammy Llargo",
+  "description": "Yammy Llargo, Decima (Cero) Espada",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:yammy_llargo/trial",
+      "hint": "Complete the quest 'Yammy Llargo — Sealed'."
+    },
+    {
+      "boss": "bleach:yammy_llargo",
+      "hint": "Defeat Yammy Llargo (/function bleach:summon/yammy_llargo)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "bala",
+      "name": "Bala",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.1
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "knockback": 1.6,
+        "damage": 26,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:yammy_llargo/bala",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yammy_llargo/trial",
+          "hint": "Complete the quest 'Yammy Llargo — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "cero_yammy",
+      "name": "Cero",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 24.1
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 38,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 46,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:yammy_llargo/cero_yammy",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yammy_llargo/trial",
+          "hint": "Complete the quest 'Yammy Llargo — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "rage_stomp",
+      "name": "Ira: Rage Stomp",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 29.0
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 8,
+        "radius": 7,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:yammy_llargo/rage_stomp",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yammy_llargo/release",
+          "hint": "Complete the quest 'Yammy Llargo — Resurreccion'."
+        }
+      ]
+    },
+    {
+      "id": "ira_rampage",
+      "name": "Ira: Zero Espada Rampage",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 7,
+        "launch": 0.5,
+        "explode": 4,
+        "damage": 100,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:yammy_llargo/ira_rampage",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yammy_llargo/release",
+          "hint": "Complete the quest 'Yammy Llargo — Resurreccion'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

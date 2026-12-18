@@ -1,0 +1,234 @@
+{
+  "name": "Ōetsu Nimaiya",
+  "description": "Ōetsu Nimaiya",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:oetsu_nimaiya/trial",
+      "hint": "Complete the quest 'Ōetsu Nimaiya — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shunpo",
+      "name": "Shunpo",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 18.7
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 30.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:oetsu_nimaiya/shunpo",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:oetsu_nimaiya/trial",
+          "hint": "Complete the quest 'Ōetsu Nimaiya — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "hado_31_shakkaho",
+      "name": "Hado #31: Shakkaho",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 18.7
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "fire_seconds": 2,
+        "damage": 30.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:oetsu_nimaiya/hado_31_shakkaho",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:oetsu_nimaiya/trial",
+          "hint": "Complete the quest 'Ōetsu Nimaiya — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "zanjutsu",
+      "name": "Zanjutsu",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 18.7
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 30.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:oetsu_nimaiya/zanjutsu",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:oetsu_nimaiya/trial",
+          "hint": "Complete the quest 'Ōetsu Nimaiya — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "oken",
+      "name": "Ōken",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 20.9
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 37.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:oetsu_nimaiya/oken",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:oetsu_nimaiya/trial",
+          "hint": "Complete the quest 'Ōetsu Nimaiya — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "bilingual",
+      "name": "Bilingual",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 20.9
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 37.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:oetsu_nimaiya/bilingual",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:oetsu_nimaiya/trial",
+          "hint": "Complete the quest 'Ōetsu Nimaiya — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "shikai_released_strike",
+      "name": "Shikai: Released Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 39.1
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 88.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:oetsu_nimaiya/shikai_released_strike",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:oetsu_nimaiya/release",
+          "hint": "Complete the quest 'Ōetsu Nimaiya — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "bankai_released_strike",
+      "name": "Bankai: Released Strike",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 118.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:oetsu_nimaiya/bankai_released_strike",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:oetsu_nimaiya/final",
+          "hint": "Complete the quest 'Ōetsu Nimaiya — Bankai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

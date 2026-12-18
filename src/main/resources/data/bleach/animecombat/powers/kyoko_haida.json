@@ -1,0 +1,134 @@
+{
+  "name": "Kyōko Haida",
+  "description": "Kyōko Haida is a new student who transfers into Karakura High School during the events of the Tōjū Campaign.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:kyoko_haida/trial",
+      "hint": "Complete the quest 'Kyōko Haida — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "spirit_awareness",
+      "name": "Spirit Awareness",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:8:0"
+      },
+      "vfx": "bleach:kyoko_haida/spirit_awareness",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kyoko_haida/trial",
+          "hint": "Complete the quest 'Kyōko Haida — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "desperate_punch",
+      "name": "Desperate Punch",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:kyoko_haida/desperate_punch",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kyoko_haida/trial",
+          "hint": "Complete the quest 'Kyōko Haida — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "psychic_power",
+      "name": "Psychic Power",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:kyoko_haida/psychic_power",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kyoko_haida/trial",
+          "hint": "Complete the quest 'Kyōko Haida — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "possession",
+      "name": "Possession",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 16.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:kyoko_haida/possession",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kyoko_haida/trial",
+          "hint": "Complete the quest 'Kyōko Haida — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

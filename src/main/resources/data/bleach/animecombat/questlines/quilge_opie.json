@@ -1,0 +1,15 @@
+{
+  "name": "Path of Quilge Opie",
+  "description": "Every stage of Quilge Opie: Quincy Cross > Spirit Weapon > Vollstandig.",
+  "steps": [
+    "bleach:quilge_opie/trial",
+    "bleach:quilge_opie/release",
+    "bleach:quilge_opie/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

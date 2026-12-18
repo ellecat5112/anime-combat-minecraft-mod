@@ -1,0 +1,202 @@
+{
+  "name": "Renji Abarai",
+  "description": "Renji Abarai, Lieutenant of the 6th Division",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:renji_abarai/trial",
+      "hint": "Complete the quest 'Renji Abarai — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "zanjutsu",
+      "name": "Zanjutsu Rush",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 13.6
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 8,
+        "knockback": 1.2,
+        "damage": 16,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:renji_abarai/zanjutsu",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:renji_abarai/trial",
+          "hint": "Complete the quest 'Renji Abarai — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "hado_31",
+      "name": "Hado #31: Shakkaho",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 13.6
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "fire_seconds": 3,
+        "damage": 16,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:renji_abarai/hado_31",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:renji_abarai/trial",
+          "hint": "Complete the quest 'Renji Abarai — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "higa_zekko",
+      "name": "Higa Zekko",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 11.5
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 30,
+        "range": 20,
+        "knockback": 0.6,
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:renji_abarai/higa_zekko",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:renji_abarai/release",
+          "hint": "Complete the quest 'Renji Abarai — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "snake_lash",
+      "name": "Zabimaru Lash",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 16.4
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 10,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1.4,
+        "knockback": 1.2,
+        "damage": 24,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:renji_abarai/snake_lash",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:renji_abarai/release",
+          "hint": "Complete the quest 'Renji Abarai — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "hikotsu_taiho",
+      "name": "Hikotsu Taiho",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 29.0
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 1.4,
+        "pierce": 1,
+        "explode": 2,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:renji_abarai/hikotsu_taiho",
+      "tags": [
+        "category/final"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:renji_abarai/final",
+          "hint": "Complete the quest 'Renji Abarai — Bankai'."
+        }
+      ]
+    },
+    {
+      "id": "soo_crush",
+      "name": "Soo Zabimaru: Jaw Crush",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.4,
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:renji_abarai/soo_crush",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:renji_abarai/final",
+          "hint": "Complete the quest 'Renji Abarai — Bankai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

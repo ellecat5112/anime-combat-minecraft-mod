@@ -1,0 +1,12 @@
+{
+  "name": "Szayelaporro Granz",
+  "description": "Szayelaporro Granz, Octava Espada",
+  "entity": "bleach:szayelaporro_granz",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

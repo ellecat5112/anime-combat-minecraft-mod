@@ -1,0 +1,13 @@
+{
+  "name": "Path of Cain",
+  "description": "Every stage of Cain: Trial.",
+  "steps": [
+    "bleach:cain/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Stem Whipper",
+  "description": "Every stage of Stem Whipper: Hunt > Evolve.",
+  "steps": [
+    "bleach:stem_whipper/trial",
+    "bleach:stem_whipper/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

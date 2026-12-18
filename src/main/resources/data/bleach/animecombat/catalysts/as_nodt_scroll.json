@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Äs Nödt",
+  "hint": "Holds all of Äs Nödt. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:as_nodt"
+    ],
+    "abilities": [
+      "bleach:as_nodt/hirenkyaku",
+      "bleach:as_nodt/heilig_pfeil",
+      "bleach:as_nodt/blut_vene",
+      "bleach:as_nodt/reishi_thorns",
+      "bleach:as_nodt/the_fear",
+      "bleach:as_nodt/transformation"
+    ],
+    "modes": []
+  }
+}

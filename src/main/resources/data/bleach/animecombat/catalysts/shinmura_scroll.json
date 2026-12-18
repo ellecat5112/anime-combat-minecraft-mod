@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Shinmura",
+  "hint": "Holds all of Shinmura. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:shinmura"
+    ],
+    "abilities": [
+      "bleach:shinmura/spirit_awareness",
+      "bleach:shinmura/desperate_punch"
+    ],
+    "modes": []
+  }
+}

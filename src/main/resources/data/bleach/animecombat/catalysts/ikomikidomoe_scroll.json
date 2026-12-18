@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Ikomikidomoe",
+  "hint": "Holds all of Ikomikidomoe. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:ikomikidomoe"
+    ],
+    "abilities": [
+      "bleach:ikomikidomoe/devour",
+      "bleach:ikomikidomoe/cero",
+      "bleach:ikomikidomoe/infinite_evolution",
+      "bleach:ikomikidomoe/purification_resistance",
+      "bleach:ikomikidomoe/hollow_spawning"
+    ],
+    "modes": []
+  }
+}

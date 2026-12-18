@@ -1,0 +1,13 @@
+{
+  "name": "Path of Andou Daniel",
+  "description": "Every stage of Andou Daniel: Trial.",
+  "steps": [
+    "bleach:andou_daniel/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

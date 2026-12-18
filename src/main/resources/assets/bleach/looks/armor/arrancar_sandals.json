@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "bleach:rigs/armor/arrancar_sandals_3d",
+      "texture": "bleach:textures/look/armor/arrancar_sandals_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

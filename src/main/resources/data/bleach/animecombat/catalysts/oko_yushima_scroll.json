@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Ōko Yushima",
+  "hint": "Holds all of Ōko Yushima. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:oko_yushima"
+    ],
+    "abilities": [
+      "bleach:oko_yushima/shunpo",
+      "bleach:oko_yushima/hado_31_shakkaho",
+      "bleach:oko_yushima/zanjutsu",
+      "bleach:oko_yushima/portal_generation"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "name": "Genryusai Shigekuni Yamamoto",
+  "description": "Captain-Commander Yamamoto, 1st Division",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:genryusai_yamamoto/trial",
+      "hint": "Complete the quest 'Genryusai Shigekuni Yamamoto — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "ikkotsu",
+      "name": "Ikkotsu",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 25.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "chance": 0.3,
+        "crit": 2,
+        "knockback": 0.8,
+        "damage": 50,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:genryusai_yamamoto/ikkotsu",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:genryusai_yamamoto/trial",
+          "hint": "Complete the quest 'Genryusai Shigekuni Yamamoto — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "hado_96",
+      "name": "Hado #96: Itto Kaso",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 29.0
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 30,
+        "width": 1.2,
+        "pierce": 1,
+        "fire_seconds": 8,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:genryusai_yamamoto/hado_96",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:genryusai_yamamoto/trial",
+          "hint": "Complete the quest 'Genryusai Shigekuni Yamamoto — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "jokaku_enjo",
+      "name": "Jokaku Enjo",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 12.2
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 7,
+        "duration": 120,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "fire_seconds": 4,
+        "damage": 12,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:genryusai_yamamoto/jokaku_enjo",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:genryusai_yamamoto/release",
+          "hint": "Complete the quest 'Genryusai Shigekuni Yamamoto — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "ennetsu_jigoku",
+      "name": "Ennetsu Jigoku",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 18.5
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "pillar",
+        "range": 20,
+        "height": 8,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:magma_block",
+        "fire_seconds": 6,
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:genryusai_yamamoto/ennetsu_jigoku",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:genryusai_yamamoto/release",
+          "hint": "Complete the quest 'Genryusai Shigekuni Yamamoto — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "nadegiri",
+      "name": "Ryujin Jakka: Nadegiri",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 23.8
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 12,
+        "count": 1,
+        "percent": 0.1,
+        "width": 2,
+        "knockback": 1.2,
+        "damage": 45,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:genryusai_yamamoto/nadegiri",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:genryusai_yamamoto/release",
+          "hint": "Complete the quest 'Genryusai Shigekuni Yamamoto — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "kyokujitsujin",
+      "name": "Zanka no Tachi, East: Kyokujitsujin",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "stamina": 39.5
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 10,
+        "count": 1,
+        "percent": 0.1,
+        "width": 0.6,
+        "knockback": 1.2,
+        "damage": 90,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:genryusai_yamamoto/kyokujitsujin",
+      "tags": [
+        "category/final"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:genryusai_yamamoto/final",
+          "hint": "Complete the quest 'Genryusai Shigekuni Yamamoto — Bankai'."
+        }
+      ]
+    },
+    {
+      "id": "zanka_no_tachi",
+      "name": "Zanka no Tachi, North: Tenchi Kaijin",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 3600,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 10,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 400,
+        "barrier": 1,
+        "block": "minecraft:blackstone",
+        "fire_seconds": 10,
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:genryusai_yamamoto/zanka_no_tachi",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:genryusai_yamamoto/final",
+          "hint": "Complete the quest 'Genryusai Shigekuni Yamamoto — Bankai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

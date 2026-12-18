@@ -1,0 +1,13 @@
+{
+  "name": "Path of Arrancar Numeros",
+  "description": "Every stage of Arrancar Numeros: Sealed.",
+  "steps": [
+    "bleach:arrancar_numeros/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

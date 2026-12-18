@@ -1,0 +1,82 @@
+{
+  "name": "Fishbone D",
+  "description": "The powers of the Fishbone D, a Hollow.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/hollow",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:fishbone_d/trial",
+      "hint": "Complete the quest 'Fishbone D — Hunt'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "crush",
+      "name": "Crushing Grip",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.4
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 24,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:fishbone_d/crush",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:fishbone_d/trial",
+          "hint": "Complete the quest 'Fishbone D — Hunt'."
+        }
+      ]
+    },
+    {
+      "id": "ground_pound",
+      "name": "Ground Pound",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 8,
+        "radius": 5,
+        "damage": 30,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:fishbone_d/ground_pound",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:fishbone_d/release",
+          "hint": "Complete the quest 'Fishbone D — Evolve'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Yhwach",
+  "hint": "Holds all of Yhwach. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:yhwach"
+    ],
+    "abilities": [
+      "bleach:yhwach/heilig_pfeil_y",
+      "bleach:yhwach/blut_vene",
+      "bleach:yhwach/auswahlen",
+      "bleach:yhwach/the_almighty"
+    ],
+    "modes": []
+  }
+}

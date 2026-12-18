@@ -1,0 +1,153 @@
+{
+  "name": "Baraggan Louisenbairn",
+  "description": "Baraggan Louisenbairn, Segunda Espada",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:baraggan_louisenbairn/trial",
+      "hint": "Complete the quest 'Baraggan Louisenbairn — Sealed'."
+    },
+    {
+      "boss": "bleach:baraggan_louisenbairn",
+      "hint": "Defeat Baraggan Louisenbairn (/function bleach:summon/baraggan_louisenbairn)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "cero_bara",
+      "name": "Cero",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 22.0
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 36,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:baraggan_louisenbairn/cero_bara",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:baraggan_louisenbairn/trial",
+          "hint": "Complete the quest 'Baraggan Louisenbairn — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "respira",
+      "name": "Respira",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15.0
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 8,
+        "duration": 120,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "wither:6:2,weakness:6:2",
+        "damage": 20,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:baraggan_louisenbairn/respira",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:baraggan_louisenbairn/release",
+          "hint": "Complete the quest 'Baraggan Louisenbairn — Resurreccion'."
+        }
+      ]
+    },
+    {
+      "id": "gran_caida",
+      "name": "Gran Caida",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 29.0
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 8,
+        "radius": 6,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:baraggan_louisenbairn/gran_caida",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:baraggan_louisenbairn/release",
+          "hint": "Complete the quest 'Baraggan Louisenbairn — Resurreccion'."
+        }
+      ]
+    },
+    {
+      "id": "senescencia",
+      "name": "Senescencia: Domain of Rot",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 3600,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 10,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 400,
+        "barrier": 1,
+        "block": "minecraft:soul_sand",
+        "effects": "wither:5:2",
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:baraggan_louisenbairn/senescencia",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:baraggan_louisenbairn/release",
+          "hint": "Complete the quest 'Baraggan Louisenbairn — Resurreccion'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

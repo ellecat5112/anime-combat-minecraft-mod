@@ -1,0 +1,50 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.blaze.shoot",
+      "volume": 1.0,
+      "pitch": 1.1,
+      "pitch_variance": 0.1
+    },
+    {
+      "type": "projectile",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.4,
+        0
+      ],
+      "speed": 5.0,
+      "lifetime": 6,
+      "head_particle": "minecraft:end_rod",
+      "trail_particle": "minecraft:electric_spark",
+      "trail_density": 2,
+      "size": 0.35,
+      "color": "#5A3A22"
+    },
+    {
+      "type": "burst",
+      "anchor": "target",
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:crit",
+      "count": 8,
+      "spread": 0.6,
+      "speed": 0.15,
+      "color": "#E01020"
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.15,
+      "shake_ticks": 4,
+      "fov_punch": 0.02,
+      "radius": 14
+    }
+  ]
+}

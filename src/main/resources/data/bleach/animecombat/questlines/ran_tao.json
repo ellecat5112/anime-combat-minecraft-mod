@@ -1,0 +1,13 @@
+{
+  "name": "Path of Ran'Tao",
+  "description": "Every stage of Ran'Tao: Trial.",
+  "steps": [
+    "bleach:ran_tao/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

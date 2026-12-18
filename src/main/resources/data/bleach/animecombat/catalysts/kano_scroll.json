@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Kanō",
+  "hint": "Holds all of Kanō. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:kano"
+    ],
+    "abilities": [
+      "bleach:kano/shunpo",
+      "bleach:kano/hado_31_shakkaho",
+      "bleach:kano/zanjutsu"
+    ],
+    "modes": []
+  }
+}

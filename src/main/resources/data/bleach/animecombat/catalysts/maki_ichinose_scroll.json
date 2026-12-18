@@ -1,0 +1,23 @@
+{
+  "name": "Soul Scroll: Maki Ichinose",
+  "hint": "Holds all of Maki Ichinose. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:maki_ichinose"
+    ],
+    "abilities": [
+      "bleach:maki_ichinose/shunpo",
+      "bleach:maki_ichinose/hado_31_shakkaho",
+      "bleach:maki_ichinose/zanjutsu",
+      "bleach:maki_ichinose/invisibility",
+      "bleach:maki_ichinose/blinding_light",
+      "bleach:maki_ichinose/brilliant_void",
+      "bleach:maki_ichinose/blade_of_light"
+    ],
+    "modes": []
+  }
+}

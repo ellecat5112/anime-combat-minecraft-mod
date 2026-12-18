@@ -1,0 +1,25 @@
+{
+  "name": "Soul Scroll: Pernida Parnkgjas",
+  "hint": "Holds all of Pernida Parnkgjas. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:pernida_parnkgjas"
+    ],
+    "abilities": [
+      "bleach:pernida_parnkgjas/hirenkyaku",
+      "bleach:pernida_parnkgjas/heilig_pfeil",
+      "bleach:pernida_parnkgjas/blut_vene",
+      "bleach:pernida_parnkgjas/limb_occupancy",
+      "bleach:pernida_parnkgjas/precognitive_immunity",
+      "bleach:pernida_parnkgjas/evolution_governance",
+      "bleach:pernida_parnkgjas/adaptive_replication",
+      "bleach:pernida_parnkgjas/organic_evolution",
+      "bleach:pernida_parnkgjas/self_replication"
+    ],
+    "modes": []
+  }
+}

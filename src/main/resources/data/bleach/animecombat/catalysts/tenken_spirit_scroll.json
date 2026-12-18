@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Tenken (Spirit)",
+  "hint": "Holds all of Tenken (Spirit). Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:tenken_spirit"
+    ],
+    "abilities": [
+      "bleach:tenken_spirit/spirit_form",
+      "bleach:tenken_spirit/spirit_blade",
+      "bleach:tenken_spirit/fire_generation",
+      "bleach:tenken_spirit/energy_wave"
+    ],
+    "modes": []
+  }
+}

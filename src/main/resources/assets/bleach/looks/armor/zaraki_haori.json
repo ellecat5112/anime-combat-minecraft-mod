@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "bleach:rigs/armor/zaraki_haori_3d",
+      "texture": "bleach:textures/look/armor/zaraki_haori_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

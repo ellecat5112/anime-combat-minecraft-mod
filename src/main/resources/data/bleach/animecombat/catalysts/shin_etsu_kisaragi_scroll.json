@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Shin'etsu Kisaragi",
+  "hint": "Holds all of Shin'etsu Kisaragi. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:shin_etsu_kisaragi"
+    ],
+    "abilities": [
+      "bleach:shin_etsu_kisaragi/shunpo",
+      "bleach:shin_etsu_kisaragi/hado_31_shakkaho",
+      "bleach:shin_etsu_kisaragi/zanjutsu"
+    ],
+    "modes": []
+  }
+}

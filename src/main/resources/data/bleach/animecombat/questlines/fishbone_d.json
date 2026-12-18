@@ -1,0 +1,14 @@
+{
+  "name": "Path of Fishbone D",
+  "description": "Every stage of Fishbone D: Hunt > Evolve.",
+  "steps": [
+    "bleach:fishbone_d/trial",
+    "bleach:fishbone_d/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

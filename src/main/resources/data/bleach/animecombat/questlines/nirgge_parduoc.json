@@ -1,0 +1,14 @@
+{
+  "name": "Path of Nirgge Parduoc",
+  "description": "Every stage of Nirgge Parduoc: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:nirgge_parduoc/trial",
+    "bleach:nirgge_parduoc/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

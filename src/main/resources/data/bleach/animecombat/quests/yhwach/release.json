@@ -1,0 +1,50 @@
+{
+  "name": "Yhwach — The Almighty",
+  "description": "Draw out The Almighty. Unlocks: Auswahlen, The Almighty.",
+  "requirements": {
+    "stamina": 40
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:yhwach/heilig_pfeil_y",
+      "count": 12,
+      "description": "Use Heilig Pfeil Storm 12 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "bleach:yhwach/blut_vene",
+      "count": 12,
+      "description": "Use Blut Vene 12 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:enemies",
+      "count": 15,
+      "description": "Defeat 15 enemies"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:yhwach/trial"
+  ]
+}

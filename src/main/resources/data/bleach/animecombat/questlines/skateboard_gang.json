@@ -1,0 +1,13 @@
+{
+  "name": "Path of Mit",
+  "description": "Every stage of Mit: Trial.",
+  "steps": [
+    "bleach:skateboard_gang/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

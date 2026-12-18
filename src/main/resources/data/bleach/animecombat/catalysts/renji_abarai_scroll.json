@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Renji Abarai",
+  "hint": "Holds all of Renji Abarai. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:renji_abarai"
+    ],
+    "abilities": [
+      "bleach:renji_abarai/zanjutsu",
+      "bleach:renji_abarai/hado_31",
+      "bleach:renji_abarai/higa_zekko",
+      "bleach:renji_abarai/snake_lash",
+      "bleach:renji_abarai/hikotsu_taiho",
+      "bleach:renji_abarai/soo_crush"
+    ],
+    "modes": []
+  }
+}

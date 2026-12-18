@@ -1,0 +1,131 @@
+{
+  "name": "Shaz Domino",
+  "description": "Shaz Domino is a Quincy and a member of the Wandenreich's Sternritter army.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:shaz_domino/trial",
+      "hint": "Complete the quest 'Shaz Domino — Quincy Cross'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hirenkyaku",
+      "name": "Hirenkyaku",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.0
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 23.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:shaz_domino/hirenkyaku",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shaz_domino/trial",
+          "hint": "Complete the quest 'Shaz Domino — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "heilig_pfeil",
+      "name": "Heilig Pfeil",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.0
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 23.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:shaz_domino/heilig_pfeil",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shaz_domino/trial",
+          "hint": "Complete the quest 'Shaz Domino — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "blut_vene",
+      "name": "Blut Vene",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 30
+      },
+      "vfx": "bleach:shaz_domino/blut_vene",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shaz_domino/trial",
+          "hint": "Complete the quest 'Shaz Domino — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "reishi_knives",
+      "name": "Reishi Knives",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 135,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 47.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:shaz_domino/reishi_knives",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shaz_domino/release",
+          "hint": "Complete the quest 'Shaz Domino — Spirit Weapon'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

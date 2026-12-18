@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Baraggan Louisenbairn",
+  "hint": "Holds all of Baraggan Louisenbairn. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:baraggan_louisenbairn"
+    ],
+    "abilities": [
+      "bleach:baraggan_louisenbairn/cero_bara",
+      "bleach:baraggan_louisenbairn/respira",
+      "bleach:baraggan_louisenbairn/gran_caida",
+      "bleach:baraggan_louisenbairn/senescencia"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Danzōmaru",
+  "description": "Every stage of Danzōmaru: Trial.",
+  "steps": [
+    "bleach:danzomaru/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

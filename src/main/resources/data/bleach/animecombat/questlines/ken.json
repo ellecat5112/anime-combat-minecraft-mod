@@ -1,0 +1,13 @@
+{
+  "name": "Path of Ken",
+  "description": "Every stage of Ken: Trial.",
+  "steps": [
+    "bleach:ken/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

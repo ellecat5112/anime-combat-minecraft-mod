@@ -1,0 +1,199 @@
+{
+  "name": "Yin and Yang",
+  "description": "Yin and Yang",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:yin_and_yang/trial",
+      "hint": "Complete the quest 'Yin and Yang — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sonido",
+      "name": "Sonido",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:yin_and_yang/sonido",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yin_and_yang/trial",
+          "hint": "Complete the quest 'Yin and Yang — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "bala",
+      "name": "Bala",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:yin_and_yang/bala",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yin_and_yang/trial",
+          "hint": "Complete the quest 'Yin and Yang — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:yin_and_yang/cero",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yin_and_yang/trial",
+          "hint": "Complete the quest 'Yin and Yang — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "summon_hollows",
+      "name": "Summon Hollows",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:wolf",
+        "count": 3,
+        "duration": 400,
+        "health": 30
+      },
+      "vfx": "bleach:yin_and_yang/summon_hollows",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yin_and_yang/trial",
+          "hint": "Complete the quest 'Yin and Yang — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "combination_attacks",
+      "name": "Combination Attacks",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.7
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "damage": 22.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:yin_and_yang/combination_attacks",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yin_and_yang/trial",
+          "hint": "Complete the quest 'Yin and Yang — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "resurreccion_released_strike",
+      "name": "Resurreccion: Released Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 52.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:yin_and_yang/resurreccion_released_strike",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yin_and_yang/release",
+          "hint": "Complete the quest 'Yin and Yang — Resurreccion'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

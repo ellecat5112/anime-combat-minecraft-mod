@@ -1,9 +1,9 @@
 {
   "layers": [
     {
-      "kind": "skin",
-      "texture": "fma:textures/look/armor/state_military_trousers_0.png",
-      "inflate": 0.28,
+      "kind": "rig",
+      "rig": "fma:rigs/armor/state_military_trousers_3d",
+      "texture": "fma:textures/look/armor/state_military_trousers_3d.png",
       "render": "cutout"
     }
   ]

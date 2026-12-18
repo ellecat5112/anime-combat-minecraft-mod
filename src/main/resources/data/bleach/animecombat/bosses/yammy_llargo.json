@@ -1,0 +1,12 @@
+{
+  "name": "Yammy Llargo",
+  "description": "Yammy Llargo, Decima (Cero) Espada",
+  "entity": "bleach:yammy_llargo",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Mad Eater",
+  "hint": "Holds all of Mad Eater. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:mad_eater"
+    ],
+    "abilities": [
+      "bleach:mad_eater/devour",
+      "bleach:mad_eater/cero",
+      "bleach:mad_eater/reiatsu_absorption",
+      "bleach:mad_eater/head_whip"
+    ],
+    "modes": []
+  }
+}

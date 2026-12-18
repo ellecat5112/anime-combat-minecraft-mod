@@ -1,0 +1,79 @@
+{
+  "name": "Hō and Ban",
+  "description": "Hō and Ban are twin Bount who serve as enforcers of Jin Kariya.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:ho_and_ban/trial",
+      "hint": "Complete the quest 'Hō and Ban — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "doll_strike",
+      "name": "Doll Strike",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:ho_and_ban/doll_strike",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ho_and_ban/trial",
+          "hint": "Complete the quest 'Hō and Ban — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "soul_absorption",
+      "name": "Soul Absorption",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "lifesteal": 0.6,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:ho_and_ban/soul_absorption",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ho_and_ban/trial",
+          "hint": "Complete the quest 'Hō and Ban — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

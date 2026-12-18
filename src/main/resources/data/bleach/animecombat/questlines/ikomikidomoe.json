@@ -1,0 +1,14 @@
+{
+  "name": "Path of Ikomikidomoe",
+  "description": "Every stage of Ikomikidomoe: Hunt > Evolve.",
+  "steps": [
+    "bleach:ikomikidomoe/trial",
+    "bleach:ikomikidomoe/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

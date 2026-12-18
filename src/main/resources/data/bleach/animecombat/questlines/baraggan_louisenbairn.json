@@ -1,0 +1,14 @@
+{
+  "name": "Path of Baraggan Louisenbairn",
+  "description": "Every stage of Baraggan Louisenbairn: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:baraggan_louisenbairn/trial",
+    "bleach:baraggan_louisenbairn/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

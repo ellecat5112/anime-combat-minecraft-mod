@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Nozomi Kujō",
+  "hint": "Holds all of Nozomi Kujō. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:nozomi_kujo"
+    ],
+    "abilities": [
+      "bleach:nozomi_kujo/shunpo",
+      "bleach:nozomi_kujo/hado_31_shakkaho",
+      "bleach:nozomi_kujo/zanjutsu",
+      "bleach:nozomi_kujo/healing",
+      "bleach:nozomi_kujo/shikai_released_strike"
+    ],
+    "modes": []
+  }
+}

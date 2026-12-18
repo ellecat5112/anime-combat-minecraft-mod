@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Gegetsuburi (Spirit)",
+  "hint": "Holds all of Gegetsuburi (Spirit). Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:gegetsuburi_spirit"
+    ],
+    "abilities": [
+      "bleach:gegetsuburi_spirit/spirit_form",
+      "bleach:gegetsuburi_spirit/spirit_blade",
+      "bleach:gegetsuburi_spirit/onmitsukido_fighting_style"
+    ],
+    "modes": []
+  }
+}

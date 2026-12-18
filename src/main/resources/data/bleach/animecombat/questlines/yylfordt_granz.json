@@ -1,0 +1,14 @@
+{
+  "name": "Path of Yylfordt Granz",
+  "description": "Every stage of Yylfordt Granz: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:yylfordt_granz/trial",
+    "bleach:yylfordt_granz/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

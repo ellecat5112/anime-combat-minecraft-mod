@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Isuzu Ise",
+  "hint": "Holds all of Isuzu Ise. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:isuzu_ise"
+    ],
+    "abilities": [
+      "bleach:isuzu_ise/shunpo",
+      "bleach:isuzu_ise/hado_31_shakkaho",
+      "bleach:isuzu_ise/zanjutsu",
+      "bleach:isuzu_ise/shikai_released_strike"
+    ],
+    "modes": []
+  }
+}

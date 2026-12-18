@@ -1,0 +1,14 @@
+{
+  "name": "Path of Runuganga",
+  "description": "Every stage of Runuganga: Hunt > Evolve.",
+  "steps": [
+    "bleach:runuganga/trial",
+    "bleach:runuganga/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

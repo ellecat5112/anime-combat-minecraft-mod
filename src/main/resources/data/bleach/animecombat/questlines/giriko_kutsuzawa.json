@@ -1,0 +1,14 @@
+{
+  "name": "Path of Giriko Kutsuzawa",
+  "description": "Every stage of Giriko Kutsuzawa: Base > Fullbring.",
+  "steps": [
+    "bleach:giriko_kutsuzawa/trial",
+    "bleach:giriko_kutsuzawa/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

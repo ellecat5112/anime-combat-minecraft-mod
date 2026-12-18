@@ -1,0 +1,23 @@
+{
+  "name": "Soul Scroll: Mashiro Kuna",
+  "hint": "Holds all of Mashiro Kuna. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:mashiro_kuna"
+    ],
+    "abilities": [
+      "bleach:mashiro_kuna/shunpo",
+      "bleach:mashiro_kuna/hado_31_shakkaho",
+      "bleach:mashiro_kuna/zanjutsu",
+      "bleach:mashiro_kuna/hollow_mask",
+      "bleach:mashiro_kuna/power_augmentation",
+      "bleach:mashiro_kuna/hollowfied_form",
+      "bleach:mashiro_kuna/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

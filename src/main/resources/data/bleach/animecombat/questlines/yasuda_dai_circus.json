@@ -1,0 +1,13 @@
+{
+  "name": "Path of Yasuda Dai Circus",
+  "description": "Every stage of Yasuda Dai Circus: Trial.",
+  "steps": [
+    "bleach:yasuda_dai_circus/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

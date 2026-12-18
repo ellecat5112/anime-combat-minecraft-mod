@@ -1,0 +1,13 @@
+{
+  "name": "Path of Muramasa (Spirit)",
+  "description": "Every stage of Muramasa (Spirit): Trial.",
+  "steps": [
+    "bleach:muramasa_spirit/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

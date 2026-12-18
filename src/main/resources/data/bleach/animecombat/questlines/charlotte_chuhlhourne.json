@@ -1,0 +1,14 @@
+{
+  "name": "Path of Charlotte Chuhlhourne",
+  "description": "Every stage of Charlotte Chuhlhourne: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:charlotte_chuhlhourne/trial",
+    "bleach:charlotte_chuhlhourne/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Path of Robert Accutrone",
+  "description": "Every stage of Robert Accutrone: Quincy Cross > Spirit Weapon > Vollstandig.",
+  "steps": [
+    "bleach:robert_accutrone/trial",
+    "bleach:robert_accutrone/release",
+    "bleach:robert_accutrone/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "name": "Garogai",
+  "description": "Garogai}} is an inhabitant of Hell. He is a member of a group of Togabito lead by Shuren.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:garogai/trial",
+      "hint": "Complete the quest 'Garogai — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "kushanada_chains",
+      "name": "Kushanada Chains",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.0
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "damage": 23.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:garogai/kushanada_chains",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:garogai/trial",
+          "hint": "Complete the quest 'Garogai — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "hellfire",
+      "name": "Hellfire",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.0
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 23.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:garogai/hellfire",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:garogai/trial",
+          "hint": "Complete the quest 'Garogai — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "arm_detachment",
+      "name": "Arm Detachment",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:garogai/arm_detachment",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:garogai/trial",
+          "hint": "Complete the quest 'Garogai — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "energy_pulse",
+      "name": "Energy Pulse",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:garogai/energy_pulse",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:garogai/trial",
+          "hint": "Complete the quest 'Garogai — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

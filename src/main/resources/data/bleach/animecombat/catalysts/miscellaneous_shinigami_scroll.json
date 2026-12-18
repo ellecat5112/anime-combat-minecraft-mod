@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Chikane Iba",
+  "hint": "Holds all of Chikane Iba. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:miscellaneous_shinigami"
+    ],
+    "abilities": [
+      "bleach:miscellaneous_shinigami/shunpo",
+      "bleach:miscellaneous_shinigami/hado_31_shakkaho",
+      "bleach:miscellaneous_shinigami/zanjutsu"
+    ],
+    "modes": []
+  }
+}

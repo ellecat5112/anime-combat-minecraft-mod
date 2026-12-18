@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Battikaroa",
+  "hint": "Holds all of Battikaroa. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:battikaroa"
+    ],
+    "abilities": [
+      "bleach:battikaroa/devour",
+      "bleach:battikaroa/cero",
+      "bleach:battikaroa/unhinged_jaw"
+    ],
+    "modes": []
+  }
+}

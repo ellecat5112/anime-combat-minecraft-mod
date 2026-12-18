@@ -1,0 +1,111 @@
+{
+  "name": "Momo Hinamori",
+  "description": "Momo Hinamori, Lieutenant of the 5th Division",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:momo_hinamori/trial",
+      "hint": "Complete the quest 'Momo Hinamori — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hado_31m",
+      "name": "Hado #31: Shakkaho",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 13.6
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "damage": 16,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:momo_hinamori/hado_31m",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:momo_hinamori/trial",
+          "hint": "Complete the quest 'Momo Hinamori — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "snap",
+      "name": "Snap, Tobiume",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 17.1
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 28,
+        "explode": 1.5,
+        "damage": 26,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:momo_hinamori/snap",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:momo_hinamori/release",
+          "hint": "Complete the quest 'Momo Hinamori — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "fireball_barrage",
+      "name": "Tobiume: Fire Barrage",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 26,
+        "range": 24,
+        "knockback": 0.6,
+        "explode": 1,
+        "damage": 12,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:momo_hinamori/fireball_barrage",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:momo_hinamori/release",
+          "hint": "Complete the quest 'Momo Hinamori — Shikai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

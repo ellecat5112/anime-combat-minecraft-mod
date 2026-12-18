@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Yuyu Yayahara",
+  "hint": "Holds all of Yuyu Yayahara. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:yuyu_yayahara"
+    ],
+    "abilities": [
+      "bleach:yuyu_yayahara/shunpo",
+      "bleach:yuyu_yayahara/hado_31_shakkaho",
+      "bleach:yuyu_yayahara/zanjutsu",
+      "bleach:yuyu_yayahara/ursine_manifestation",
+      "bleach:yuyu_yayahara/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

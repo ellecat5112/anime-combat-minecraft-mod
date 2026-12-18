@@ -1,0 +1,50 @@
+{
+  "name": "Kisuke Urahara — Shikai",
+  "description": "Draw out Shikai. Unlocks: Nake, Benihime, Kamisori Benihime, Shibari Benihime.",
+  "requirements": {
+    "stamina": 40
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:kisuke_urahara/bakudo_81",
+      "count": 12,
+      "description": "Use Bakudo #81: Danku 12 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "bleach:kisuke_urahara/hado_63",
+      "count": 12,
+      "description": "Use Hado #63: Raikoho 12 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:hollows",
+      "count": 15,
+      "description": "Defeat 15 Hollows"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:kisuke_urahara/trial"
+  ]
+}

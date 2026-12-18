@@ -1,0 +1,14 @@
+{
+  "name": "Path of Yukio Hans Vorarlberna",
+  "description": "Every stage of Yukio Hans Vorarlberna: Base > Fullbring.",
+  "steps": [
+    "bleach:yukio_hans_vorarlberna/trial",
+    "bleach:yukio_hans_vorarlberna/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

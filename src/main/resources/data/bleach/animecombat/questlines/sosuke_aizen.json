@@ -1,0 +1,15 @@
+{
+  "name": "Path of Sosuke Aizen",
+  "description": "Every stage of Sosuke Aizen: Sealed > Shikai > Hogyoku Fusion.",
+  "steps": [
+    "bleach:sosuke_aizen/trial",
+    "bleach:sosuke_aizen/release",
+    "bleach:sosuke_aizen/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

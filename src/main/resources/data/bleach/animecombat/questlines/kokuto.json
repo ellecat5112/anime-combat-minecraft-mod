@@ -1,0 +1,13 @@
+{
+  "name": "Path of Kokutō",
+  "description": "Every stage of Kokutō: Trial.",
+  "steps": [
+    "bleach:kokuto/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

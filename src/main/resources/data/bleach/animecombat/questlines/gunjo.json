@@ -1,0 +1,13 @@
+{
+  "name": "Path of Gunjō",
+  "description": "Every stage of Gunjō: Trial.",
+  "steps": [
+    "bleach:gunjo/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

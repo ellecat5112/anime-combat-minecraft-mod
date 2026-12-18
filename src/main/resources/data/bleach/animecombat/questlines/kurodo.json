@@ -1,0 +1,13 @@
+{
+  "name": "Path of Kurōdo",
+  "description": "Every stage of Kurōdo: Trial.",
+  "steps": [
+    "bleach:kurodo/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

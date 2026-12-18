@@ -1,0 +1,143 @@
+{
+  "name": "Ashisogi Jizō (Spirit)",
+  "description": "Ashisogi Jizō (Spirit)",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:ashisogi_jizo_spirit/trial",
+      "hint": "Complete the quest 'Ashisogi Jizō (Spirit) — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "spirit_form",
+      "name": "Spirit Form",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:10:1"
+      },
+      "vfx": "bleach:ashisogi_jizo_spirit/spirit_form",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ashisogi_jizo_spirit/trial",
+          "hint": "Complete the quest 'Ashisogi Jizō (Spirit) — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "spirit_blade",
+      "name": "Spirit Blade",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.0
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 23.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:ashisogi_jizo_spirit/spirit_blade",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ashisogi_jizo_spirit/trial",
+          "hint": "Complete the quest 'Ashisogi Jizō (Spirit) — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "paralyzing_retractable_blades",
+      "name": "Paralyzing Retractable Blades",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:ashisogi_jizo_spirit/paralyzing_retractable_blades",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ashisogi_jizo_spirit/trial",
+          "hint": "Complete the quest 'Ashisogi Jizō (Spirit) — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "poison_breath",
+      "name": "Poison Breath",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "poison:6:1",
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:ashisogi_jizo_spirit/poison_breath",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ashisogi_jizo_spirit/trial",
+          "hint": "Complete the quest 'Ashisogi Jizō (Spirit) — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Momo Hinamori — Shikai",
+  "description": "Draw out Shikai. Unlocks: Snap, Tobiume, Tobiume: Fire Barrage.",
+  "requirements": {
+    "stamina": 40
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:momo_hinamori/hado_31m",
+      "count": 12,
+      "description": "Use Hado #31: Shakkaho 12 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:hollows",
+      "count": 15,
+      "description": "Defeat 15 Hollows"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:momo_hinamori/trial"
+  ]
+}

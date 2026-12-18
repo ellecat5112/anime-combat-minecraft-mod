@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Elusive Criminal",
+  "hint": "Holds all of Elusive Criminal. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:elusive_criminal"
+    ],
+    "abilities": [
+      "bleach:elusive_criminal/devour",
+      "bleach:elusive_criminal/cero",
+      "bleach:elusive_criminal/big_spider_web",
+      "bleach:elusive_criminal/claws",
+      "bleach:elusive_criminal/spider_legs",
+      "bleach:elusive_criminal/spider_webs"
+    ],
+    "modes": []
+  }
+}

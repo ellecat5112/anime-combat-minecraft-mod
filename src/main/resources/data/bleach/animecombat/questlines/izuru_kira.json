@@ -1,0 +1,14 @@
+{
+  "name": "Path of Izuru Kira",
+  "description": "Every stage of Izuru Kira: Sealed > Shikai.",
+  "steps": [
+    "bleach:izuru_kira/trial",
+    "bleach:izuru_kira/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

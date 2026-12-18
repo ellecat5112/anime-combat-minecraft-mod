@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Ichika Abarai",
+  "hint": "Holds all of Ichika Abarai. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:ichika_abarai"
+    ],
+    "abilities": [
+      "bleach:ichika_abarai/shunpo",
+      "bleach:ichika_abarai/hado_31_shakkaho",
+      "bleach:ichika_abarai/zanjutsu",
+      "bleach:ichika_abarai/shikai_released_strike",
+      "bleach:ichika_abarai/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

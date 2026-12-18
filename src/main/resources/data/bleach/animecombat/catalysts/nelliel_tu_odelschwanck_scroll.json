@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Nelliel Tu Odelschwanck",
+  "hint": "Holds all of Nelliel Tu Odelschwanck. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:nelliel_tu_odelschwanck"
+    ],
+    "abilities": [
+      "bleach:nelliel_tu_odelschwanck/sonido",
+      "bleach:nelliel_tu_odelschwanck/bala",
+      "bleach:nelliel_tu_odelschwanck/cero",
+      "bleach:nelliel_tu_odelschwanck/adult_transformation",
+      "bleach:nelliel_tu_odelschwanck/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

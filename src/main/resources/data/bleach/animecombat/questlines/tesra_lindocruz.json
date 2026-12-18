@@ -1,0 +1,14 @@
+{
+  "name": "Path of Tesra Lindocruz",
+  "description": "Every stage of Tesra Lindocruz: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:tesra_lindocruz/trial",
+    "bleach:tesra_lindocruz/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

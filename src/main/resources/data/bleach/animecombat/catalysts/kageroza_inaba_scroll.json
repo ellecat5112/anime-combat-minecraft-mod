@@ -1,0 +1,23 @@
+{
+  "name": "Soul Scroll: Kagerōza Inaba",
+  "hint": "Holds all of Kagerōza Inaba. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:kageroza_inaba"
+    ],
+    "abilities": [
+      "bleach:kageroza_inaba/shunpo",
+      "bleach:kageroza_inaba/hado_31_shakkaho",
+      "bleach:kageroza_inaba/zanjutsu",
+      "bleach:kageroza_inaba/scientist_inventor",
+      "bleach:kageroza_inaba/modified_spiritual_energy",
+      "bleach:kageroza_inaba/clones",
+      "bleach:kageroza_inaba/spacial_displacement"
+    ],
+    "modes": []
+  }
+}

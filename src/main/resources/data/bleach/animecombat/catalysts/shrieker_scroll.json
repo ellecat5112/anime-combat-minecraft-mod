@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Shrieker",
+  "hint": "Holds all of Shrieker. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:shrieker"
+    ],
+    "abilities": [
+      "bleach:shrieker/leech_bomb",
+      "bleach:shrieker/shriek"
+    ],
+    "modes": []
+  }
+}

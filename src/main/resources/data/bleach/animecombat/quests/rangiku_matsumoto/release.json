@@ -1,0 +1,43 @@
+{
+  "name": "Rangiku Matsumoto — Shikai",
+  "description": "Draw out Shikai. Unlocks: Growl, Haineko, Haineko: Ash Cyclone.",
+  "requirements": {
+    "stamina": 40
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:rangiku_matsumoto/shunpo",
+      "count": 12,
+      "description": "Use Shunpo 12 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:hollows",
+      "count": 15,
+      "description": "Defeat 15 Hollows"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:rangiku_matsumoto/trial"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Path of Aoga",
+  "description": "Every stage of Aoga: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:aoga/trial",
+    "bleach:aoga/release",
+    "bleach:aoga/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

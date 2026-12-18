@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Rurichiyo Kasumiōji",
+  "hint": "Holds all of Rurichiyo Kasumiōji. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:rurichiyo_kasumioji"
+    ],
+    "abilities": [
+      "bleach:rurichiyo_kasumioji/spirit_strike",
+      "bleach:rurichiyo_kasumioji/reiatsu_flare",
+      "bleach:rurichiyo_kasumioji/reishi_drainage"
+    ],
+    "modes": []
+  }
+}

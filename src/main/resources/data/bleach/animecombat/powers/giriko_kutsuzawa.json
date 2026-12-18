@@ -1,0 +1,137 @@
+{
+  "name": "Giriko Kutsuzawa",
+  "description": "Giriko Kutsuzawa is a Fullbringer and a member of Xcution.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:giriko_kutsuzawa/trial",
+      "hint": "Complete the quest 'Giriko Kutsuzawa — Base'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "bringer_light",
+      "name": "Bringer Light",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:giriko_kutsuzawa/bringer_light",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:giriko_kutsuzawa/trial",
+          "hint": "Complete the quest 'Giriko Kutsuzawa — Base'."
+        }
+      ]
+    },
+    {
+      "id": "fullbring_strike",
+      "name": "Fullbring Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:giriko_kutsuzawa/fullbring_strike",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:giriko_kutsuzawa/trial",
+          "hint": "Complete the quest 'Giriko Kutsuzawa — Base'."
+        }
+      ]
+    },
+    {
+      "id": "number_attack",
+      "name": "Number Attack",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 21.1
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "explode": 2,
+        "damage": 37.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:giriko_kutsuzawa/number_attack",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:giriko_kutsuzawa/release",
+          "hint": "Complete the quest 'Giriko Kutsuzawa — Fullbring'."
+        }
+      ]
+    },
+    {
+      "id": "empowered_form",
+      "name": "Empowered Form",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:giriko_kutsuzawa/empowered_form",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:giriko_kutsuzawa/release",
+          "hint": "Complete the quest 'Giriko Kutsuzawa — Fullbring'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

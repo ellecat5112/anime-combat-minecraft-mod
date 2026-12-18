@@ -1,0 +1,14 @@
+{
+  "name": "Path of Luppi Antenor",
+  "description": "Every stage of Luppi Antenor: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:luppi_antenor/trial",
+    "bleach:luppi_antenor/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

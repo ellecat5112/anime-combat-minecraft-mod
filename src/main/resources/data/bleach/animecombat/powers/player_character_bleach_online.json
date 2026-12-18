@@ -1,0 +1,135 @@
+{
+  "name": "Male Spirit Blade",
+  "description": "The Player Character is the customizable protagonist of Bleach Online, a Bleach MMORPG browser game. The character has no canonical personal name; the player chooses their name during character creation. The player can choose between three classes, each represented by male and female character desig",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:player_character_bleach_online/trial",
+      "hint": "Complete the quest 'Male Spirit Blade — Quincy Cross'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hirenkyaku",
+      "name": "Hirenkyaku",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:player_character_bleach_online/hirenkyaku",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:player_character_bleach_online/trial",
+          "hint": "Complete the quest 'Male Spirit Blade — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "heilig_pfeil",
+      "name": "Heilig Pfeil",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:player_character_bleach_online/heilig_pfeil",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:player_character_bleach_online/trial",
+          "hint": "Complete the quest 'Male Spirit Blade — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "blut_vene",
+      "name": "Blut Vene",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 30
+      },
+      "vfx": "bleach:player_character_bleach_online/blut_vene",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:player_character_bleach_online/trial",
+          "hint": "Complete the quest 'Male Spirit Blade — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "spirit_weapon_released_strike",
+      "name": "Spirit Weapon: Released Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 52.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:player_character_bleach_online/spirit_weapon_released_strike",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:player_character_bleach_online/release",
+          "hint": "Complete the quest 'Male Spirit Blade — Spirit Weapon'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bleach:item/egg/rusaburo_enkogawa_spawn_egg"
+  }
+}

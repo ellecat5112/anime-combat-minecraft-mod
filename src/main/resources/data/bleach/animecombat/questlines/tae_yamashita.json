@@ -1,0 +1,13 @@
+{
+  "name": "Path of Tae Yamashita",
+  "description": "Every stage of Tae Yamashita: Trial.",
+  "steps": [
+    "bleach:tae_yamashita/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

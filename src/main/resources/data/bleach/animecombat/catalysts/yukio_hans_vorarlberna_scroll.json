@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Yukio Hans Vorarlberna",
+  "hint": "Holds all of Yukio Hans Vorarlberna. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:yukio_hans_vorarlberna"
+    ],
+    "abilities": [
+      "bleach:yukio_hans_vorarlberna/bringer_light",
+      "bleach:yukio_hans_vorarlberna/fullbring_strike",
+      "bleach:yukio_hans_vorarlberna/sealing",
+      "bleach:yukio_hans_vorarlberna/internal_pocket_dimension",
+      "bleach:yukio_hans_vorarlberna/fast_forward_option",
+      "bleach:yukio_hans_vorarlberna/tracking_bug"
+    ],
+    "modes": []
+  }
+}

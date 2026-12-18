@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Giriko Kutsuzawa",
+  "hint": "Holds all of Giriko Kutsuzawa. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:giriko_kutsuzawa"
+    ],
+    "abilities": [
+      "bleach:giriko_kutsuzawa/bringer_light",
+      "bleach:giriko_kutsuzawa/fullbring_strike",
+      "bleach:giriko_kutsuzawa/number_attack",
+      "bleach:giriko_kutsuzawa/empowered_form"
+    ],
+    "modes": []
+  }
+}

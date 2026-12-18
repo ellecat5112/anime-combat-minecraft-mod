@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Mai Suzuki",
+  "hint": "Holds all of Mai Suzuki. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:mai_suzuki"
+    ],
+    "abilities": [
+      "bleach:mai_suzuki/spirit_awareness",
+      "bleach:mai_suzuki/desperate_punch"
+    ],
+    "modes": []
+  }
+}

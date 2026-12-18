@@ -1,0 +1,14 @@
+{
+  "name": "Path of Shemihaza",
+  "description": "Every stage of Shemihaza: Hunt > Evolve.",
+  "steps": [
+    "bleach:shemihaza/trial",
+    "bleach:shemihaza/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Bazz-B",
+  "hint": "Holds all of Bazz-B. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:bazz_b"
+    ],
+    "abilities": [
+      "bleach:bazz_b/hirenkyaku",
+      "bleach:bazz_b/heilig_pfeil",
+      "bleach:bazz_b/blut_vene",
+      "bleach:bazz_b/shadow",
+      "bleach:bazz_b/flight",
+      "bleach:bazz_b/spirit_weapon_released_strike"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Kazeshini (Spirit)",
+  "description": "Every stage of Kazeshini (Spirit): Trial.",
+  "steps": [
+    "bleach:kazeshini_spirit/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

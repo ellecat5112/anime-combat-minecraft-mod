@@ -1,0 +1,114 @@
+{
+  "name": "Yumichika Ayasegawa",
+  "description": "Yumichika Ayasegawa, 5th Seat of the 11th Division",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:yumichika_ayasegawa/trial",
+      "hint": "Complete the quest 'Yumichika Ayasegawa — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "elegant_cut",
+      "name": "Elegant Cut",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 13.6
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 5,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 16,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:yumichika_ayasegawa/elegant_cut",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yumichika_ayasegawa/trial",
+          "hint": "Complete the quest 'Yumichika Ayasegawa — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "fuji_kujaku",
+      "name": "Bloom, Fuji Kujaku",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 17.1
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 70,
+        "knockback": 1.2,
+        "damage": 26,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:yumichika_ayasegawa/fuji_kujaku",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yumichika_ayasegawa/release",
+          "hint": "Complete the quest 'Yumichika Ayasegawa — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "kujaku_vines",
+      "name": "Ruri'iro Kujaku: Vines",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "lifesteal": 0.7,
+        "damage": 14,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:yumichika_ayasegawa/kujaku_vines",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yumichika_ayasegawa/final",
+          "hint": "Complete the quest 'Yumichika Ayasegawa — True Shikai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

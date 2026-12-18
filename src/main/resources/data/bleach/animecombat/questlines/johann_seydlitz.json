@@ -1,0 +1,14 @@
+{
+  "name": "Path of Johann Seydlitz",
+  "description": "Every stage of Johann Seydlitz: Quincy Cross > Spirit Weapon.",
+  "steps": [
+    "bleach:johann_seydlitz/trial",
+    "bleach:johann_seydlitz/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

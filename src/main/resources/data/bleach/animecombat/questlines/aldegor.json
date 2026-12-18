@@ -1,0 +1,14 @@
+{
+  "name": "Path of Aldegor",
+  "description": "Every stage of Aldegor: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:aldegor/trial",
+    "bleach:aldegor/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

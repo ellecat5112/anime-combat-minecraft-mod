@@ -1,0 +1,14 @@
+{
+  "name": "Path of Nelliel Tu Odelschwanck",
+  "description": "Every stage of Nelliel Tu Odelschwanck: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:nelliel_tu_odelschwanck/trial",
+    "bleach:nelliel_tu_odelschwanck/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

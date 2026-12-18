@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Menis",
+  "hint": "Holds all of Menis. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:menis"
+    ],
+    "abilities": [
+      "bleach:menis/sonido",
+      "bleach:menis/bala",
+      "bleach:menis/cero",
+      "bleach:menis/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

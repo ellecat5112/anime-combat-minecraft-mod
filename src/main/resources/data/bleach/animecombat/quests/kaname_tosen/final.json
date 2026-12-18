@@ -1,0 +1,50 @@
+{
+  "name": "Kaname Tosen — Bankai",
+  "description": "Draw out Bankai. Unlocks: Suzumushi Tsuishiki: Enma Korogi.",
+  "requirements": {
+    "stamina": 70
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 70,
+      "description": "Reach 70 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:kaname_tosen/cry",
+      "count": 16,
+      "description": "Use Cry, Suzumushi 16 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "bleach:kaname_tosen/benihiko_full",
+      "count": 16,
+      "description": "Use Suzumushi Nishiki: Benihiko 16 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:enemies",
+      "count": 30,
+      "description": "Defeat 30 enemies"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:kaname_tosen/release"
+  ]
+}

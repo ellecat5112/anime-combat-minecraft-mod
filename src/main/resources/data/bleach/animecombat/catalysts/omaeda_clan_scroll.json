@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Marenoshin Ōmaeda",
+  "hint": "Holds all of Marenoshin Ōmaeda. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:omaeda_clan"
+    ],
+    "abilities": [
+      "bleach:omaeda_clan/shunpo",
+      "bleach:omaeda_clan/hado_31_shakkaho",
+      "bleach:omaeda_clan/zanjutsu"
+    ],
+    "modes": []
+  }
+}

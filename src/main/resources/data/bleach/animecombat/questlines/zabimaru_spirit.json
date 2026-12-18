@@ -1,0 +1,13 @@
+{
+  "name": "Path of Zabimaru (Spirit)",
+  "description": "Every stage of Zabimaru (Spirit): Trial.",
+  "steps": [
+    "bleach:zabimaru_spirit/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

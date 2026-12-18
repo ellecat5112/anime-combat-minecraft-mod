@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Ulquiorra Cifer",
+  "hint": "Holds all of Ulquiorra Cifer. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:ulquiorra_cifer"
+    ],
+    "abilities": [
+      "bleach:ulquiorra_cifer/sonido",
+      "bleach:ulquiorra_cifer/cero_ulq",
+      "bleach:ulquiorra_cifer/lanza",
+      "bleach:ulquiorra_cifer/lanza_relampago",
+      "bleach:ulquiorra_cifer/segunda_etapa",
+      "bleach:ulquiorra_cifer/cero_oscuras"
+    ],
+    "modes": []
+  }
+}

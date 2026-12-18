@@ -1,0 +1,50 @@
+{
+  "name": "Orihime Inoue — Rejection",
+  "description": "Draw out Rejection. Unlocks: Event Rejection.",
+  "requirements": {
+    "stamina": 70
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 70,
+      "description": "Reach 70 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:orihime_inoue/koten_zanshun",
+      "count": 16,
+      "description": "Use Koten Zanshun 16 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "bleach:orihime_inoue/shiten_koshun",
+      "count": 16,
+      "description": "Use Shiten Koshun 16 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:hollows",
+      "count": 30,
+      "description": "Defeat 30 Hollows"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:orihime_inoue/release"
+  ]
+}

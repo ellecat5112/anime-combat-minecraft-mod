@@ -1,15 +1,9 @@
 {
   "layers": [
     {
-      "kind": "skin",
-      "texture": "fma:textures/look/armor/fullmetal_coat_0.png",
-      "inflate": 0.34,
-      "render": "cutout"
-    },
-    {
       "kind": "rig",
-      "rig": "fma:rigs/armor/fullmetal_coat_1",
-      "texture": "fma:textures/look/armor/fullmetal_coat_1.png",
+      "rig": "fma:rigs/armor/fullmetal_coat_3d",
+      "texture": "fma:textures/look/armor/fullmetal_coat_3d.png",
       "render": "cutout"
     }
   ]

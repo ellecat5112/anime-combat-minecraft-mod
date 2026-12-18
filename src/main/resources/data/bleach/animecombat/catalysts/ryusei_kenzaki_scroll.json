@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Ryūsei Kenzaki",
+  "hint": "Holds all of Ryūsei Kenzaki. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:ryusei_kenzaki"
+    ],
+    "abilities": [
+      "bleach:ryusei_kenzaki/shunpo",
+      "bleach:ryusei_kenzaki/hado_31_shakkaho",
+      "bleach:ryusei_kenzaki/zanjutsu",
+      "bleach:ryusei_kenzaki/shikai_released_strike"
+    ],
+    "modes": []
+  }
+}

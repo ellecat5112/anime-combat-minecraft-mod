@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Findorr Calius",
+  "hint": "Holds all of Findorr Calius. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:findorr_calius"
+    ],
+    "abilities": [
+      "bleach:findorr_calius/sonido",
+      "bleach:findorr_calius/bala",
+      "bleach:findorr_calius/cero",
+      "bleach:findorr_calius/crushing_water_sphere"
+    ],
+    "modes": []
+  }
+}

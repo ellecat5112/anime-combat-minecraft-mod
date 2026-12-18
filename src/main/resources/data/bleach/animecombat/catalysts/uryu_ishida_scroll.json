@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Uryu Ishida",
+  "hint": "Holds all of Uryu Ishida. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:uryu_ishida"
+    ],
+    "abilities": [
+      "bleach:uryu_ishida/hirenkyaku",
+      "bleach:uryu_ishida/heilig_pfeil",
+      "bleach:uryu_ishida/licht_regen",
+      "bleach:uryu_ishida/seele_schneider",
+      "bleach:uryu_ishida/sprenger",
+      "bleach:uryu_ishida/letzt_shot"
+    ],
+    "modes": []
+  }
+}

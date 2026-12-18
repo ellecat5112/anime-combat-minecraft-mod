@@ -1,0 +1,13 @@
+{
+  "name": "Path of Jidanbō Ikkanzaka",
+  "description": "Every stage of Jidanbō Ikkanzaka: Trial.",
+  "steps": [
+    "bleach:jidanbo_ikkanzaka/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

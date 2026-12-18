@@ -1,0 +1,14 @@
+{
+  "name": "Path of Aisslinger Wernarr",
+  "description": "Every stage of Aisslinger Wernarr: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:aisslinger_wernarr/trial",
+    "bleach:aisslinger_wernarr/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

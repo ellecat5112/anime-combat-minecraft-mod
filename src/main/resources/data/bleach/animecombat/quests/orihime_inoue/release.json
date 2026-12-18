@@ -1,0 +1,50 @@
+{
+  "name": "Orihime Inoue — Awakening",
+  "description": "Draw out Awakening. Unlocks: Koten Zanshun, Shiten Koshun.",
+  "requirements": {
+    "stamina": 40
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:orihime_inoue/santen_kesshun",
+      "count": 12,
+      "description": "Use Santen Kesshun 12 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "bleach:orihime_inoue/soten_kisshun",
+      "count": 12,
+      "description": "Use Soten Kisshun 12 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:hollows",
+      "count": 15,
+      "description": "Defeat 15 Hollows"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:orihime_inoue/trial"
+  ]
+}

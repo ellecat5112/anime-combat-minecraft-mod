@@ -1,0 +1,13 @@
+{
+  "name": "Path of Bansui Amatsuki }}",
+  "description": "Every stage of Bansui Amatsuki }}: Trial.",
+  "steps": [
+    "bleach:bansui_amatsuki/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

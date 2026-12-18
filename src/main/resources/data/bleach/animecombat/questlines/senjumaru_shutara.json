@@ -1,0 +1,15 @@
+{
+  "name": "Path of Senjumaru Shutara",
+  "description": "Every stage of Senjumaru Shutara: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:senjumaru_shutara/trial",
+    "bleach:senjumaru_shutara/release",
+    "bleach:senjumaru_shutara/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

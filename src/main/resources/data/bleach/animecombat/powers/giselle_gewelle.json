@@ -1,0 +1,190 @@
+{
+  "name": "Giselle Gewelle",
+  "description": "Giselle Gewelle is a Quincy and a former member of the Wandenreich's Sternritter with the designation Z: The Zombie.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:giselle_gewelle/trial",
+      "hint": "Complete the quest 'Giselle Gewelle — Quincy Cross'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hirenkyaku",
+      "name": "Hirenkyaku",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.0
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 23.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:giselle_gewelle/hirenkyaku",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:giselle_gewelle/trial",
+          "hint": "Complete the quest 'Giselle Gewelle — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "heilig_pfeil",
+      "name": "Heilig Pfeil",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.0
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 23.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:giselle_gewelle/heilig_pfeil",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:giselle_gewelle/trial",
+          "hint": "Complete the quest 'Giselle Gewelle — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "blut_vene",
+      "name": "Blut Vene",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 30
+      },
+      "vfx": "bleach:giselle_gewelle/blut_vene",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:giselle_gewelle/trial",
+          "hint": "Complete the quest 'Giselle Gewelle — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "shadow",
+      "name": "Shadow",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:giselle_gewelle/shadow",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:giselle_gewelle/trial",
+          "hint": "Complete the quest 'Giselle Gewelle — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "healing",
+      "name": "Healing",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "bleach:giselle_gewelle/healing",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:giselle_gewelle/release",
+          "hint": "Complete the quest 'Giselle Gewelle — Spirit Weapon'."
+        }
+      ]
+    },
+    {
+      "id": "vollstandig_released_strike",
+      "name": "Vollstandig: Released Strike",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 89.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:giselle_gewelle/vollstandig_released_strike",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:giselle_gewelle/final",
+          "hint": "Complete the quest 'Giselle Gewelle — Vollstandig'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

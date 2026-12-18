@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Robert Accutrone",
+  "hint": "Holds all of Robert Accutrone. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:robert_accutrone"
+    ],
+    "abilities": [
+      "bleach:robert_accutrone/hirenkyaku",
+      "bleach:robert_accutrone/heilig_pfeil",
+      "bleach:robert_accutrone/blut_vene",
+      "bleach:robert_accutrone/shadow",
+      "bleach:robert_accutrone/reishi_pistol",
+      "bleach:robert_accutrone/flight"
+    ],
+    "modes": []
+  }
+}

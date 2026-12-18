@@ -1,0 +1,13 @@
+{
+  "name": "Path of Ruri'iro Kujaku (Spirit)",
+  "description": "Every stage of Ruri'iro Kujaku (Spirit): Trial.",
+  "steps": [
+    "bleach:ruri_iro_kujaku_spirit/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

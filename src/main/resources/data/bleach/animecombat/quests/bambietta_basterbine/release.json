@@ -1,0 +1,50 @@
+{
+  "name": "Bambietta Basterbine — Spirit Weapon",
+  "description": "Draw out Spirit Weapon. Unlocks: Reishi Sword.",
+  "requirements": {
+    "stamina": 40
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:bambietta_basterbine/hirenkyaku",
+      "count": 12,
+      "description": "Use Hirenkyaku 12 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "bleach:bambietta_basterbine/heilig_pfeil",
+      "count": 12,
+      "description": "Use Heilig Pfeil 12 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:enemies",
+      "count": 15,
+      "description": "Defeat 15 enemies"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:bambietta_basterbine/trial"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Path of Askin Nakk Le Vaar",
+  "description": "Every stage of Askin Nakk Le Vaar: Quincy Cross > Spirit Weapon > Vollstandig.",
+  "steps": [
+    "bleach:askin_nakk_le_vaar/trial",
+    "bleach:askin_nakk_le_vaar/release",
+    "bleach:askin_nakk_le_vaar/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

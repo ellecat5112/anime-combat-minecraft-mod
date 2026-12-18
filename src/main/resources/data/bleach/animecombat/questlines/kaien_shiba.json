@@ -1,0 +1,15 @@
+{
+  "name": "Path of Kaien Shiba",
+  "description": "Every stage of Kaien Shiba: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:kaien_shiba/trial",
+    "bleach:kaien_shiba/release",
+    "bleach:kaien_shiba/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

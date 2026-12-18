@@ -1,0 +1,34 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "sealed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "bleach:item/zanpakuto/murcielago_sealed"
+        }
+      },
+      {
+        "when": "resurreccion",
+        "model": {
+          "type": "minecraft:model",
+          "model": "bleach:item/zanpakuto/murcielago_resurreccion"
+        }
+      },
+      {
+        "when": "segunda",
+        "model": {
+          "type": "minecraft:model",
+          "model": "bleach:item/zanpakuto/murcielago_segunda"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "bleach:item/zanpakuto/murcielago_sealed"
+    }
+  }
+}

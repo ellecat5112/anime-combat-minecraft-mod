@@ -1,0 +1,13 @@
+{
+  "name": "Path of Billy Banx Jr.",
+  "description": "Every stage of Billy Banx Jr.: Trial.",
+  "steps": [
+    "bleach:billy_banx_jr/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Shūkurō Tsukishima",
+  "hint": "Holds all of Shūkurō Tsukishima. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:shukuro_tsukishima"
+    ],
+    "abilities": [
+      "bleach:shukuro_tsukishima/bringer_light",
+      "bleach:shukuro_tsukishima/fullbring_strike",
+      "bleach:shukuro_tsukishima/insert_presence"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Angila",
+  "description": "Every stage of Angila: Hunt > Evolve.",
+  "steps": [
+    "bleach:angila/trial",
+    "bleach:angila/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

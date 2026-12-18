@@ -1,0 +1,24 @@
+{
+  "name": "Soul Scroll: Ichigo Kurosaki",
+  "hint": "Holds all of Ichigo Kurosaki. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:ichigo_kurosaki"
+    ],
+    "abilities": [
+      "bleach:ichigo_kurosaki/shunpo",
+      "bleach:ichigo_kurosaki/slash_combo",
+      "bleach:ichigo_kurosaki/getsuga_tensho",
+      "bleach:ichigo_kurosaki/reiatsu_burst",
+      "bleach:ichigo_kurosaki/tensa_speed",
+      "bleach:ichigo_kurosaki/black_getsuga",
+      "bleach:ichigo_kurosaki/hollow_mask",
+      "bleach:ichigo_kurosaki/mugetsu"
+    ],
+    "modes": []
+  }
+}

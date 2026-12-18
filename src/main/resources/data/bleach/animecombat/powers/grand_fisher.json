@@ -1,0 +1,116 @@
+{
+  "name": "Grand Fisher",
+  "description": "The powers of the Grand Fisher, a Hollow.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/hollow",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:grand_fisher/trial",
+      "hint": "Complete the quest 'Grand Fisher — Hunt'."
+    },
+    {
+      "boss": "bleach:grand_fisher",
+      "hint": "Defeat Grand Fisher (/function bleach:summon/grand_fisher)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "lure",
+      "name": "The Lure",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 11.5
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:grand_fisher/lure",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:grand_fisher/trial",
+          "hint": "Complete the quest 'Grand Fisher — Hunt'."
+        }
+      ]
+    },
+    {
+      "id": "hair_lash",
+      "name": "Hair Lash",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.7
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 8,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 22,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:grand_fisher/hair_lash",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:grand_fisher/trial",
+          "hint": "Complete the quest 'Grand Fisher — Hunt'."
+        }
+      ]
+    },
+    {
+      "id": "fisher_cero",
+      "name": "Cero",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 50,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:grand_fisher/fisher_cero",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:grand_fisher/release",
+          "hint": "Complete the quest 'Grand Fisher — Evolve'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

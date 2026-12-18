@@ -1,0 +1,197 @@
+{
+  "name": "Aldegor",
+  "description": "Aldegor is an Arrancar who sides with Patros in his plan to dethrone Sousuke Aizen.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:aldegor/trial",
+      "hint": "Complete the quest 'Aldegor — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sonido",
+      "name": "Sonido",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:aldegor/sonido",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:aldegor/trial",
+          "hint": "Complete the quest 'Aldegor — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "bala",
+      "name": "Bala",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:aldegor/bala",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:aldegor/trial",
+          "hint": "Complete the quest 'Aldegor — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:aldegor/cero",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:aldegor/trial",
+          "hint": "Complete the quest 'Aldegor — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "hand_to_hand_combat",
+      "name": "Hand-to-Hand Combat",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.7
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 22.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:aldegor/hand_to_hand_combat",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:aldegor/trial",
+          "hint": "Complete the quest 'Aldegor — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "hierro",
+      "name": "Hierro",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 120,
+        "radius": 3.5,
+        "absorption": 20
+      },
+      "vfx": "bleach:aldegor/hierro",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:aldegor/trial",
+          "hint": "Complete the quest 'Aldegor — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "resurreccion_released_strike",
+      "name": "Resurreccion: Released Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 52.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:aldegor/resurreccion_released_strike",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:aldegor/release",
+          "hint": "Complete the quest 'Aldegor — Resurreccion'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

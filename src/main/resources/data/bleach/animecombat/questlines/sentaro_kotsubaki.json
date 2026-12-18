@@ -1,0 +1,15 @@
+{
+  "name": "Path of Sentarō Kotsubaki",
+  "description": "Every stage of Sentarō Kotsubaki: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:sentaro_kotsubaki/trial",
+    "bleach:sentaro_kotsubaki/release",
+    "bleach:sentaro_kotsubaki/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

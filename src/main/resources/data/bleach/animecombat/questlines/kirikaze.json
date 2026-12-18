@@ -1,0 +1,13 @@
+{
+  "name": "Path of Kirikaze",
+  "description": "Every stage of Kirikaze: Trial.",
+  "steps": [
+    "bleach:kirikaze/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

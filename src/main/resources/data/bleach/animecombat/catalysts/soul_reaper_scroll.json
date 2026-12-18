@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Soul Reaper",
+  "hint": "Holds all of Soul Reaper. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:soul_reaper"
+    ],
+    "abilities": [
+      "bleach:soul_reaper/shunpo",
+      "bleach:soul_reaper/hado_31s",
+      "bleach:soul_reaper/awaken"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Path of Tetsuzaemon Iba",
+  "description": "Every stage of Tetsuzaemon Iba: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:tetsuzaemon_iba/trial",
+    "bleach:tetsuzaemon_iba/release",
+    "bleach:tetsuzaemon_iba/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

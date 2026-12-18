@@ -1,0 +1,139 @@
+{
+  "name": "Shawlong Koufang",
+  "description": "Shawlong Koufang is the Undécimo (11th) Arrancar in Sousuke Aizen's army. He was a member, and apparently the leader, of Grimmjow Jaegerjaquez's five Fracción. His position as the 11th Arrancar before his death implies that he was the oldest living Números.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:shawlong_koufang/trial",
+      "hint": "Complete the quest 'Shawlong Koufang — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sonido",
+      "name": "Sonido",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:shawlong_koufang/sonido",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shawlong_koufang/trial",
+          "hint": "Complete the quest 'Shawlong Koufang — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "bala",
+      "name": "Bala",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:shawlong_koufang/bala",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shawlong_koufang/trial",
+          "hint": "Complete the quest 'Shawlong Koufang — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:shawlong_koufang/cero",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shawlong_koufang/trial",
+          "hint": "Complete the quest 'Shawlong Koufang — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "resurreccion_released_strike",
+      "name": "Resurreccion: Released Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 52.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:shawlong_koufang/resurreccion_released_strike",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shawlong_koufang/release",
+          "hint": "Complete the quest 'Shawlong Koufang — Resurreccion'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

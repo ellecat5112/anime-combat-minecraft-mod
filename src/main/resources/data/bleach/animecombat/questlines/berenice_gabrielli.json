@@ -1,0 +1,14 @@
+{
+  "name": "Path of Berenice Gabrielli",
+  "description": "Every stage of Berenice Gabrielli: Quincy Cross > Spirit Weapon.",
+  "steps": [
+    "bleach:berenice_gabrielli/trial",
+    "bleach:berenice_gabrielli/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

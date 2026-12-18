@@ -1,0 +1,23 @@
+{
+  "name": "Soul Scroll: Ichibe'e Hyōsube",
+  "hint": "Holds all of Ichibe'e Hyōsube. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:ichibe_e_hyosube"
+    ],
+    "abilities": [
+      "bleach:ichibe_e_hyosube/shunpo",
+      "bleach:ichibe_e_hyosube/hado_31_shakkaho",
+      "bleach:ichibe_e_hyosube/zanjutsu",
+      "bleach:ichibe_e_hyosube/name_identification",
+      "bleach:ichibe_e_hyosube/name_curse",
+      "bleach:ichibe_e_hyosube/power_absorption_immunity",
+      "bleach:ichibe_e_hyosube/shin_uchi"
+    ],
+    "modes": []
+  }
+}

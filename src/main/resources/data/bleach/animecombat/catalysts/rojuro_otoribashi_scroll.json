@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Rōjūrō Ōtoribashi",
+  "hint": "Holds all of Rōjūrō Ōtoribashi. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:rojuro_otoribashi"
+    ],
+    "abilities": [
+      "bleach:rojuro_otoribashi/shunpo",
+      "bleach:rojuro_otoribashi/hado_31_shakkaho",
+      "bleach:rojuro_otoribashi/zanjutsu",
+      "bleach:rojuro_otoribashi/hollow_mask",
+      "bleach:rojuro_otoribashi/power_augmentation",
+      "bleach:rojuro_otoribashi/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

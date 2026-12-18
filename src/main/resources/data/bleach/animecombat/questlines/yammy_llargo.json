@@ -1,0 +1,14 @@
+{
+  "name": "Path of Yammy Llargo",
+  "description": "Every stage of Yammy Llargo: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:yammy_llargo/trial",
+    "bleach:yammy_llargo/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

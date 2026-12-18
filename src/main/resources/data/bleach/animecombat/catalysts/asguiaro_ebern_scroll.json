@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Asguiaro Ebern",
+  "hint": "Holds all of Asguiaro Ebern. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:asguiaro_ebern"
+    ],
+    "abilities": [
+      "bleach:asguiaro_ebern/sonido",
+      "bleach:asguiaro_ebern/bala",
+      "bleach:asguiaro_ebern/cero",
+      "bleach:asguiaro_ebern/reishi_absorption",
+      "bleach:asguiaro_ebern/hierro",
+      "bleach:asguiaro_ebern/reishi_cannons"
+    ],
+    "modes": []
+  }
+}

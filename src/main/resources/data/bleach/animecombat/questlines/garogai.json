@@ -1,0 +1,13 @@
+{
+  "name": "Path of Garogai",
+  "description": "Every stage of Garogai: Trial.",
+  "steps": [
+    "bleach:garogai/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

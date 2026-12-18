@@ -1,0 +1,15 @@
+{
+  "name": "Path of Sōya Azashiro",
+  "description": "Every stage of Sōya Azashiro: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:soya_azashiro/trial",
+    "bleach:soya_azashiro/release",
+    "bleach:soya_azashiro/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

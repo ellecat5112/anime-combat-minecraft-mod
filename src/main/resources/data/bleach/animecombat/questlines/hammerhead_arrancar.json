@@ -1,0 +1,14 @@
+{
+  "name": "Path of Hammerhead Arrancar",
+  "description": "Every stage of Hammerhead Arrancar: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:hammerhead_arrancar/trial",
+    "bleach:hammerhead_arrancar/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

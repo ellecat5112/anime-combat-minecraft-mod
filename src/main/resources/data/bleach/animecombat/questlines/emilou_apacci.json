@@ -1,0 +1,14 @@
+{
+  "name": "Path of Emilou Apacci",
+  "description": "Every stage of Emilou Apacci: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:emilou_apacci/trial",
+    "bleach:emilou_apacci/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

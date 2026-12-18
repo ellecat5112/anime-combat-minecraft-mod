@@ -1,0 +1,13 @@
+{
+  "name": "Path of Koganehiko and Shiroganehiko",
+  "description": "Every stage of Koganehiko and Shiroganehiko: Trial.",
+  "steps": [
+    "bleach:koganehiko_and_shiroganehiko/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Vasto Lorde",
+  "hint": "Holds all of Vasto Lorde. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:vasto_lorde"
+    ],
+    "abilities": [
+      "bleach:vasto_lorde/sonido",
+      "bleach:vasto_lorde/claw_rend",
+      "bleach:vasto_lorde/regen",
+      "bleach:vasto_lorde/horn_cero"
+    ],
+    "modes": []
+  }
+}

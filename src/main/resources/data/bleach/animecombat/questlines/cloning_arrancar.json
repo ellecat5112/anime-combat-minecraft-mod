@@ -1,0 +1,14 @@
+{
+  "name": "Path of Cloning Arrancar",
+  "description": "Every stage of Cloning Arrancar: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:cloning_arrancar/trial",
+    "bleach:cloning_arrancar/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

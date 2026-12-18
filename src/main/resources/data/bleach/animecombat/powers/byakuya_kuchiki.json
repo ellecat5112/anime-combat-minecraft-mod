@@ -1,0 +1,207 @@
+{
+  "name": "Byakuya Kuchiki",
+  "description": "Byakuya Kuchiki, Captain of the 6th Division",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:byakuya_kuchiki/trial",
+      "hint": "Complete the quest 'Byakuya Kuchiki — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "senka",
+      "name": "Senka",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 18.5
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 10,
+        "radius": 0,
+        "behind": 1,
+        "damage": 30,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:byakuya_kuchiki/senka",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:byakuya_kuchiki/trial",
+          "hint": "Complete the quest 'Byakuya Kuchiki — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "hado_4b",
+      "name": "Hado #4: Byakurai",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.7
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 30,
+        "width": 0.4,
+        "pierce": 1,
+        "damage": 22,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:byakuya_kuchiki/hado_4b",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:byakuya_kuchiki/trial",
+          "hint": "Complete the quest 'Byakuya Kuchiki — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "scatter",
+      "name": "Scatter, Senbonzakura",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 11.5
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 12,
+        "spread": 40,
+        "range": 20,
+        "knockback": 0.6,
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:byakuya_kuchiki/scatter",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:byakuya_kuchiki/release",
+          "hint": "Complete the quest 'Byakuya Kuchiki — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "yoshi",
+      "name": "Senbonzakura: Gokei",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 18.5
+      },
+      "cooldown": 220,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 50,
+        "pull": 0.4,
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:byakuya_kuchiki/yoshi",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:byakuya_kuchiki/release",
+          "hint": "Complete the quest 'Byakuya Kuchiki — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "kageyoshi",
+      "name": "Senbonzakura Kageyoshi",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 13.6
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 8,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "damage": 16,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:byakuya_kuchiki/kageyoshi",
+      "tags": [
+        "category/final"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:byakuya_kuchiki/final",
+          "hint": "Complete the quest 'Byakuya Kuchiki — Bankai'."
+        }
+      ]
+    },
+    {
+      "id": "senkei",
+      "name": "Senkei: Shukei Hakuteiken",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "stamina": 50.0,
+        "mode": 50
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 6,
+        "chance": 0.3,
+        "crit": 2,
+        "knockback": 0.8,
+        "damage": 120,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:byakuya_kuchiki/senkei",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:byakuya_kuchiki/final",
+          "hint": "Complete the quest 'Byakuya Kuchiki — Bankai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

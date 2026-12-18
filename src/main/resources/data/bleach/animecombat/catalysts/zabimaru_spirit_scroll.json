@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Zabimaru (Spirit)",
+  "hint": "Holds all of Zabimaru (Spirit). Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:zabimaru_spirit"
+    ],
+    "abilities": [
+      "bleach:zabimaru_spirit/spirit_form",
+      "bleach:zabimaru_spirit/spirit_blade"
+    ],
+    "modes": []
+  }
+}

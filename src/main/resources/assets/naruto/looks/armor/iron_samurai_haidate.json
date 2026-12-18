@@ -1,15 +1,9 @@
 {
   "layers": [
     {
-      "kind": "skin",
-      "texture": "naruto:textures/look/armor/iron_samurai_haidate_0.png",
-      "inflate": 0.28,
-      "render": "cutout"
-    },
-    {
       "kind": "rig",
-      "rig": "naruto:rigs/armor/iron_samurai_haidate_1",
-      "texture": "naruto:textures/look/armor/iron_samurai_haidate_1.png",
+      "rig": "naruto:rigs/armor/iron_samurai_haidate_3d",
+      "texture": "naruto:textures/look/armor/iron_samurai_haidate_3d.png",
       "render": "cutout"
     }
   ]

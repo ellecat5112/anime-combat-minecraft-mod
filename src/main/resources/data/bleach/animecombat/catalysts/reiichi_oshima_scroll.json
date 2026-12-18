@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Reiichi Ōshima",
+  "hint": "Holds all of Reiichi Ōshima. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:reiichi_oshima"
+    ],
+    "abilities": [
+      "bleach:reiichi_oshima/spirit_awareness",
+      "bleach:reiichi_oshima/desperate_punch"
+    ],
+    "modes": []
+  }
+}

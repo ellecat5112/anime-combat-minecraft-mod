@@ -1,0 +1,14 @@
+{
+  "name": "Path of Yoshihiko Yamashita",
+  "description": "Every stage of Yoshihiko Yamashita: Hunt > Evolve.",
+  "steps": [
+    "bleach:yoshihiko_yamashita/trial",
+    "bleach:yoshihiko_yamashita/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

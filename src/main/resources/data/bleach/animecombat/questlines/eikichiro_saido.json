@@ -1,0 +1,13 @@
+{
+  "name": "Path of Eikichirō Saidō",
+  "description": "Every stage of Eikichirō Saidō: Trial.",
+  "steps": [
+    "bleach:eikichiro_saido/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

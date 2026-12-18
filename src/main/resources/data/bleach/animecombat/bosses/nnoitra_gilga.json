@@ -1,0 +1,12 @@
+{
+  "name": "Nnoitra Gilga",
+  "description": "Nnoitra Gilga, Quinta Espada",
+  "entity": "bleach:nnoitra_gilga",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

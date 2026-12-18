@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Kaneda",
+  "hint": "Holds all of Kaneda. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:kaneda"
+    ],
+    "abilities": [
+      "bleach:kaneda/spirit_awareness",
+      "bleach:kaneda/desperate_punch"
+    ],
+    "modes": []
+  }
+}

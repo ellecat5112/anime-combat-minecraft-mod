@@ -1,0 +1,14 @@
+{
+  "name": "Path of Bulbous G",
+  "description": "Every stage of Bulbous G: Hunt > Evolve.",
+  "steps": [
+    "bleach:bulbous_g/trial",
+    "bleach:bulbous_g/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

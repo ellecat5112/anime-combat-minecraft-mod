@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Shunzan Kyōraku",
+  "hint": "Holds all of Shunzan Kyōraku. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:shunzan_kyoraku"
+    ],
+    "abilities": [
+      "bleach:shunzan_kyoraku/spirit_strike",
+      "bleach:shunzan_kyoraku/reiatsu_flare",
+      "bleach:shunzan_kyoraku/spiritual_energy"
+    ],
+    "modes": []
+  }
+}

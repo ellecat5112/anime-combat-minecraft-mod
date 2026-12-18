@@ -1,0 +1,261 @@
+{
+  "name": "Shirin Migishima",
+  "description": "Shirin Mishigama is a Shinigami in the Gotei 13.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:shirin_migishima/trial",
+      "hint": "Complete the quest 'Shirin Migishima — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shunpo",
+      "name": "Shunpo",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 13.4
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 15.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:shirin_migishima/shunpo",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shirin_migishima/trial",
+          "hint": "Complete the quest 'Shirin Migishima — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "hado_31_shakkaho",
+      "name": "Hado #31: Shakkaho",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 13.4
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "fire_seconds": 2,
+        "damage": 15.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:shirin_migishima/hado_31_shakkaho",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shirin_migishima/trial",
+          "hint": "Complete the quest 'Shirin Migishima — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "zanjutsu",
+      "name": "Zanjutsu",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 13.4
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 15.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:shirin_migishima/zanjutsu",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shirin_migishima/trial",
+          "hint": "Complete the quest 'Shirin Migishima — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "replicated_abilities",
+      "name": "Replicated abilities",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 19.3
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 32.3,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:shirin_migishima/replicated_abilities",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shirin_migishima/release",
+          "hint": "Complete the quest 'Shirin Migishima — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "daiguren_hyorinmaru",
+      "name": "Daiguren Hyōrinmaru",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 19.3
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 32.3,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:shirin_migishima/daiguren_hyorinmaru",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shirin_migishima/release",
+          "hint": "Complete the quest 'Shirin Migishima — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "hakka_no_togame",
+      "name": "Hakka no Togame",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:shirin_migishima/hakka_no_togame",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shirin_migishima/release",
+          "hint": "Complete the quest 'Shirin Migishima — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "soo_zabimaru",
+      "name": "Sōō Zabimaru",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 19.3
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 32.3,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:shirin_migishima/soo_zabimaru",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shirin_migishima/release",
+          "hint": "Complete the quest 'Shirin Migishima — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "bankai_released_strike",
+      "name": "Bankai: Released Strike",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 60.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:shirin_migishima/bankai_released_strike",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shirin_migishima/final",
+          "hint": "Complete the quest 'Shirin Migishima — Bankai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

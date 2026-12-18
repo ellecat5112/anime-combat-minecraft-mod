@@ -1,0 +1,14 @@
+{
+  "name": "Path of Ggio Vega",
+  "description": "Every stage of Ggio Vega: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:ggio_vega/trial",
+    "bleach:ggio_vega/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

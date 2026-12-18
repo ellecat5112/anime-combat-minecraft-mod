@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Wolfman Clan Elder",
+  "hint": "Holds all of Wolfman Clan Elder. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:wolfman_clan_elder"
+    ],
+    "abilities": [
+      "bleach:wolfman_clan_elder/spirit_strike",
+      "bleach:wolfman_clan_elder/reiatsu_flare"
+    ],
+    "modes": []
+  }
+}

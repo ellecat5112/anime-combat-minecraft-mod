@@ -1,0 +1,14 @@
+{
+  "name": "Path of Patros",
+  "description": "Every stage of Patros: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:patros/trial",
+    "bleach:patros/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

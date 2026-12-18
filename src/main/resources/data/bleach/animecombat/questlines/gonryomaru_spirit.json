@@ -1,0 +1,13 @@
+{
+  "name": "Path of Gonryōmaru (Spirit)",
+  "description": "Every stage of Gonryōmaru (Spirit): Trial.",
+  "steps": [
+    "bleach:gonryomaru_spirit/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

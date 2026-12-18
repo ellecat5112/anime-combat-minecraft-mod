@@ -1,0 +1,23 @@
+{
+  "name": "Soul Scroll: Genryusai Shigekuni Yamamoto",
+  "hint": "Holds all of Genryusai Shigekuni Yamamoto. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:genryusai_yamamoto"
+    ],
+    "abilities": [
+      "bleach:genryusai_yamamoto/ikkotsu",
+      "bleach:genryusai_yamamoto/hado_96",
+      "bleach:genryusai_yamamoto/jokaku_enjo",
+      "bleach:genryusai_yamamoto/ennetsu_jigoku",
+      "bleach:genryusai_yamamoto/nadegiri",
+      "bleach:genryusai_yamamoto/kyokujitsujin",
+      "bleach:genryusai_yamamoto/zanka_no_tachi"
+    ],
+    "modes": []
+  }
+}

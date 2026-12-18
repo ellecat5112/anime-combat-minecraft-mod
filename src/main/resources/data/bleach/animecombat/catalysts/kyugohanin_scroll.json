@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Kyugohanin",
+  "hint": "Holds all of Kyugohanin. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:kyugohanin"
+    ],
+    "abilities": [
+      "bleach:kyugohanin/shunpo",
+      "bleach:kyugohanin/hado_31_shakkaho",
+      "bleach:kyugohanin/zanjutsu",
+      "bleach:kyugohanin/fighting_abilities"
+    ],
+    "modes": []
+  }
+}

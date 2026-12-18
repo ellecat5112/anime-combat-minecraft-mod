@@ -1,0 +1,79 @@
+{
+  "name": "Soul King Palace Residents (Spirit)",
+  "description": "Mera Hiuchigashima is one of Ōetsu Nimaiya's assistants and bodyguards, helping him in the forging of Zanpakutō, and is a Zanpakutō Spirit.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:soul_king_palace_residents/trial",
+      "hint": "Complete the quest 'Soul King Palace Residents (Spirit) — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "spirit_form",
+      "name": "Spirit Form",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:10:1"
+      },
+      "vfx": "bleach:soul_king_palace_residents/spirit_form",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:soul_king_palace_residents/trial",
+          "hint": "Complete the quest 'Soul King Palace Residents (Spirit) — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "spirit_blade",
+      "name": "Spirit Blade",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 23.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:soul_king_palace_residents/spirit_blade",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:soul_king_palace_residents/trial",
+          "hint": "Complete the quest 'Soul King Palace Residents (Spirit) — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

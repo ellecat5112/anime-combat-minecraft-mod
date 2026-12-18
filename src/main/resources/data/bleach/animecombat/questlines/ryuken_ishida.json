@@ -1,0 +1,14 @@
+{
+  "name": "Path of Ryūken Ishida",
+  "description": "Every stage of Ryūken Ishida: Quincy Cross > Spirit Weapon.",
+  "steps": [
+    "bleach:ryuken_ishida/trial",
+    "bleach:ryuken_ishida/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

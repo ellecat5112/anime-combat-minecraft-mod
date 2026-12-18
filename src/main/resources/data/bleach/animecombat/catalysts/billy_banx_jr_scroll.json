@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Billy Banx Jr.",
+  "hint": "Holds all of Billy Banx Jr.. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:billy_banx_jr"
+    ],
+    "abilities": [
+      "bleach:billy_banx_jr/spirit_awareness",
+      "bleach:billy_banx_jr/desperate_punch"
+    ],
+    "modes": []
+  }
+}

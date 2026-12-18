@@ -1,0 +1,166 @@
+{
+  "name": "Izumi Ishida",
+  "description": "Izumi Ishida was an Echt Quincy as well as the wife of Sōken Ishida, the mother of Ryūken Ishida, the mother-in-law of Kanae Katagiri and the paternal grandmother of Uryū Ishida.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:izumi_ishida/trial",
+      "hint": "Complete the quest 'Izumi Ishida — Quincy Cross'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hirenkyaku",
+      "name": "Hirenkyaku",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:izumi_ishida/hirenkyaku",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:izumi_ishida/trial",
+          "hint": "Complete the quest 'Izumi Ishida — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "heilig_pfeil",
+      "name": "Heilig Pfeil",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:izumi_ishida/heilig_pfeil",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:izumi_ishida/trial",
+          "hint": "Complete the quest 'Izumi Ishida — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "blut_vene",
+      "name": "Blut Vene",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 30
+      },
+      "vfx": "bleach:izumi_ishida/blut_vene",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:izumi_ishida/trial",
+          "hint": "Complete the quest 'Izumi Ishida — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "blut",
+      "name": "Blut",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.7
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 22.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:izumi_ishida/blut",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:izumi_ishida/trial",
+          "hint": "Complete the quest 'Izumi Ishida — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "spirit_weapon_released_strike",
+      "name": "Spirit Weapon: Released Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 52.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:izumi_ishida/spirit_weapon_released_strike",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:izumi_ishida/release",
+          "hint": "Complete the quest 'Izumi Ishida — Spirit Weapon'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

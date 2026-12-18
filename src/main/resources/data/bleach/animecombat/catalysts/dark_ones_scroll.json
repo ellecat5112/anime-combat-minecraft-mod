@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Jai",
+  "hint": "Holds all of Jai. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:dark_ones"
+    ],
+    "abilities": [
+      "bleach:dark_ones/spirit_strike",
+      "bleach:dark_ones/reiatsu_flare"
+    ],
+    "modes": []
+  }
+}

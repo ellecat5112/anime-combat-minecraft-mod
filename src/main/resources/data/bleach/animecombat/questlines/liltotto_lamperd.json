@@ -1,0 +1,15 @@
+{
+  "name": "Path of Liltotto Lamperd",
+  "description": "Every stage of Liltotto Lamperd: Quincy Cross > Spirit Weapon > Vollstandig.",
+  "steps": [
+    "bleach:liltotto_lamperd/trial",
+    "bleach:liltotto_lamperd/release",
+    "bleach:liltotto_lamperd/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

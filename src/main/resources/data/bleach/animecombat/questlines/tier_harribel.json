@@ -1,0 +1,14 @@
+{
+  "name": "Path of Tier Harribel",
+  "description": "Every stage of Tier Harribel: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:tier_harribel/trial",
+    "bleach:tier_harribel/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

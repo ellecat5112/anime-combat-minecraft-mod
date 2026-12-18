@@ -1,0 +1,78 @@
+{
+  "name": "Miyuki",
+  "description": "Miyuki is a Human girl that was saved by Kon after almost drowning.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:miyuki/trial",
+      "hint": "Complete the quest 'Miyuki — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "spirit_awareness",
+      "name": "Spirit Awareness",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:8:0"
+      },
+      "vfx": "bleach:miyuki/spirit_awareness",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:miyuki/trial",
+          "hint": "Complete the quest 'Miyuki — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "desperate_punch",
+      "name": "Desperate Punch",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:miyuki/desperate_punch",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:miyuki/trial",
+          "hint": "Complete the quest 'Miyuki — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

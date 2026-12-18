@@ -1,0 +1,14 @@
+{
+  "name": "Path of Menos Grande",
+  "description": "Every stage of Menos Grande: Hunt > Evolve.",
+  "steps": [
+    "bleach:menos_grande/trial",
+    "bleach:menos_grande/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

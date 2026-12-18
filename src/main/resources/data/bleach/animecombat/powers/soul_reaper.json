@@ -1,0 +1,110 @@
+{
+  "name": "Soul Reaper",
+  "description": "Unseated Soul Reaper",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:soul_reaper/trial",
+      "hint": "Complete the quest 'Soul Reaper — Asauchi'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shunpo",
+      "name": "Shunpo",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 10.8
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 8,
+        "radius": 0,
+        "damage": 8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:soul_reaper/shunpo",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:soul_reaper/trial",
+          "hint": "Complete the quest 'Soul Reaper — Asauchi'."
+        }
+      ]
+    },
+    {
+      "id": "hado_31s",
+      "name": "Hado #31: Shakkaho",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 12.2
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 24,
+        "damage": 12,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:soul_reaper/hado_31s",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:soul_reaper/trial",
+          "hint": "Complete the quest 'Soul Reaper — Asauchi'."
+        }
+      ]
+    },
+    {
+      "id": "awaken",
+      "name": "Asauchi: Awaken",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 18,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:soul_reaper/awaken",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:soul_reaper/release",
+          "hint": "Complete the quest 'Soul Reaper — Shikai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

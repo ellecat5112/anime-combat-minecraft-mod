@@ -1,0 +1,13 @@
+{
+  "name": "Path of Mizuiro Kojima",
+  "description": "Every stage of Mizuiro Kojima: Trial.",
+  "steps": [
+    "bleach:mizuiro_kojima/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

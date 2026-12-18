@@ -1,0 +1,33 @@
+{
+  "name": "Rusaburō Enkōgawa — Sealed",
+  "description": "Prove you can wield the power of Rusaburō Enkōgawa.",
+  "requirements": {
+    "stamina": 15
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 20,
+      "description": "Reach 20 Stamina"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "bleach:spar/rusaburo_enkogawa",
+      "count": 1,
+      "description": "Spar with Rusaburō Enkōgawa until they yield"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:stamina"
+    }
+  ]
+}

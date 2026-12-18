@@ -1,0 +1,15 @@
+{
+  "name": "Path of Yasochika Iemura",
+  "description": "Every stage of Yasochika Iemura: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:yasochika_iemura/trial",
+    "bleach:yasochika_iemura/release",
+    "bleach:yasochika_iemura/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

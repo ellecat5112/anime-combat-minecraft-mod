@@ -1,0 +1,12 @@
+{
+  "name": "Luppi Antenor",
+  "description": "Luppi Antenor was the Sexta (6th) Espada in Sousuke Aizen's army, having temporarily replaced Grimmjow Jaegerjaquez before his death at the latter's hands. He was later resurrected by Mayuri Kurotsuchi and became a member of the Twelfth Division's Corpse Unit.",
+  "entity": "bleach:luppi_antenor",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

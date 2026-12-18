@@ -1,0 +1,14 @@
+{
+  "name": "Path of Dordoni Alessandro Del Socaccio",
+  "description": "Every stage of Dordoni Alessandro Del Socaccio: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:dordoni_alessandro_del_socaccio/trial",
+    "bleach:dordoni_alessandro_del_socaccio/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

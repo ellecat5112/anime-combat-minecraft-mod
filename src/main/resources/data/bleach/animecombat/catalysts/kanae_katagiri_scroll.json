@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Kanae Katagiri",
+  "hint": "Holds all of Kanae Katagiri. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:kanae_katagiri"
+    ],
+    "abilities": [
+      "bleach:kanae_katagiri/hirenkyaku",
+      "bleach:kanae_katagiri/heilig_pfeil",
+      "bleach:kanae_katagiri/blut_vene",
+      "bleach:kanae_katagiri/spirit_weapon_released_strike"
+    ],
+    "modes": []
+  }
+}

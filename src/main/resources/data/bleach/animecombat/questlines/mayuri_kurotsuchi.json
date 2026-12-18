@@ -1,0 +1,15 @@
+{
+  "name": "Path of Mayuri Kurotsuchi",
+  "description": "Every stage of Mayuri Kurotsuchi: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:mayuri_kurotsuchi/trial",
+    "bleach:mayuri_kurotsuchi/release",
+    "bleach:mayuri_kurotsuchi/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Mr. Pork",
+  "hint": "Holds all of Mr. Pork. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:mr_pork"
+    ],
+    "abilities": [
+      "bleach:mr_pork/spirit_awareness",
+      "bleach:mr_pork/desperate_punch"
+    ],
+    "modes": []
+  }
+}

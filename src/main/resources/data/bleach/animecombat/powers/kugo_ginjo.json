@@ -1,0 +1,205 @@
+{
+  "name": "Kūgo Ginjō",
+  "description": "Kūgo Ginjō is a Fullbringer and was the leader and member No. 001 of the organization known as Xcution. He was also formerly known as the first Substitute Shinigami before Ichigo Kurosaki.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:kugo_ginjo/trial",
+      "hint": "Complete the quest 'Kūgo Ginjō — Base'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "bringer_light",
+      "name": "Bringer Light",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:kugo_ginjo/bringer_light",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kugo_ginjo/trial",
+          "hint": "Complete the quest 'Kūgo Ginjō — Base'."
+        }
+      ]
+    },
+    {
+      "id": "fullbring_strike",
+      "name": "Fullbring Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:kugo_ginjo/fullbring_strike",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kugo_ginjo/trial",
+          "hint": "Complete the quest 'Kūgo Ginjō — Base'."
+        }
+      ]
+    },
+    {
+      "id": "energy_blade",
+      "name": "Energy Blade",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 21.1
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 37.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:kugo_ginjo/energy_blade",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kugo_ginjo/release",
+          "hint": "Complete the quest 'Kūgo Ginjō — Fullbring'."
+        }
+      ]
+    },
+    {
+      "id": "fullbring_absorption",
+      "name": "Fullbring Absorption",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 21.1
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "lifesteal": 0.5,
+        "damage": 37.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:kugo_ginjo/fullbring_absorption",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kugo_ginjo/release",
+          "hint": "Complete the quest 'Kūgo Ginjō — Fullbring'."
+        }
+      ]
+    },
+    {
+      "id": "ability_replication",
+      "name": "Ability Replication",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 21.1
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 37.4,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:kugo_ginjo/ability_replication",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kugo_ginjo/release",
+          "hint": "Complete the quest 'Kūgo Ginjō — Fullbring'."
+        }
+      ]
+    },
+    {
+      "id": "fullbring_transference",
+      "name": "Fullbring Transference",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "lifesteal": 0.5,
+        "damage": 37.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:kugo_ginjo/fullbring_transference",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kugo_ginjo/release",
+          "hint": "Complete the quest 'Kūgo Ginjō — Fullbring'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

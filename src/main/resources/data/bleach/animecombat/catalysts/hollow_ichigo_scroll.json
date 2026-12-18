@@ -1,0 +1,23 @@
+{
+  "name": "Soul Scroll: Hollow Ichigo",
+  "hint": "Holds all of Hollow Ichigo. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:hollow_ichigo"
+    ],
+    "abilities": [
+      "bleach:hollow_ichigo/sonido",
+      "bleach:hollow_ichigo/white_cleave",
+      "bleach:hollow_ichigo/cero",
+      "bleach:hollow_ichigo/getsuga_hollow",
+      "bleach:hollow_ichigo/high_speed_regen",
+      "bleach:hollow_ichigo/white_tensa",
+      "bleach:hollow_ichigo/cero_oscuras"
+    ],
+    "modes": []
+  }
+}

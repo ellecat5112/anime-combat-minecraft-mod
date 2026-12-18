@@ -1,0 +1,14 @@
+{
+  "name": "Path of James",
+  "description": "Every stage of James: Quincy Cross > Spirit Weapon.",
+  "steps": [
+    "bleach:james/trial",
+    "bleach:james/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

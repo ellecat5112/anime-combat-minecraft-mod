@@ -1,0 +1,14 @@
+{
+  "name": "Path of Bawabawa",
+  "description": "Every stage of Bawabawa: Hunt > Evolve.",
+  "steps": [
+    "bleach:bawabawa/trial",
+    "bleach:bawabawa/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

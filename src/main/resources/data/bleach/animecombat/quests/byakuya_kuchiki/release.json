@@ -1,0 +1,50 @@
+{
+  "name": "Byakuya Kuchiki — Shikai",
+  "description": "Draw out Shikai. Unlocks: Scatter, Senbonzakura, Senbonzakura: Gokei.",
+  "requirements": {
+    "stamina": 40
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:byakuya_kuchiki/senka",
+      "count": 12,
+      "description": "Use Senka 12 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "bleach:byakuya_kuchiki/hado_4b",
+      "count": 12,
+      "description": "Use Hado #4: Byakurai 12 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:hollows",
+      "count": 15,
+      "description": "Defeat 15 Hollows"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:byakuya_kuchiki/trial"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Yoshi",
+  "description": "Every stage of Yoshi: Trial.",
+  "steps": [
+    "bleach:yoshi/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

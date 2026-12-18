@@ -1,0 +1,13 @@
+{
+  "name": "Path of Shōta Toyokawa",
+  "description": "Every stage of Shōta Toyokawa: Trial.",
+  "steps": [
+    "bleach:shota_toyokawa/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

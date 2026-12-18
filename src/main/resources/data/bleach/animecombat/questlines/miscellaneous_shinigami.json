@@ -1,0 +1,13 @@
+{
+  "name": "Path of Chikane Iba",
+  "description": "Every stage of Chikane Iba: Trial.",
+  "steps": [
+    "bleach:miscellaneous_shinigami/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

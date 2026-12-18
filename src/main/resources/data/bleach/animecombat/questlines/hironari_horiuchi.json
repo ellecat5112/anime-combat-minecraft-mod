@@ -1,0 +1,13 @@
+{
+  "name": "Path of Hironari Horiuchi",
+  "description": "Every stage of Hironari Horiuchi: Trial.",
+  "steps": [
+    "bleach:hironari_horiuchi/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

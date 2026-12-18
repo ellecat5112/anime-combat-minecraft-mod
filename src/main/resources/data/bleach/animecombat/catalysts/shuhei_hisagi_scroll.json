@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Shuhei Hisagi",
+  "hint": "Holds all of Shuhei Hisagi. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:shuhei_hisagi"
+    ],
+    "abilities": [
+      "bleach:shuhei_hisagi/hado_kido",
+      "bleach:shuhei_hisagi/reap",
+      "bleach:shuhei_hisagi/chain_whirl",
+      "bleach:shuhei_hisagi/fushi"
+    ],
+    "modes": []
+  }
+}

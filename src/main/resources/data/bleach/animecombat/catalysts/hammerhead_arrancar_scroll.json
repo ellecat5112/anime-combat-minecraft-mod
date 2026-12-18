@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Hammerhead Arrancar",
+  "hint": "Holds all of Hammerhead Arrancar. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:hammerhead_arrancar"
+    ],
+    "abilities": [
+      "bleach:hammerhead_arrancar/sonido",
+      "bleach:hammerhead_arrancar/bala",
+      "bleach:hammerhead_arrancar/cero",
+      "bleach:hammerhead_arrancar/hierro",
+      "bleach:hammerhead_arrancar/lance_generation",
+      "bleach:hammerhead_arrancar/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

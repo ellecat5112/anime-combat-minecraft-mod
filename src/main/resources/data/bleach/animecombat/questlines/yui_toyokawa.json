@@ -1,0 +1,14 @@
+{
+  "name": "Path of Yui Toyokawa",
+  "description": "Every stage of Yui Toyokawa: Hunt > Evolve.",
+  "steps": [
+    "bleach:yui_toyokawa/trial",
+    "bleach:yui_toyokawa/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

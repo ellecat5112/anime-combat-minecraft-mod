@@ -1,0 +1,14 @@
+{
+  "name": "Path of Maki Ichinose",
+  "description": "Every stage of Maki Ichinose: Sealed > Shikai.",
+  "steps": [
+    "bleach:maki_ichinose/trial",
+    "bleach:maki_ichinose/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

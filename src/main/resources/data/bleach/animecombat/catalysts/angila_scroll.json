@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Angila",
+  "hint": "Holds all of Angila. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:angila"
+    ],
+    "abilities": [
+      "bleach:angila/devour",
+      "bleach:angila/cero"
+    ],
+    "modes": []
+  }
+}

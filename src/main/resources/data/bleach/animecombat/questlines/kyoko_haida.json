@@ -1,0 +1,13 @@
+{
+  "name": "Path of Kyōko Haida",
+  "description": "Every stage of Kyōko Haida: Trial.",
+  "steps": [
+    "bleach:kyoko_haida/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Hisagomaru (Spirit)",
+  "hint": "Holds all of Hisagomaru (Spirit). Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:hisagomaru_spirit"
+    ],
+    "abilities": [
+      "bleach:hisagomaru_spirit/spirit_form",
+      "bleach:hisagomaru_spirit/spirit_blade",
+      "bleach:hisagomaru_spirit/trap_setter",
+      "bleach:hisagomaru_spirit/healing"
+    ],
+    "modes": []
+  }
+}

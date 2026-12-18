@@ -1,0 +1,13 @@
+{
+  "name": "Path of Kaoru Unagiya",
+  "description": "Every stage of Kaoru Unagiya: Trial.",
+  "steps": [
+    "bleach:kaoru_unagiya/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

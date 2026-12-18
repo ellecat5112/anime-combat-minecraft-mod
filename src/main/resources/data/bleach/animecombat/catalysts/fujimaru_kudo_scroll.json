@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Fujimaru Kudō",
+  "hint": "Holds all of Fujimaru Kudō. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:fujimaru_kudo"
+    ],
+    "abilities": [
+      "bleach:fujimaru_kudo/shunpo",
+      "bleach:fujimaru_kudo/hado_31_shakkaho",
+      "bleach:fujimaru_kudo/zanjutsu",
+      "bleach:fujimaru_kudo/shikai_released_strike",
+      "bleach:fujimaru_kudo/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

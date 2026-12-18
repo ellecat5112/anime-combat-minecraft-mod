@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Yasochika Iemura",
+  "hint": "Holds all of Yasochika Iemura. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:yasochika_iemura"
+    ],
+    "abilities": [
+      "bleach:yasochika_iemura/shunpo",
+      "bleach:yasochika_iemura/hado_31_shakkaho",
+      "bleach:yasochika_iemura/zanjutsu",
+      "bleach:yasochika_iemura/shikai_released_strike",
+      "bleach:yasochika_iemura/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

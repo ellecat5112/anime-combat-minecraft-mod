@@ -1,0 +1,189 @@
+{
+  "name": "Robert Accutrone",
+  "description": "Robert Accutrone is a Quincy and a member of the Wandenreich's Sternritter with the designation N.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:robert_accutrone/trial",
+      "hint": "Complete the quest 'Robert Accutrone — Quincy Cross'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hirenkyaku",
+      "name": "Hirenkyaku",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.0
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 23.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:robert_accutrone/hirenkyaku",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:robert_accutrone/trial",
+          "hint": "Complete the quest 'Robert Accutrone — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "heilig_pfeil",
+      "name": "Heilig Pfeil",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.0
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 23.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:robert_accutrone/heilig_pfeil",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:robert_accutrone/trial",
+          "hint": "Complete the quest 'Robert Accutrone — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "blut_vene",
+      "name": "Blut Vene",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 30
+      },
+      "vfx": "bleach:robert_accutrone/blut_vene",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:robert_accutrone/trial",
+          "hint": "Complete the quest 'Robert Accutrone — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "shadow",
+      "name": "Shadow",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 8,
+        "radius": 5,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:robert_accutrone/shadow",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:robert_accutrone/trial",
+          "hint": "Complete the quest 'Robert Accutrone — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "reishi_pistol",
+      "name": "Reishi Pistol",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 24.7
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 47.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:robert_accutrone/reishi_pistol",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:robert_accutrone/release",
+          "hint": "Complete the quest 'Robert Accutrone — Spirit Weapon'."
+        }
+      ]
+    },
+    {
+      "id": "flight",
+      "name": "Flight",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "stamina": 33.5
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 72.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:robert_accutrone/flight",
+      "tags": [
+        "category/final"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:robert_accutrone/final",
+          "hint": "Complete the quest 'Robert Accutrone — Vollstandig'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

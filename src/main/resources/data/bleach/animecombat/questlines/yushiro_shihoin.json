@@ -1,0 +1,13 @@
+{
+  "name": "Path of Yūshirō Shihōin",
+  "description": "Every stage of Yūshirō Shihōin: Trial.",
+  "steps": [
+    "bleach:yushiro_shihoin/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

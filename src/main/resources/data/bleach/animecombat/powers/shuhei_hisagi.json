@@ -1,0 +1,146 @@
+{
+  "name": "Shuhei Hisagi",
+  "description": "Shuhei Hisagi, Lieutenant of the 9th Division",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:shuhei_hisagi/trial",
+      "hint": "Complete the quest 'Shuhei Hisagi — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hado_kido",
+      "name": "Hado #31: Shakkaho",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 13.6
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 26,
+        "damage": 16,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:shuhei_hisagi/hado_kido",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shuhei_hisagi/trial",
+          "hint": "Complete the quest 'Shuhei Hisagi — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "reap",
+      "name": "Reap, Kazeshini",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 16.4
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 10,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 24,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:shuhei_hisagi/reap",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shuhei_hisagi/release",
+          "hint": "Complete the quest 'Shuhei Hisagi — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "chain_whirl",
+      "name": "Kazeshini: Chain Whirl",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15.7
+      },
+      "cooldown": 220,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 16,
+        "radius": 4,
+        "duration": 40,
+        "pull": 0.4,
+        "damage": 22,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:shuhei_hisagi/chain_whirl",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shuhei_hisagi/release",
+          "hint": "Complete the quest 'Shuhei Hisagi — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "fushi",
+      "name": "Fushi",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 6,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "damage": 18,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:shuhei_hisagi/fushi",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shuhei_hisagi/final",
+          "hint": "Complete the quest 'Shuhei Hisagi — Bankai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

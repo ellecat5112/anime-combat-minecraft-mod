@@ -1,0 +1,14 @@
+{
+  "name": "Path of Grand Fisher",
+  "description": "Every stage of Grand Fisher: Hunt > Evolve.",
+  "steps": [
+    "bleach:grand_fisher/trial",
+    "bleach:grand_fisher/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

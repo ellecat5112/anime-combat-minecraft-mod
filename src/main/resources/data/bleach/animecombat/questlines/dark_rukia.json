@@ -1,0 +1,14 @@
+{
+  "name": "Path of Dark Rukia",
+  "description": "Every stage of Dark Rukia: Hunt > Evolve.",
+  "steps": [
+    "bleach:dark_rukia/trial",
+    "bleach:dark_rukia/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

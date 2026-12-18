@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bleach:item/egg/ryujin_jakka_spirit_spawn_egg"
+  }
+}

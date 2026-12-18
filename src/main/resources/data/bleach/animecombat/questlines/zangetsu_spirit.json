@@ -1,0 +1,13 @@
+{
+  "name": "Path of Zangetsu (Spirit)",
+  "description": "Every stage of Zangetsu (Spirit): Trial.",
+  "steps": [
+    "bleach:zangetsu_spirit/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

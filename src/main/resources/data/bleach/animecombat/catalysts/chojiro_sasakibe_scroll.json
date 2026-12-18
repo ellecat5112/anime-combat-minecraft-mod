@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Chōjirō Sasakibe",
+  "hint": "Holds all of Chōjirō Sasakibe. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:chojiro_sasakibe"
+    ],
+    "abilities": [
+      "bleach:chojiro_sasakibe/shunpo",
+      "bleach:chojiro_sasakibe/hado_31_shakkaho",
+      "bleach:chojiro_sasakibe/zanjutsu",
+      "bleach:chojiro_sasakibe/lightning_infusion",
+      "bleach:chojiro_sasakibe/shikai_released_strike"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "name": "Masaki Kurosaki",
+  "description": "Masaki Kurosaki was an Echt Quincy, the wife of Isshin Kurosaki, and mother of Ichigo Kurosaki, Karin Kurosaki, and Yuzu Kurosaki. She was the last surviving member of her family, and was taken in by the Ishida family before an incident with a Hollow led her to live a life with Isshin.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:masaki_kurosaki/trial",
+      "hint": "Complete the quest 'Masaki Kurosaki — Quincy Cross'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hirenkyaku",
+      "name": "Hirenkyaku",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:masaki_kurosaki/hirenkyaku",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:masaki_kurosaki/trial",
+          "hint": "Complete the quest 'Masaki Kurosaki — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "heilig_pfeil",
+      "name": "Heilig Pfeil",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:masaki_kurosaki/heilig_pfeil",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:masaki_kurosaki/trial",
+          "hint": "Complete the quest 'Masaki Kurosaki — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "blut_vene",
+      "name": "Blut Vene",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 30
+      },
+      "vfx": "bleach:masaki_kurosaki/blut_vene",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:masaki_kurosaki/trial",
+          "hint": "Complete the quest 'Masaki Kurosaki — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "unnamed_healing_ability",
+      "name": "Unnamed Healing Ability",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "bleach:masaki_kurosaki/unnamed_healing_ability",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:masaki_kurosaki/trial",
+          "hint": "Complete the quest 'Masaki Kurosaki — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "spirit_weapon_released_strike",
+      "name": "Spirit Weapon: Released Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 52.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:masaki_kurosaki/spirit_weapon_released_strike",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:masaki_kurosaki/release",
+          "hint": "Complete the quest 'Masaki Kurosaki — Spirit Weapon'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

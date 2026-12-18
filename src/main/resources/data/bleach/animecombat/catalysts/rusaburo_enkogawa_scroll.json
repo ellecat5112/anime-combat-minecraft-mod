@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Rusaburō Enkōgawa",
+  "hint": "Holds all of Rusaburō Enkōgawa. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:rusaburo_enkogawa"
+    ],
+    "abilities": [
+      "bleach:rusaburo_enkogawa/shunpo",
+      "bleach:rusaburo_enkogawa/hado_31_shakkaho",
+      "bleach:rusaburo_enkogawa/zanjutsu",
+      "bleach:rusaburo_enkogawa/shikai_released_strike"
+    ],
+    "modes": []
+  }
+}

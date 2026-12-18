@@ -1,0 +1,168 @@
+{
+  "name": "Nelliel Tu Odelschwanck",
+  "description": "Nelliel Tu Odelschwanck",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:nelliel_tu_odelschwanck/trial",
+      "hint": "Complete the quest 'Nelliel Tu Odelschwanck — Sealed'."
+    },
+    {
+      "boss": "bleach:nelliel_tu_odelschwanck",
+      "hint": "Defeat Nelliel Tu Odelschwanck (/function bleach:summon/nelliel_tu_odelschwanck)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sonido",
+      "name": "Sonido",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:nelliel_tu_odelschwanck/sonido",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:nelliel_tu_odelschwanck/trial",
+          "hint": "Complete the quest 'Nelliel Tu Odelschwanck — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "bala",
+      "name": "Bala",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:nelliel_tu_odelschwanck/bala",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:nelliel_tu_odelschwanck/trial",
+          "hint": "Complete the quest 'Nelliel Tu Odelschwanck — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:nelliel_tu_odelschwanck/cero",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:nelliel_tu_odelschwanck/trial",
+          "hint": "Complete the quest 'Nelliel Tu Odelschwanck — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "adult_transformation",
+      "name": "Adult Transformation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:nelliel_tu_odelschwanck/adult_transformation",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:nelliel_tu_odelschwanck/trial",
+          "hint": "Complete the quest 'Nelliel Tu Odelschwanck — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "resurreccion_released_strike",
+      "name": "Resurreccion: Released Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 81.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:nelliel_tu_odelschwanck/resurreccion_released_strike",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:nelliel_tu_odelschwanck/release",
+          "hint": "Complete the quest 'Nelliel Tu Odelschwanck — Resurreccion'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

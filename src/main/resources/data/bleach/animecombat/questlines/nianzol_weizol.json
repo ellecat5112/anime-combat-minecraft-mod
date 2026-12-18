@@ -1,0 +1,14 @@
+{
+  "name": "Path of Nianzol Weizol",
+  "description": "Every stage of Nianzol Weizol: Quincy Cross > Spirit Weapon.",
+  "steps": [
+    "bleach:nianzol_weizol/trial",
+    "bleach:nianzol_weizol/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

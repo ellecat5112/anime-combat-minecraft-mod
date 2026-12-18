@@ -1,15 +1,9 @@
 {
   "layers": [
     {
-      "kind": "skin",
-      "texture": "jjk:textures/look/armor/curse_monk_kasaya_0.png",
-      "inflate": 0.34,
-      "render": "cutout"
-    },
-    {
       "kind": "rig",
-      "rig": "jjk:rigs/armor/curse_monk_kasaya_1",
-      "texture": "jjk:textures/look/armor/curse_monk_kasaya_1.png",
+      "rig": "jjk:rigs/armor/curse_monk_kasaya_3d",
+      "texture": "jjk:textures/look/armor/curse_monk_kasaya_3d.png",
       "render": "cutout"
     }
   ]

@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Driscoll Berci",
+  "hint": "Holds all of Driscoll Berci. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:driscoll_berci"
+    ],
+    "abilities": [
+      "bleach:driscoll_berci/hirenkyaku",
+      "bleach:driscoll_berci/heilig_pfeil",
+      "bleach:driscoll_berci/blut_vene",
+      "bleach:driscoll_berci/reishi_tekko"
+    ],
+    "modes": []
+  }
+}

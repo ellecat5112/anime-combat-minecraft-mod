@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Luders Friegen",
+  "hint": "Holds all of Luders Friegen. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:luders_friegen"
+    ],
+    "abilities": [
+      "bleach:luders_friegen/sonido",
+      "bleach:luders_friegen/bala",
+      "bleach:luders_friegen/cero",
+      "bleach:luders_friegen/shadow",
+      "bleach:luders_friegen/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

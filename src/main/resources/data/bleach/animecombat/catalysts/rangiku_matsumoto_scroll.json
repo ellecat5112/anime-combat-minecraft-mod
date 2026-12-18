@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Rangiku Matsumoto",
+  "hint": "Holds all of Rangiku Matsumoto. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:rangiku_matsumoto"
+    ],
+    "abilities": [
+      "bleach:rangiku_matsumoto/shunpo",
+      "bleach:rangiku_matsumoto/growl",
+      "bleach:rangiku_matsumoto/nekogami"
+    ],
+    "modes": []
+  }
+}

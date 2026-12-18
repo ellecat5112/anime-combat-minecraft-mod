@@ -1,0 +1,14 @@
+{
+  "name": "Path of Pernida Parnkgjas",
+  "description": "Every stage of Pernida Parnkgjas: Quincy Cross > Spirit Weapon.",
+  "steps": [
+    "bleach:pernida_parnkgjas/trial",
+    "bleach:pernida_parnkgjas/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

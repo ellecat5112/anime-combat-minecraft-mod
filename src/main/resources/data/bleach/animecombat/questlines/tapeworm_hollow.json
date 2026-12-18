@@ -1,0 +1,14 @@
+{
+  "name": "Path of Tapeworm Hollow",
+  "description": "Every stage of Tapeworm Hollow: Hunt > Evolve.",
+  "steps": [
+    "bleach:tapeworm_hollow/trial",
+    "bleach:tapeworm_hollow/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

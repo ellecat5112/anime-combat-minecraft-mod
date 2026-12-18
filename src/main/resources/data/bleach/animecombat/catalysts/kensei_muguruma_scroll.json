@@ -1,0 +1,24 @@
+{
+  "name": "Soul Scroll: Kensei Muguruma",
+  "hint": "Holds all of Kensei Muguruma. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:kensei_muguruma"
+    ],
+    "abilities": [
+      "bleach:kensei_muguruma/shunpo",
+      "bleach:kensei_muguruma/hado_31_shakkaho",
+      "bleach:kensei_muguruma/zanjutsu",
+      "bleach:kensei_muguruma/air_blades",
+      "bleach:kensei_muguruma/hollow_mask",
+      "bleach:kensei_muguruma/power_augmentation",
+      "bleach:kensei_muguruma/hollowfied_form",
+      "bleach:kensei_muguruma/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Sosuke Aizen",
+  "description": "Sosuke Aizen, Lord of Hueco Mundo",
+  "entity": "bleach:sosuke_aizen",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "name": "Adnyeus",
+  "description": "Adnyeus, more commonly known by his title of Soul King, was the supposed ruler of Soul Society, who resided in the Soul King Palace and was protected by the Royal Guard. Adnyeus was also the father of Yhwach.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:soul_king/trial",
+      "hint": "Complete the quest 'Adnyeus — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "spirit_strike",
+      "name": "Spirit Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:soul_king/spirit_strike",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:soul_king/trial",
+          "hint": "Complete the quest 'Adnyeus — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "reiatsu_flare",
+      "name": "Reiatsu Flare",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 12.6
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "damage": 13.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:soul_king/reiatsu_flare",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:soul_king/trial",
+          "hint": "Complete the quest 'Adnyeus — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "oken_bestowment",
+      "name": "Ōken Bestowment",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:soul_king/oken_bestowment",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:soul_king/trial",
+          "hint": "Complete the quest 'Adnyeus — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "clairvoyance",
+      "name": "Clairvoyance",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "damage": 16.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:soul_king/clairvoyance",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:soul_king/trial",
+          "hint": "Complete the quest 'Adnyeus — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

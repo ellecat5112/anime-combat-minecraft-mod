@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Ikumi Unagiya",
+  "hint": "Holds all of Ikumi Unagiya. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:ikumi_unagiya"
+    ],
+    "abilities": [
+      "bleach:ikumi_unagiya/spirit_awareness",
+      "bleach:ikumi_unagiya/desperate_punch"
+    ],
+    "modes": []
+  }
+}

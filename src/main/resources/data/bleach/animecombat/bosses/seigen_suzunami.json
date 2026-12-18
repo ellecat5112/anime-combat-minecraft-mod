@@ -1,0 +1,12 @@
+{
+  "name": "Seigen Suzunami",
+  "description": "Seigen Suzunami was the captain of the 5th Divison during the time Fujimaru and Matsuri Kudō served in the Gotei 13. His lieutenant was Sousuke Aizen.",
+  "entity": "bleach:seigen_suzunami",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

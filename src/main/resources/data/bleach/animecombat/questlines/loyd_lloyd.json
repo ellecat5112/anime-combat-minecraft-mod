@@ -1,0 +1,14 @@
+{
+  "name": "Path of Loyd Lloyd",
+  "description": "Every stage of Loyd Lloyd: Quincy Cross > Spirit Weapon.",
+  "steps": [
+    "bleach:loyd_lloyd/trial",
+    "bleach:loyd_lloyd/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

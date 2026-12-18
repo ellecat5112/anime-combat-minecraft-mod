@@ -1,0 +1,12 @@
+{
+  "name": "Lilynette Gingerbuck",
+  "description": "Lilynette Gingerbuck is an Arrancar and Coyote Starrk's sole Fracción, as well as a part of the same Hollow entity: when he uses his Resurrección, the two become one.",
+  "entity": "bleach:lilynette_gingerbuck",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

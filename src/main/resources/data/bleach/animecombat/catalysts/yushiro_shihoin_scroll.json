@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Yūshirō Shihōin",
+  "hint": "Holds all of Yūshirō Shihōin. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:yushiro_shihoin"
+    ],
+    "abilities": [
+      "bleach:yushiro_shihoin/spirit_strike",
+      "bleach:yushiro_shihoin/reiatsu_flare"
+    ],
+    "modes": []
+  }
+}

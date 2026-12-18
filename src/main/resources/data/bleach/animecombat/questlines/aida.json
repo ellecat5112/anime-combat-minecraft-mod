@@ -1,0 +1,13 @@
+{
+  "name": "Path of Aida",
+  "description": "Every stage of Aida: Trial.",
+  "steps": [
+    "bleach:aida/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

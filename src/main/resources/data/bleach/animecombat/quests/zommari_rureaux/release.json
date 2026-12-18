@@ -1,0 +1,43 @@
+{
+  "name": "Zommari Rureaux — Resurreccion",
+  "description": "Draw out Resurreccion. Unlocks: Amor, Brujeria: Fifty Eyes.",
+  "requirements": {
+    "stamina": 40
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:zommari_rureaux/gemelos_sonido",
+      "count": 12,
+      "description": "Use Gemelos Sonido 12 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:enemies",
+      "count": 15,
+      "description": "Defeat 15 enemies"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:zommari_rureaux/trial"
+  ]
+}

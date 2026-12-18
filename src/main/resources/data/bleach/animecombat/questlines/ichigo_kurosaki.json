@@ -1,0 +1,15 @@
+{
+  "name": "Path of Ichigo Kurosaki",
+  "description": "Every stage of Ichigo Kurosaki: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:ichigo_kurosaki/trial",
+    "bleach:ichigo_kurosaki/release",
+    "bleach:ichigo_kurosaki/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

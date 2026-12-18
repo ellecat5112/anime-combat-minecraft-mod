@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Franceska Mila Rose",
+  "hint": "Holds all of Franceska Mila Rose. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:franceska_mila_rose"
+    ],
+    "abilities": [
+      "bleach:franceska_mila_rose/sonido",
+      "bleach:franceska_mila_rose/bala",
+      "bleach:franceska_mila_rose/cero",
+      "bleach:franceska_mila_rose/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

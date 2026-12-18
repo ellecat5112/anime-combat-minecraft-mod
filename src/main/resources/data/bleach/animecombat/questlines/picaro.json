@@ -1,0 +1,14 @@
+{
+  "name": "Path of Pícaro",
+  "description": "Every stage of Pícaro: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:picaro/trial",
+    "bleach:picaro/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

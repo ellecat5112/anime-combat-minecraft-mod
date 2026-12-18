@@ -1,0 +1,13 @@
+{
+  "name": "Path of Shunya Asō",
+  "description": "Every stage of Shunya Asō: Trial.",
+  "steps": [
+    "bleach:karakura_high_school_students/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

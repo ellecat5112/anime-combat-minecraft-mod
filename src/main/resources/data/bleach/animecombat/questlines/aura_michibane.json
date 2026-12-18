@@ -1,0 +1,13 @@
+{
+  "name": "Path of Aura Michibane",
+  "description": "Every stage of Aura Michibane: Trial.",
+  "steps": [
+    "bleach:aura_michibane/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

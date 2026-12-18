@@ -1,0 +1,14 @@
+{
+  "name": "Path of Masaki Kurosaki",
+  "description": "Every stage of Masaki Kurosaki: Quincy Cross > Spirit Weapon.",
+  "steps": [
+    "bleach:masaki_kurosaki/trial",
+    "bleach:masaki_kurosaki/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

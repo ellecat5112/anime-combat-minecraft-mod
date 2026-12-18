@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Seizo Harugasaki",
+  "hint": "Holds all of Seizo Harugasaki. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:seizo_harugasaki"
+    ],
+    "abilities": [
+      "bleach:seizo_harugasaki/shunpo",
+      "bleach:seizo_harugasaki/hado_31_shakkaho",
+      "bleach:seizo_harugasaki/zanjutsu"
+    ],
+    "modes": []
+  }
+}

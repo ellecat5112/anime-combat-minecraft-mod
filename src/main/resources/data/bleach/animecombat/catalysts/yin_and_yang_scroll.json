@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Yin and Yang",
+  "hint": "Holds all of Yin and Yang. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:yin_and_yang"
+    ],
+    "abilities": [
+      "bleach:yin_and_yang/sonido",
+      "bleach:yin_and_yang/bala",
+      "bleach:yin_and_yang/cero",
+      "bleach:yin_and_yang/summon_hollows",
+      "bleach:yin_and_yang/combination_attacks",
+      "bleach:yin_and_yang/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

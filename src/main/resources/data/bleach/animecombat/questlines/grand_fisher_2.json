@@ -1,0 +1,14 @@
+{
+  "name": "Path of Grand Fisher",
+  "description": "Every stage of Grand Fisher: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:grand_fisher_2/trial",
+    "bleach:grand_fisher_2/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

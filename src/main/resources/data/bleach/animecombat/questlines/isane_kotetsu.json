@@ -1,0 +1,15 @@
+{
+  "name": "Path of Isane Kotetsu",
+  "description": "Every stage of Isane Kotetsu: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:isane_kotetsu/trial",
+    "bleach:isane_kotetsu/release",
+    "bleach:isane_kotetsu/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

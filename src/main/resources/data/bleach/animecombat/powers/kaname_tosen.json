@@ -1,0 +1,152 @@
+{
+  "name": "Kaname Tosen",
+  "description": "Kaname Tosen, former Captain of the 9th Division",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:kaname_tosen/trial",
+      "hint": "Complete the quest 'Kaname Tosen — Sealed'."
+    },
+    {
+      "boss": "bleach:kaname_tosen",
+      "hint": "Defeat Kaname Tosen (/function bleach:summon/kaname_tosen)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "benihiko",
+      "name": "Benihiko",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 11.5
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 30,
+        "range": 20,
+        "knockback": 0.6,
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:kaname_tosen/benihiko",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kaname_tosen/trial",
+          "hint": "Complete the quest 'Kaname Tosen — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "cry",
+      "name": "Cry, Suzumushi",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 13.6
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 6,
+        "knockback": 0.8,
+        "effects": "slowness:4:2",
+        "damage": 16,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:kaname_tosen/cry",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kaname_tosen/release",
+          "hint": "Complete the quest 'Kaname Tosen — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "benihiko_full",
+      "name": "Suzumushi Nishiki: Benihiko",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 12.9
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 12,
+        "spread": 40,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 14,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:kaname_tosen/benihiko_full",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kaname_tosen/release",
+          "hint": "Complete the quest 'Kaname Tosen — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "enma_korogi",
+      "name": "Suzumushi Tsuishiki: Enma Korogi",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 3600,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 9,
+        "duration": 180,
+        "interval": 20,
+        "burnout": 400,
+        "barrier": 1,
+        "block": "minecraft:black_stained_glass",
+        "effects": "blindness:10:0",
+        "damage": 24,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:kaname_tosen/enma_korogi",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kaname_tosen/final",
+          "hint": "Complete the quest 'Kaname Tosen — Bankai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

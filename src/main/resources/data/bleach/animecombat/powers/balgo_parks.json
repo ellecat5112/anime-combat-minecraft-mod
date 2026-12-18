@@ -1,0 +1,140 @@
+{
+  "name": "Balgo Parks",
+  "description": "Balgo Ywain Parks is a Human who became a Dragonclad after living with Shelby for 10 years and being bitten by him. He is currently looked after by Noel Niihashi and Ninny Spangcole.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:balgo_parks/trial",
+      "hint": "Complete the quest 'Balgo Parks — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "spirit_awareness",
+      "name": "Spirit Awareness",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:8:0"
+      },
+      "vfx": "bleach:balgo_parks/spirit_awareness",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:balgo_parks/trial",
+          "hint": "Complete the quest 'Balgo Parks — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "desperate_punch",
+      "name": "Desperate Punch",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:balgo_parks/desperate_punch",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:balgo_parks/trial",
+          "hint": "Complete the quest 'Balgo Parks — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "energy_sword",
+      "name": "Energy Sword",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 13.6
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 16.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:balgo_parks/energy_sword",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:balgo_parks/trial",
+          "hint": "Complete the quest 'Balgo Parks — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "dragon_sight",
+      "name": "Dragon Sight",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 16.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:balgo_parks/dragon_sight",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:balgo_parks/trial",
+          "hint": "Complete the quest 'Balgo Parks — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

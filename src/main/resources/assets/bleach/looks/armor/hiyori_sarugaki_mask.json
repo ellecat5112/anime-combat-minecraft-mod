@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "bleach:rigs/armor/hiyori_sarugaki_mask_3d",
+      "texture": "bleach:textures/look/armor/hiyori_sarugaki_mask_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

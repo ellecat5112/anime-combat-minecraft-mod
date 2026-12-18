@@ -1,0 +1,13 @@
+{
+  "name": "Path of Obuta",
+  "description": "Every stage of Obuta: Trial.",
+  "steps": [
+    "bleach:obuta/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

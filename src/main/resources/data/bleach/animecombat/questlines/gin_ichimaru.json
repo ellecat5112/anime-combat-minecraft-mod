@@ -1,0 +1,15 @@
+{
+  "name": "Path of Gin Ichimaru",
+  "description": "Every stage of Gin Ichimaru: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:gin_ichimaru/trial",
+    "bleach:gin_ichimaru/release",
+    "bleach:gin_ichimaru/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

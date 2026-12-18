@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Ryūnosuke Yuki",
+  "hint": "Holds all of Ryūnosuke Yuki. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:ryunosuke_yuki"
+    ],
+    "abilities": [
+      "bleach:ryunosuke_yuki/shunpo",
+      "bleach:ryunosuke_yuki/hado_31_shakkaho",
+      "bleach:ryunosuke_yuki/zanjutsu"
+    ],
+    "modes": []
+  }
+}

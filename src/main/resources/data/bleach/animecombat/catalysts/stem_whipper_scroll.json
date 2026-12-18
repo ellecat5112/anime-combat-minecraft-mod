@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Stem Whipper",
+  "hint": "Holds all of Stem Whipper. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:stem_whipper"
+    ],
+    "abilities": [
+      "bleach:stem_whipper/devour",
+      "bleach:stem_whipper/cero",
+      "bleach:stem_whipper/whipping",
+      "bleach:stem_whipper/projecting_himself"
+    ],
+    "modes": []
+  }
+}

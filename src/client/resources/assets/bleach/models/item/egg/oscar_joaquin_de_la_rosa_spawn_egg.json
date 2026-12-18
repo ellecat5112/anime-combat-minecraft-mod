@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bleach:item/egg/oscar_joaquin_de_la_rosa_spawn_egg"
+  }
+}

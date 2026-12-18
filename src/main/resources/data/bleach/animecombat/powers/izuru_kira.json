@@ -1,0 +1,116 @@
+{
+  "name": "Izuru Kira",
+  "description": "Izuru Kira, Lieutenant of the 3rd Division",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:izuru_kira/trial",
+      "hint": "Complete the quest 'Izuru Kira — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "kido_kira",
+      "name": "Hado #4: Byakurai",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 13.6
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 28,
+        "width": 0.4,
+        "pierce": 1,
+        "damage": 16,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:izuru_kira/kido_kira",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:izuru_kira/trial",
+          "hint": "Complete the quest 'Izuru Kira — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "raise_head",
+      "name": "Raise Your Head, Wabisuke",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 15.7
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "effects": "slowness:10:3",
+        "damage": 22,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:izuru_kira/raise_head",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:izuru_kira/release",
+          "hint": "Complete the quest 'Izuru Kira — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "double_weight",
+      "name": "Wabisuke: Double Weight",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "effects": "slowness:10:6",
+        "damage": 34,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:izuru_kira/double_weight",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:izuru_kira/release",
+          "hint": "Complete the quest 'Izuru Kira — Shikai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Path of Tatsufusa Enjōji",
+  "description": "Every stage of Tatsufusa Enjōji: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:tatsufusa_enjoji/trial",
+    "bleach:tatsufusa_enjoji/release",
+    "bleach:tatsufusa_enjoji/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

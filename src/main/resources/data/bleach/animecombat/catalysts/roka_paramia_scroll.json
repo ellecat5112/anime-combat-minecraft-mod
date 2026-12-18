@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Roka Paramia",
+  "hint": "Holds all of Roka Paramia. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:roka_paramia"
+    ],
+    "abilities": [
+      "bleach:roka_paramia/sonido",
+      "bleach:roka_paramia/bala",
+      "bleach:roka_paramia/cero",
+      "bleach:roka_paramia/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

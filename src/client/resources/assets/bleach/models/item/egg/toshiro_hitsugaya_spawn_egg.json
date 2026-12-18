@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bleach:item/egg/toshiro_hitsugaya_spawn_egg"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Path of Shuhei Hisagi",
+  "description": "Every stage of Shuhei Hisagi: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:shuhei_hisagi/trial",
+    "bleach:shuhei_hisagi/release",
+    "bleach:shuhei_hisagi/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

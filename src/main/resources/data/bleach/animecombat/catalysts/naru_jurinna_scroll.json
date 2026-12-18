@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Naru Jurinna",
+  "hint": "Holds all of Naru Jurinna. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:naru_jurinna"
+    ],
+    "abilities": [
+      "bleach:naru_jurinna/shunpo",
+      "bleach:naru_jurinna/hado_31_shakkaho",
+      "bleach:naru_jurinna/zanjutsu",
+      "bleach:naru_jurinna/kaido",
+      "bleach:naru_jurinna/shikai_released_strike",
+      "bleach:naru_jurinna/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

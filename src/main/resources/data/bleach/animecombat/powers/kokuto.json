@@ -1,0 +1,108 @@
+{
+  "name": "Kokutō",
+  "description": "Kokutō}} is an inhabitant of Hell. He initially helps Ichigo and his friends break into Hell to rescue his sister Yuzu, but later reveals his true colors as the mastermind behind the entire ordeal.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:kokuto/trial",
+      "hint": "Complete the quest 'Kokutō — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "kushanada_chains",
+      "name": "Kushanada Chains",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.0
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "damage": 23.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:kokuto/kushanada_chains",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kokuto/trial",
+          "hint": "Complete the quest 'Kokutō — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "hellfire",
+      "name": "Hellfire",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.0
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 23.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:kokuto/hellfire",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kokuto/trial",
+          "hint": "Complete the quest 'Kokutō — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "energy_shield",
+      "name": "Energy Shield",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 120,
+        "radius": 3.5,
+        "absorption": 20
+      },
+      "vfx": "bleach:kokuto/energy_shield",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kokuto/trial",
+          "hint": "Complete the quest 'Kokutō — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

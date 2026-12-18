@@ -1,0 +1,23 @@
+{
+  "name": "Soul Scroll: Seigen Suzunami",
+  "hint": "Holds all of Seigen Suzunami. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:seigen_suzunami"
+    ],
+    "abilities": [
+      "bleach:seigen_suzunami/shunpo",
+      "bleach:seigen_suzunami/hado_31_shakkaho",
+      "bleach:seigen_suzunami/zanjutsu",
+      "bleach:seigen_suzunami/cero",
+      "bleach:seigen_suzunami/claw_extension",
+      "bleach:seigen_suzunami/electricity_generation",
+      "bleach:seigen_suzunami/tentacles"
+    ],
+    "modes": []
+  }
+}

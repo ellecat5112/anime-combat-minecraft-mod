@@ -1,0 +1,167 @@
+{
+  "name": "Pícaro",
+  "description": "Pícaro",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:picaro/trial",
+      "hint": "Complete the quest 'Pícaro — Sealed'."
+    },
+    {
+      "boss": "bleach:picaro",
+      "hint": "Defeat Pícaro (/function bleach:summon/picaro)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sonido",
+      "name": "Sonido",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:picaro/sonido",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:picaro/trial",
+          "hint": "Complete the quest 'Pícaro — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "bala",
+      "name": "Bala",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:picaro/bala",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:picaro/trial",
+          "hint": "Complete the quest 'Pícaro — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:picaro/cero",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:picaro/trial",
+          "hint": "Complete the quest 'Pícaro — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "power_sharing_distribution",
+      "name": "Power Sharing & Distribution",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:picaro/power_sharing_distribution",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:picaro/trial",
+          "hint": "Complete the quest 'Pícaro — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "razor_winds",
+      "name": "Razor Winds",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 660,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 24,
+        "radius": 5,
+        "duration": 50,
+        "pull": 0.4,
+        "damage": 57.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:picaro/razor_winds",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:picaro/release",
+          "hint": "Complete the quest 'Pícaro — Resurreccion'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

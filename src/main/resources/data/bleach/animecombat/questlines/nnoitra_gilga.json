@@ -1,0 +1,14 @@
+{
+  "name": "Path of Nnoitra Gilga",
+  "description": "Every stage of Nnoitra Gilga: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:nnoitra_gilga/trial",
+    "bleach:nnoitra_gilga/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

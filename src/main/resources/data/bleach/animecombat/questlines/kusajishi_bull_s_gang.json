@@ -1,0 +1,13 @@
+{
+  "name": "Path of Daiji Hirasago",
+  "description": "Every stage of Daiji Hirasago: Trial.",
+  "steps": [
+    "bleach:kusajishi_bull_s_gang/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Sōgyo no Kotowari (Spirit)",
+  "description": "Every stage of Sōgyo no Kotowari (Spirit): Trial.",
+  "steps": [
+    "bleach:sogyo_no_kotowari_spirit/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

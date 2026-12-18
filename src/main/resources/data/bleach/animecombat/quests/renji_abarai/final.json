@@ -1,0 +1,50 @@
+{
+  "name": "Renji Abarai — Bankai",
+  "description": "Draw out Bankai. Unlocks: Hikotsu Taiho, Soo Zabimaru: Jaw Crush.",
+  "requirements": {
+    "stamina": 70
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 70,
+      "description": "Reach 70 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:renji_abarai/higa_zekko",
+      "count": 16,
+      "description": "Use Higa Zekko 16 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "bleach:renji_abarai/snake_lash",
+      "count": 16,
+      "description": "Use Zabimaru Lash 16 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:hollows",
+      "count": 30,
+      "description": "Defeat 30 Hollows"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:renji_abarai/release"
+  ]
+}

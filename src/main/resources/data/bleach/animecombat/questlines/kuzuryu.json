@@ -1,0 +1,13 @@
+{
+  "name": "Path of Kuzuryū",
+  "description": "Every stage of Kuzuryū: Trial.",
+  "steps": [
+    "bleach:kuzuryu/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

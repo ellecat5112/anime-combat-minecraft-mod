@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Kiyone Kotetsu",
+  "hint": "Holds all of Kiyone Kotetsu. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:kiyone_kotetsu"
+    ],
+    "abilities": [
+      "bleach:kiyone_kotetsu/shunpo",
+      "bleach:kiyone_kotetsu/hado_31_shakkaho",
+      "bleach:kiyone_kotetsu/zanjutsu",
+      "bleach:kiyone_kotetsu/shikai_released_strike",
+      "bleach:kiyone_kotetsu/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

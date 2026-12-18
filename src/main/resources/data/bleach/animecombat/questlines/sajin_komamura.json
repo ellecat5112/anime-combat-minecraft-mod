@@ -1,0 +1,15 @@
+{
+  "name": "Path of Sajin Komamura",
+  "description": "Every stage of Sajin Komamura: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:sajin_komamura/trial",
+    "bleach:sajin_komamura/release",
+    "bleach:sajin_komamura/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

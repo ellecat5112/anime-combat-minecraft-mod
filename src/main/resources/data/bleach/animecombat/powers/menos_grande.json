@@ -1,0 +1,85 @@
+{
+  "name": "Menos Grande",
+  "description": "The powers of the Menos Grande, a Hollow.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/hollow",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:menos_grande/trial",
+      "hint": "Complete the quest 'Menos Grande — Hunt'."
+    },
+    {
+      "boss": "bleach:menos_grande",
+      "hint": "Defeat Menos Grande (/function bleach:summon/menos_grande)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "negacion",
+      "name": "Negacion",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 120,
+        "radius": 3.5,
+        "absorption": 20
+      },
+      "vfx": "bleach:menos_grande/negacion",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:menos_grande/trial",
+          "hint": "Complete the quest 'Menos Grande — Hunt'."
+        }
+      ]
+    },
+    {
+      "id": "gillian_cero",
+      "name": "Gillian Cero",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 60,
+        "width": 2.5,
+        "pierce": 1,
+        "explode": 4,
+        "damage": 80,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:menos_grande/gillian_cero",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:menos_grande/release",
+          "hint": "Complete the quest 'Menos Grande — Evolve'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

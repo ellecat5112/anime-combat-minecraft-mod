@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Land Prowler",
+  "hint": "Holds all of Land Prowler. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:land_prowler"
+    ],
+    "abilities": [
+      "bleach:land_prowler/devour",
+      "bleach:land_prowler/cero",
+      "bleach:land_prowler/jump_and_drop",
+      "bleach:land_prowler/spinning"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "name": "Adjuchas Lizard",
+  "description": "The powers of the Adjuchas Lizard, a Hollow.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/hollow",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:adjuchas_lizard/trial",
+      "hint": "Complete the quest 'Adjuchas Lizard — Hunt'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "tail_sweep",
+      "name": "Tail Sweep",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.0
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 160,
+        "knockback": 1.2,
+        "damage": 20,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:adjuchas_lizard/tail_sweep",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:adjuchas_lizard/trial",
+          "hint": "Complete the quest 'Adjuchas Lizard — Hunt'."
+        }
+      ]
+    },
+    {
+      "id": "venom",
+      "name": "Venom Bite",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "effects": "poison:6:1",
+        "damage": 18,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:adjuchas_lizard/venom",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:adjuchas_lizard/trial",
+          "hint": "Complete the quest 'Adjuchas Lizard — Hunt'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:adjuchas_lizard/cero",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:adjuchas_lizard/release",
+          "hint": "Complete the quest 'Adjuchas Lizard — Evolve'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

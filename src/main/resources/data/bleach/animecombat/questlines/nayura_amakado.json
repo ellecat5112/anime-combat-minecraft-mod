@@ -1,0 +1,13 @@
+{
+  "name": "Path of Nayura Amakado",
+  "description": "Every stage of Nayura Amakado: Trial.",
+  "steps": [
+    "bleach:nayura_amakado/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

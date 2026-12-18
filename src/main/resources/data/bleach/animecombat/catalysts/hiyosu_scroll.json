@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Hiyosu",
+  "hint": "Holds all of Hiyosu. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:hiyosu"
+    ],
+    "abilities": [
+      "bleach:hiyosu/shunpo",
+      "bleach:hiyosu/hado_31_shakkaho",
+      "bleach:hiyosu/zanjutsu",
+      "bleach:hiyosu/ocular_modification"
+    ],
+    "modes": []
+  }
+}

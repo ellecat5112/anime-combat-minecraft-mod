@@ -1,0 +1,15 @@
+{
+  "name": "Path of Yumichika Ayasegawa",
+  "description": "Every stage of Yumichika Ayasegawa: Sealed > Shikai > True Shikai.",
+  "steps": [
+    "bleach:yumichika_ayasegawa/trial",
+    "bleach:yumichika_ayasegawa/release",
+    "bleach:yumichika_ayasegawa/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

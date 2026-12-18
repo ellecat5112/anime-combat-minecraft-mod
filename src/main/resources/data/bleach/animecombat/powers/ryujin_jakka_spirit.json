@@ -1,0 +1,79 @@
+{
+  "name": "Ryūjin Jakka (Spirit)",
+  "description": "Ryūjin Jakka (Spirit)",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:ryujin_jakka_spirit/trial",
+      "hint": "Complete the quest 'Ryūjin Jakka (Spirit) — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "spirit_form",
+      "name": "Spirit Form",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:10:1"
+      },
+      "vfx": "bleach:ryujin_jakka_spirit/spirit_form",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ryujin_jakka_spirit/trial",
+          "hint": "Complete the quest 'Ryūjin Jakka (Spirit) — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "spirit_blade",
+      "name": "Spirit Blade",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 23.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:ryujin_jakka_spirit/spirit_blade",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ryujin_jakka_spirit/trial",
+          "hint": "Complete the quest 'Ryūjin Jakka (Spirit) — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

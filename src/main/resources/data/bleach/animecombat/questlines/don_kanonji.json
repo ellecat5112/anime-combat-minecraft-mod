@@ -1,0 +1,13 @@
+{
+  "name": "Path of Don Kanonji",
+  "description": "Every stage of Don Kanonji: Trial.",
+  "steps": [
+    "bleach:don_kanonji/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

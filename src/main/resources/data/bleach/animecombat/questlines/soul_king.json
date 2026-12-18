@@ -1,0 +1,13 @@
+{
+  "name": "Path of Adnyeus",
+  "description": "Every stage of Adnyeus: Trial.",
+  "steps": [
+    "bleach:soul_king/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

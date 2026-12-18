@@ -1,15 +1,9 @@
 {
   "layers": [
     {
-      "kind": "skin",
-      "texture": "jjk:textures/look/armor/jujutsu_high_jacket_0.png",
-      "inflate": 0.34,
-      "render": "cutout"
-    },
-    {
       "kind": "rig",
-      "rig": "jjk:rigs/armor/jujutsu_high_jacket_1",
-      "texture": "jjk:textures/look/armor/jujutsu_high_jacket_1.png",
+      "rig": "jjk:rigs/armor/jujutsu_high_jacket_3d",
+      "texture": "jjk:textures/look/armor/jujutsu_high_jacket_3d.png",
       "render": "cutout"
     }
   ]

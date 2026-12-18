@@ -1,0 +1,13 @@
+{
+  "name": "Path of Bruno Bangnyfe",
+  "description": "Every stage of Bruno Bangnyfe: Trial.",
+  "steps": [
+    "bleach:bruno_bangnyfe/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

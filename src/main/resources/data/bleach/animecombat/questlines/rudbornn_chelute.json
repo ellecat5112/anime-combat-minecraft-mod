@@ -1,0 +1,14 @@
+{
+  "name": "Path of Rudbornn Chelute",
+  "description": "Every stage of Rudbornn Chelute: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:rudbornn_chelute/trial",
+    "bleach:rudbornn_chelute/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

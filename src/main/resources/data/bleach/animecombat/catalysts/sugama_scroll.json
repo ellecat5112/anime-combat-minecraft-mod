@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Sugama",
+  "hint": "Holds all of Sugama. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:sugama"
+    ],
+    "abilities": [
+      "bleach:sugama/shunpo",
+      "bleach:sugama/hado_31_shakkaho",
+      "bleach:sugama/zanjutsu"
+    ],
+    "modes": []
+  }
+}

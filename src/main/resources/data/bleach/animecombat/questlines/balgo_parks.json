@@ -1,0 +1,13 @@
+{
+  "name": "Path of Balgo Parks",
+  "description": "Every stage of Balgo Parks: Trial.",
+  "steps": [
+    "bleach:balgo_parks/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

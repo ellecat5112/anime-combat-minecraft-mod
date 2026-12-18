@@ -1,0 +1,108 @@
+{
+  "name": "Hōzukimaru (Spirit)",
+  "description": "Hōzukimaru (Spirit)",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:hozukimaru_spirit/trial",
+      "hint": "Complete the quest 'Hōzukimaru (Spirit) — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "spirit_form",
+      "name": "Spirit Form",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:10:1"
+      },
+      "vfx": "bleach:hozukimaru_spirit/spirit_form",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:hozukimaru_spirit/trial",
+          "hint": "Complete the quest 'Hōzukimaru (Spirit) — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "spirit_blade",
+      "name": "Spirit Blade",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.0
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 23.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:hozukimaru_spirit/spirit_blade",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:hozukimaru_spirit/trial",
+          "hint": "Complete the quest 'Hōzukimaru (Spirit) — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "reiatsu_explosion",
+      "name": "Reiatsu Explosion",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "explode": 2,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:hozukimaru_spirit/reiatsu_explosion",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:hozukimaru_spirit/trial",
+          "hint": "Complete the quest 'Hōzukimaru (Spirit) — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Suzuki",
+  "description": "Every stage of Suzuki: Hunt > Evolve.",
+  "steps": [
+    "bleach:suzuki_hollow/trial",
+    "bleach:suzuki_hollow/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

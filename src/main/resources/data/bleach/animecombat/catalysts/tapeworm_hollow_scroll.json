@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Tapeworm Hollow",
+  "hint": "Holds all of Tapeworm Hollow. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:tapeworm_hollow"
+    ],
+    "abilities": [
+      "bleach:tapeworm_hollow/devour",
+      "bleach:tapeworm_hollow/cero",
+      "bleach:tapeworm_hollow/possession",
+      "bleach:tapeworm_hollow/extendable_claws",
+      "bleach:tapeworm_hollow/extendable_arms"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Patros",
+  "hint": "Holds all of Patros. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:patros"
+    ],
+    "abilities": [
+      "bleach:patros/sonido",
+      "bleach:patros/bala",
+      "bleach:patros/cero",
+      "bleach:patros/hierro",
+      "bleach:patros/energy_blasts",
+      "bleach:patros/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

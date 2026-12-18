@@ -1,0 +1,23 @@
+{
+  "name": "Soul Scroll: Meninas McAllon",
+  "hint": "Holds all of Meninas McAllon. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:meninas_mcallon"
+    ],
+    "abilities": [
+      "bleach:meninas_mcallon/hirenkyaku",
+      "bleach:meninas_mcallon/heilig_pfeil",
+      "bleach:meninas_mcallon/blut_vene",
+      "bleach:meninas_mcallon/shadow",
+      "bleach:meninas_mcallon/flight",
+      "bleach:meninas_mcallon/zombie_form",
+      "bleach:meninas_mcallon/spirit_weapon_released_strike"
+    ],
+    "modes": []
+  }
+}

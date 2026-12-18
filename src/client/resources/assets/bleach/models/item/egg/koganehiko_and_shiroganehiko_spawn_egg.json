@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bleach:item/egg/koganehiko_and_shiroganehiko_spawn_egg"
+  }
+}

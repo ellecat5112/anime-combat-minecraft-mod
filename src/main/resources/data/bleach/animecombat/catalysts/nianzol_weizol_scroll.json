@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Nianzol Weizol",
+  "hint": "Holds all of Nianzol Weizol. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:nianzol_weizol"
+    ],
+    "abilities": [
+      "bleach:nianzol_weizol/hirenkyaku",
+      "bleach:nianzol_weizol/heilig_pfeil",
+      "bleach:nianzol_weizol/blut_vene",
+      "bleach:nianzol_weizol/spirit_weapon_released_strike"
+    ],
+    "modes": []
+  }
+}

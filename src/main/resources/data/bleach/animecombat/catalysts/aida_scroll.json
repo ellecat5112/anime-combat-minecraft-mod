@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Aida",
+  "hint": "Holds all of Aida. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:aida"
+    ],
+    "abilities": [
+      "bleach:aida/shunpo",
+      "bleach:aida/hado_31_shakkaho",
+      "bleach:aida/zanjutsu"
+    ],
+    "modes": []
+  }
+}

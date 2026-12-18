@@ -1,0 +1,13 @@
+{
+  "name": "Path of Wolfman Clan Elder",
+  "description": "Every stage of Wolfman Clan Elder: Trial.",
+  "steps": [
+    "bleach:wolfman_clan_elder/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

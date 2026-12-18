@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Emilou Apacci",
+  "hint": "Holds all of Emilou Apacci. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:emilou_apacci"
+    ],
+    "abilities": [
+      "bleach:emilou_apacci/sonido",
+      "bleach:emilou_apacci/bala",
+      "bleach:emilou_apacci/cero",
+      "bleach:emilou_apacci/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

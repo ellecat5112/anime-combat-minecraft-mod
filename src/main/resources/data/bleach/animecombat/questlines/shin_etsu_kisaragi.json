@@ -1,0 +1,13 @@
+{
+  "name": "Path of Shin'etsu Kisaragi",
+  "description": "Every stage of Shin'etsu Kisaragi: Trial.",
+  "steps": [
+    "bleach:shin_etsu_kisaragi/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

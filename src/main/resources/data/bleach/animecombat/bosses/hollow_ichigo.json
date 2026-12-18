@@ -1,0 +1,12 @@
+{
+  "name": "Hollow Ichigo",
+  "description": "The Hollow living inside Ichigo's soul, who wants to be the King.",
+  "entity": "bleach:hollow_ichigo",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

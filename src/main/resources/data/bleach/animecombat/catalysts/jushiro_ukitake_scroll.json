@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Jushiro Ukitake",
+  "hint": "Holds all of Jushiro Ukitake. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:jushiro_ukitake"
+    ],
+    "abilities": [
+      "bleach:jushiro_ukitake/bakudo_shield",
+      "bleach:jushiro_ukitake/hado_31u",
+      "bleach:jushiro_ukitake/absorb",
+      "bleach:jushiro_ukitake/reflect"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Kon",
+  "description": "Every stage of Kon: Trial.",
+  "steps": [
+    "bleach:kon/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

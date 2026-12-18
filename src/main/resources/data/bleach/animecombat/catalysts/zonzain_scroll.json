@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Zonzain",
+  "hint": "Holds all of Zonzain. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:zonzain"
+    ],
+    "abilities": [
+      "bleach:zonzain/devour",
+      "bleach:zonzain/cero"
+    ],
+    "modes": []
+  }
+}

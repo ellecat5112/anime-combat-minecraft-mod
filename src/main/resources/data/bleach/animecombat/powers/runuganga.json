@@ -1,0 +1,142 @@
+{
+  "name": "Runuganga",
+  "description": "The powers of the Runuganga, a Hollow.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/hollow",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:runuganga/trial",
+      "hint": "Complete the quest 'Runuganga — Hunt'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "devour",
+      "name": "Devour",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.6
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 19,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:runuganga/devour",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:runuganga/trial",
+          "hint": "Complete the quest 'Runuganga — Hunt'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 21.3
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 38,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:runuganga/cero",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:runuganga/release",
+          "hint": "Complete the quest 'Runuganga — Evolve'."
+        }
+      ]
+    },
+    {
+      "id": "unhinged_jaw",
+      "name": "Unhinged Jaw",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 120,
+        "radius": 3.5,
+        "absorption": 20
+      },
+      "vfx": "bleach:runuganga/unhinged_jaw",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:runuganga/release",
+          "hint": "Complete the quest 'Runuganga — Evolve'."
+        }
+      ]
+    },
+    {
+      "id": "multiple_bodies",
+      "name": "Multiple Bodies",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 31,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:runuganga/multiple_bodies",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:runuganga/release",
+          "hint": "Complete the quest 'Runuganga — Evolve'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

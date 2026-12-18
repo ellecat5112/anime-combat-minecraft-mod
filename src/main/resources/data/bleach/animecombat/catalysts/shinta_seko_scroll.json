@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Shinta Seko",
+  "hint": "Holds all of Shinta Seko. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:shinta_seko"
+    ],
+    "abilities": [
+      "bleach:shinta_seko/shunpo",
+      "bleach:shinta_seko/hado_31_shakkaho",
+      "bleach:shinta_seko/zanjutsu"
+    ],
+    "modes": []
+  }
+}

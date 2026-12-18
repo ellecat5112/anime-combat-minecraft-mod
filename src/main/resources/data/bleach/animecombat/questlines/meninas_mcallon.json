@@ -1,0 +1,15 @@
+{
+  "name": "Path of Meninas McAllon",
+  "description": "Every stage of Meninas McAllon: Quincy Cross > Spirit Weapon > Vollstandig.",
+  "steps": [
+    "bleach:meninas_mcallon/trial",
+    "bleach:meninas_mcallon/release",
+    "bleach:meninas_mcallon/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

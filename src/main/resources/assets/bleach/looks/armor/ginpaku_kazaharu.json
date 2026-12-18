@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "bleach:rigs/armor/ginpaku_kazaharu_3d",
+      "texture": "bleach:textures/look/armor/ginpaku_kazaharu_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

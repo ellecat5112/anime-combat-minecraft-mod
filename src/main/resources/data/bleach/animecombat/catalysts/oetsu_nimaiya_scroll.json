@@ -1,0 +1,23 @@
+{
+  "name": "Soul Scroll: Ōetsu Nimaiya",
+  "hint": "Holds all of Ōetsu Nimaiya. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:oetsu_nimaiya"
+    ],
+    "abilities": [
+      "bleach:oetsu_nimaiya/shunpo",
+      "bleach:oetsu_nimaiya/hado_31_shakkaho",
+      "bleach:oetsu_nimaiya/zanjutsu",
+      "bleach:oetsu_nimaiya/oken",
+      "bleach:oetsu_nimaiya/bilingual",
+      "bleach:oetsu_nimaiya/shikai_released_strike",
+      "bleach:oetsu_nimaiya/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

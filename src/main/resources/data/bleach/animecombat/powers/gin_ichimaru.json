@@ -1,0 +1,207 @@
+{
+  "name": "Gin Ichimaru",
+  "description": "Gin Ichimaru, former Captain of the 3rd Division",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:gin_ichimaru/trial",
+      "hint": "Complete the quest 'Gin Ichimaru — Sealed'."
+    },
+    {
+      "boss": "bleach:gin_ichimaru",
+      "hint": "Defeat Gin Ichimaru (/function bleach:summon/gin_ichimaru)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shunpo",
+      "name": "Shunpo",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.2
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 12,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:gin_ichimaru/shunpo",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gin_ichimaru/trial",
+          "hint": "Complete the quest 'Gin Ichimaru — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "hado_4",
+      "name": "Hado #4: Byakurai",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.0
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 30,
+        "width": 0.4,
+        "pierce": 1,
+        "damage": 20,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:gin_ichimaru/hado_4",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gin_ichimaru/trial",
+          "hint": "Complete the quest 'Gin Ichimaru — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "ikorose",
+      "name": "Ikorose, Shinso",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 23.4
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 36,
+        "width": 0.5,
+        "pierce": 1,
+        "damage": 44,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:gin_ichimaru/ikorose",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gin_ichimaru/release",
+          "hint": "Complete the quest 'Gin Ichimaru — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "butoren",
+      "name": "Butoren",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 13.6
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 8,
+        "range": 30,
+        "knockback": 0.6,
+        "damage": 16,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:gin_ichimaru/butoren",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gin_ichimaru/release",
+          "hint": "Complete the quest 'Gin Ichimaru — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "kamishini_no_yari",
+      "name": "Kamishini no Yari",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 32.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 60,
+        "width": 0.5,
+        "pierce": 1,
+        "damage": 70,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:gin_ichimaru/kamishini_no_yari",
+      "tags": [
+        "category/final"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gin_ichimaru/final",
+          "hint": "Complete the quest 'Gin Ichimaru — Bankai'."
+        }
+      ]
+    },
+    {
+      "id": "korosu",
+      "name": "Kamishini no Yari: Korosu",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 6,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "effects": "wither:10:2",
+        "damage": 110,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:gin_ichimaru/korosu",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gin_ichimaru/final",
+          "hint": "Complete the quest 'Gin Ichimaru — Bankai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

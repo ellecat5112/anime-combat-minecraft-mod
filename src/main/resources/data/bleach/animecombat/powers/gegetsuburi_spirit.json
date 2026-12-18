@@ -1,0 +1,104 @@
+{
+  "name": "Gegetsuburi (Spirit)",
+  "description": "Gegetsuburi (Spirit)",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:gegetsuburi_spirit/trial",
+      "hint": "Complete the quest 'Gegetsuburi (Spirit) — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "spirit_form",
+      "name": "Spirit Form",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:10:1"
+      },
+      "vfx": "bleach:gegetsuburi_spirit/spirit_form",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gegetsuburi_spirit/trial",
+          "hint": "Complete the quest 'Gegetsuburi (Spirit) — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "spirit_blade",
+      "name": "Spirit Blade",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.0
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 23.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:gegetsuburi_spirit/spirit_blade",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gegetsuburi_spirit/trial",
+          "hint": "Complete the quest 'Gegetsuburi (Spirit) — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "onmitsukido_fighting_style",
+      "name": "Onmitsukidō Fighting Style",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:gegetsuburi_spirit/onmitsukido_fighting_style",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gegetsuburi_spirit/trial",
+          "hint": "Complete the quest 'Gegetsuburi (Spirit) — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

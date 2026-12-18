@@ -1,0 +1,50 @@
+{
+  "name": "Ulquiorra Cifer — Segunda Etapa",
+  "description": "Draw out Segunda Etapa. Unlocks: Resurreccion: Segunda Etapa, Cero Oscuras.",
+  "requirements": {
+    "stamina": 70
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 70,
+      "description": "Reach 70 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:ulquiorra_cifer/lanza",
+      "count": 16,
+      "description": "Use Luz de la Luna 16 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "bleach:ulquiorra_cifer/lanza_relampago",
+      "count": 16,
+      "description": "Use Lanza del Relampago 16 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:enemies",
+      "count": 30,
+      "description": "Defeat 30 enemies"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:ulquiorra_cifer/release"
+  ]
+}

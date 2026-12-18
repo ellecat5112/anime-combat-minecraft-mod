@@ -1,0 +1,198 @@
+{
+  "name": "Cien Granz",
+  "description": "Cien Granz is an Arrancar and a clone of the Octava (8th) Espada Szayelaporro Granz, made before the latter excised Yylfordt Granz from himself. He initially holds the rank of Arrancar Cien (100), but becomes the Cero (0) Espada after regaining his full power. After being defeated by Roka Paramia, C",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:cien_granz/trial",
+      "hint": "Complete the quest 'Cien Granz — Sealed'."
+    },
+    {
+      "boss": "bleach:cien_granz",
+      "hint": "Defeat Cien Granz (/function bleach:summon/cien_granz)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sonido",
+      "name": "Sonido",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:cien_granz/sonido",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:cien_granz/trial",
+          "hint": "Complete the quest 'Cien Granz — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "bala",
+      "name": "Bala",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:cien_granz/bala",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:cien_granz/trial",
+          "hint": "Complete the quest 'Cien Granz — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:cien_granz/cero",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:cien_granz/trial",
+          "hint": "Complete the quest 'Cien Granz — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "gran_rey_cero",
+      "name": "Gran Rey Cero",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 19.9
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 34.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:cien_granz/gran_rey_cero",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:cien_granz/trial",
+          "hint": "Complete the quest 'Cien Granz — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "hierro",
+      "name": "Hierro",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 19.9
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "explode": 2,
+        "damage": 34.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:cien_granz/hierro",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:cien_granz/trial",
+          "hint": "Complete the quest 'Cien Granz — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "carbon_copy",
+      "name": "Carbon-Copy",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:wolf",
+        "count": 3,
+        "duration": 400,
+        "health": 30
+      },
+      "vfx": "bleach:cien_granz/carbon_copy",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:cien_granz/release",
+          "hint": "Complete the quest 'Cien Granz — Resurreccion'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

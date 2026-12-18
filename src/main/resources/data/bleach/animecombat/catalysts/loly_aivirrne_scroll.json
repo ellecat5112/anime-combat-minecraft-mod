@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Loly Aivirrne",
+  "hint": "Holds all of Loly Aivirrne. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:loly_aivirrne"
+    ],
+    "abilities": [
+      "bleach:loly_aivirrne/sonido",
+      "bleach:loly_aivirrne/bala",
+      "bleach:loly_aivirrne/cero",
+      "bleach:loly_aivirrne/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

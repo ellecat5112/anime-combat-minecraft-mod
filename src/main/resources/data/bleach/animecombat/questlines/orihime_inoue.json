@@ -1,0 +1,15 @@
+{
+  "name": "Path of Orihime Inoue",
+  "description": "Every stage of Orihime Inoue: Shun Shun Rikka > Awakening > Rejection.",
+  "steps": [
+    "bleach:orihime_inoue/trial",
+    "bleach:orihime_inoue/release",
+    "bleach:orihime_inoue/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Shūsuke Amagai — Bankai",
+  "description": "Draw out Bankai. Unlocks: Flamethrower, Fissures of Fire, Wave of Fire, True Form.",
+  "requirements": {
+    "stamina": 70
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 70,
+      "description": "Reach 70 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:shusuke_amagai/fireball",
+      "count": 16,
+      "description": "Use Fireball 16 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "bleach:shusuke_amagai/geysers_of_fire",
+      "count": 16,
+      "description": "Use Geysers of Fire 16 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:hollows",
+      "count": 30,
+      "description": "Defeat 30 Hollows"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:shusuke_amagai/release"
+  ]
+}

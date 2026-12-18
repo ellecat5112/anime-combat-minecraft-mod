@@ -1,0 +1,14 @@
+{
+  "name": "Path of Cirucci Sanderwicci",
+  "description": "Every stage of Cirucci Sanderwicci: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:cirucci_sanderwicci/trial",
+    "bleach:cirucci_sanderwicci/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

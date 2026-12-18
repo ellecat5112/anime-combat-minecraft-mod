@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Huburt Alexander Kleich",
+  "hint": "Holds all of Huburt Alexander Kleich. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:huburt_alexander_kleich"
+    ],
+    "abilities": [
+      "bleach:huburt_alexander_kleich/hirenkyaku",
+      "bleach:huburt_alexander_kleich/heilig_pfeil",
+      "bleach:huburt_alexander_kleich/blut_vene",
+      "bleach:huburt_alexander_kleich/reishi_saber"
+    ],
+    "modes": []
+  }
+}

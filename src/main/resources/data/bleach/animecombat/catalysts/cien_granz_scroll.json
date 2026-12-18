@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Cien Granz",
+  "hint": "Holds all of Cien Granz. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:cien_granz"
+    ],
+    "abilities": [
+      "bleach:cien_granz/sonido",
+      "bleach:cien_granz/bala",
+      "bleach:cien_granz/cero",
+      "bleach:cien_granz/gran_rey_cero",
+      "bleach:cien_granz/hierro",
+      "bleach:cien_granz/carbon_copy"
+    ],
+    "modes": []
+  }
+}

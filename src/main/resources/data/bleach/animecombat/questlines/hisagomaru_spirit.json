@@ -1,0 +1,13 @@
+{
+  "name": "Path of Hisagomaru (Spirit)",
+  "description": "Every stage of Hisagomaru (Spirit): Trial.",
+  "steps": [
+    "bleach:hisagomaru_spirit/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

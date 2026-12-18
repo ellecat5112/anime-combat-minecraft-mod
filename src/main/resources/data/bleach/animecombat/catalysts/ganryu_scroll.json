@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Ganryū",
+  "hint": "Holds all of Ganryū. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:ganryu"
+    ],
+    "abilities": [
+      "bleach:ganryu/spirit_strike",
+      "bleach:ganryu/reiatsu_flare",
+      "bleach:ganryu/invisibility"
+    ],
+    "modes": []
+  }
+}

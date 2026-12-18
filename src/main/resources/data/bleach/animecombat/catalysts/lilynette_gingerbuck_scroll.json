@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Lilynette Gingerbuck",
+  "hint": "Holds all of Lilynette Gingerbuck. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:lilynette_gingerbuck"
+    ],
+    "abilities": [
+      "bleach:lilynette_gingerbuck/sonido",
+      "bleach:lilynette_gingerbuck/bala",
+      "bleach:lilynette_gingerbuck/cero",
+      "bleach:lilynette_gingerbuck/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

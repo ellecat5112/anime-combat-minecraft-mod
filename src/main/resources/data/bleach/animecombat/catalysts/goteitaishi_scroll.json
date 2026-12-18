@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Goteitaishi",
+  "hint": "Holds all of Goteitaishi. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:goteitaishi"
+    ],
+    "abilities": [
+      "bleach:goteitaishi/shunpo",
+      "bleach:goteitaishi/hado_31_shakkaho",
+      "bleach:goteitaishi/zanjutsu"
+    ],
+    "modes": []
+  }
+}

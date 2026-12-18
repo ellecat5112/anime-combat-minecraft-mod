@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Shino Madarame",
+  "hint": "Holds all of Shino Madarame. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:shino_madarame"
+    ],
+    "abilities": [
+      "bleach:shino_madarame/shunpo",
+      "bleach:shino_madarame/hado_31_shakkaho",
+      "bleach:shino_madarame/zanjutsu"
+    ],
+    "modes": []
+  }
+}

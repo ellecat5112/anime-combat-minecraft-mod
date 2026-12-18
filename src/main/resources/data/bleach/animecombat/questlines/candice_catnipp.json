@@ -1,0 +1,15 @@
+{
+  "name": "Path of Candice Catnipp",
+  "description": "Every stage of Candice Catnipp: Quincy Cross > Spirit Weapon > Vollstandig.",
+  "steps": [
+    "bleach:candice_catnipp/trial",
+    "bleach:candice_catnipp/release",
+    "bleach:candice_catnipp/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

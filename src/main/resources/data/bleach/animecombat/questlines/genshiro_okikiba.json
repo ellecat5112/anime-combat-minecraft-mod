@@ -1,0 +1,15 @@
+{
+  "name": "Path of Genshirō Okikiba",
+  "description": "Every stage of Genshirō Okikiba: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:genshiro_okikiba/trial",
+    "bleach:genshiro_okikiba/release",
+    "bleach:genshiro_okikiba/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

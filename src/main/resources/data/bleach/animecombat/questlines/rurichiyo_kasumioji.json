@@ -1,0 +1,13 @@
+{
+  "name": "Path of Rurichiyo Kasumiōji",
+  "description": "Every stage of Rurichiyo Kasumiōji: Trial.",
+  "steps": [
+    "bleach:rurichiyo_kasumioji/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

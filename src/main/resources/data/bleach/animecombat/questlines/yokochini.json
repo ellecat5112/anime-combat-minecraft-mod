@@ -1,0 +1,13 @@
+{
+  "name": "Path of Yokochini",
+  "description": "Every stage of Yokochini: Trial.",
+  "steps": [
+    "bleach:yokochini/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

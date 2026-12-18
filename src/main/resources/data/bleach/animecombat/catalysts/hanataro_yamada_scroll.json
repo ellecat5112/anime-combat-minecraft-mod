@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Hanatarō Yamada",
+  "hint": "Holds all of Hanatarō Yamada. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:hanataro_yamada"
+    ],
+    "abilities": [
+      "bleach:hanataro_yamada/shunpo",
+      "bleach:hanataro_yamada/hado_31_shakkaho",
+      "bleach:hanataro_yamada/zanjutsu",
+      "bleach:hanataro_yamada/healing",
+      "bleach:hanataro_yamada/shikai_released_strike",
+      "bleach:hanataro_yamada/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

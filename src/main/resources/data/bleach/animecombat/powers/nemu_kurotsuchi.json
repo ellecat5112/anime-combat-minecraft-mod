@@ -1,0 +1,168 @@
+{
+  "name": "Nemu Kurotsuchi",
+  "description": "Nemu Kurotsuchi",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:nemu_kurotsuchi/trial",
+      "hint": "Complete the quest 'Nemu Kurotsuchi — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shunpo",
+      "name": "Shunpo",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 13.4
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 15.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:nemu_kurotsuchi/shunpo",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:nemu_kurotsuchi/trial",
+          "hint": "Complete the quest 'Nemu Kurotsuchi — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "hado_31_shakkaho",
+      "name": "Hado #31: Shakkaho",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 13.4
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "fire_seconds": 2,
+        "damage": 15.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:nemu_kurotsuchi/hado_31_shakkaho",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:nemu_kurotsuchi/trial",
+          "hint": "Complete the quest 'Nemu Kurotsuchi — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "zanjutsu",
+      "name": "Zanjutsu",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 13.4
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 15.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:nemu_kurotsuchi/zanjutsu",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:nemu_kurotsuchi/trial",
+          "hint": "Complete the quest 'Nemu Kurotsuchi — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "bio_augmentation",
+      "name": "Bio-Augmentation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:nemu_kurotsuchi/bio_augmentation",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:nemu_kurotsuchi/trial",
+          "hint": "Complete the quest 'Nemu Kurotsuchi — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "poison_immunity",
+      "name": "Poison Immunity",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "poison:6:1",
+        "damage": 19.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:nemu_kurotsuchi/poison_immunity",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:nemu_kurotsuchi/trial",
+          "hint": "Complete the quest 'Nemu Kurotsuchi — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

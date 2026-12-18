@@ -1,0 +1,13 @@
+{
+  "name": "Path of Ryō Utagawa",
+  "description": "Every stage of Ryō Utagawa: Trial.",
+  "steps": [
+    "bleach:ryo_utagawa/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

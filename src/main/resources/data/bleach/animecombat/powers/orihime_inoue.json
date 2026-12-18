@@ -1,0 +1,162 @@
+{
+  "name": "Orihime Inoue",
+  "description": "Orihime Inoue, Shun Shun Rikka",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:orihime_inoue/trial",
+      "hint": "Complete the quest 'Orihime Inoue — Shun Shun Rikka'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "santen_kesshun",
+      "name": "Santen Kesshun",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 120,
+        "radius": 3,
+        "absorption": 20
+      },
+      "vfx": "bleach:orihime_inoue/santen_kesshun",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:orihime_inoue/trial",
+          "hint": "Complete the quest 'Orihime Inoue — Shun Shun Rikka'."
+        }
+      ]
+    },
+    {
+      "id": "soten_kisshun",
+      "name": "Soten Kisshun",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 30,
+        "self_effects": "regeneration:10:1"
+      },
+      "vfx": "bleach:orihime_inoue/soten_kisshun",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:orihime_inoue/trial",
+          "hint": "Complete the quest 'Orihime Inoue — Shun Shun Rikka'."
+        }
+      ]
+    },
+    {
+      "id": "koten_zanshun",
+      "name": "Koten Zanshun",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 16.4
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 26,
+        "damage": 24,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:orihime_inoue/koten_zanshun",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:orihime_inoue/release",
+          "hint": "Complete the quest 'Orihime Inoue — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "shiten_koshun",
+      "name": "Shiten Koshun",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15.0
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:repulse",
+      "params": {
+        "range": 20,
+        "radius": 4,
+        "knockback": 2.4,
+        "launch": 0.6,
+        "damage": 20,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:orihime_inoue/shiten_koshun",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:orihime_inoue/release",
+          "hint": "Complete the quest 'Orihime Inoue — Awakening'."
+        }
+      ]
+    },
+    {
+      "id": "rejection",
+      "name": "Event Rejection",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 80,
+        "absorption": 30
+      },
+      "vfx": "bleach:orihime_inoue/rejection",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:orihime_inoue/final",
+          "hint": "Complete the quest 'Orihime Inoue — Rejection'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

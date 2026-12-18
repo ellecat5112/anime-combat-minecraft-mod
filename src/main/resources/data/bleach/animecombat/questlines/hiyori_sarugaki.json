@@ -1,0 +1,15 @@
+{
+  "name": "Path of Hiyori Sarugaki",
+  "description": "Every stage of Hiyori Sarugaki: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:hiyori_sarugaki/trial",
+    "bleach:hiyori_sarugaki/release",
+    "bleach:hiyori_sarugaki/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

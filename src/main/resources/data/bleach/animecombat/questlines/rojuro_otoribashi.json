@@ -1,0 +1,15 @@
+{
+  "name": "Path of Rōjūrō Ōtoribashi",
+  "description": "Every stage of Rōjūrō Ōtoribashi: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:rojuro_otoribashi/trial",
+    "bleach:rojuro_otoribashi/release",
+    "bleach:rojuro_otoribashi/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

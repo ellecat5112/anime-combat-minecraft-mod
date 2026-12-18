@@ -1,0 +1,14 @@
+{
+  "name": "Path of Sora Inoue",
+  "description": "Every stage of Sora Inoue: Hunt > Evolve.",
+  "steps": [
+    "bleach:sora_inoue/trial",
+    "bleach:sora_inoue/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

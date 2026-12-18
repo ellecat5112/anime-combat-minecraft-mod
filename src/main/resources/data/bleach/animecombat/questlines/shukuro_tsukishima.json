@@ -1,0 +1,14 @@
+{
+  "name": "Path of Shūkurō Tsukishima",
+  "description": "Every stage of Shūkurō Tsukishima: Base > Fullbring.",
+  "steps": [
+    "bleach:shukuro_tsukishima/trial",
+    "bleach:shukuro_tsukishima/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

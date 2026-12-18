@@ -1,0 +1,131 @@
+{
+  "name": "Aura Michibane",
+  "description": "Aura Michibane",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:aura_michibane/trial",
+      "hint": "Complete the quest 'Aura Michibane — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "bringer_light",
+      "name": "Bringer Light",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:aura_michibane/bringer_light",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:aura_michibane/trial",
+          "hint": "Complete the quest 'Aura Michibane — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "fullbring_strike",
+      "name": "Fullbring Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:aura_michibane/fullbring_strike",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:aura_michibane/trial",
+          "hint": "Complete the quest 'Aura Michibane — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "intangibility",
+      "name": "Intangibility",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:aura_michibane/intangibility",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:aura_michibane/trial",
+          "hint": "Complete the quest 'Aura Michibane — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "self_healing",
+      "name": "Self-Healing",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "bleach:aura_michibane/self_healing",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:aura_michibane/trial",
+          "hint": "Complete the quest 'Aura Michibane — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

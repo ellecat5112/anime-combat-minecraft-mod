@@ -1,0 +1,14 @@
+{
+  "name": "Path of Ōko Yushima",
+  "description": "Every stage of Ōko Yushima: Sealed > Shikai.",
+  "steps": [
+    "bleach:oko_yushima/trial",
+    "bleach:oko_yushima/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,15 +1,9 @@
 {
   "layers": [
     {
-      "kind": "skin",
-      "texture": "jjk:textures/look/armor/curse_monk_sandals_0.png",
-      "inflate": 0.4,
-      "render": "cutout"
-    },
-    {
       "kind": "rig",
-      "rig": "jjk:rigs/armor/curse_monk_sandals_1",
-      "texture": "jjk:textures/look/armor/curse_monk_sandals_1.png",
+      "rig": "jjk:rigs/armor/curse_monk_sandals_3d",
+      "texture": "jjk:textures/look/armor/curse_monk_sandals_3d.png",
       "render": "cutout"
     }
   ]

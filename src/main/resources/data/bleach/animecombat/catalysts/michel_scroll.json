@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Michel",
+  "hint": "Holds all of Michel. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:michel"
+    ],
+    "abilities": [
+      "bleach:michel/devour",
+      "bleach:michel/cero",
+      "bleach:michel/sonido",
+      "bleach:michel/reiatsu_draining",
+      "bleach:michel/trident"
+    ],
+    "modes": []
+  }
+}

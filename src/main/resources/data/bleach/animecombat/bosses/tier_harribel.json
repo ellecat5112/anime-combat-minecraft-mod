@@ -1,0 +1,12 @@
+{
+  "name": "Tier Harribel",
+  "description": "Tier Harribel, Tercera Espada",
+  "entity": "bleach:tier_harribel",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

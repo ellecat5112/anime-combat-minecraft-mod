@@ -1,0 +1,111 @@
+{
+  "name": "Riruka Dokugamine",
+  "description": "Riruka Dokugamine is a Fullbringer and formerly member No. 003 of the organization known as Xcution. ",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:riruka_dokugamine/trial",
+      "hint": "Complete the quest 'Riruka Dokugamine — Base'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "bringer_light",
+      "name": "Bringer Light",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:riruka_dokugamine/bringer_light",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:riruka_dokugamine/trial",
+          "hint": "Complete the quest 'Riruka Dokugamine — Base'."
+        }
+      ]
+    },
+    {
+      "id": "fullbring_strike",
+      "name": "Fullbring Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:riruka_dokugamine/fullbring_strike",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:riruka_dokugamine/trial",
+          "hint": "Complete the quest 'Riruka Dokugamine — Base'."
+        }
+      ]
+    },
+    {
+      "id": "human_container",
+      "name": "Human Container",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 37.4,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:riruka_dokugamine/human_container",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:riruka_dokugamine/release",
+          "hint": "Complete the quest 'Riruka Dokugamine — Fullbring'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

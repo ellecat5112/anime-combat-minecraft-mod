@@ -1,0 +1,15 @@
+{
+  "name": "Path of Tenjirō Kirinji",
+  "description": "Every stage of Tenjirō Kirinji: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:tenjiro_kirinji/trial",
+    "bleach:tenjiro_kirinji/release",
+    "bleach:tenjiro_kirinji/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Hisana Kuchiki",
+  "hint": "Holds all of Hisana Kuchiki. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:hisana_kuchiki"
+    ],
+    "abilities": [
+      "bleach:hisana_kuchiki/spirit_strike",
+      "bleach:hisana_kuchiki/reiatsu_flare"
+    ],
+    "modes": []
+  }
+}

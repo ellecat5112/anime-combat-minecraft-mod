@@ -1,0 +1,133 @@
+{
+  "name": "Hisagomaru (Spirit)",
+  "description": "Hisagomaru (Spirit)",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:hisagomaru_spirit/trial",
+      "hint": "Complete the quest 'Hisagomaru (Spirit) — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "spirit_form",
+      "name": "Spirit Form",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:10:1"
+      },
+      "vfx": "bleach:hisagomaru_spirit/spirit_form",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:hisagomaru_spirit/trial",
+          "hint": "Complete the quest 'Hisagomaru (Spirit) — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "spirit_blade",
+      "name": "Spirit Blade",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.0
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 23.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:hisagomaru_spirit/spirit_blade",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:hisagomaru_spirit/trial",
+          "hint": "Complete the quest 'Hisagomaru (Spirit) — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "trap_setter",
+      "name": "Trap Setter",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:freeze_frame",
+      "params": {
+        "range": 10,
+        "duration": 40,
+        "freeze_seconds": 4,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:hisagomaru_spirit/trap_setter",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:hisagomaru_spirit/trial",
+          "hint": "Complete the quest 'Hisagomaru (Spirit) — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "healing",
+      "name": "Healing",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "bleach:hisagomaru_spirit/healing",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:hisagomaru_spirit/trial",
+          "hint": "Complete the quest 'Hisagomaru (Spirit) — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

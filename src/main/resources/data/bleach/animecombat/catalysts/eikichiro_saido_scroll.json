@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Eikichirō Saidō",
+  "hint": "Holds all of Eikichirō Saidō. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:eikichiro_saido"
+    ],
+    "abilities": [
+      "bleach:eikichiro_saido/shunpo",
+      "bleach:eikichiro_saido/hado_31_shakkaho",
+      "bleach:eikichiro_saido/zanjutsu",
+      "bleach:eikichiro_saido/reiatsu_control"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Aisslinger Wernarr",
+  "hint": "Holds all of Aisslinger Wernarr. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:aisslinger_wernarr"
+    ],
+    "abilities": [
+      "bleach:aisslinger_wernarr/sonido",
+      "bleach:aisslinger_wernarr/bala",
+      "bleach:aisslinger_wernarr/cero",
+      "bleach:aisslinger_wernarr/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Taikon",
+  "description": "Every stage of Taikon: Trial.",
+  "steps": [
+    "bleach:taikon/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Senbonzakura (Spirit)",
+  "description": "Every stage of Senbonzakura (Spirit): Trial.",
+  "steps": [
+    "bleach:senbonzakura_spirit/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

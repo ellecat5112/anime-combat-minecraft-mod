@@ -1,0 +1,15 @@
+{
+  "name": "Path of Yasutora 'Chad' Sado",
+  "description": "Every stage of Yasutora 'Chad' Sado: Brazo Derecha > Brazo Izquierda > Full Release.",
+  "steps": [
+    "bleach:yasutora_sado/trial",
+    "bleach:yasutora_sado/release",
+    "bleach:yasutora_sado/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

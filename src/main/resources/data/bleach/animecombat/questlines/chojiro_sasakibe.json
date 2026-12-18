@@ -1,0 +1,15 @@
+{
+  "name": "Path of Chōjirō Sasakibe",
+  "description": "Every stage of Chōjirō Sasakibe: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:chojiro_sasakibe/trial",
+    "bleach:chojiro_sasakibe/release",
+    "bleach:chojiro_sasakibe/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

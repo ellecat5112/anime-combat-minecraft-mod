@@ -1,0 +1,14 @@
+{
+  "name": "Path of Wonderweiss Margela",
+  "description": "Every stage of Wonderweiss Margela: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:wonderweiss_margela/trial",
+    "bleach:wonderweiss_margela/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

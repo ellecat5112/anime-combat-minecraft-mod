@@ -1,0 +1,145 @@
+{
+  "name": "Tier Harribel",
+  "description": "Tier Harribel, Tercera Espada",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:tier_harribel/trial",
+      "hint": "Complete the quest 'Tier Harribel — Sealed'."
+    },
+    {
+      "boss": "bleach:tier_harribel",
+      "hint": "Defeat Tier Harribel (/function bleach:summon/tier_harribel)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "ola_azul",
+      "name": "Ola Azul",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 18.5
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:tier_harribel/ola_azul",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:tier_harribel/trial",
+          "hint": "Complete the quest 'Tier Harribel — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "cascada",
+      "name": "Cascada",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 29.0
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 6,
+        "launch": 0.5,
+        "damage": 60,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:tier_harribel/cascada",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:tier_harribel/release",
+          "hint": "Complete the quest 'Tier Harribel — Resurreccion'."
+        }
+      ]
+    },
+    {
+      "id": "hirviendo",
+      "name": "La Gota: Hirviendo",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 13.6
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 30,
+        "range": 24,
+        "knockback": 0.6,
+        "damage": 16,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:tier_harribel/hirviendo",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:tier_harribel/release",
+          "hint": "Complete the quest 'Tier Harribel — Resurreccion'."
+        }
+      ]
+    },
+    {
+      "id": "tiburon_ola",
+      "name": "Trident: Tiburon Tidal Wave",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 2,
+        "pierce": 1,
+        "damage": 90,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:tier_harribel/tiburon_ola",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:tier_harribel/release",
+          "hint": "Complete the quest 'Tier Harribel — Resurreccion'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

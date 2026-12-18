@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Adnyeus",
+  "hint": "Holds all of Adnyeus. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:soul_king"
+    ],
+    "abilities": [
+      "bleach:soul_king/spirit_strike",
+      "bleach:soul_king/reiatsu_flare",
+      "bleach:soul_king/oken_bestowment",
+      "bleach:soul_king/clairvoyance"
+    ],
+    "modes": []
+  }
+}

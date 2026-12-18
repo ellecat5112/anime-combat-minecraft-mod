@@ -1,0 +1,13 @@
+{
+  "name": "Path of Ururu Tsumugiya",
+  "description": "Every stage of Ururu Tsumugiya: Trial.",
+  "steps": [
+    "bleach:ururu_tsumugiya/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

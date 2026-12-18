@@ -1,0 +1,13 @@
+{
+  "name": "Path of Kūkaku Shiba",
+  "description": "Every stage of Kūkaku Shiba: Trial.",
+  "steps": [
+    "bleach:kukaku_shiba/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Male Spirit Blade",
+  "hint": "Holds all of Male Spirit Blade. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:player_character_bleach_online"
+    ],
+    "abilities": [
+      "bleach:player_character_bleach_online/hirenkyaku",
+      "bleach:player_character_bleach_online/heilig_pfeil",
+      "bleach:player_character_bleach_online/blut_vene",
+      "bleach:player_character_bleach_online/spirit_weapon_released_strike"
+    ],
+    "modes": []
+  }
+}

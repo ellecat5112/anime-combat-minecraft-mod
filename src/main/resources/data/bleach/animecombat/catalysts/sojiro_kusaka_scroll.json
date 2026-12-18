@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Sōjirō Kusaka",
+  "hint": "Holds all of Sōjirō Kusaka. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:sojiro_kusaka"
+    ],
+    "abilities": [
+      "bleach:sojiro_kusaka/shunpo",
+      "bleach:sojiro_kusaka/hado_31_shakkaho",
+      "bleach:sojiro_kusaka/zanjutsu",
+      "bleach:sojiro_kusaka/regeneration",
+      "bleach:sojiro_kusaka/ice_projectiles",
+      "bleach:sojiro_kusaka/shikai_released_strike"
+    ],
+    "modes": []
+  }
+}

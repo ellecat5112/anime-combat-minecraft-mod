@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Rudbornn Chelute",
+  "hint": "Holds all of Rudbornn Chelute. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:rudbornn_chelute"
+    ],
+    "abilities": [
+      "bleach:rudbornn_chelute/sonido",
+      "bleach:rudbornn_chelute/bala",
+      "bleach:rudbornn_chelute/cero",
+      "bleach:rudbornn_chelute/calavera_wall"
+    ],
+    "modes": []
+  }
+}

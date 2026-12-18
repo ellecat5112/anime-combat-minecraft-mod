@@ -1,0 +1,146 @@
+{
+  "name": "Yhwach",
+  "description": "Yhwach, Father of the Quincy",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/quincy",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:yhwach/trial",
+      "hint": "Complete the quest 'Yhwach — Sealed'."
+    },
+    {
+      "boss": "bleach:yhwach",
+      "hint": "Defeat Yhwach (/function bleach:summon/yhwach)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "heilig_pfeil_y",
+      "name": "Heilig Pfeil Storm",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.0
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 14,
+        "spread": 40,
+        "range": 40,
+        "knockback": 0.6,
+        "damage": 20,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:yhwach/heilig_pfeil_y",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yhwach/trial",
+          "hint": "Complete the quest 'Yhwach — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "blut_vene",
+      "name": "Blut Vene",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 60,
+        "self_effects": "resistance:12:2"
+      },
+      "vfx": "bleach:yhwach/blut_vene",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yhwach/trial",
+          "hint": "Complete the quest 'Yhwach — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "auswahlen",
+      "name": "Auswahlen",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 18.5
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 12,
+        "pull": 1.0,
+        "lifesteal": 1.0,
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:yhwach/auswahlen",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yhwach/release",
+          "hint": "Complete the quest 'Yhwach — The Almighty'."
+        }
+      ]
+    },
+    {
+      "id": "the_almighty",
+      "name": "The Almighty",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 3600,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 12,
+        "duration": 220,
+        "interval": 20,
+        "burnout": 400,
+        "barrier": 1,
+        "block": "minecraft:black_concrete",
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:yhwach/the_almighty",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yhwach/release",
+          "hint": "Complete the quest 'Yhwach — The Almighty'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

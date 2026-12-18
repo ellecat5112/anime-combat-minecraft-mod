@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "bleach:rigs/armor/quincy_cape_3d",
+      "texture": "bleach:textures/look/armor/quincy_cape_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

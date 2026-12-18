@@ -1,0 +1,12 @@
+{
+  "name": "Gantenbainne Mosqueda",
+  "description": "Gantenbainne Mosqueda",
+  "entity": "bleach:gantenbainne_mosqueda",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

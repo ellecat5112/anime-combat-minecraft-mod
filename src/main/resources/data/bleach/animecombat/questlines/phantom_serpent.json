@@ -1,0 +1,14 @@
+{
+  "name": "Path of Phantom Serpent",
+  "description": "Every stage of Phantom Serpent: Hunt > Evolve.",
+  "steps": [
+    "bleach:phantom_serpent/trial",
+    "bleach:phantom_serpent/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

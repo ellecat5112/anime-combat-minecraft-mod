@@ -1,0 +1,14 @@
+{
+  "name": "Path of Heavy Gauge",
+  "description": "Every stage of Heavy Gauge: Hunt > Evolve.",
+  "steps": [
+    "bleach:heavy_gauge/trial",
+    "bleach:heavy_gauge/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

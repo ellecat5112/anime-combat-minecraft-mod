@@ -1,0 +1,14 @@
+{
+  "name": "Path of Szayelaporro Granz",
+  "description": "Every stage of Szayelaporro Granz: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:szayelaporro_granz/trial",
+    "bleach:szayelaporro_granz/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

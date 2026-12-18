@@ -1,0 +1,15 @@
+{
+  "name": "Path of Kōga Kuchiki",
+  "description": "Every stage of Kōga Kuchiki: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:koga_kuchiki/trial",
+    "bleach:koga_kuchiki/release",
+    "bleach:koga_kuchiki/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

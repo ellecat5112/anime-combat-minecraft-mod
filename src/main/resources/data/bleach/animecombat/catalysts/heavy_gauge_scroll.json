@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Heavy Gauge",
+  "hint": "Holds all of Heavy Gauge. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:heavy_gauge"
+    ],
+    "abilities": [
+      "bleach:heavy_gauge/devour",
+      "bleach:heavy_gauge/cero"
+    ],
+    "modes": []
+  }
+}

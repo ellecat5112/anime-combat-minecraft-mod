@@ -1,0 +1,241 @@
+{
+  "name": "Shunsui Kyoraku",
+  "description": "Shunsui Kyoraku, Captain of the 8th Division",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:shunsui_kyoraku/trial",
+      "hint": "Complete the quest 'Shunsui Kyoraku — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shunpo",
+      "name": "Shunpo",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.9
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 14,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:shunsui_kyoraku/shunpo",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shunsui_kyoraku/trial",
+          "hint": "Complete the quest 'Shunsui Kyoraku — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "bushogoma",
+      "name": "Bushogoma",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 18.5
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 10,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 30,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:shunsui_kyoraku/bushogoma",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shunsui_kyoraku/release",
+          "hint": "Complete the quest 'Shunsui Kyoraku — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "kageoni",
+      "name": "Kageoni",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 20.6
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 10,
+        "radius": 0,
+        "behind": 1,
+        "damage": 36,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:shunsui_kyoraku/kageoni",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shunsui_kyoraku/release",
+          "hint": "Complete the quest 'Shunsui Kyoraku — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "takaoni",
+      "name": "Takaoni",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 22.0
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 40,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:shunsui_kyoraku/takaoni",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shunsui_kyoraku/release",
+          "hint": "Complete the quest 'Shunsui Kyoraku — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "irooni",
+      "name": "Irooni",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 50,
+        "knockback": 1.2,
+        "damage": 28,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:shunsui_kyoraku/irooni",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shunsui_kyoraku/release",
+          "hint": "Complete the quest 'Shunsui Kyoraku — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "karamatsu_shinju",
+      "name": "Karamatsu Shinju",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 8,
+        "duration": 120,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "weakness:6:1,slowness:6:1",
+        "damage": 18,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:shunsui_kyoraku/karamatsu_shinju",
+      "tags": [
+        "category/final"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shunsui_kyoraku/final",
+          "hint": "Complete the quest 'Shunsui Kyoraku — Bankai'."
+        }
+      ]
+    },
+    {
+      "id": "itodome",
+      "name": "Itodome: the Final Act",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 3600,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 10,
+        "duration": 220,
+        "interval": 20,
+        "burnout": 400,
+        "barrier": 1,
+        "block": "minecraft:black_concrete",
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:shunsui_kyoraku/itodome",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shunsui_kyoraku/final",
+          "hint": "Complete the quest 'Shunsui Kyoraku — Bankai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

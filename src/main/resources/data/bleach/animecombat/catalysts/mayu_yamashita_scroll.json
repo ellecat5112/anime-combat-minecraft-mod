@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Mayu Yamashita",
+  "hint": "Holds all of Mayu Yamashita. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:mayu_yamashita"
+    ],
+    "abilities": [
+      "bleach:mayu_yamashita/spirit_awareness",
+      "bleach:mayu_yamashita/desperate_punch"
+    ],
+    "modes": []
+  }
+}

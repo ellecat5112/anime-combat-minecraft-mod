@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Nayura Amakado",
+  "hint": "Holds all of Nayura Amakado. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:nayura_amakado"
+    ],
+    "abilities": [
+      "bleach:nayura_amakado/spirit_strike",
+      "bleach:nayura_amakado/reiatsu_flare"
+    ],
+    "modes": []
+  }
+}

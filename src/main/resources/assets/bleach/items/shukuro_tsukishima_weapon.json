@@ -1,0 +1,27 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "base",
+        "model": {
+          "type": "minecraft:model",
+          "model": "bleach:item/zanpakuto/shukuro_tsukishima_weapon_base"
+        }
+      },
+      {
+        "when": "fullbring",
+        "model": {
+          "type": "minecraft:model",
+          "model": "bleach:item/zanpakuto/shukuro_tsukishima_weapon_fullbring"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "bleach:item/zanpakuto/shukuro_tsukishima_weapon_base"
+    }
+  }
+}

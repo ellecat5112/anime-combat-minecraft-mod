@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Miyuki",
+  "hint": "Holds all of Miyuki. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:miyuki"
+    ],
+    "abilities": [
+      "bleach:miyuki/spirit_awareness",
+      "bleach:miyuki/desperate_punch"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Hotaru Kanisawa",
+  "hint": "Holds all of Hotaru Kanisawa. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:hotaru_kanisawa"
+    ],
+    "abilities": [
+      "bleach:hotaru_kanisawa/shunpo",
+      "bleach:hotaru_kanisawa/hado_31_shakkaho",
+      "bleach:hotaru_kanisawa/zanjutsu"
+    ],
+    "modes": []
+  }
+}

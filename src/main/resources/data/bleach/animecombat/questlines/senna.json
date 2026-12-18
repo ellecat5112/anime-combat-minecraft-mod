@@ -1,0 +1,14 @@
+{
+  "name": "Path of Senna",
+  "description": "Every stage of Senna: Sealed > Shikai.",
+  "steps": [
+    "bleach:senna/trial",
+    "bleach:senna/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

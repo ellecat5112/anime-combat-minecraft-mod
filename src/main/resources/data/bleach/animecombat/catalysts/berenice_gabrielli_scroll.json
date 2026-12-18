@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Berenice Gabrielli",
+  "hint": "Holds all of Berenice Gabrielli. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:berenice_gabrielli"
+    ],
+    "abilities": [
+      "bleach:berenice_gabrielli/hirenkyaku",
+      "bleach:berenice_gabrielli/heilig_pfeil",
+      "bleach:berenice_gabrielli/blut_vene",
+      "bleach:berenice_gabrielli/spirit_weapon_released_strike"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Path of Gerard Valkyrie",
+  "description": "Every stage of Gerard Valkyrie: Quincy Cross > Spirit Weapon > Vollstandig.",
+  "steps": [
+    "bleach:gerard_valkyrie/trial",
+    "bleach:gerard_valkyrie/release",
+    "bleach:gerard_valkyrie/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "sealed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "bleach:item/zanpakuto/choe_neng_poww_weapon_sealed"
+        }
+      },
+      {
+        "when": "resurreccion",
+        "model": {
+          "type": "minecraft:model",
+          "model": "bleach:item/zanpakuto/choe_neng_poww_weapon_resurreccion"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "bleach:item/zanpakuto/choe_neng_poww_weapon_sealed"
+    }
+  }
+}

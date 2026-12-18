@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Coyote Starrk",
+  "hint": "Holds all of Coyote Starrk. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:coyote_starrk"
+    ],
+    "abilities": [
+      "bleach:coyote_starrk/sonido",
+      "bleach:coyote_starrk/cero_metralleta",
+      "bleach:coyote_starrk/cero_starrk",
+      "bleach:coyote_starrk/los_lobos_wolves",
+      "bleach:coyote_starrk/la_manada"
+    ],
+    "modes": []
+  }
+}

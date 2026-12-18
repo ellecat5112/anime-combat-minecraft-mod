@@ -1,0 +1,14 @@
+{
+  "name": "Path of Luders Friegen",
+  "description": "Every stage of Luders Friegen: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:luders_friegen/trial",
+    "bleach:luders_friegen/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

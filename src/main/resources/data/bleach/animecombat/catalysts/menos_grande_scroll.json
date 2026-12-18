@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Menos Grande",
+  "hint": "Holds all of Menos Grande. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:menos_grande"
+    ],
+    "abilities": [
+      "bleach:menos_grande/negacion",
+      "bleach:menos_grande/gillian_cero"
+    ],
+    "modes": []
+  }
+}

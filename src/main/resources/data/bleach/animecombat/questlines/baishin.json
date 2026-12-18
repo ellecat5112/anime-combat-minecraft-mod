@@ -1,0 +1,13 @@
+{
+  "name": "Path of Baishin",
+  "description": "Every stage of Baishin: Trial.",
+  "steps": [
+    "bleach:baishin/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

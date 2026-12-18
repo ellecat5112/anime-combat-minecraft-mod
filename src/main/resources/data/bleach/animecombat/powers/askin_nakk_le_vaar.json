@@ -1,0 +1,218 @@
+{
+  "name": "Askin Nakk Le Vaar",
+  "description": "Askin Nakk Le Vaar is a Quincy and one of the Wandenreich's Sternritter with the designation D: The Deathdealing. He is the only lower-ranking Sternritter promoted to Yhwach's elite guard: the Schutzstaffel.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:askin_nakk_le_vaar/trial",
+      "hint": "Complete the quest 'Askin Nakk Le Vaar — Quincy Cross'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hirenkyaku",
+      "name": "Hirenkyaku",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.0
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 23.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:askin_nakk_le_vaar/hirenkyaku",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:askin_nakk_le_vaar/trial",
+          "hint": "Complete the quest 'Askin Nakk Le Vaar — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "heilig_pfeil",
+      "name": "Heilig Pfeil",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.0
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 23.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:askin_nakk_le_vaar/heilig_pfeil",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:askin_nakk_le_vaar/trial",
+          "hint": "Complete the quest 'Askin Nakk Le Vaar — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "blut_vene",
+      "name": "Blut Vene",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 30
+      },
+      "vfx": "bleach:askin_nakk_le_vaar/blut_vene",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:askin_nakk_le_vaar/trial",
+          "hint": "Complete the quest 'Askin Nakk Le Vaar — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "healing_factor",
+      "name": "Healing Factor",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "bleach:askin_nakk_le_vaar/healing_factor",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:askin_nakk_le_vaar/release",
+          "hint": "Complete the quest 'Askin Nakk Le Vaar — Spirit Weapon'."
+        }
+      ]
+    },
+    {
+      "id": "flight",
+      "name": "Flight",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "stamina": 33.5
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 72.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:askin_nakk_le_vaar/flight",
+      "tags": [
+        "category/final"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:askin_nakk_le_vaar/final",
+          "hint": "Complete the quest 'Askin Nakk Le Vaar — Vollstandig'."
+        }
+      ]
+    },
+    {
+      "id": "reishi_staff",
+      "name": "Reishi Staff",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 72.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:askin_nakk_le_vaar/reishi_staff",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:askin_nakk_le_vaar/final",
+          "hint": "Complete the quest 'Askin Nakk Le Vaar — Vollstandig'."
+        }
+      ]
+    },
+    {
+      "id": "the_deathdealing",
+      "name": "The Deathdealing",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "stamina": 33.5
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 72.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:askin_nakk_le_vaar/the_deathdealing",
+      "tags": [
+        "category/final"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:askin_nakk_le_vaar/final",
+          "hint": "Complete the quest 'Askin Nakk Le Vaar — Vollstandig'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

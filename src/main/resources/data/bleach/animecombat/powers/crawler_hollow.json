@@ -1,0 +1,80 @@
+{
+  "name": "Crawler Hollow",
+  "description": "The powers of the Crawler Hollow, a Hollow.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/hollow",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:crawler_hollow/trial",
+      "hint": "Complete the quest 'Crawler Hollow — Hunt'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "skitter",
+      "name": "Skitter",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 11.5
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 10,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:crawler_hollow/skitter",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:crawler_hollow/trial",
+          "hint": "Complete the quest 'Crawler Hollow — Hunt'."
+        }
+      ]
+    },
+    {
+      "id": "acid_spit",
+      "name": "Acid Spit",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 135,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "effects": "poison:4:1",
+        "damage": 16,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:crawler_hollow/acid_spit",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:crawler_hollow/release",
+          "hint": "Complete the quest 'Crawler Hollow — Evolve'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

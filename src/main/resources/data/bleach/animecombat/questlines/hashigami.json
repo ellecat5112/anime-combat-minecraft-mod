@@ -1,0 +1,13 @@
+{
+  "name": "Path of Hashigami",
+  "description": "Every stage of Hashigami: Trial.",
+  "steps": [
+    "bleach:hashigami/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

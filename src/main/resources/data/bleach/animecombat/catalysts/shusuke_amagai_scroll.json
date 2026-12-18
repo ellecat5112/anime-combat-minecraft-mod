@@ -1,0 +1,27 @@
+{
+  "name": "Soul Scroll: Shūsuke Amagai",
+  "hint": "Holds all of Shūsuke Amagai. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:shusuke_amagai"
+    ],
+    "abilities": [
+      "bleach:shusuke_amagai/shunpo",
+      "bleach:shusuke_amagai/hado_31_shakkaho",
+      "bleach:shusuke_amagai/zanjutsu",
+      "bleach:shusuke_amagai/fireball",
+      "bleach:shusuke_amagai/geysers_of_fire",
+      "bleach:shusuke_amagai/flamethrower",
+      "bleach:shusuke_amagai/fissures_of_fire",
+      "bleach:shusuke_amagai/wave_of_fire",
+      "bleach:shusuke_amagai/tuning_fork_form",
+      "bleach:shusuke_amagai/energy_blast",
+      "bleach:shusuke_amagai/true_form"
+    ],
+    "modes": []
+  }
+}

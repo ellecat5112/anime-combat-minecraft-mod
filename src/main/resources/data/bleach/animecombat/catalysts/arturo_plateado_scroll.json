@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Arturo Plateado",
+  "hint": "Holds all of Arturo Plateado. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:arturo_plateado"
+    ],
+    "abilities": [
+      "bleach:arturo_plateado/sonido",
+      "bleach:arturo_plateado/bala",
+      "bleach:arturo_plateado/cero",
+      "bleach:arturo_plateado/gran_rey_cero",
+      "bleach:arturo_plateado/x_shaped_projectiles",
+      "bleach:arturo_plateado/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

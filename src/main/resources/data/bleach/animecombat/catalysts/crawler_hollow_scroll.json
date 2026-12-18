@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Crawler Hollow",
+  "hint": "Holds all of Crawler Hollow. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:crawler_hollow"
+    ],
+    "abilities": [
+      "bleach:crawler_hollow/skitter",
+      "bleach:crawler_hollow/acid_spit"
+    ],
+    "modes": []
+  }
+}

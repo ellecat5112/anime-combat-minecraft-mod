@@ -1,0 +1,13 @@
+{
+  "name": "Path of Shinmura",
+  "description": "Every stage of Shinmura: Trial.",
+  "steps": [
+    "bleach:shinmura/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

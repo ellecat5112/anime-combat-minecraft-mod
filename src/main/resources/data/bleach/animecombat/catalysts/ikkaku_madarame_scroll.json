@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Ikkaku Madarame",
+  "hint": "Holds all of Ikkaku Madarame. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:ikkaku_madarame"
+    ],
+    "abilities": [
+      "bleach:ikkaku_madarame/spear_spin",
+      "bleach:ikkaku_madarame/three_section",
+      "bleach:ikkaku_madarame/extend",
+      "bleach:ikkaku_madarame/ryumon"
+    ],
+    "modes": []
+  }
+}

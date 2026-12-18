@@ -1,0 +1,14 @@
+{
+  "name": "Path of Riruka Dokugamine",
+  "description": "Every stage of Riruka Dokugamine: Base > Fullbring.",
+  "steps": [
+    "bleach:riruka_dokugamine/trial",
+    "bleach:riruka_dokugamine/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

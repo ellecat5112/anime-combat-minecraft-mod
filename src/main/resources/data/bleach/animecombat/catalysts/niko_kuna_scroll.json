@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Niko Kuna",
+  "hint": "Holds all of Niko Kuna. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:niko_kuna"
+    ],
+    "abilities": [
+      "bleach:niko_kuna/shunpo",
+      "bleach:niko_kuna/hado_31_shakkaho",
+      "bleach:niko_kuna/zanjutsu"
+    ],
+    "modes": []
+  }
+}

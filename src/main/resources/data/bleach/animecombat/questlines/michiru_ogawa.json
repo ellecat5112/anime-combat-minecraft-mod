@@ -1,0 +1,13 @@
+{
+  "name": "Path of Michiru Ogawa",
+  "description": "Every stage of Michiru Ogawa: Trial.",
+  "steps": [
+    "bleach:michiru_ogawa/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

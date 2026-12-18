@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Dondochakka Birstanne",
+  "hint": "Holds all of Dondochakka Birstanne. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:dondochakka_birstanne"
+    ],
+    "abilities": [
+      "bleach:dondochakka_birstanne/sonido",
+      "bleach:dondochakka_birstanne/bala",
+      "bleach:dondochakka_birstanne/cero",
+      "bleach:dondochakka_birstanne/dondochakka_press",
+      "bleach:dondochakka_birstanne/stomach_containment",
+      "bleach:dondochakka_birstanne/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

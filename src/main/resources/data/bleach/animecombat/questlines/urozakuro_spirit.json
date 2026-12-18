@@ -1,0 +1,13 @@
+{
+  "name": "Path of Urozakuro (Spirit)",
+  "description": "Every stage of Urozakuro (Spirit): Trial.",
+  "steps": [
+    "bleach:urozakuro_spirit/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

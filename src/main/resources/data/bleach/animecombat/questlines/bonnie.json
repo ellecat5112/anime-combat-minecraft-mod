@@ -1,0 +1,13 @@
+{
+  "name": "Path of Bonnie",
+  "description": "Every stage of Bonnie: Trial.",
+  "steps": [
+    "bleach:bonnie/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

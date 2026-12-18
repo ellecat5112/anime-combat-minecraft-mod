@@ -1,0 +1,14 @@
+{
+  "name": "Path of Coyote Starrk",
+  "description": "Every stage of Coyote Starrk: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:coyote_starrk/trial",
+    "bleach:coyote_starrk/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

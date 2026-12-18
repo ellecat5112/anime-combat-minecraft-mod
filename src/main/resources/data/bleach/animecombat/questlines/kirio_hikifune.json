@@ -1,0 +1,15 @@
+{
+  "name": "Path of Kirio Hikifune",
+  "description": "Every stage of Kirio Hikifune: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:kirio_hikifune/trial",
+    "bleach:kirio_hikifune/release",
+    "bleach:kirio_hikifune/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

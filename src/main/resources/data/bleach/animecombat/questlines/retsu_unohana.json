@@ -1,0 +1,15 @@
+{
+  "name": "Path of Retsu Unohana",
+  "description": "Every stage of Retsu Unohana: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:retsu_unohana/trial",
+    "bleach:retsu_unohana/release",
+    "bleach:retsu_unohana/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

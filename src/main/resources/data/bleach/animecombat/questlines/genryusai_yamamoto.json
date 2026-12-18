@@ -1,0 +1,15 @@
+{
+  "name": "Path of Genryusai Shigekuni Yamamoto",
+  "description": "Every stage of Genryusai Shigekuni Yamamoto: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:genryusai_yamamoto/trial",
+    "bleach:genryusai_yamamoto/release",
+    "bleach:genryusai_yamamoto/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

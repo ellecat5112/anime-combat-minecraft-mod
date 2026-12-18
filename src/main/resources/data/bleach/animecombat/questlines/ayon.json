@@ -1,0 +1,14 @@
+{
+  "name": "Path of Ayon",
+  "description": "Every stage of Ayon: Hunt > Evolve.",
+  "steps": [
+    "bleach:ayon/trial",
+    "bleach:ayon/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

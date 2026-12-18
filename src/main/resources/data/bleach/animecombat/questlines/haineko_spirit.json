@@ -1,0 +1,13 @@
+{
+  "name": "Path of Haineko (Spirit)",
+  "description": "Every stage of Haineko (Spirit): Trial.",
+  "steps": [
+    "bleach:haineko_spirit/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

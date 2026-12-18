@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Shōta Toyokawa",
+  "hint": "Holds all of Shōta Toyokawa. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:shota_toyokawa"
+    ],
+    "abilities": [
+      "bleach:shota_toyokawa/spirit_strike",
+      "bleach:shota_toyokawa/reiatsu_flare"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "name": "Kisuke Urahara",
+  "description": "Kisuke Urahara, the Shopkeeper",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:kisuke_urahara/trial",
+      "hint": "Complete the quest 'Kisuke Urahara — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "bakudo_81",
+      "name": "Bakudo #81: Danku",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 80,
+        "radius": 3,
+        "absorption": 30
+      },
+      "vfx": "bleach:kisuke_urahara/bakudo_81",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kisuke_urahara/trial",
+          "hint": "Complete the quest 'Kisuke Urahara — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "hado_63",
+      "name": "Hado #63: Raikoho",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 34,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 28,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:kisuke_urahara/hado_63",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kisuke_urahara/trial",
+          "hint": "Complete the quest 'Kisuke Urahara — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "nake",
+      "name": "Nake, Benihime",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 19.9
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 34,
+        "explode": 1.5,
+        "damage": 34,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:kisuke_urahara/nake",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kisuke_urahara/release",
+          "hint": "Complete the quest 'Kisuke Urahara — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "kamisori",
+      "name": "Kamisori Benihime",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 8,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 28,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:kisuke_urahara/kamisori",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kisuke_urahara/release",
+          "hint": "Complete the quest 'Kisuke Urahara — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "shibari",
+      "name": "Shibari Benihime",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15.0
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "wall",
+        "range": 10,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:red_stained_glass",
+        "damage": 20,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:kisuke_urahara/shibari",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kisuke_urahara/release",
+          "hint": "Complete the quest 'Kisuke Urahara — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "aratame",
+      "name": "Kannonbiraki Benihime Aratame",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 60,
+        "absorption": 40,
+        "self_effects": "resistance:10:2"
+      },
+      "vfx": "bleach:kisuke_urahara/aratame",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kisuke_urahara/final",
+          "hint": "Complete the quest 'Kisuke Urahara — Bankai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

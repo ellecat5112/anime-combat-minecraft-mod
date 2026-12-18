@@ -1,0 +1,50 @@
+{
+  "name": "Uryu Ishida — Letzt Stil",
+  "description": "Draw out Letzt Stil. Unlocks: Sprenger, Letzt Stil: Arrow of Light.",
+  "requirements": {
+    "stamina": 70
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 70,
+      "description": "Reach 70 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:uryu_ishida/licht_regen",
+      "count": 16,
+      "description": "Use Licht Regen 16 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "bleach:uryu_ishida/seele_schneider",
+      "count": 16,
+      "description": "Use Seele Schneider 16 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:hollows",
+      "count": 30,
+      "description": "Defeat 30 Hollows"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:uryu_ishida/release"
+  ]
+}

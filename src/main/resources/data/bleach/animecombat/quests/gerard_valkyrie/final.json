@@ -1,0 +1,50 @@
+{
+  "name": "Gerard Valkyrie — Vollstandig",
+  "description": "Draw out Vollstandig. Unlocks: Heiligen Fliegen, Energy Beams.",
+  "requirements": {
+    "stamina": 70
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 70,
+      "description": "Reach 70 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:gerard_valkyrie/damage_empowerment",
+      "count": 16,
+      "description": "Use Damage Empowerment 16 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "bleach:gerard_valkyrie/regeneration",
+      "count": 16,
+      "description": "Use Regeneration 16 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:enemies",
+      "count": 30,
+      "description": "Defeat 30 enemies"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:gerard_valkyrie/release"
+  ]
+}

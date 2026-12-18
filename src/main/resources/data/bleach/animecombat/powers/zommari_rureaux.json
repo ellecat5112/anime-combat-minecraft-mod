@@ -1,0 +1,117 @@
+{
+  "name": "Zommari Rureaux",
+  "description": "Zommari Rureaux, Septima Espada",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:zommari_rureaux/trial",
+      "hint": "Complete the quest 'Zommari Rureaux — Sealed'."
+    },
+    {
+      "boss": "bleach:zommari_rureaux",
+      "hint": "Defeat Zommari Rureaux (/function bleach:summon/zommari_rureaux)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "gemelos_sonido",
+      "name": "Gemelos Sonido",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 16,
+        "radius": 0,
+        "damage": 18,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:zommari_rureaux/gemelos_sonido",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:zommari_rureaux/trial",
+          "hint": "Complete the quest 'Zommari Rureaux — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "amor",
+      "name": "Amor",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 13.6
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:mark",
+      "params": {
+        "range": 28,
+        "duration": 200,
+        "count": 1,
+        "spread": 10,
+        "effects": "slowness:10:3",
+        "damage": 16,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:zommari_rureaux/amor",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:zommari_rureaux/release",
+          "hint": "Complete the quest 'Zommari Rureaux — Resurreccion'."
+        }
+      ]
+    },
+    {
+      "id": "brujeria_eyes",
+      "name": "Brujeria: Fifty Eyes",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:freeze_frame",
+      "params": {
+        "range": 16,
+        "duration": 60,
+        "freeze_seconds": 4,
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:zommari_rureaux/brujeria_eyes",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:zommari_rureaux/release",
+          "hint": "Complete the quest 'Zommari Rureaux — Resurreccion'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

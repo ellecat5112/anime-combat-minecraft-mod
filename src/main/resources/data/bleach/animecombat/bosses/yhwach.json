@@ -1,0 +1,12 @@
+{
+  "name": "Yhwach",
+  "description": "Yhwach, Father of the Quincy",
+  "entity": "bleach:yhwach",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Kanō",
+  "description": "Every stage of Kanō: Trial.",
+  "steps": [
+    "bleach:kano/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

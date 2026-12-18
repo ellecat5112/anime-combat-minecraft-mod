@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Senna",
+  "hint": "Holds all of Senna. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:senna"
+    ],
+    "abilities": [
+      "bleach:senna/shunpo",
+      "bleach:senna/hado_31_shakkaho",
+      "bleach:senna/zanjutsu",
+      "bleach:senna/gigai_separation",
+      "bleach:senna/blank_control",
+      "bleach:senna/shikai_released_strike"
+    ],
+    "modes": []
+  }
+}

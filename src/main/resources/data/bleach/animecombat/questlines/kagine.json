@@ -1,0 +1,13 @@
+{
+  "name": "Path of Kagine",
+  "description": "Every stage of Kagine: Trial.",
+  "steps": [
+    "bleach:kagine/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

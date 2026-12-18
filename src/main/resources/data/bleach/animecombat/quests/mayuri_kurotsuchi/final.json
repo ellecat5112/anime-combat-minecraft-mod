@@ -1,0 +1,50 @@
+{
+  "name": "Mayuri Kurotsuchi — Bankai",
+  "description": "Draw out Bankai. Unlocks: Konjiki Ashisogi Jizo, Konjiki Ashisogi Jizo: Death Mist.",
+  "requirements": {
+    "stamina": 70
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 70,
+      "description": "Reach 70 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:mayuri_kurotsuchi/rip",
+      "count": 16,
+      "description": "Use Rip, Ashisogi Jizo 16 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "bleach:mayuri_kurotsuchi/paralysis",
+      "count": 16,
+      "description": "Use Paralysis Poison 16 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:enemies",
+      "count": 30,
+      "description": "Defeat 30 enemies"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:mayuri_kurotsuchi/release"
+  ]
+}

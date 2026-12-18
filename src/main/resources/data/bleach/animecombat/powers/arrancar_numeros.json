@@ -1,0 +1,107 @@
+{
+  "name": "Arrancar Numeros",
+  "description": "Arrancar Numeros",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:arrancar_numeros/trial",
+      "hint": "Complete the quest 'Arrancar Numeros — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sonido",
+      "name": "Sonido",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 11.5
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 10,
+        "radius": 0,
+        "damage": 10,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:arrancar_numeros/sonido",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:arrancar_numeros/trial",
+          "hint": "Complete the quest 'Arrancar Numeros — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "bala_n",
+      "name": "Bala",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 12.9
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 26,
+        "damage": 14,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:arrancar_numeros/bala_n",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:arrancar_numeros/trial",
+          "hint": "Complete the quest 'Arrancar Numeros — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "cero_n",
+      "name": "Cero",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 30,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:arrancar_numeros/cero_n",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:arrancar_numeros/trial",
+          "hint": "Complete the quest 'Arrancar Numeros — Sealed'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Sosuke Aizen",
+  "hint": "Holds all of Sosuke Aizen. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:sosuke_aizen"
+    ],
+    "abilities": [
+      "bleach:sosuke_aizen/hado_90",
+      "bleach:sosuke_aizen/hado_1",
+      "bleach:sosuke_aizen/kanzen_saimin",
+      "bleach:sosuke_aizen/hado_99",
+      "bleach:sosuke_aizen/hogyoku_rebirth",
+      "bleach:sosuke_aizen/kurohitsugi_full"
+    ],
+    "modes": []
+  }
+}

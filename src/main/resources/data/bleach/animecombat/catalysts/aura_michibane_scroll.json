@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Aura Michibane",
+  "hint": "Holds all of Aura Michibane. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:aura_michibane"
+    ],
+    "abilities": [
+      "bleach:aura_michibane/bringer_light",
+      "bleach:aura_michibane/fullbring_strike",
+      "bleach:aura_michibane/intangibility",
+      "bleach:aura_michibane/self_healing"
+    ],
+    "modes": []
+  }
+}

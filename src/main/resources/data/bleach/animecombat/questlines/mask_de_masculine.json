@@ -1,0 +1,14 @@
+{
+  "name": "Path of Mask De Masculine",
+  "description": "Every stage of Mask De Masculine: Quincy Cross > Spirit Weapon.",
+  "steps": [
+    "bleach:mask_de_masculine/trial",
+    "bleach:mask_de_masculine/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

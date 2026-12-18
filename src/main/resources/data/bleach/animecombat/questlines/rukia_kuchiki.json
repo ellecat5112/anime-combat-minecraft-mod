@@ -1,0 +1,15 @@
+{
+  "name": "Path of Rukia Kuchiki",
+  "description": "Every stage of Rukia Kuchiki: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:rukia_kuchiki/trial",
+    "bleach:rukia_kuchiki/release",
+    "bleach:rukia_kuchiki/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

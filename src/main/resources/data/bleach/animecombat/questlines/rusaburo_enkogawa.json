@@ -1,0 +1,14 @@
+{
+  "name": "Path of Rusaburō Enkōgawa",
+  "description": "Every stage of Rusaburō Enkōgawa: Sealed > Shikai.",
+  "steps": [
+    "bleach:rusaburo_enkogawa/trial",
+    "bleach:rusaburo_enkogawa/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

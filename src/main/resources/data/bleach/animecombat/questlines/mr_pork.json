@@ -1,0 +1,13 @@
+{
+  "name": "Path of Mr. Pork",
+  "description": "Every stage of Mr. Pork: Trial.",
+  "steps": [
+    "bleach:mr_pork/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

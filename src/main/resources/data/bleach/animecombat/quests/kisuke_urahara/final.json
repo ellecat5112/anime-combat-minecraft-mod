@@ -1,0 +1,50 @@
+{
+  "name": "Kisuke Urahara — Bankai",
+  "description": "Draw out Bankai. Unlocks: Kannonbiraki Benihime Aratame.",
+  "requirements": {
+    "stamina": 70
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 70,
+      "description": "Reach 70 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:kisuke_urahara/nake",
+      "count": 16,
+      "description": "Use Nake, Benihime 16 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "bleach:kisuke_urahara/kamisori",
+      "count": 16,
+      "description": "Use Kamisori Benihime 16 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:hollows",
+      "count": 30,
+      "description": "Defeat 30 Hollows"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:kisuke_urahara/release"
+  ]
+}

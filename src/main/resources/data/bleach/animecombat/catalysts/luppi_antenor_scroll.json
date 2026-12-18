@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Luppi Antenor",
+  "hint": "Holds all of Luppi Antenor. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:luppi_antenor"
+    ],
+    "abilities": [
+      "bleach:luppi_antenor/sonido",
+      "bleach:luppi_antenor/bala",
+      "bleach:luppi_antenor/cero",
+      "bleach:luppi_antenor/body_modification",
+      "bleach:luppi_antenor/postcognition_drug",
+      "bleach:luppi_antenor/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

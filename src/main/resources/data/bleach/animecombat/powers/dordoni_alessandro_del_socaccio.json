@@ -1,0 +1,198 @@
+{
+  "name": "Dordoni Alessandro Del Socaccio",
+  "description": "Dordoni Alessandro Del Socaccio",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:dordoni_alessandro_del_socaccio/trial",
+      "hint": "Complete the quest 'Dordoni Alessandro Del Socaccio — Sealed'."
+    },
+    {
+      "boss": "bleach:dordoni_alessandro_del_socaccio",
+      "hint": "Defeat Dordoni Alessandro Del Socaccio (/function bleach:summon/dordoni_alessandro_del_socaccio)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sonido",
+      "name": "Sonido",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:dordoni_alessandro_del_socaccio/sonido",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:dordoni_alessandro_del_socaccio/trial",
+          "hint": "Complete the quest 'Dordoni Alessandro Del Socaccio — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "bala",
+      "name": "Bala",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:dordoni_alessandro_del_socaccio/bala",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:dordoni_alessandro_del_socaccio/trial",
+          "hint": "Complete the quest 'Dordoni Alessandro Del Socaccio — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:dordoni_alessandro_del_socaccio/cero",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:dordoni_alessandro_del_socaccio/trial",
+          "hint": "Complete the quest 'Dordoni Alessandro Del Socaccio — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "body_modification",
+      "name": "Body Modification",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 19.9
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "poison:6:1",
+        "damage": 34.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:dordoni_alessandro_del_socaccio/body_modification",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:dordoni_alessandro_del_socaccio/trial",
+          "hint": "Complete the quest 'Dordoni Alessandro Del Socaccio — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "postcognition_drug",
+      "name": "Postcognition Drug",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:dordoni_alessandro_del_socaccio/postcognition_drug",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:dordoni_alessandro_del_socaccio/trial",
+          "hint": "Complete the quest 'Dordoni Alessandro Del Socaccio — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "cyclones",
+      "name": "Cyclones",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:wolf",
+        "count": 3,
+        "duration": 400,
+        "health": 30
+      },
+      "vfx": "bleach:dordoni_alessandro_del_socaccio/cyclones",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:dordoni_alessandro_del_socaccio/release",
+          "hint": "Complete the quest 'Dordoni Alessandro Del Socaccio — Resurreccion'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

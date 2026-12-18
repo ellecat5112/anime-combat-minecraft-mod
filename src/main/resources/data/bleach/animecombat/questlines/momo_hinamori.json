@@ -1,0 +1,14 @@
+{
+  "name": "Path of Momo Hinamori",
+  "description": "Every stage of Momo Hinamori: Sealed > Shikai.",
+  "steps": [
+    "bleach:momo_hinamori/trial",
+    "bleach:momo_hinamori/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

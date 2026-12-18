@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Yachiru Kusajishi",
+  "hint": "Holds all of Yachiru Kusajishi. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:yachiru_kusajishi"
+    ],
+    "abilities": [
+      "bleach:yachiru_kusajishi/shunpo",
+      "bleach:yachiru_kusajishi/hado_31_shakkaho",
+      "bleach:yachiru_kusajishi/zanjutsu",
+      "bleach:yachiru_kusajishi/detection_analysis",
+      "bleach:yachiru_kusajishi/shikai_released_strike",
+      "bleach:yachiru_kusajishi/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

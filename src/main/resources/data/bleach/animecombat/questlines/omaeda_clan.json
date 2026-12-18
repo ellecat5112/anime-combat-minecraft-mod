@@ -1,0 +1,13 @@
+{
+  "name": "Path of Marenoshin Ōmaeda",
+  "description": "Every stage of Marenoshin Ōmaeda: Trial.",
+  "steps": [
+    "bleach:omaeda_clan/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

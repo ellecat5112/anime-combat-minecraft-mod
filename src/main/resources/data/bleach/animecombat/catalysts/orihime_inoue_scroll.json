@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Orihime Inoue",
+  "hint": "Holds all of Orihime Inoue. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:orihime_inoue"
+    ],
+    "abilities": [
+      "bleach:orihime_inoue/santen_kesshun",
+      "bleach:orihime_inoue/soten_kisshun",
+      "bleach:orihime_inoue/koten_zanshun",
+      "bleach:orihime_inoue/shiten_koshun",
+      "bleach:orihime_inoue/rejection"
+    ],
+    "modes": []
+  }
+}

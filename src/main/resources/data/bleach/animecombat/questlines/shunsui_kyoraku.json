@@ -1,0 +1,15 @@
+{
+  "name": "Path of Shunsui Kyoraku",
+  "description": "Every stage of Shunsui Kyoraku: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:shunsui_kyoraku/trial",
+    "bleach:shunsui_kyoraku/release",
+    "bleach:shunsui_kyoraku/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

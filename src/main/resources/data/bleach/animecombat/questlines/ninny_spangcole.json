@@ -1,0 +1,13 @@
+{
+  "name": "Path of Ninny Spangcole",
+  "description": "Every stage of Ninny Spangcole: Trial.",
+  "steps": [
+    "bleach:ninny_spangcole/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

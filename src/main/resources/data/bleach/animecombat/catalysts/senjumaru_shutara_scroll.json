@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Senjumaru Shutara",
+  "hint": "Holds all of Senjumaru Shutara. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:senjumaru_shutara"
+    ],
+    "abilities": [
+      "bleach:senjumaru_shutara/shunpo",
+      "bleach:senjumaru_shutara/hado_31_shakkaho",
+      "bleach:senjumaru_shutara/zanjutsu",
+      "bleach:senjumaru_shutara/oken",
+      "bleach:senjumaru_shutara/shikai_released_strike",
+      "bleach:senjumaru_shutara/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

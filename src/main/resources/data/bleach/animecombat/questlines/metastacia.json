@@ -1,0 +1,14 @@
+{
+  "name": "Path of Metastacia",
+  "description": "Every stage of Metastacia: Hunt > Evolve.",
+  "steps": [
+    "bleach:metastacia/trial",
+    "bleach:metastacia/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

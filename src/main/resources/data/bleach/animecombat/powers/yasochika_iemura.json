@@ -1,0 +1,172 @@
+{
+  "name": "Yasochika Iemura",
+  "description": "Yasochika Iemura is the co-3rd Seat officer of the 4th Division along with Hanatarō Yamada, and the leader of the first relief team formerly serving under Captain Retsu Unohana and currently under Captain Isane Kotetsu. He is also the Vice-President of the Shinigami Men's Association.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:yasochika_iemura/trial",
+      "hint": "Complete the quest 'Yasochika Iemura — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shunpo",
+      "name": "Shunpo",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.0
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 23.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:yasochika_iemura/shunpo",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yasochika_iemura/trial",
+          "hint": "Complete the quest 'Yasochika Iemura — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "hado_31_shakkaho",
+      "name": "Hado #31: Shakkaho",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.0
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "fire_seconds": 2,
+        "damage": 23.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:yasochika_iemura/hado_31_shakkaho",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yasochika_iemura/trial",
+          "hint": "Complete the quest 'Yasochika Iemura — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "zanjutsu",
+      "name": "Zanjutsu",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.0
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 23.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:yasochika_iemura/zanjutsu",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yasochika_iemura/trial",
+          "hint": "Complete the quest 'Yasochika Iemura — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "shikai_released_strike",
+      "name": "Shikai: Released Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 31.5
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 67.2,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:yasochika_iemura/shikai_released_strike",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yasochika_iemura/release",
+          "hint": "Complete the quest 'Yasochika Iemura — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "bankai_released_strike",
+      "name": "Bankai: Released Strike",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 89.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:yasochika_iemura/bankai_released_strike",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yasochika_iemura/final",
+          "hint": "Complete the quest 'Yasochika Iemura — Bankai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

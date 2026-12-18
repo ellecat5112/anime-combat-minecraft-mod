@@ -1,0 +1,14 @@
+{
+  "name": "Path of Marcel Halpmann",
+  "description": "Every stage of Marcel Halpmann: Quincy Cross > Spirit Weapon.",
+  "steps": [
+    "bleach:miscellaneous_quincy/trial",
+    "bleach:miscellaneous_quincy/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

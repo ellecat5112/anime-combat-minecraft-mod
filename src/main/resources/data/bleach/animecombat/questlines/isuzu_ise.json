@@ -1,0 +1,14 @@
+{
+  "name": "Path of Isuzu Ise",
+  "description": "Every stage of Isuzu Ise: Sealed > Shikai.",
+  "steps": [
+    "bleach:isuzu_ise/trial",
+    "bleach:isuzu_ise/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

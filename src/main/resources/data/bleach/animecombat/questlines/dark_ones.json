@@ -1,0 +1,13 @@
+{
+  "name": "Path of Jai",
+  "description": "Every stage of Jai: Trial.",
+  "steps": [
+    "bleach:dark_ones/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

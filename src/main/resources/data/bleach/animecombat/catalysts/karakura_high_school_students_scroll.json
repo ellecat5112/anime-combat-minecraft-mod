@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Shunya Asō",
+  "hint": "Holds all of Shunya Asō. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:karakura_high_school_students"
+    ],
+    "abilities": [
+      "bleach:karakura_high_school_students/spirit_awareness",
+      "bleach:karakura_high_school_students/desperate_punch"
+    ],
+    "modes": []
+  }
+}

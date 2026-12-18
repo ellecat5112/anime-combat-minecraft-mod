@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Dark Rukia",
+  "hint": "Holds all of Dark Rukia. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:dark_rukia"
+    ],
+    "abilities": [
+      "bleach:dark_rukia/devour",
+      "bleach:dark_rukia/cero",
+      "bleach:dark_rukia/unstable_reiatsu_control",
+      "bleach:dark_rukia/teleportation",
+      "bleach:dark_rukia/rift_attack",
+      "bleach:dark_rukia/memory_erasure"
+    ],
+    "modes": []
+  }
+}

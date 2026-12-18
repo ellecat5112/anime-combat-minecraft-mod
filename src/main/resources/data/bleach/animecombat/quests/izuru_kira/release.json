@@ -1,0 +1,43 @@
+{
+  "name": "Izuru Kira — Shikai",
+  "description": "Draw out Shikai. Unlocks: Raise Your Head, Wabisuke, Wabisuke: Double Weight.",
+  "requirements": {
+    "stamina": 40
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:izuru_kira/kido_kira",
+      "count": 12,
+      "description": "Use Hado #4: Byakurai 12 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:hollows",
+      "count": 15,
+      "description": "Defeat 15 Hollows"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:izuru_kira/trial"
+  ]
+}

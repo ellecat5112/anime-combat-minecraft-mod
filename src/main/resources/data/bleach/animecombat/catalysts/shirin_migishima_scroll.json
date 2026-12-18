@@ -1,0 +1,24 @@
+{
+  "name": "Soul Scroll: Shirin Migishima",
+  "hint": "Holds all of Shirin Migishima. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:shirin_migishima"
+    ],
+    "abilities": [
+      "bleach:shirin_migishima/shunpo",
+      "bleach:shirin_migishima/hado_31_shakkaho",
+      "bleach:shirin_migishima/zanjutsu",
+      "bleach:shirin_migishima/replicated_abilities",
+      "bleach:shirin_migishima/daiguren_hyorinmaru",
+      "bleach:shirin_migishima/hakka_no_togame",
+      "bleach:shirin_migishima/soo_zabimaru",
+      "bleach:shirin_migishima/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

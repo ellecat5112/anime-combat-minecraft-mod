@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Ggio Vega",
+  "hint": "Holds all of Ggio Vega. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:ggio_vega"
+    ],
+    "abilities": [
+      "bleach:ggio_vega/sonido",
+      "bleach:ggio_vega/bala",
+      "bleach:ggio_vega/cero",
+      "bleach:ggio_vega/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

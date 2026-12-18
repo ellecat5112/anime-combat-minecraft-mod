@@ -1,0 +1,15 @@
+{
+  "name": "Path of Toshiro Hitsugaya",
+  "description": "Every stage of Toshiro Hitsugaya: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:toshiro_hitsugaya/trial",
+    "bleach:toshiro_hitsugaya/release",
+    "bleach:toshiro_hitsugaya/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

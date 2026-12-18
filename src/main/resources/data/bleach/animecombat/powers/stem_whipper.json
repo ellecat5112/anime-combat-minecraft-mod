@@ -1,0 +1,147 @@
+{
+  "name": "Stem Whipper",
+  "description": "The powers of the Stem Whipper, a Hollow.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/hollow",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:stem_whipper/trial",
+      "hint": "Complete the quest 'Stem Whipper — Hunt'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "devour",
+      "name": "Devour",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.6
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 19,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:stem_whipper/devour",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:stem_whipper/trial",
+          "hint": "Complete the quest 'Stem Whipper — Hunt'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 21.3
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 38,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:stem_whipper/cero",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:stem_whipper/release",
+          "hint": "Complete the quest 'Stem Whipper — Evolve'."
+        }
+      ]
+    },
+    {
+      "id": "whipping",
+      "name": "Whipping",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 18.9
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 31,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:stem_whipper/whipping",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:stem_whipper/release",
+          "hint": "Complete the quest 'Stem Whipper — Evolve'."
+        }
+      ]
+    },
+    {
+      "id": "projecting_himself",
+      "name": "Projecting himself",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 31,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:stem_whipper/projecting_himself",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:stem_whipper/release",
+          "hint": "Complete the quest 'Stem Whipper — Evolve'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Kurōdo",
+  "hint": "Holds all of Kurōdo. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:kurodo"
+    ],
+    "abilities": [
+      "bleach:kurodo/enhanced_leap",
+      "bleach:kurodo/mod_soul_kick",
+      "bleach:kurodo/shape_shifting",
+      "bleach:kurodo/ability_mimicry"
+    ],
+    "modes": []
+  }
+}

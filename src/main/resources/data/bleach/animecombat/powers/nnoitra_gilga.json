@@ -1,0 +1,143 @@
+{
+  "name": "Nnoitra Gilga",
+  "description": "Nnoitra Gilga, Quinta Espada",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:nnoitra_gilga/trial",
+      "hint": "Complete the quest 'Nnoitra Gilga — Sealed'."
+    },
+    {
+      "boss": "bleach:nnoitra_gilga",
+      "hint": "Defeat Nnoitra Gilga (/function bleach:summon/nnoitra_gilga)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hierro",
+      "name": "Hierro",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 40,
+        "self_effects": "resistance:10:2"
+      },
+      "vfx": "bleach:nnoitra_gilga/hierro",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:nnoitra_gilga/trial",
+          "hint": "Complete the quest 'Nnoitra Gilga — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "crescent_swing",
+      "name": "Santa Teresa: Crescent Swing",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 20.6
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 100,
+        "knockback": 1.2,
+        "damage": 36,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:nnoitra_gilga/crescent_swing",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:nnoitra_gilga/trial",
+          "hint": "Complete the quest 'Nnoitra Gilga — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "six_arms",
+      "name": "Six-Armed Barrage",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 20,
+        "range": 8,
+        "knockback": 0.6,
+        "damage": 18,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:nnoitra_gilga/six_arms",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:nnoitra_gilga/release",
+          "hint": "Complete the quest 'Nnoitra Gilga — Resurreccion'."
+        }
+      ]
+    },
+    {
+      "id": "cero_nnoitra",
+      "name": "Cero (from the tongue)",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 70,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:nnoitra_gilga/cero_nnoitra",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:nnoitra_gilga/release",
+          "hint": "Complete the quest 'Nnoitra Gilga — Resurreccion'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

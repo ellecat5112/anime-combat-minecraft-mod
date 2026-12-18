@@ -1,0 +1,14 @@
+{
+  "name": "Path of Land Prowler",
+  "description": "Every stage of Land Prowler: Hunt > Evolve.",
+  "steps": [
+    "bleach:land_prowler/trial",
+    "bleach:land_prowler/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

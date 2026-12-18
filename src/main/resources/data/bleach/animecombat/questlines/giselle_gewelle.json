@@ -1,0 +1,15 @@
+{
+  "name": "Path of Giselle Gewelle",
+  "description": "Every stage of Giselle Gewelle: Quincy Cross > Spirit Weapon > Vollstandig.",
+  "steps": [
+    "bleach:giselle_gewelle/trial",
+    "bleach:giselle_gewelle/release",
+    "bleach:giselle_gewelle/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

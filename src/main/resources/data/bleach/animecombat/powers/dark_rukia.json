@@ -1,0 +1,199 @@
+{
+  "name": "Dark Rukia",
+  "description": "The powers of the Dark Rukia, a Hollow.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/hollow",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:dark_rukia/trial",
+      "hint": "Complete the quest 'Dark Rukia — Hunt'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "devour",
+      "name": "Devour",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.6
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 19,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:dark_rukia/devour",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:dark_rukia/trial",
+          "hint": "Complete the quest 'Dark Rukia — Hunt'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 21.3
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 38,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:dark_rukia/cero",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:dark_rukia/release",
+          "hint": "Complete the quest 'Dark Rukia — Evolve'."
+        }
+      ]
+    },
+    {
+      "id": "unstable_reiatsu_control",
+      "name": "Unstable Reiatsu Control",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 18.9
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 31,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:dark_rukia/unstable_reiatsu_control",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:dark_rukia/release",
+          "hint": "Complete the quest 'Dark Rukia — Evolve'."
+        }
+      ]
+    },
+    {
+      "id": "teleportation",
+      "name": "Teleportation",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 18.9
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 31,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:dark_rukia/teleportation",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:dark_rukia/release",
+          "hint": "Complete the quest 'Dark Rukia — Evolve'."
+        }
+      ]
+    },
+    {
+      "id": "rift_attack",
+      "name": "Rift Attack",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 18.9
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 31,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:dark_rukia/rift_attack",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:dark_rukia/release",
+          "hint": "Complete the quest 'Dark Rukia — Evolve'."
+        }
+      ]
+    },
+    {
+      "id": "memory_erasure",
+      "name": "Memory Erasure",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:wolf",
+        "count": 3,
+        "duration": 400,
+        "health": 30
+      },
+      "vfx": "bleach:dark_rukia/memory_erasure",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:dark_rukia/release",
+          "hint": "Complete the quest 'Dark Rukia — Evolve'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

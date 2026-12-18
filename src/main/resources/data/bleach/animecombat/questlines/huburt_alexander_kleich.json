@@ -1,0 +1,14 @@
+{
+  "name": "Path of Huburt Alexander Kleich",
+  "description": "Every stage of Huburt Alexander Kleich: Quincy Cross > Spirit Weapon.",
+  "steps": [
+    "bleach:huburt_alexander_kleich/trial",
+    "bleach:huburt_alexander_kleich/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

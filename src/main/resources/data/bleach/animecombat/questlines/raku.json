@@ -1,0 +1,13 @@
+{
+  "name": "Path of Raku",
+  "description": "Every stage of Raku: Trial.",
+  "steps": [
+    "bleach:raku/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

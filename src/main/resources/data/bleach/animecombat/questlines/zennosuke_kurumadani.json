@@ -1,0 +1,15 @@
+{
+  "name": "Path of Zennosuke Kurumadani",
+  "description": "Every stage of Zennosuke Kurumadani: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:zennosuke_kurumadani/trial",
+    "bleach:zennosuke_kurumadani/release",
+    "bleach:zennosuke_kurumadani/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

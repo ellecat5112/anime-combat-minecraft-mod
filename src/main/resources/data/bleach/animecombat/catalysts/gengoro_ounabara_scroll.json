@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Gengorō Ōunabara",
+  "hint": "Holds all of Gengorō Ōunabara. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:gengoro_ounabara"
+    ],
+    "abilities": [
+      "bleach:gengoro_ounabara/spirit_strike",
+      "bleach:gengoro_ounabara/reiatsu_flare"
+    ],
+    "modes": []
+  }
+}

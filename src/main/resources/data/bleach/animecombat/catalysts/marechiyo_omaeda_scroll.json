@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Marechiyo Ōmaeda",
+  "hint": "Holds all of Marechiyo Ōmaeda. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:marechiyo_omaeda"
+    ],
+    "abilities": [
+      "bleach:marechiyo_omaeda/shunpo",
+      "bleach:marechiyo_omaeda/hado_31_shakkaho",
+      "bleach:marechiyo_omaeda/zanjutsu",
+      "bleach:marechiyo_omaeda/shikai_released_strike",
+      "bleach:marechiyo_omaeda/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

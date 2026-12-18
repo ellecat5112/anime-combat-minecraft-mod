@@ -1,0 +1,14 @@
+{
+  "name": "Path of Pesche Guatiche",
+  "description": "Every stage of Pesche Guatiche: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:pesche_guatiche/trial",
+    "bleach:pesche_guatiche/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Path of Atau Rindō",
+  "description": "Every stage of Atau Rindō: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:atau_rindo/trial",
+    "bleach:atau_rindo/release",
+    "bleach:atau_rindo/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

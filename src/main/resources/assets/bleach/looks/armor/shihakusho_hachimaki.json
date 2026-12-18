@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "bleach:rigs/armor/shihakusho_hachimaki_3d",
+      "texture": "bleach:textures/look/armor/shihakusho_hachimaki_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

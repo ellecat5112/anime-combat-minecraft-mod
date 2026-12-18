@@ -1,0 +1,13 @@
+{
+  "name": "Path of Big Mouth",
+  "description": "Every stage of Big Mouth: Trial.",
+  "steps": [
+    "bleach:big_mouth/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Path of Lille Barro",
+  "description": "Every stage of Lille Barro: Quincy Cross > Spirit Weapon > Vollstandig.",
+  "steps": [
+    "bleach:lille_barro/trial",
+    "bleach:lille_barro/release",
+    "bleach:lille_barro/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Ririn",
+  "description": "Every stage of Ririn: Trial.",
+  "steps": [
+    "bleach:ririn/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

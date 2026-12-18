@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: PePe Waccabrada",
+  "hint": "Holds all of PePe Waccabrada. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:pepe_waccabrada"
+    ],
+    "abilities": [
+      "bleach:pepe_waccabrada/hirenkyaku",
+      "bleach:pepe_waccabrada/heilig_pfeil",
+      "bleach:pepe_waccabrada/blut_vene",
+      "bleach:pepe_waccabrada/flight",
+      "bleach:pepe_waccabrada/spirit_weapon_released_strike"
+    ],
+    "modes": []
+  }
+}

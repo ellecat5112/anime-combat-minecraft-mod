@@ -1,0 +1,15 @@
+{
+  "name": "Path of Ikkaku Madarame",
+  "description": "Every stage of Ikkaku Madarame: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:ikkaku_madarame/trial",
+    "bleach:ikkaku_madarame/release",
+    "bleach:ikkaku_madarame/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

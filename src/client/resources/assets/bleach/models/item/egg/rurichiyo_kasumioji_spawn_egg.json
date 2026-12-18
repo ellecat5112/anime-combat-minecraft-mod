@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bleach:item/egg/rurichiyo_kasumioji_spawn_egg"
+  }
+}

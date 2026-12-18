@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Chizuru Honshō",
+  "hint": "Holds all of Chizuru Honshō. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:chizuru_honsho"
+    ],
+    "abilities": [
+      "bleach:chizuru_honsho/spirit_awareness",
+      "bleach:chizuru_honsho/desperate_punch"
+    ],
+    "modes": []
+  }
+}

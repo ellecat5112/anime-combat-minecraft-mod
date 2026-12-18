@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Lisa Yadōmaru",
+  "hint": "Holds all of Lisa Yadōmaru. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:lisa_yadomaru"
+    ],
+    "abilities": [
+      "bleach:lisa_yadomaru/shunpo",
+      "bleach:lisa_yadomaru/hado_31_shakkaho",
+      "bleach:lisa_yadomaru/zanjutsu",
+      "bleach:lisa_yadomaru/hollow_mask",
+      "bleach:lisa_yadomaru/power_augmentation",
+      "bleach:lisa_yadomaru/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

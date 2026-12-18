@@ -1,0 +1,14 @@
+{
+  "name": "Path of Kagerōza Inaba",
+  "description": "Every stage of Kagerōza Inaba: Sealed > Shikai.",
+  "steps": [
+    "bleach:kageroza_inaba/trial",
+    "bleach:kageroza_inaba/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

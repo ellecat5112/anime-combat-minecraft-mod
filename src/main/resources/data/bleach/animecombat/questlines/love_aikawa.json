@@ -1,0 +1,14 @@
+{
+  "name": "Path of Love Aikawa",
+  "description": "Every stage of Love Aikawa: Sealed > Shikai.",
+  "steps": [
+    "bleach:love_aikawa/trial",
+    "bleach:love_aikawa/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

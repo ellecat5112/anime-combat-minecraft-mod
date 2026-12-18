@@ -1,0 +1,15 @@
+{
+  "name": "Path of Suì-Fēng",
+  "description": "Every stage of Suì-Fēng: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:sui_feng/trial",
+    "bleach:sui_feng/release",
+    "bleach:sui_feng/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

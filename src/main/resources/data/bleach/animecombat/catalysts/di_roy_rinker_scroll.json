@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Di Roy Rinker",
+  "hint": "Holds all of Di Roy Rinker. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:di_roy_rinker"
+    ],
+    "abilities": [
+      "bleach:di_roy_rinker/sonido",
+      "bleach:di_roy_rinker/bala",
+      "bleach:di_roy_rinker/cero",
+      "bleach:di_roy_rinker/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

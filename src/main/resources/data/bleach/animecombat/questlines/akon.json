@@ -1,0 +1,15 @@
+{
+  "name": "Path of Akon",
+  "description": "Every stage of Akon: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:akon/trial",
+    "bleach:akon/release",
+    "bleach:akon/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

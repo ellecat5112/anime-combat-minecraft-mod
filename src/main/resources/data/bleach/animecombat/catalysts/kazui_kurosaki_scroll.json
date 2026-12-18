@@ -1,0 +1,23 @@
+{
+  "name": "Soul Scroll: Kazui Kurosaki",
+  "hint": "Holds all of Kazui Kurosaki. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:kazui_kurosaki"
+    ],
+    "abilities": [
+      "bleach:kazui_kurosaki/shunpo",
+      "bleach:kazui_kurosaki/hado_31_shakkaho",
+      "bleach:kazui_kurosaki/zanjutsu",
+      "bleach:kazui_kurosaki/fish_manifestation",
+      "bleach:kazui_kurosaki/shinigami_transformation",
+      "bleach:kazui_kurosaki/shikai_released_strike",
+      "bleach:kazui_kurosaki/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

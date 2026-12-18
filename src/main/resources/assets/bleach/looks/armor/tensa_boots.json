@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "bleach:rigs/armor/tensa_boots_3d",
+      "texture": "bleach:textures/look/armor/tensa_boots_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

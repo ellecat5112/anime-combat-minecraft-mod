@@ -1,0 +1,15 @@
+{
+  "name": "Path of Asuka Katakura",
+  "description": "Every stage of Asuka Katakura: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:asuka_katakura/trial",
+    "bleach:asuka_katakura/release",
+    "bleach:asuka_katakura/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

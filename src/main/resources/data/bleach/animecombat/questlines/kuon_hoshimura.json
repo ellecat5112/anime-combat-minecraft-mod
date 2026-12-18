@@ -1,0 +1,15 @@
+{
+  "name": "Path of Kuon Hoshimura",
+  "description": "Every stage of Kuon Hoshimura: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:kuon_hoshimura/trial",
+    "bleach:kuon_hoshimura/release",
+    "bleach:kuon_hoshimura/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

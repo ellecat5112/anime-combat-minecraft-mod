@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Suzu Suzuki",
+  "hint": "Holds all of Suzu Suzuki. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:suzu_suzuki"
+    ],
+    "abilities": [
+      "bleach:suzu_suzuki/spirit_awareness",
+      "bleach:suzu_suzuki/desperate_punch"
+    ],
+    "modes": []
+  }
+}

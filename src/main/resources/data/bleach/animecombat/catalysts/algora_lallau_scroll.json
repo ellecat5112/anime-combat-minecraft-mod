@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Algora Lallau",
+  "hint": "Holds all of Algora Lallau. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:algora_lallau"
+    ],
+    "abilities": [
+      "bleach:algora_lallau/hirenkyaku",
+      "bleach:algora_lallau/heilig_pfeil",
+      "bleach:algora_lallau/blut_vene",
+      "bleach:algora_lallau/spirit_weapon_released_strike"
+    ],
+    "modes": []
+  }
+}

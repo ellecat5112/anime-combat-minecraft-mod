@@ -1,0 +1,13 @@
+{
+  "name": "Path of Hisana Kuchiki",
+  "description": "Every stage of Hisana Kuchiki: Trial.",
+  "steps": [
+    "bleach:hisana_kuchiki/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "name": "Shrieker",
+  "description": "The powers of the Shrieker, a Hollow.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/hollow",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:shrieker/trial",
+      "hint": "Complete the quest 'Shrieker — Hunt'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "leech_bomb",
+      "name": "Leech Bombs",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 10.8
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 24,
+        "range": 24,
+        "knockback": 0.6,
+        "explode": 1,
+        "damage": 8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:shrieker/leech_bomb",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shrieker/trial",
+          "hint": "Complete the quest 'Shrieker — Hunt'."
+        }
+      ]
+    },
+    {
+      "id": "shriek",
+      "name": "Shriek",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "effects": "nausea:6:0",
+        "damage": 18,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:shrieker/shriek",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shrieker/release",
+          "hint": "Complete the quest 'Shrieker — Evolve'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

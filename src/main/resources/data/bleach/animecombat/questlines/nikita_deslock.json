@@ -1,0 +1,14 @@
+{
+  "name": "Path of Nikita Deslock",
+  "description": "Every stage of Nikita Deslock: Quincy Cross > Spirit Weapon.",
+  "steps": [
+    "bleach:nikita_deslock/trial",
+    "bleach:nikita_deslock/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

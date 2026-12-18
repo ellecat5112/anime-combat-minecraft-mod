@@ -2,8 +2,8 @@
   "layers": [
     {
       "kind": "rig",
-      "rig": "fma:rigs/armor/hollow_armor_cuisses_0",
-      "texture": "fma:textures/look/armor/hollow_armor_cuisses_0.png",
+      "rig": "fma:rigs/armor/hollow_armor_cuisses_3d",
+      "texture": "fma:textures/look/armor/hollow_armor_cuisses_3d.png",
       "render": "cutout"
     }
   ]

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Gantenbainne Mosqueda",
+  "description": "Every stage of Gantenbainne Mosqueda: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:gantenbainne_mosqueda/trial",
+    "bleach:gantenbainne_mosqueda/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

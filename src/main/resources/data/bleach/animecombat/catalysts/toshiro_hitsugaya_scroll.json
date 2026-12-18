@@ -1,0 +1,23 @@
+{
+  "name": "Soul Scroll: Toshiro Hitsugaya",
+  "hint": "Holds all of Toshiro Hitsugaya. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:toshiro_hitsugaya"
+    ],
+    "abilities": [
+      "bleach:toshiro_hitsugaya/shunpo",
+      "bleach:toshiro_hitsugaya/hado_33b",
+      "bleach:toshiro_hitsugaya/ice_dragon",
+      "bleach:toshiro_hitsugaya/ryusenka",
+      "bleach:toshiro_hitsugaya/hyoten_hyakkaso",
+      "bleach:toshiro_hitsugaya/guncho_tsurara",
+      "bleach:toshiro_hitsugaya/daiguren"
+    ],
+    "modes": []
+  }
+}

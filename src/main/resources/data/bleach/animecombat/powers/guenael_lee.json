@@ -1,0 +1,167 @@
+{
+  "name": "Guenael Lee",
+  "description": "Guenael Lee is a member of the Wandenreich's Sternritter with the designation V: Vanishing Point. He is also a creation of Gremmy Thoumeaux's Schrift, The Visionary ability.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:guenael_lee/trial",
+      "hint": "Complete the quest 'Guenael Lee — Quincy Cross'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hirenkyaku",
+      "name": "Hirenkyaku",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.0
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 23.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:guenael_lee/hirenkyaku",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:guenael_lee/trial",
+          "hint": "Complete the quest 'Guenael Lee — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "heilig_pfeil",
+      "name": "Heilig Pfeil",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.0
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 23.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:guenael_lee/heilig_pfeil",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:guenael_lee/trial",
+          "hint": "Complete the quest 'Guenael Lee — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "blut_vene",
+      "name": "Blut Vene",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 30
+      },
+      "vfx": "bleach:guenael_lee/blut_vene",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:guenael_lee/trial",
+          "hint": "Complete the quest 'Guenael Lee — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "reishi_dagger",
+      "name": "Reishi Dagger",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 24.7
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 47.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:guenael_lee/reishi_dagger",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:guenael_lee/release",
+          "hint": "Complete the quest 'Guenael Lee — Spirit Weapon'."
+        }
+      ]
+    },
+    {
+      "id": "reishi_blade",
+      "name": "Reishi Blade",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 47.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:guenael_lee/reishi_blade",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:guenael_lee/release",
+          "hint": "Complete the quest 'Guenael Lee — Spirit Weapon'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

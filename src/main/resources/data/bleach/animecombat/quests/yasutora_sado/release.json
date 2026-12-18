@@ -1,0 +1,50 @@
+{
+  "name": "Yasutora 'Chad' Sado — Brazo Izquierda",
+  "description": "Draw out Brazo Izquierda. Unlocks: La Muerte, Brazo Izquierda del Diablo.",
+  "requirements": {
+    "stamina": 40
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:yasutora_sado/el_directo",
+      "count": 12,
+      "description": "Use El Directo 12 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "bleach:yasutora_sado/brazo_derecha",
+      "count": 12,
+      "description": "Use Brazo Derecha de Gigante 12 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:hollows",
+      "count": 15,
+      "description": "Defeat 15 Hollows"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:yasutora_sado/trial"
+  ]
+}

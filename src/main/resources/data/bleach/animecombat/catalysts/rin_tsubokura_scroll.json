@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Rin Tsubokura",
+  "hint": "Holds all of Rin Tsubokura. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:rin_tsubokura"
+    ],
+    "abilities": [
+      "bleach:rin_tsubokura/shunpo",
+      "bleach:rin_tsubokura/hado_31_shakkaho",
+      "bleach:rin_tsubokura/zanjutsu"
+    ],
+    "modes": []
+  }
+}

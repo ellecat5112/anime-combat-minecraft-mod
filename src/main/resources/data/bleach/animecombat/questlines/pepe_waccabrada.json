@@ -1,0 +1,15 @@
+{
+  "name": "Path of PePe Waccabrada",
+  "description": "Every stage of PePe Waccabrada: Quincy Cross > Spirit Weapon > Vollstandig.",
+  "steps": [
+    "bleach:pepe_waccabrada/trial",
+    "bleach:pepe_waccabrada/release",
+    "bleach:pepe_waccabrada/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

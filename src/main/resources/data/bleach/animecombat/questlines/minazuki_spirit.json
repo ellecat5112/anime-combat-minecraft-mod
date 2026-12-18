@@ -1,0 +1,13 @@
+{
+  "name": "Path of Minazuki (Spirit)",
+  "description": "Every stage of Minazuki (Spirit): Trial.",
+  "steps": [
+    "bleach:minazuki_spirit/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

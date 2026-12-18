@@ -1,0 +1,13 @@
+{
+  "name": "Path of Ginrei Kuchiki",
+  "description": "Every stage of Ginrei Kuchiki: Trial.",
+  "steps": [
+    "bleach:ginrei_kuchiki/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

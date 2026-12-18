@@ -1,0 +1,13 @@
+{
+  "name": "Path of Katen Kyōkotsu (Spirit)",
+  "description": "Every stage of Katen Kyōkotsu (Spirit): Trial.",
+  "steps": [
+    "bleach:katen_kyokotsu_spirit/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

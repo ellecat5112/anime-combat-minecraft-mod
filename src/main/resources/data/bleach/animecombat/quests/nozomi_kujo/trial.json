@@ -1,0 +1,33 @@
+{
+  "name": "Nozomi Kujō — Sealed",
+  "description": "Prove you can wield the power of Nozomi Kujō.",
+  "requirements": {
+    "stamina": 15
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 20,
+      "description": "Reach 20 Stamina"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "bleach:spar/nozomi_kujo",
+      "count": 1,
+      "description": "Spar with Nozomi Kujō until they yield"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:stamina"
+    }
+  ]
+}

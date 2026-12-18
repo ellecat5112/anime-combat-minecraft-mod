@@ -1,0 +1,25 @@
+{
+  "name": "Soul Scroll: Bambietta Basterbine",
+  "hint": "Holds all of Bambietta Basterbine. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:bambietta_basterbine"
+    ],
+    "abilities": [
+      "bleach:bambietta_basterbine/hirenkyaku",
+      "bleach:bambietta_basterbine/heilig_pfeil",
+      "bleach:bambietta_basterbine/blut_vene",
+      "bleach:bambietta_basterbine/swordswoman",
+      "bleach:bambietta_basterbine/shadow",
+      "bleach:bambietta_basterbine/reishi_sword",
+      "bleach:bambietta_basterbine/flight",
+      "bleach:bambietta_basterbine/the_explode",
+      "bleach:bambietta_basterbine/zombie_form"
+    ],
+    "modes": []
+  }
+}

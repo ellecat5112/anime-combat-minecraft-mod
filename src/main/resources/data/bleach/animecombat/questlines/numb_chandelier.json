@@ -1,0 +1,14 @@
+{
+  "name": "Path of Numb Chandelier",
+  "description": "Every stage of Numb Chandelier: Hunt > Evolve.",
+  "steps": [
+    "bleach:numb_chandelier/trial",
+    "bleach:numb_chandelier/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

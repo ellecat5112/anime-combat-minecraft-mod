@@ -1,0 +1,142 @@
+{
+  "name": "Sode no Shirayuki (Spirit)",
+  "description": "Sode no Shirayuki (Spirit)",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:sode_no_shirayuki_spirit/trial",
+      "hint": "Complete the quest 'Sode no Shirayuki (Spirit) — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "spirit_form",
+      "name": "Spirit Form",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:10:1"
+      },
+      "vfx": "bleach:sode_no_shirayuki_spirit/spirit_form",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:sode_no_shirayuki_spirit/trial",
+          "hint": "Complete the quest 'Sode no Shirayuki (Spirit) — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "spirit_blade",
+      "name": "Spirit Blade",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.0
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 23.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:sode_no_shirayuki_spirit/spirit_blade",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:sode_no_shirayuki_spirit/trial",
+          "hint": "Complete the quest 'Sode no Shirayuki (Spirit) — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "ice_generation",
+      "name": "Ice Generation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:packed_ice",
+        "freeze_seconds": 5,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:sode_no_shirayuki_spirit/ice_generation",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:sode_no_shirayuki_spirit/trial",
+          "hint": "Complete the quest 'Sode no Shirayuki (Spirit) — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "icy_wind",
+      "name": "Icy Wind",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 660,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 24,
+        "radius": 5,
+        "duration": 50,
+        "pull": 0.4,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:sode_no_shirayuki_spirit/icy_wind",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:sode_no_shirayuki_spirit/trial",
+          "hint": "Complete the quest 'Sode no Shirayuki (Spirit) — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

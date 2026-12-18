@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Kokutō",
+  "hint": "Holds all of Kokutō. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:kokuto"
+    ],
+    "abilities": [
+      "bleach:kokuto/kushanada_chains",
+      "bleach:kokuto/hellfire",
+      "bleach:kokuto/energy_shield"
+    ],
+    "modes": []
+  }
+}

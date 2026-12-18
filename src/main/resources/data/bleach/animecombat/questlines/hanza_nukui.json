@@ -1,0 +1,13 @@
+{
+  "name": "Path of Hanza Nukui",
+  "description": "Every stage of Hanza Nukui: Trial.",
+  "steps": [
+    "bleach:hanza_nukui/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

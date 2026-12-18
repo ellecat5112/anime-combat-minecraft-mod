@@ -1,0 +1,13 @@
+{
+  "name": "Path of Hachigen Ushōda",
+  "description": "Every stage of Hachigen Ushōda: Trial.",
+  "steps": [
+    "bleach:hachigen_ushoda/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

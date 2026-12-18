@@ -1,0 +1,81 @@
+{
+  "name": "Kenji Yamashita 'Top'",
+  "description": "Ganju's Gang is a group of men who serve the Shiba clan and roam the West Rukongai with their boss, Ganju Shiba.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:ganju_s_gang/trial",
+      "hint": "Complete the quest 'Kenji Yamashita 'Top' — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "spirit_strike",
+      "name": "Spirit Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:ganju_s_gang/spirit_strike",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ganju_s_gang/trial",
+          "hint": "Complete the quest 'Kenji Yamashita 'Top' — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "reiatsu_flare",
+      "name": "Reiatsu Flare",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "damage": 13.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:ganju_s_gang/reiatsu_flare",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ganju_s_gang/trial",
+          "hint": "Complete the quest 'Kenji Yamashita 'Top' — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

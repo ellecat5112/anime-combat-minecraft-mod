@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Shawlong Koufang",
+  "hint": "Holds all of Shawlong Koufang. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:shawlong_koufang"
+    ],
+    "abilities": [
+      "bleach:shawlong_koufang/sonido",
+      "bleach:shawlong_koufang/bala",
+      "bleach:shawlong_koufang/cero",
+      "bleach:shawlong_koufang/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "name": "Isshin Kurosaki",
+  "description": "Isshin Kurosaki, né Shiba, is the former captain of the 10th Division, husband of Masaki Kurosaki, and father of Ichigo Kurosaki, Karin Kurosaki, and Yuzu Kurosaki. Isshin is the former head of a branch of the Shiba Clan and the current head of the Kurosaki Family.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:isshin_kurosaki/trial",
+      "hint": "Complete the quest 'Isshin Kurosaki — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shunpo",
+      "name": "Shunpo",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:isshin_kurosaki/shunpo",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:isshin_kurosaki/trial",
+          "hint": "Complete the quest 'Isshin Kurosaki — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "hado_31_shakkaho",
+      "name": "Hado #31: Shakkaho",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "fire_seconds": 2,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:isshin_kurosaki/hado_31_shakkaho",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:isshin_kurosaki/trial",
+          "hint": "Complete the quest 'Isshin Kurosaki — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "zanjutsu",
+      "name": "Zanjutsu",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:isshin_kurosaki/zanjutsu",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:isshin_kurosaki/trial",
+          "hint": "Complete the quest 'Isshin Kurosaki — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "blood_flame_attack",
+      "name": "Blood-Flame Attack",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 57.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:isshin_kurosaki/blood_flame_attack",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:isshin_kurosaki/release",
+          "hint": "Complete the quest 'Isshin Kurosaki — Shikai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Shuren",
+  "description": "Every stage of Shuren: Trial.",
+  "steps": [
+    "bleach:shuren/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

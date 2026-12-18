@@ -1,0 +1,12 @@
+{
+  "name": "Grand Fisher",
+  "description": "The powers of the Grand Fisher, a Hollow.",
+  "entity": "bleach:grand_fisher",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

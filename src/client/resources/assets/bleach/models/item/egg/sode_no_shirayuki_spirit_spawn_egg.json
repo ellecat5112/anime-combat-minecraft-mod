@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bleach:item/egg/sode_no_shirayuki_spirit_spawn_egg"
+  }
+}

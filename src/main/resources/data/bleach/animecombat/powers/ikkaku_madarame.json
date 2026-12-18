@@ -1,0 +1,143 @@
+{
+  "name": "Ikkaku Madarame",
+  "description": "Ikkaku Madarame, 3rd Seat of the 11th Division",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:ikkaku_madarame/trial",
+      "hint": "Complete the quest 'Ikkaku Madarame — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "spear_spin",
+      "name": "Spear Spin",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 5,
+        "angle": 120,
+        "knockback": 1.2,
+        "damage": 18,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:ikkaku_madarame/spear_spin",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ikkaku_madarame/trial",
+          "hint": "Complete the quest 'Ikkaku Madarame — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "three_section",
+      "name": "Hozukimaru: Three-Section Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 8,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 28,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:ikkaku_madarame/three_section",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ikkaku_madarame/release",
+          "hint": "Complete the quest 'Ikkaku Madarame — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "extend",
+      "name": "Hozukimaru: Extend",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 16.4
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 24,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:ikkaku_madarame/extend",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ikkaku_madarame/release",
+          "hint": "Complete the quest 'Ikkaku Madarame — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "ryumon",
+      "name": "Ryumon Hozukimaru",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 20,
+        "radius": 5,
+        "launch": 0.5,
+        "damage": 70,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:ikkaku_madarame/ryumon",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ikkaku_madarame/final",
+          "hint": "Complete the quest 'Ikkaku Madarame — Bankai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

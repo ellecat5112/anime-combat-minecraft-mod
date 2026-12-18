@@ -1,0 +1,23 @@
+{
+  "name": "Soul Scroll: Sōya Azashiro",
+  "hint": "Holds all of Sōya Azashiro. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:soya_azashiro"
+    ],
+    "abilities": [
+      "bleach:soya_azashiro/shunpo",
+      "bleach:soya_azashiro/hado_31_shakkaho",
+      "bleach:soya_azashiro/zanjutsu",
+      "bleach:soya_azashiro/environmental_control",
+      "bleach:soya_azashiro/teleportation",
+      "bleach:soya_azashiro/invisibility_and_intangibility",
+      "bleach:soya_azashiro/shikai_released_strike"
+    ],
+    "modes": []
+  }
+}

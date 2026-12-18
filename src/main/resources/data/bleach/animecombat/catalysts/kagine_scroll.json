@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Kagine",
+  "hint": "Holds all of Kagine. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:kagine"
+    ],
+    "abilities": [
+      "bleach:kagine/spirit_awareness",
+      "bleach:kagine/desperate_punch"
+    ],
+    "modes": []
+  }
+}

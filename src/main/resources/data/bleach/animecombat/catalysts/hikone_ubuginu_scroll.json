@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Hikone Ubuginu",
+  "hint": "Holds all of Hikone Ubuginu. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:hikone_ubuginu"
+    ],
+    "abilities": [
+      "bleach:hikone_ubuginu/spirit_strike",
+      "bleach:hikone_ubuginu/reiatsu_flare",
+      "bleach:hikone_ubuginu/cero",
+      "bleach:hikone_ubuginu/hirenkyaku"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "bleach:rigs/armor/rojuro_otoribashi_mask_3d",
+      "texture": "bleach:textures/look/armor/rojuro_otoribashi_mask_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

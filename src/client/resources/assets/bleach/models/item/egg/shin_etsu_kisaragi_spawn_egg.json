@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bleach:item/egg/shin_etsu_kisaragi_spawn_egg"
+  }
+}

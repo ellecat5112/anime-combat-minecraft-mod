@@ -1,0 +1,13 @@
+{
+  "name": "Path of Harunobu Ogidō",
+  "description": "Every stage of Harunobu Ogidō: Trial.",
+  "steps": [
+    "bleach:harunobu_ogido/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

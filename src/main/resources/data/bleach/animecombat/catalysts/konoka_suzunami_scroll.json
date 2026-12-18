@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Konoka Suzunami",
+  "hint": "Holds all of Konoka Suzunami. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:konoka_suzunami"
+    ],
+    "abilities": [
+      "bleach:konoka_suzunami/spirit_strike",
+      "bleach:konoka_suzunami/reiatsu_flare",
+      "bleach:konoka_suzunami/healing"
+    ],
+    "modes": []
+  }
+}

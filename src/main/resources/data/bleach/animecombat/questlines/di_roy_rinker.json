@@ -1,0 +1,14 @@
+{
+  "name": "Path of Di Roy Rinker",
+  "description": "Every stage of Di Roy Rinker: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:di_roy_rinker/trial",
+    "bleach:di_roy_rinker/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

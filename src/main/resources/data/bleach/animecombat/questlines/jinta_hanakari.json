@@ -1,0 +1,13 @@
+{
+  "name": "Path of Jinta Hanakari",
+  "description": "Every stage of Jinta Hanakari: Trial.",
+  "steps": [
+    "bleach:jinta_hanakari/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

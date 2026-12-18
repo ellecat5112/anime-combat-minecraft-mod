@@ -1,0 +1,224 @@
+{
+  "name": "Kagerōza Inaba",
+  "description": "Kagerōza Inaba was the 7th Seat of the 12th Division and Chief of Precipice World Studies within the Shinigami Research and Development Institute. He, along with Nozomi Kujō, are Mod-Souls who were initially created by Ōko Yushima as a dyad to form his own Mod-Soul counterpart.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:kageroza_inaba/trial",
+      "hint": "Complete the quest 'Kagerōza Inaba — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shunpo",
+      "name": "Shunpo",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 13.4
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 15.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:kageroza_inaba/shunpo",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kageroza_inaba/trial",
+          "hint": "Complete the quest 'Kagerōza Inaba — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "hado_31_shakkaho",
+      "name": "Hado #31: Shakkaho",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 13.4
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "fire_seconds": 2,
+        "damage": 15.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:kageroza_inaba/hado_31_shakkaho",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kageroza_inaba/trial",
+          "hint": "Complete the quest 'Kagerōza Inaba — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "zanjutsu",
+      "name": "Zanjutsu",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 13.4
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 15.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:kageroza_inaba/zanjutsu",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kageroza_inaba/trial",
+          "hint": "Complete the quest 'Kagerōza Inaba — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "scientist_inventor",
+      "name": "Scientist & Inventor",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.6
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 19.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:kageroza_inaba/scientist_inventor",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kageroza_inaba/trial",
+          "hint": "Complete the quest 'Kagerōza Inaba — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "modified_spiritual_energy",
+      "name": "Modified Spiritual Energy",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:kageroza_inaba/modified_spiritual_energy",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kageroza_inaba/trial",
+          "hint": "Complete the quest 'Kagerōza Inaba — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "clones",
+      "name": "Clones",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:wolf",
+        "count": 3,
+        "duration": 400,
+        "health": 30
+      },
+      "vfx": "bleach:kageroza_inaba/clones",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kageroza_inaba/release",
+          "hint": "Complete the quest 'Kagerōza Inaba — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "spacial_displacement",
+      "name": "Spacial Displacement",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 19.3
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 32.3,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:kageroza_inaba/spacial_displacement",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kageroza_inaba/release",
+          "hint": "Complete the quest 'Kagerōza Inaba — Shikai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

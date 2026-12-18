@@ -1,0 +1,139 @@
+{
+  "name": "Kurōdo",
+  "description": "Kurōdo is a Mod-Soul created by Kisuke Urahara as a Bount detector.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:kurodo/trial",
+      "hint": "Complete the quest 'Kurōdo — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "enhanced_leap",
+      "name": "Enhanced Leap",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:kurodo/enhanced_leap",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kurodo/trial",
+          "hint": "Complete the quest 'Kurōdo — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "mod_soul_kick",
+      "name": "Mod Soul Kick",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:kurodo/mod_soul_kick",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kurodo/trial",
+          "hint": "Complete the quest 'Kurōdo — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "shape_shifting",
+      "name": "Shape-shifting",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 13.6
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:packed_ice",
+        "freeze_seconds": 5,
+        "damage": 16.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:kurodo/shape_shifting",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kurodo/trial",
+          "hint": "Complete the quest 'Kurōdo — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "ability_mimicry",
+      "name": "Ability Mimicry",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:kurodo/ability_mimicry",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:kurodo/trial",
+          "hint": "Complete the quest 'Kurōdo — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

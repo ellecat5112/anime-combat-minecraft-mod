@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bleach:item/egg/zennosuke_kurumadani_spawn_egg"
+  }
+}

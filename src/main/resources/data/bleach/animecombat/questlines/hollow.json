@@ -1,0 +1,14 @@
+{
+  "name": "Path of Hollow",
+  "description": "Every stage of Hollow: Hunt > Evolve.",
+  "steps": [
+    "bleach:hollow/trial",
+    "bleach:hollow/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

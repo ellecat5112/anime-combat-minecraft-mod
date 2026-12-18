@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Nnoitra Gilga",
+  "hint": "Holds all of Nnoitra Gilga. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:nnoitra_gilga"
+    ],
+    "abilities": [
+      "bleach:nnoitra_gilga/hierro",
+      "bleach:nnoitra_gilga/crescent_swing",
+      "bleach:nnoitra_gilga/six_arms",
+      "bleach:nnoitra_gilga/cero_nnoitra"
+    ],
+    "modes": []
+  }
+}

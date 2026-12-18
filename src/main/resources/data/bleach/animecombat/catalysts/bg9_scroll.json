@@ -1,0 +1,23 @@
+{
+  "name": "Soul Scroll: BG9",
+  "hint": "Holds all of BG9. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:bg9"
+    ],
+    "abilities": [
+      "bleach:bg9/hirenkyaku",
+      "bleach:bg9/heilig_pfeil",
+      "bleach:bg9/blut_vene",
+      "bleach:bg9/machinal_physiology",
+      "bleach:bg9/tendrils",
+      "bleach:bg9/reishi_minigun",
+      "bleach:bg9/vollstandig_released_strike"
+    ],
+    "modes": []
+  }
+}

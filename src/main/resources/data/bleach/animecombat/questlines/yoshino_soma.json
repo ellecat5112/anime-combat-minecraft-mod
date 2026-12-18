@@ -1,0 +1,13 @@
+{
+  "name": "Path of Yoshino Sōma",
+  "description": "Every stage of Yoshino Sōma: Trial.",
+  "steps": [
+    "bleach:yoshino_soma/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

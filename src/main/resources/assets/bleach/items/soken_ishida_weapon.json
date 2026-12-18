@@ -1,0 +1,27 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "sealed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "bleach:item/zanpakuto/soken_ishida_weapon_sealed"
+        }
+      },
+      {
+        "when": "weapon",
+        "model": {
+          "type": "minecraft:model",
+          "model": "bleach:item/zanpakuto/soken_ishida_weapon_weapon"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "bleach:item/zanpakuto/soken_ishida_weapon_sealed"
+    }
+  }
+}

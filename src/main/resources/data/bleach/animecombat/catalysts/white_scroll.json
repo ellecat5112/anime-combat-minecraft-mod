@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: White",
+  "hint": "Holds all of White. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:white"
+    ],
+    "abilities": [
+      "bleach:white/devour",
+      "bleach:white/cero",
+      "bleach:white/combat_empowerment",
+      "bleach:white/self_destruct_mechanism",
+      "bleach:white/hollowfication_venom"
+    ],
+    "modes": []
+  }
+}

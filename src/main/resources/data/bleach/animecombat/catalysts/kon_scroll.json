@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Kon",
+  "hint": "Holds all of Kon. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:kon"
+    ],
+    "abilities": [
+      "bleach:kon/enhanced_leap",
+      "bleach:kon/mod_soul_kick",
+      "bleach:kon/two_way_holographic_communicator"
+    ],
+    "modes": []
+  }
+}

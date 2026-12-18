@@ -1,0 +1,14 @@
+{
+  "name": "Path of Bat Hollow",
+  "description": "Every stage of Bat Hollow: Hunt > Evolve.",
+  "steps": [
+    "bleach:bat_hollow/trial",
+    "bleach:bat_hollow/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

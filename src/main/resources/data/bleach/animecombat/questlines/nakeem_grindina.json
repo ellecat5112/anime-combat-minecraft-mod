@@ -1,0 +1,14 @@
+{
+  "name": "Path of Nakeem Grindina",
+  "description": "Every stage of Nakeem Grindina: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:nakeem_grindina/trial",
+    "bleach:nakeem_grindina/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

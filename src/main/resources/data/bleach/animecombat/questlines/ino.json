@@ -1,0 +1,13 @@
+{
+  "name": "Path of Ino",
+  "description": "Every stage of Ino: Trial.",
+  "steps": [
+    "bleach:ino/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

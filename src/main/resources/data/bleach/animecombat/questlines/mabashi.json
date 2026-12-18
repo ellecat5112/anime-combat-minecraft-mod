@@ -1,0 +1,13 @@
+{
+  "name": "Path of Mabashi",
+  "description": "Every stage of Mabashi: Trial.",
+  "steps": [
+    "bleach:mabashi/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

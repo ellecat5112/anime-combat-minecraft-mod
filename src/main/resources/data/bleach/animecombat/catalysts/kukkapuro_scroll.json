@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Kukkapūro",
+  "hint": "Holds all of Kukkapūro. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:kukkapuro"
+    ],
+    "abilities": [
+      "bleach:kukkapuro/sonido",
+      "bleach:kukkapuro/bala",
+      "bleach:kukkapuro/cero",
+      "bleach:kukkapuro/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

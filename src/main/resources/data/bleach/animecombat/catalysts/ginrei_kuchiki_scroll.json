@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Ginrei Kuchiki",
+  "hint": "Holds all of Ginrei Kuchiki. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:ginrei_kuchiki"
+    ],
+    "abilities": [
+      "bleach:ginrei_kuchiki/shunpo",
+      "bleach:ginrei_kuchiki/hado_31_shakkaho",
+      "bleach:ginrei_kuchiki/zanjutsu"
+    ],
+    "modes": []
+  }
+}

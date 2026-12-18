@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Pícaro",
+  "hint": "Holds all of Pícaro. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:picaro"
+    ],
+    "abilities": [
+      "bleach:picaro/sonido",
+      "bleach:picaro/bala",
+      "bleach:picaro/cero",
+      "bleach:picaro/power_sharing_distribution",
+      "bleach:picaro/razor_winds"
+    ],
+    "modes": []
+  }
+}

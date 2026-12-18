@@ -1,0 +1,83 @@
+{
+  "name": "Hollow",
+  "description": "The powers of the Hollow, a Hollow.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/hollow",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:hollow/trial",
+      "hint": "Complete the quest 'Hollow — Hunt'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "devour",
+      "name": "Devour",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.9
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 14,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:hollow/devour",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:hollow/trial",
+          "hint": "Complete the quest 'Hollow — Hunt'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 24,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 26,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:hollow/cero",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:hollow/release",
+          "hint": "Complete the quest 'Hollow — Evolve'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

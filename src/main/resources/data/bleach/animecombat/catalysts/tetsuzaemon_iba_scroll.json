@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Tetsuzaemon Iba",
+  "hint": "Holds all of Tetsuzaemon Iba. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:tetsuzaemon_iba"
+    ],
+    "abilities": [
+      "bleach:tetsuzaemon_iba/shunpo",
+      "bleach:tetsuzaemon_iba/hado_31_shakkaho",
+      "bleach:tetsuzaemon_iba/zanjutsu",
+      "bleach:tetsuzaemon_iba/energy_release",
+      "bleach:tetsuzaemon_iba/shikai_released_strike"
+    ],
+    "modes": []
+  }
+}

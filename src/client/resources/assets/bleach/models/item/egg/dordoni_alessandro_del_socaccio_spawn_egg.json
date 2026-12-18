@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bleach:item/egg/dordoni_alessandro_del_socaccio_spawn_egg"
+  }
+}

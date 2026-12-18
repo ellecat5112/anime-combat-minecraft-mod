@@ -1,0 +1,13 @@
+{
+  "name": "Path of Ryohei Toba",
+  "description": "Every stage of Ryohei Toba: Trial.",
+  "steps": [
+    "bleach:karin_kurosaki_s_friends/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

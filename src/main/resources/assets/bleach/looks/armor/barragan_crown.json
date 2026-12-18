@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "bleach:rigs/armor/barragan_crown_3d",
+      "texture": "bleach:textures/look/armor/barragan_crown_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

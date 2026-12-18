@@ -1,0 +1,110 @@
+{
+  "name": "Shuren",
+  "description": "Shuren}} is an inhabitant of Hell who leads a group of four other Togabito.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:shuren/trial",
+      "hint": "Complete the quest 'Shuren — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "kushanada_chains",
+      "name": "Kushanada Chains",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.0
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "damage": 23.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:shuren/kushanada_chains",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shuren/trial",
+          "hint": "Complete the quest 'Shuren — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "hellfire",
+      "name": "Hellfire",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.0
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 23.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:shuren/hellfire",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shuren/trial",
+          "hint": "Complete the quest 'Shuren — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "pyromancy",
+      "name": "Pyromancy",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:shuren/pyromancy",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:shuren/trial",
+          "hint": "Complete the quest 'Shuren — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

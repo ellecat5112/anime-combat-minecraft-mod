@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Aaroniero Arruruerie",
+  "hint": "Holds all of Aaroniero Arruruerie. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:aaroniero_arruruerie"
+    ],
+    "abilities": [
+      "bleach:aaroniero_arruruerie/stolen_kaien",
+      "bleach:aaroniero_arruruerie/absorb",
+      "bleach:aaroniero_arruruerie/glotoneria_mass"
+    ],
+    "modes": []
+  }
+}

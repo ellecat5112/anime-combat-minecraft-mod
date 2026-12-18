@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Gin Ichimaru",
+  "hint": "Holds all of Gin Ichimaru. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:gin_ichimaru"
+    ],
+    "abilities": [
+      "bleach:gin_ichimaru/shunpo",
+      "bleach:gin_ichimaru/hado_4",
+      "bleach:gin_ichimaru/ikorose",
+      "bleach:gin_ichimaru/butoren",
+      "bleach:gin_ichimaru/kamishini_no_yari",
+      "bleach:gin_ichimaru/korosu"
+    ],
+    "modes": []
+  }
+}

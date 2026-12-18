@@ -1,0 +1,50 @@
+{
+  "name": "Grimmjow Jaegerjaquez — Resurreccion",
+  "description": "Draw out Resurreccion. Unlocks: Garra de la Pantera, Desgarron.",
+  "requirements": {
+    "stamina": 40
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:grimmjow_jaegerjaquez/sonido",
+      "count": 12,
+      "description": "Use Sonido 12 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "bleach:grimmjow_jaegerjaquez/gran_rey_cero",
+      "count": 12,
+      "description": "Use Gran Rey Cero 12 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:enemies",
+      "count": 15,
+      "description": "Defeat 15 enemies"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:grimmjow_jaegerjaquez/trial"
+  ]
+}

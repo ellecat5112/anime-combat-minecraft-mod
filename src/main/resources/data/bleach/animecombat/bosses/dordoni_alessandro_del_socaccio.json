@@ -1,0 +1,12 @@
+{
+  "name": "Dordoni Alessandro Del Socaccio",
+  "description": "Dordoni Alessandro Del Socaccio",
+  "entity": "bleach:dordoni_alessandro_del_socaccio",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

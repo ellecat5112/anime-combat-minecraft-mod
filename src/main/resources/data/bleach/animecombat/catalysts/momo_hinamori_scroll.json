@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Momo Hinamori",
+  "hint": "Holds all of Momo Hinamori. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:momo_hinamori"
+    ],
+    "abilities": [
+      "bleach:momo_hinamori/hado_31m",
+      "bleach:momo_hinamori/snap",
+      "bleach:momo_hinamori/fireball_barrage"
+    ],
+    "modes": []
+  }
+}

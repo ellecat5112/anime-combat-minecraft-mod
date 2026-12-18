@@ -1,0 +1,13 @@
+{
+  "name": "Path of Hikone Ubuginu",
+  "description": "Every stage of Hikone Ubuginu: Trial.",
+  "steps": [
+    "bleach:hikone_ubuginu/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

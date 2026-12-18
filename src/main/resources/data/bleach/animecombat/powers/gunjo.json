@@ -1,0 +1,106 @@
+{
+  "name": "Gunjō",
+  "description": "Gunjō}} is an inhabitant of Hell. He is a member of a group of Togabito lead by Shuren.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:gunjo/trial",
+      "hint": "Complete the quest 'Gunjō — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "kushanada_chains",
+      "name": "Kushanada Chains",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.0
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "damage": 23.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:gunjo/kushanada_chains",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gunjo/trial",
+          "hint": "Complete the quest 'Gunjō — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "hellfire",
+      "name": "Hellfire",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.0
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "launch": 0.5,
+        "fire_seconds": 5,
+        "damage": 23.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:gunjo/hellfire",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gunjo/trial",
+          "hint": "Complete the quest 'Gunjō — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "tentacles",
+      "name": "Tentacles",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "bleach:gunjo/tentacles",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gunjo/trial",
+          "hint": "Complete the quest 'Gunjō — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

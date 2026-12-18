@@ -1,0 +1,143 @@
+{
+  "name": "Lilynette Gingerbuck",
+  "description": "Lilynette Gingerbuck is an Arrancar and Coyote Starrk's sole Fracción, as well as a part of the same Hollow entity: when he uses his Resurrección, the two become one.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:lilynette_gingerbuck/trial",
+      "hint": "Complete the quest 'Lilynette Gingerbuck — Sealed'."
+    },
+    {
+      "boss": "bleach:lilynette_gingerbuck",
+      "hint": "Defeat Lilynette Gingerbuck (/function bleach:summon/lilynette_gingerbuck)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sonido",
+      "name": "Sonido",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:lilynette_gingerbuck/sonido",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:lilynette_gingerbuck/trial",
+          "hint": "Complete the quest 'Lilynette Gingerbuck — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "bala",
+      "name": "Bala",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:lilynette_gingerbuck/bala",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:lilynette_gingerbuck/trial",
+          "hint": "Complete the quest 'Lilynette Gingerbuck — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:lilynette_gingerbuck/cero",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:lilynette_gingerbuck/trial",
+          "hint": "Complete the quest 'Lilynette Gingerbuck — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "resurreccion_released_strike",
+      "name": "Resurreccion: Released Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 81.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:lilynette_gingerbuck/resurreccion_released_strike",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:lilynette_gingerbuck/release",
+          "hint": "Complete the quest 'Lilynette Gingerbuck — Resurreccion'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

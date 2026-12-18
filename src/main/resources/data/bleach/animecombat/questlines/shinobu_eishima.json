@@ -1,0 +1,13 @@
+{
+  "name": "Path of Shinobu Eishima",
+  "description": "Every stage of Shinobu Eishima: Trial.",
+  "steps": [
+    "bleach:shinobu_eishima/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

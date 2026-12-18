@@ -1,0 +1,12 @@
+{
+  "name": "Cien Granz",
+  "description": "Cien Granz is an Arrancar and a clone of the Octava (8th) Espada Szayelaporro Granz, made before the latter excised Yylfordt Granz from himself. He initially holds the rank of Arrancar Cien (100), but becomes the Cero (0) Espada after regaining his full power. After being defeated by Roka Paramia, C",
+  "entity": "bleach:cien_granz",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

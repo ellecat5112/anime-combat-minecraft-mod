@@ -1,0 +1,197 @@
+{
+  "name": "Elusive Criminal",
+  "description": "The powers of the Elusive Criminal, a Hollow.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/hollow",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:elusive_criminal/trial",
+      "hint": "Complete the quest 'Elusive Criminal — Hunt'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "devour",
+      "name": "Devour",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.6
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 19,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:elusive_criminal/devour",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:elusive_criminal/trial",
+          "hint": "Complete the quest 'Elusive Criminal — Hunt'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 21.3
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 38,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:elusive_criminal/cero",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:elusive_criminal/release",
+          "hint": "Complete the quest 'Elusive Criminal — Evolve'."
+        }
+      ]
+    },
+    {
+      "id": "big_spider_web",
+      "name": "Big spider web",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 120,
+        "radius": 3.5,
+        "absorption": 20
+      },
+      "vfx": "bleach:elusive_criminal/big_spider_web",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:elusive_criminal/release",
+          "hint": "Complete the quest 'Elusive Criminal — Evolve'."
+        }
+      ]
+    },
+    {
+      "id": "claws",
+      "name": "Claws",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 120,
+        "radius": 3.5,
+        "absorption": 20
+      },
+      "vfx": "bleach:elusive_criminal/claws",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:elusive_criminal/release",
+          "hint": "Complete the quest 'Elusive Criminal — Evolve'."
+        }
+      ]
+    },
+    {
+      "id": "spider_legs",
+      "name": "Spider Legs",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 120,
+        "radius": 3.5,
+        "absorption": 20
+      },
+      "vfx": "bleach:elusive_criminal/spider_legs",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:elusive_criminal/release",
+          "hint": "Complete the quest 'Elusive Criminal — Evolve'."
+        }
+      ]
+    },
+    {
+      "id": "spider_webs",
+      "name": "Spider webs",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:freeze_frame",
+      "params": {
+        "range": 10,
+        "duration": 40,
+        "freeze_seconds": 4,
+        "damage": 31,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:elusive_criminal/spider_webs",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:elusive_criminal/release",
+          "hint": "Complete the quest 'Elusive Criminal — Evolve'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

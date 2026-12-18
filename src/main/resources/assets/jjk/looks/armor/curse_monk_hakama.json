@@ -2,8 +2,8 @@
   "layers": [
     {
       "kind": "rig",
-      "rig": "jjk:rigs/armor/curse_monk_hakama_0",
-      "texture": "jjk:textures/look/armor/curse_monk_hakama_0.png",
+      "rig": "jjk:rigs/armor/curse_monk_hakama_3d",
+      "texture": "jjk:textures/look/armor/curse_monk_hakama_3d.png",
       "render": "cutout"
     }
   ]

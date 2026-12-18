@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Royd Lloyd",
+  "hint": "Holds all of Royd Lloyd. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:royd_lloyd"
+    ],
+    "abilities": [
+      "bleach:royd_lloyd/hirenkyaku",
+      "bleach:royd_lloyd/heilig_pfeil",
+      "bleach:royd_lloyd/blut_vene",
+      "bleach:royd_lloyd/reishi_sword"
+    ],
+    "modes": []
+  }
+}

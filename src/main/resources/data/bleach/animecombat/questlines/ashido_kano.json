@@ -1,0 +1,13 @@
+{
+  "name": "Path of Ashido Kanō",
+  "description": "Every stage of Ashido Kanō: Trial.",
+  "steps": [
+    "bleach:ashido_kano/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

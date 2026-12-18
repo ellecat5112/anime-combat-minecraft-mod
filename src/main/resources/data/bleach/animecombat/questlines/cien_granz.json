@@ -1,0 +1,14 @@
+{
+  "name": "Path of Cien Granz",
+  "description": "Every stage of Cien Granz: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:cien_granz/trial",
+    "bleach:cien_granz/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

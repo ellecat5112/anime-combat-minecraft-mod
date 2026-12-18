@@ -1,0 +1,43 @@
+{
+  "name": "Baraggan Louisenbairn — Resurreccion",
+  "description": "Draw out Resurreccion. Unlocks: Respira, Gran Caida, Senescencia: Domain of Rot.",
+  "requirements": {
+    "stamina": 40
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:baraggan_louisenbairn/cero_bara",
+      "count": 12,
+      "description": "Use Cero 12 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:enemies",
+      "count": 15,
+      "description": "Defeat 15 enemies"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:baraggan_louisenbairn/trial"
+  ]
+}

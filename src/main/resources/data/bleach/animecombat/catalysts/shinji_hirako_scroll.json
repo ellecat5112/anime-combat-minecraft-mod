@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Shinji Hirako",
+  "hint": "Holds all of Shinji Hirako. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:shinji_hirako"
+    ],
+    "abilities": [
+      "bleach:shinji_hirako/cero_vizard",
+      "bleach:shinji_hirako/collapse",
+      "bleach:shinji_hirako/inverted_world"
+    ],
+    "modes": []
+  }
+}

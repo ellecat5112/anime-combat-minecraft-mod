@@ -1,0 +1,160 @@
+{
+  "name": "Gremmy Thoumeaux",
+  "description": "Gremmy Thoumeaux is a Quincy and a member of the Wandenreich's Sternritter with the designation V: The Visionary.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:gremmy_thoumeaux/trial",
+      "hint": "Complete the quest 'Gremmy Thoumeaux — Quincy Cross'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hirenkyaku",
+      "name": "Hirenkyaku",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.0
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 23.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:gremmy_thoumeaux/hirenkyaku",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gremmy_thoumeaux/trial",
+          "hint": "Complete the quest 'Gremmy Thoumeaux — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "heilig_pfeil",
+      "name": "Heilig Pfeil",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.0
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 23.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:gremmy_thoumeaux/heilig_pfeil",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gremmy_thoumeaux/trial",
+          "hint": "Complete the quest 'Gremmy Thoumeaux — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "blut_vene",
+      "name": "Blut Vene",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 30
+      },
+      "vfx": "bleach:gremmy_thoumeaux/blut_vene",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gremmy_thoumeaux/trial",
+          "hint": "Complete the quest 'Gremmy Thoumeaux — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "life_creation",
+      "name": "Life Creation",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:wolf",
+        "count": 3,
+        "duration": 400,
+        "health": 30
+      },
+      "vfx": "bleach:gremmy_thoumeaux/life_creation",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gremmy_thoumeaux/release",
+          "hint": "Complete the quest 'Gremmy Thoumeaux — Spirit Weapon'."
+        }
+      ]
+    },
+    {
+      "id": "infiltration",
+      "name": "Infiltration",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 120,
+        "radius": 3.5,
+        "absorption": 20
+      },
+      "vfx": "bleach:gremmy_thoumeaux/infiltration",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gremmy_thoumeaux/release",
+          "hint": "Complete the quest 'Gremmy Thoumeaux — Spirit Weapon'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

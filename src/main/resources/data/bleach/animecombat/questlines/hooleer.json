@@ -1,0 +1,14 @@
+{
+  "name": "Path of Hooleer",
+  "description": "Every stage of Hooleer: Hunt > Evolve.",
+  "steps": [
+    "bleach:hooleer/trial",
+    "bleach:hooleer/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

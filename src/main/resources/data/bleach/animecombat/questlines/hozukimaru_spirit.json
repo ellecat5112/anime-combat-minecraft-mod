@@ -1,0 +1,13 @@
+{
+  "name": "Path of Hōzukimaru (Spirit)",
+  "description": "Every stage of Hōzukimaru (Spirit): Trial.",
+  "steps": [
+    "bleach:hozukimaru_spirit/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

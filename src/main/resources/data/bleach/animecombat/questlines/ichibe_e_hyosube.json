@@ -1,0 +1,14 @@
+{
+  "name": "Path of Ichibe'e Hyōsube",
+  "description": "Every stage of Ichibe'e Hyōsube: Sealed > Shikai.",
+  "steps": [
+    "bleach:ichibe_e_hyosube/trial",
+    "bleach:ichibe_e_hyosube/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

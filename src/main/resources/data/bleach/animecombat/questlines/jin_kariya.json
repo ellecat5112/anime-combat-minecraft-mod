@@ -1,0 +1,13 @@
+{
+  "name": "Path of Jin Kariya",
+  "description": "Every stage of Jin Kariya: Trial.",
+  "steps": [
+    "bleach:jin_kariya/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

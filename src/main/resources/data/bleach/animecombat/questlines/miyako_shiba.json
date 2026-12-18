@@ -1,0 +1,13 @@
+{
+  "name": "Path of Miyako Shiba",
+  "description": "Every stage of Miyako Shiba: Trial.",
+  "steps": [
+    "bleach:miyako_shiba/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

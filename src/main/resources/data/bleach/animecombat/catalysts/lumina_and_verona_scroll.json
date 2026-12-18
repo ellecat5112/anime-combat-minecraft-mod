@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Lumina and Verona",
+  "hint": "Holds all of Lumina and Verona. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:lumina_and_verona"
+    ],
+    "abilities": [
+      "bleach:lumina_and_verona/sonido",
+      "bleach:lumina_and_verona/bala",
+      "bleach:lumina_and_verona/cero",
+      "bleach:lumina_and_verona/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

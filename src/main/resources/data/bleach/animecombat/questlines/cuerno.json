@@ -1,0 +1,14 @@
+{
+  "name": "Path of Cuerno",
+  "description": "Every stage of Cuerno: Hunt > Evolve.",
+  "steps": [
+    "bleach:cuerno/trial",
+    "bleach:cuerno/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Arrancar Numeros",
+  "hint": "Holds all of Arrancar Numeros. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:arrancar_numeros"
+    ],
+    "abilities": [
+      "bleach:arrancar_numeros/sonido",
+      "bleach:arrancar_numeros/bala_n",
+      "bleach:arrancar_numeros/cero_n"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Nanao Ise",
+  "hint": "Holds all of Nanao Ise. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:nanao_ise"
+    ],
+    "abilities": [
+      "bleach:nanao_ise/shunpo",
+      "bleach:nanao_ise/hado_31_shakkaho",
+      "bleach:nanao_ise/zanjutsu"
+    ],
+    "modes": []
+  }
+}

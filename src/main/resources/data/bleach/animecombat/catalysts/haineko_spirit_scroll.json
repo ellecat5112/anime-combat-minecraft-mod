@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Haineko (Spirit)",
+  "hint": "Holds all of Haineko (Spirit). Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:haineko_spirit"
+    ],
+    "abilities": [
+      "bleach:haineko_spirit/spirit_form",
+      "bleach:haineko_spirit/spirit_blade"
+    ],
+    "modes": []
+  }
+}

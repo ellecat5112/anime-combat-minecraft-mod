@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Yoshino Sōma",
+  "hint": "Holds all of Yoshino Sōma. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:yoshino_soma"
+    ],
+    "abilities": [
+      "bleach:yoshino_soma/doll_strike",
+      "bleach:yoshino_soma/soul_absorption",
+      "bleach:yoshino_soma/hypnosis"
+    ],
+    "modes": []
+  }
+}

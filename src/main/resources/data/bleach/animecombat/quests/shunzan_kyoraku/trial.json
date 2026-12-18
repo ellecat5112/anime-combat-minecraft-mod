@@ -1,0 +1,33 @@
+{
+  "name": "Shunzan Kyōraku — Trial",
+  "description": "Prove you can wield the power of Shunzan Kyōraku.",
+  "requirements": {
+    "stamina": 15
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 20,
+      "description": "Reach 20 Stamina"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "bleach:spar/shunzan_kyoraku",
+      "count": 1,
+      "description": "Spar with Shunzan Kyōraku until they yield"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:stamina"
+    }
+  ]
+}

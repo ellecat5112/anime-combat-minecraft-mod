@@ -1,0 +1,13 @@
+{
+  "name": "Path of Oscar Joaquín de la Rosa",
+  "description": "Every stage of Oscar Joaquín de la Rosa: Trial.",
+  "steps": [
+    "bleach:oscar_joaquin_de_la_rosa/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

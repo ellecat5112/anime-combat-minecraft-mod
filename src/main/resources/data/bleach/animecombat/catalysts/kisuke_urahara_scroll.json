@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Kisuke Urahara",
+  "hint": "Holds all of Kisuke Urahara. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:kisuke_urahara"
+    ],
+    "abilities": [
+      "bleach:kisuke_urahara/bakudo_81",
+      "bleach:kisuke_urahara/hado_63",
+      "bleach:kisuke_urahara/nake",
+      "bleach:kisuke_urahara/kamisori",
+      "bleach:kisuke_urahara/shibari",
+      "bleach:kisuke_urahara/aratame"
+    ],
+    "modes": []
+  }
+}

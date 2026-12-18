@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Jin Kariya",
+  "hint": "Holds all of Jin Kariya. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:jin_kariya"
+    ],
+    "abilities": [
+      "bleach:jin_kariya/doll_strike",
+      "bleach:jin_kariya/soul_absorption",
+      "bleach:jin_kariya/reishi_absorption",
+      "bleach:jin_kariya/wind_barrier"
+    ],
+    "modes": []
+  }
+}

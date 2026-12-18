@@ -1,0 +1,15 @@
+{
+  "name": "Path of Kenpachi Kuruyashiki",
+  "description": "Every stage of Kenpachi Kuruyashiki: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:kenpachi_kuruyashiki/trial",
+    "bleach:kenpachi_kuruyashiki/release",
+    "bleach:kenpachi_kuruyashiki/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

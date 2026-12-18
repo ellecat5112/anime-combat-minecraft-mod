@@ -1,0 +1,15 @@
+{
+  "name": "Path of Ōetsu Nimaiya",
+  "description": "Every stage of Ōetsu Nimaiya: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:oetsu_nimaiya/trial",
+    "bleach:oetsu_nimaiya/release",
+    "bleach:oetsu_nimaiya/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

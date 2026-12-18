@@ -1,0 +1,15 @@
+{
+  "name": "Path of Lisa Yadōmaru",
+  "description": "Every stage of Lisa Yadōmaru: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:lisa_yadomaru/trial",
+    "bleach:lisa_yadomaru/release",
+    "bleach:lisa_yadomaru/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

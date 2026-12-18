@@ -1,0 +1,143 @@
+{
+  "name": "Vasto Lorde",
+  "description": "The powers of the Vasto Lorde, a Hollow.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/hollow",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:vasto_lorde/trial",
+      "hint": "Complete the quest 'Vasto Lorde — Hunt'."
+    },
+    {
+      "boss": "bleach:vasto_lorde",
+      "hint": "Defeat Vasto Lorde (/function bleach:summon/vasto_lorde)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sonido",
+      "name": "Sonido",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.0
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 20,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:vasto_lorde/sonido",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:vasto_lorde/trial",
+          "hint": "Complete the quest 'Vasto Lorde — Hunt'."
+        }
+      ]
+    },
+    {
+      "id": "claw_rend",
+      "name": "Claw Rend",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 19.9
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 34,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:vasto_lorde/claw_rend",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:vasto_lorde/trial",
+          "hint": "Complete the quest 'Vasto Lorde — Hunt'."
+        }
+      ]
+    },
+    {
+      "id": "regen",
+      "name": "High-Speed Regeneration",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 60
+      },
+      "vfx": "bleach:vasto_lorde/regen",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:vasto_lorde/release",
+          "hint": "Complete the quest 'Vasto Lorde — Evolve'."
+        }
+      ]
+    },
+    {
+      "id": "horn_cero",
+      "name": "Cero Oscuras",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 2,
+        "pierce": 1,
+        "explode": 3,
+        "damage": 100,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:vasto_lorde/horn_cero",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:vasto_lorde/release",
+          "hint": "Complete the quest 'Vasto Lorde — Evolve'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

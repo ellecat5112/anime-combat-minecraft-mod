@@ -1,0 +1,50 @@
+{
+  "name": "Soi Fon — Shikai",
+  "description": "Draw out Shikai. Unlocks: Nigeki Kessatsu, Homonka, Shunko.",
+  "requirements": {
+    "stamina": 40
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 40,
+      "description": "Reach 40 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:soi_fon/shunpo",
+      "count": 12,
+      "description": "Use Onmitsukido Shunpo 12 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "bleach:soi_fon/hakuda_combo",
+      "count": 12,
+      "description": "Use Hakuda: Sting Combo 12 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:hollows",
+      "count": 15,
+      "description": "Defeat 15 Hollows"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 8
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:soi_fon/trial"
+  ]
+}

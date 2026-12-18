@@ -1,0 +1,33 @@
+{
+  "name": "Andou Daniel — Trial",
+  "description": "Prove you can wield the power of Andou Daniel.",
+  "requirements": {
+    "stamina": 15
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:stamina",
+      "count": 20,
+      "description": "Reach 20 Stamina"
+    },
+    {
+      "id": "spar",
+      "type": "trigger",
+      "target": "bleach:spar/andou_daniel",
+      "count": 1,
+      "description": "Spar with Andou Daniel until they yield"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 5
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:stamina"
+    }
+  ]
+}

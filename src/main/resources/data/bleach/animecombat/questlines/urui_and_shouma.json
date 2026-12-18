@@ -1,0 +1,13 @@
+{
+  "name": "Path of Urui and Shouma",
+  "description": "Every stage of Urui and Shouma: Trial.",
+  "steps": [
+    "bleach:urui_and_shouma/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Mimihagi",
+  "hint": "Holds all of Mimihagi. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:mimihagi"
+    ],
+    "abilities": [
+      "bleach:mimihagi/spirit_strike",
+      "bleach:mimihagi/reiatsu_flare",
+      "bleach:mimihagi/blackness_physiology",
+      "bleach:mimihagi/precognitive_immunity"
+    ],
+    "modes": []
+  }
+}

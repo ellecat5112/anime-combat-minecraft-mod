@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Giselle Gewelle",
+  "hint": "Holds all of Giselle Gewelle. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:giselle_gewelle"
+    ],
+    "abilities": [
+      "bleach:giselle_gewelle/hirenkyaku",
+      "bleach:giselle_gewelle/heilig_pfeil",
+      "bleach:giselle_gewelle/blut_vene",
+      "bleach:giselle_gewelle/shadow",
+      "bleach:giselle_gewelle/healing",
+      "bleach:giselle_gewelle/vollstandig_released_strike"
+    ],
+    "modes": []
+  }
+}

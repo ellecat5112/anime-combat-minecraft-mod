@@ -1,0 +1,192 @@
+{
+  "name": "Senna",
+  "description": "Senna is a Shinigami that Ichigo Kurosaki and Rukia Kuchiki meet in the Human World.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:senna/trial",
+      "hint": "Complete the quest 'Senna — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shunpo",
+      "name": "Shunpo",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 13.4
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 15.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:senna/shunpo",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:senna/trial",
+          "hint": "Complete the quest 'Senna — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "hado_31_shakkaho",
+      "name": "Hado #31: Shakkaho",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 13.4
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "fire_seconds": 2,
+        "damage": 15.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:senna/hado_31_shakkaho",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:senna/trial",
+          "hint": "Complete the quest 'Senna — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "zanjutsu",
+      "name": "Zanjutsu",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 13.4
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 15.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:senna/zanjutsu",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:senna/trial",
+          "hint": "Complete the quest 'Senna — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "gigai_separation",
+      "name": "Gigai Separation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:senna/gigai_separation",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:senna/trial",
+          "hint": "Complete the quest 'Senna — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "blank_control",
+      "name": "Blank Control",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "bleach:senna/blank_control",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:senna/trial",
+          "hint": "Complete the quest 'Senna — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "shikai_released_strike",
+      "name": "Shikai: Released Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 45.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:senna/shikai_released_strike",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:senna/release",
+          "hint": "Complete the quest 'Senna — Shikai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

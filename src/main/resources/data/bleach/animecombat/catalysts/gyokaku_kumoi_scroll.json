@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Gyōkaku Kumoi",
+  "hint": "Holds all of Gyōkaku Kumoi. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:gyokaku_kumoi"
+    ],
+    "abilities": [
+      "bleach:gyokaku_kumoi/spirit_strike",
+      "bleach:gyokaku_kumoi/reiatsu_flare"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Shino Madarame",
+  "description": "Every stage of Shino Madarame: Trial.",
+  "steps": [
+    "bleach:shino_madarame/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

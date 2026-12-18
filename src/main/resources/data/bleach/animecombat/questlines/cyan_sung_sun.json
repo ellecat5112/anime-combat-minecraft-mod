@@ -1,0 +1,14 @@
+{
+  "name": "Path of Cyan Sung-Sun",
+  "description": "Every stage of Cyan Sung-Sun: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:cyan_sung_sun/trial",
+    "bleach:cyan_sung_sun/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

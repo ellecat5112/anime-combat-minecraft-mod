@@ -1,0 +1,14 @@
+{
+  "name": "Path of Male Spirit Blade",
+  "description": "Every stage of Male Spirit Blade: Quincy Cross > Spirit Weapon.",
+  "steps": [
+    "bleach:player_character_bleach_online/trial",
+    "bleach:player_character_bleach_online/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

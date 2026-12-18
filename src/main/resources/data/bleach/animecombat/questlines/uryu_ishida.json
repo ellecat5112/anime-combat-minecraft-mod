@@ -1,0 +1,15 @@
+{
+  "name": "Path of Uryu Ishida",
+  "description": "Every stage of Uryu Ishida: Quincy Cross > Ginrei Kojaku > Letzt Stil.",
+  "steps": [
+    "bleach:uryu_ishida/trial",
+    "bleach:uryu_ishida/release",
+    "bleach:uryu_ishida/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Path of Kaname Tosen",
+  "description": "Every stage of Kaname Tosen: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:kaname_tosen/trial",
+    "bleach:kaname_tosen/release",
+    "bleach:kaname_tosen/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

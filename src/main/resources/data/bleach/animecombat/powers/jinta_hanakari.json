@@ -1,0 +1,81 @@
+{
+  "name": "Jinta Hanakari",
+  "description": "Jinta Hanakari",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:jinta_hanakari/trial",
+      "hint": "Complete the quest 'Jinta Hanakari — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "enhanced_leap",
+      "name": "Enhanced Leap",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:jinta_hanakari/enhanced_leap",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:jinta_hanakari/trial",
+          "hint": "Complete the quest 'Jinta Hanakari — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "mod_soul_kick",
+      "name": "Mod Soul Kick",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:jinta_hanakari/mod_soul_kick",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:jinta_hanakari/trial",
+          "hint": "Complete the quest 'Jinta Hanakari — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

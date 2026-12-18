@@ -1,0 +1,50 @@
+{
+  "name": "Sajin Komamura — Bankai",
+  "description": "Draw out Bankai. Unlocks: Kokujo Tengen Myo'o, Kokujo Tengen Myo'o: Heaven Splitter.",
+  "requirements": {
+    "stamina": 70
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 70,
+      "description": "Reach 70 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:sajin_komamura/tenken_slash",
+      "count": 16,
+      "description": "Use Tenken: Giant Slash 16 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "bleach:sajin_komamura/tenken_fist",
+      "count": 16,
+      "description": "Use Tenken: Giant Fist 16 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:hollows",
+      "count": 30,
+      "description": "Defeat 30 Hollows"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:sajin_komamura/release"
+  ]
+}

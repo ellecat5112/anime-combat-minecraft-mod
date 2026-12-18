@@ -1,0 +1,14 @@
+{
+  "name": "Path of Vasto Lorde",
+  "description": "Every stage of Vasto Lorde: Hunt > Evolve.",
+  "steps": [
+    "bleach:vasto_lorde/trial",
+    "bleach:vasto_lorde/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

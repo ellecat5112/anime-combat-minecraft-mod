@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Kenpachi Zaraki",
+  "hint": "Holds all of Kenpachi Zaraki. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:kenpachi_zaraki"
+    ],
+    "abilities": [
+      "bleach:kenpachi_zaraki/kendo_strike",
+      "bleach:kenpachi_zaraki/reiatsu_flare",
+      "bleach:kenpachi_zaraki/drink_nozarashi",
+      "bleach:kenpachi_zaraki/eyepatch_off",
+      "bleach:kenpachi_zaraki/kenpachi_bankai",
+      "bleach:kenpachi_zaraki/world_split"
+    ],
+    "modes": []
+  }
+}

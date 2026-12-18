@@ -39,8 +39,7 @@
             "enchant": 15,
             "repair": "netherite"
           },
-          "label": "naruto.armor_set.uchiha_war",
-          "model_only": true
+          "label": "naruto.armor_set.uchiha_war"
         },
         {
           "id": "uchiha_war_cuirass",
@@ -61,8 +60,7 @@
             "enchant": 15,
             "repair": "netherite"
           },
-          "label": "naruto.armor_set.uchiha_war",
-          "model_only": true
+          "label": "naruto.armor_set.uchiha_war"
         },
         {
           "id": "uchiha_war_tassets",
@@ -83,8 +81,7 @@
             "enchant": 15,
             "repair": "netherite"
           },
-          "label": "naruto.armor_set.uchiha_war",
-          "model_only": true
+          "label": "naruto.armor_set.uchiha_war"
         },
         {
           "id": "uchiha_war_greaves",
@@ -105,8 +102,7 @@
             "enchant": 15,
             "repair": "netherite"
           },
-          "label": "naruto.armor_set.uchiha_war",
-          "model_only": true
+          "label": "naruto.armor_set.uchiha_war"
         }
       ]
     },
@@ -148,8 +144,7 @@
             "enchant": 10,
             "repair": "diamond"
           },
-          "label": "naruto.armor_set.senju_tide",
-          "model_only": true
+          "label": "naruto.armor_set.senju_tide"
         },
         {
           "id": "senju_tide_cuirass",
@@ -170,8 +165,7 @@
             "enchant": 10,
             "repair": "diamond"
           },
-          "label": "naruto.armor_set.senju_tide",
-          "model_only": true
+          "label": "naruto.armor_set.senju_tide"
         },
         {
           "id": "senju_tide_tassets",
@@ -192,8 +186,7 @@
             "enchant": 10,
             "repair": "diamond"
           },
-          "label": "naruto.armor_set.senju_tide",
-          "model_only": true
+          "label": "naruto.armor_set.senju_tide"
         },
         {
           "id": "senju_tide_greaves",
@@ -214,8 +207,7 @@
             "enchant": 10,
             "repair": "diamond"
           },
-          "label": "naruto.armor_set.senju_tide",
-          "model_only": true
+          "label": "naruto.armor_set.senju_tide"
         }
       ]
     },
@@ -253,8 +245,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "naruto.armor_set.leaf_jonin",
-          "model_only": true
+          "label": "naruto.armor_set.leaf_jonin"
         },
         {
           "id": "leaf_flak_jacket",
@@ -275,8 +266,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "naruto.armor_set.leaf_jonin",
-          "model_only": true
+          "label": "naruto.armor_set.leaf_jonin"
         },
         {
           "id": "leaf_trousers",
@@ -297,8 +287,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "naruto.armor_set.leaf_jonin",
-          "model_only": true
+          "label": "naruto.armor_set.leaf_jonin"
         },
         {
           "id": "leaf_sandals",
@@ -319,8 +308,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "naruto.armor_set.leaf_jonin",
-          "model_only": true
+          "label": "naruto.armor_set.leaf_jonin"
         }
       ]
     },
@@ -358,8 +346,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "naruto.armor_set.anbu",
-          "model_only": true
+          "label": "naruto.armor_set.anbu"
         },
         {
           "id": "anbu_vest",
@@ -380,8 +367,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "naruto.armor_set.anbu",
-          "model_only": true
+          "label": "naruto.armor_set.anbu"
         },
         {
           "id": "anbu_trousers",
@@ -402,8 +388,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "naruto.armor_set.anbu",
-          "model_only": true
+          "label": "naruto.armor_set.anbu"
         },
         {
           "id": "anbu_sandals",
@@ -424,8 +409,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "naruto.armor_set.anbu",
-          "model_only": true
+          "label": "naruto.armor_set.anbu"
         }
       ]
     },
@@ -467,8 +451,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "naruto.armor_set.dawn_cloak",
-          "model_only": true
+          "label": "naruto.armor_set.dawn_cloak"
         },
         {
           "id": "dawn_cloak",
@@ -489,8 +472,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "naruto.armor_set.dawn_cloak",
-          "model_only": true
+          "label": "naruto.armor_set.dawn_cloak"
         },
         {
           "id": "dawn_trousers",
@@ -511,8 +493,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "naruto.armor_set.dawn_cloak",
-          "model_only": true
+          "label": "naruto.armor_set.dawn_cloak"
         },
         {
           "id": "dawn_sandals",
@@ -533,8 +514,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "naruto.armor_set.dawn_cloak",
-          "model_only": true
+          "label": "naruto.armor_set.dawn_cloak"
         }
       ]
     },
@@ -572,8 +552,7 @@
             "enchant": 10,
             "repair": "diamond"
           },
-          "label": "naruto.armor_set.iron_samurai",
-          "model_only": true
+          "label": "naruto.armor_set.iron_samurai"
         },
         {
           "id": "iron_samurai_do",
@@ -594,8 +573,7 @@
             "enchant": 10,
             "repair": "diamond"
           },
-          "label": "naruto.armor_set.iron_samurai",
-          "model_only": true
+          "label": "naruto.armor_set.iron_samurai"
         },
         {
           "id": "iron_samurai_haidate",
@@ -616,8 +594,7 @@
             "enchant": 10,
             "repair": "diamond"
           },
-          "label": "naruto.armor_set.iron_samurai",
-          "model_only": true
+          "label": "naruto.armor_set.iron_samurai"
         },
         {
           "id": "iron_samurai_suneate",
@@ -638,8 +615,7 @@
             "enchant": 10,
             "repair": "diamond"
           },
-          "label": "naruto.armor_set.iron_samurai",
-          "model_only": true
+          "label": "naruto.armor_set.iron_samurai"
         }
       ]
     },
@@ -681,8 +657,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "naruto.armor_set.village_head",
-          "model_only": true
+          "label": "naruto.armor_set.village_head"
         },
         {
           "id": "village_head_robe",
@@ -703,8 +678,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "naruto.armor_set.village_head",
-          "model_only": true
+          "label": "naruto.armor_set.village_head"
         },
         {
           "id": "village_head_trousers",
@@ -725,8 +699,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "naruto.armor_set.village_head",
-          "model_only": true
+          "label": "naruto.armor_set.village_head"
         },
         {
           "id": "village_head_sandals",
@@ -747,8 +720,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "naruto.armor_set.village_head",
-          "model_only": true
+          "label": "naruto.armor_set.village_head"
         }
       ]
     },
@@ -786,8 +758,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "jjk.armor_set.jujutsu_high",
-          "model_only": true
+          "label": "jjk.armor_set.jujutsu_high"
         },
         {
           "id": "jujutsu_high_trousers",
@@ -808,8 +779,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "jjk.armor_set.jujutsu_high",
-          "model_only": true
+          "label": "jjk.armor_set.jujutsu_high"
         },
         {
           "id": "jujutsu_high_sneakers",
@@ -830,8 +800,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "jjk.armor_set.jujutsu_high",
-          "model_only": true
+          "label": "jjk.armor_set.jujutsu_high"
         }
       ]
     },
@@ -873,8 +842,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "jjk.armor_set.blindfold_teacher",
-          "model_only": true
+          "label": "jjk.armor_set.blindfold_teacher"
         },
         {
           "id": "blindfold_teacher_coat",
@@ -895,8 +863,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "jjk.armor_set.blindfold_teacher",
-          "model_only": true
+          "label": "jjk.armor_set.blindfold_teacher"
         },
         {
           "id": "blindfold_teacher_trousers",
@@ -917,8 +884,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "jjk.armor_set.blindfold_teacher",
-          "model_only": true
+          "label": "jjk.armor_set.blindfold_teacher"
         },
         {
           "id": "blindfold_teacher_shoes",
@@ -939,8 +905,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "jjk.armor_set.blindfold_teacher",
-          "model_only": true
+          "label": "jjk.armor_set.blindfold_teacher"
         }
       ]
     },
@@ -978,8 +943,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "jjk.armor_set.white_uniform",
-          "model_only": true
+          "label": "jjk.armor_set.white_uniform"
         },
         {
           "id": "white_uniform_trousers",
@@ -1000,8 +964,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "jjk.armor_set.white_uniform",
-          "model_only": true
+          "label": "jjk.armor_set.white_uniform"
         },
         {
           "id": "white_uniform_shoes",
@@ -1022,8 +985,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "jjk.armor_set.white_uniform",
-          "model_only": true
+          "label": "jjk.armor_set.white_uniform"
         }
       ]
     },
@@ -1061,8 +1023,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "jjk.armor_set.curse_monk",
-          "model_only": true
+          "label": "jjk.armor_set.curse_monk"
         },
         {
           "id": "curse_monk_hakama",
@@ -1083,8 +1044,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "jjk.armor_set.curse_monk",
-          "model_only": true
+          "label": "jjk.armor_set.curse_monk"
         },
         {
           "id": "curse_monk_sandals",
@@ -1105,8 +1065,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "jjk.armor_set.curse_monk",
-          "model_only": true
+          "label": "jjk.armor_set.curse_monk"
         }
       ]
     },
@@ -1140,8 +1099,7 @@
             "enchant": 15,
             "repair": "netherite"
           },
-          "label": "jjk.armor_set.heian_king",
-          "model_only": true
+          "label": "jjk.armor_set.heian_king"
         },
         {
           "id": "heian_king_hakama",
@@ -1162,8 +1120,7 @@
             "enchant": 15,
             "repair": "netherite"
           },
-          "label": "jjk.armor_set.heian_king",
-          "model_only": true
+          "label": "jjk.armor_set.heian_king"
         },
         {
           "id": "heian_king_geta",
@@ -1184,8 +1141,7 @@
             "enchant": 15,
             "repair": "netherite"
           },
-          "label": "jjk.armor_set.heian_king",
-          "model_only": true
+          "label": "jjk.armor_set.heian_king"
         }
       ]
     },
@@ -1219,8 +1175,7 @@
             "enchant": 10,
             "repair": "diamond"
           },
-          "label": "fma.armor_set.hollow_armor",
-          "model_only": true
+          "label": "fma.armor_set.hollow_armor"
         },
         {
           "id": "hollow_armor_cuirass",
@@ -1241,8 +1196,7 @@
             "enchant": 10,
             "repair": "diamond"
           },
-          "label": "fma.armor_set.hollow_armor",
-          "model_only": true
+          "label": "fma.armor_set.hollow_armor"
         },
         {
           "id": "hollow_armor_cuisses",
@@ -1263,8 +1217,7 @@
             "enchant": 10,
             "repair": "diamond"
           },
-          "label": "fma.armor_set.hollow_armor",
-          "model_only": true
+          "label": "fma.armor_set.hollow_armor"
         },
         {
           "id": "hollow_armor_sabatons",
@@ -1285,8 +1238,7 @@
             "enchant": 10,
             "repair": "diamond"
           },
-          "label": "fma.armor_set.hollow_armor",
-          "model_only": true
+          "label": "fma.armor_set.hollow_armor"
         }
       ]
     },
@@ -1324,8 +1276,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "fma.armor_set.state_military",
-          "model_only": true
+          "label": "fma.armor_set.state_military"
         },
         {
           "id": "state_military_jacket",
@@ -1346,8 +1297,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "fma.armor_set.state_military",
-          "model_only": true
+          "label": "fma.armor_set.state_military"
         },
         {
           "id": "state_military_trousers",
@@ -1368,8 +1318,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "fma.armor_set.state_military",
-          "model_only": true
+          "label": "fma.armor_set.state_military"
         },
         {
           "id": "state_military_boots",
@@ -1390,8 +1339,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "fma.armor_set.state_military",
-          "model_only": true
+          "label": "fma.armor_set.state_military"
         }
       ]
     },
@@ -1429,8 +1377,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "fma.armor_set.fullmetal_coat",
-          "model_only": true
+          "label": "fma.armor_set.fullmetal_coat"
         },
         {
           "id": "fullmetal_trousers",
@@ -1451,8 +1398,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "fma.armor_set.fullmetal_coat",
-          "model_only": true
+          "label": "fma.armor_set.fullmetal_coat"
         },
         {
           "id": "fullmetal_boots",
@@ -1473,8 +1419,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "fma.armor_set.fullmetal_coat",
-          "model_only": true
+          "label": "fma.armor_set.fullmetal_coat"
         }
       ]
     },
@@ -1512,8 +1457,7 @@
             "enchant": 10,
             "repair": "diamond"
           },
-          "label": "fma.armor_set.northern_wall",
-          "model_only": true
+          "label": "fma.armor_set.northern_wall"
         },
         {
           "id": "northern_wall_greatcoat",
@@ -1534,8 +1478,7 @@
             "enchant": 10,
             "repair": "diamond"
           },
-          "label": "fma.armor_set.northern_wall",
-          "model_only": true
+          "label": "fma.armor_set.northern_wall"
         },
         {
           "id": "northern_wall_trousers",
@@ -1556,8 +1499,7 @@
             "enchant": 10,
             "repair": "diamond"
           },
-          "label": "fma.armor_set.northern_wall",
-          "model_only": true
+          "label": "fma.armor_set.northern_wall"
         },
         {
           "id": "northern_wall_boots",
@@ -1578,8 +1520,7 @@
             "enchant": 10,
             "repair": "diamond"
           },
-          "label": "fma.armor_set.northern_wall",
-          "model_only": true
+          "label": "fma.armor_set.northern_wall"
         }
       ]
     },
@@ -1617,8 +1558,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "fma.armor_set.crimson_alchemist",
-          "model_only": true
+          "label": "fma.armor_set.crimson_alchemist"
         },
         {
           "id": "crimson_alchemist_jacket",
@@ -1639,8 +1579,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "fma.armor_set.crimson_alchemist",
-          "model_only": true
+          "label": "fma.armor_set.crimson_alchemist"
         },
         {
           "id": "crimson_alchemist_trousers",
@@ -1661,8 +1600,7 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "fma.armor_set.crimson_alchemist",
-          "model_only": true
+          "label": "fma.armor_set.crimson_alchemist"
         },
         {
           "id": "crimson_alchemist_shoes",
@@ -1683,8 +1621,1814 @@
             "enchant": 15,
             "repair": "iron"
           },
-          "label": "fma.armor_set.crimson_alchemist",
-          "model_only": true
+          "label": "fma.armor_set.crimson_alchemist"
+        }
+      ]
+    },
+    {
+      "id": "shihakusho",
+      "ns": "bleach",
+      "name": "Shihakusho (Soul Reaper Uniform)",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:jump_boost",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "shihakusho_hachimaki",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "shihakusho",
+          "rarity": "uncommon",
+          "tier": {
+            "durability": 18,
+            "toughness": 0.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "bleach.armor_set.shihakusho"
+        },
+        {
+          "id": "shihakusho_kosode",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "shihakusho",
+          "rarity": "uncommon",
+          "tier": {
+            "durability": 18,
+            "toughness": 0.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "bleach.armor_set.shihakusho"
+        },
+        {
+          "id": "shihakusho_hakama",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "shihakusho",
+          "rarity": "uncommon",
+          "tier": {
+            "durability": 18,
+            "toughness": 0.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "bleach.armor_set.shihakusho"
+        },
+        {
+          "id": "shihakusho_waraji",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "shihakusho",
+          "rarity": "uncommon",
+          "tier": {
+            "durability": 18,
+            "toughness": 0.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "bleach.armor_set.shihakusho"
+        }
+      ]
+    },
+    {
+      "id": "captain_haori",
+      "ns": "bleach",
+      "name": "Captain's Haori",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:health_boost",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "captain_haori",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "captain_haori",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "bleach.armor_set.captain_haori"
+        },
+        {
+          "id": "captain_hakama",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "captain_haori",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "bleach.armor_set.captain_haori"
+        },
+        {
+          "id": "captain_tabi",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "captain_haori",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "bleach.armor_set.captain_haori"
+        }
+      ]
+    },
+    {
+      "id": "kuchiki_noble",
+      "ns": "bleach",
+      "name": "Kuchiki Clan Heirlooms",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "kenseikan",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "kuchiki_noble",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.kuchiki_noble"
+        },
+        {
+          "id": "ginpaku_kazaharu",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "kuchiki_noble",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.kuchiki_noble"
+        }
+      ]
+    },
+    {
+      "id": "tensa_zangetsu",
+      "ns": "bleach",
+      "name": "Tensa Zangetsu Bankai Coat",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 2
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "ichigo_hollow_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "tensa_zangetsu",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "bleach.armor_set.tensa_zangetsu"
+        },
+        {
+          "id": "tensa_coat",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "tensa_zangetsu",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "bleach.armor_set.tensa_zangetsu"
+        },
+        {
+          "id": "tensa_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "tensa_zangetsu",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "bleach.armor_set.tensa_zangetsu"
+        },
+        {
+          "id": "tensa_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "tensa_zangetsu",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "bleach.armor_set.tensa_zangetsu"
+        }
+      ]
+    },
+    {
+      "id": "arrancar_uniform",
+      "ns": "bleach",
+      "name": "Arrancar Uniform",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:night_vision",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "arrancar_mask_fragment",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "arrancar_uniform",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "bleach.armor_set.arrancar_uniform"
+        },
+        {
+          "id": "arrancar_jacket",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "arrancar_uniform",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "bleach.armor_set.arrancar_uniform"
+        },
+        {
+          "id": "arrancar_hakama",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "arrancar_uniform",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "bleach.armor_set.arrancar_uniform"
+        },
+        {
+          "id": "arrancar_sandals",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "arrancar_uniform",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "bleach.armor_set.arrancar_uniform"
+        }
+      ]
+    },
+    {
+      "id": "sternritter",
+      "ns": "bleach",
+      "name": "Sternritter Uniform",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:health_boost",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "sternritter_cap",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "sternritter",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "bleach.armor_set.sternritter"
+        },
+        {
+          "id": "sternritter_mantle",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "sternritter",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "bleach.armor_set.sternritter"
+        },
+        {
+          "id": "sternritter_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "sternritter",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "bleach.armor_set.sternritter"
+        },
+        {
+          "id": "sternritter_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "sternritter",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "bleach.armor_set.sternritter"
+        }
+      ]
+    },
+    {
+      "id": "quincy_cloak",
+      "ns": "bleach",
+      "name": "Quincy Uniform",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:jump_boost",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "quincy_spectacles",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "quincy_cloak",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "bleach.armor_set.quincy_cloak"
+        },
+        {
+          "id": "quincy_cape",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "quincy_cloak",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "bleach.armor_set.quincy_cloak"
+        },
+        {
+          "id": "quincy_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "quincy_cloak",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "bleach.armor_set.quincy_cloak"
+        },
+        {
+          "id": "quincy_shoes",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "quincy_cloak",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "bleach.armor_set.quincy_cloak"
+        }
+      ]
+    },
+    {
+      "id": "onmitsukido",
+      "ns": "bleach",
+      "name": "Onmitsukido Stealth Force",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:invisibility",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "onmitsukido_hood",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "onmitsukido",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "bleach.armor_set.onmitsukido"
+        },
+        {
+          "id": "onmitsukido_uniform",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "onmitsukido",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "bleach.armor_set.onmitsukido"
+        },
+        {
+          "id": "onmitsukido_leggings",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "onmitsukido",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "bleach.armor_set.onmitsukido"
+        },
+        {
+          "id": "onmitsukido_tabi",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "onmitsukido",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "bleach.armor_set.onmitsukido"
+        }
+      ]
+    },
+    {
+      "id": "urahara_shop",
+      "ns": "bleach",
+      "name": "Urahara Shop Keeper's Garb",
+      "bonus": [
+        {
+          "effect": "minecraft:luck",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "urahara_hat",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "urahara_shop",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "bleach.armor_set.urahara_shop"
+        },
+        {
+          "id": "urahara_coat",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "urahara_shop",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "bleach.armor_set.urahara_shop"
+        },
+        {
+          "id": "urahara_pants",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "urahara_shop",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "bleach.armor_set.urahara_shop"
+        },
+        {
+          "id": "urahara_geta",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "urahara_shop",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "bleach.armor_set.urahara_shop"
+        }
+      ]
+    },
+    {
+      "id": "zaraki_kenpachi",
+      "ns": "bleach",
+      "name": "Kenpachi's Battle Dress",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 2
+        },
+        {
+          "effect": "minecraft:haste",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "zaraki_bells",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "zaraki_kenpachi",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              6,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.zaraki_kenpachi"
+        },
+        {
+          "id": "zaraki_haori",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "zaraki_kenpachi",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              6,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.zaraki_kenpachi"
+        },
+        {
+          "id": "zaraki_hakama",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "zaraki_kenpachi",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              6,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.zaraki_kenpachi"
+        }
+      ]
+    },
+    {
+      "id": "vasto_lorde_form",
+      "ns": "bleach",
+      "name": "Vasto Lorde Form",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 2
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 2
+        },
+        {
+          "effect": "minecraft:regeneration",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "vasto_lorde_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "vasto_lorde_form",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              4,
+              9,
+              7,
+              4
+            ]
+          },
+          "label": "bleach.armor_set.vasto_lorde_form"
+        },
+        {
+          "id": "vasto_lorde_carapace",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "vasto_lorde_form",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              4,
+              9,
+              7,
+              4
+            ]
+          },
+          "label": "bleach.armor_set.vasto_lorde_form"
+        },
+        {
+          "id": "vasto_lorde_legs",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "vasto_lorde_form",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              4,
+              9,
+              7,
+              4
+            ]
+          },
+          "label": "bleach.armor_set.vasto_lorde_form"
+        },
+        {
+          "id": "vasto_lorde_claws",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "vasto_lorde_form",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              4,
+              9,
+              7,
+              4
+            ]
+          },
+          "label": "bleach.armor_set.vasto_lorde_form"
+        }
+      ]
+    },
+    {
+      "id": "visored",
+      "ns": "bleach",
+      "name": "Visored Hollow Mask",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "visored_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "visored",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.visored"
+        }
+      ]
+    },
+    {
+      "id": "shinji_hirako_mask",
+      "ns": "bleach",
+      "name": "Shinji Hirako's Hollow Mask",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "shinji_hirako_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "shinji_hirako_mask",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.shinji_hirako_mask"
+        }
+      ]
+    },
+    {
+      "id": "hiyori_sarugaki_mask",
+      "ns": "bleach",
+      "name": "Hiyori Sarugaki's Hollow Mask",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "hiyori_sarugaki_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "hiyori_sarugaki_mask",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.hiyori_sarugaki_mask"
+        }
+      ]
+    },
+    {
+      "id": "love_aikawa_mask",
+      "ns": "bleach",
+      "name": "Love Aikawa's Hollow Mask",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "love_aikawa_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "love_aikawa_mask",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.love_aikawa_mask"
+        }
+      ]
+    },
+    {
+      "id": "rojuro_otoribashi_mask",
+      "ns": "bleach",
+      "name": "Rōjūrō Ōtoribashi's Hollow Mask",
+      "bonus": [
+        {
+          "effect": "minecraft:night_vision",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "rojuro_otoribashi_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "rojuro_otoribashi_mask",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.rojuro_otoribashi_mask"
+        }
+      ]
+    },
+    {
+      "id": "kensei_muguruma_mask",
+      "ns": "bleach",
+      "name": "Kensei Muguruma's Hollow Mask",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "kensei_muguruma_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "kensei_muguruma_mask",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.kensei_muguruma_mask"
+        }
+      ]
+    },
+    {
+      "id": "mashiro_kuna_mask",
+      "ns": "bleach",
+      "name": "Mashiro Kuna's Hollow Mask",
+      "bonus": [
+        {
+          "effect": "minecraft:jump_boost",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "mashiro_kuna_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "mashiro_kuna_mask",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.mashiro_kuna_mask"
+        }
+      ]
+    },
+    {
+      "id": "lisa_yadomaru_mask",
+      "ns": "bleach",
+      "name": "Lisa Yadōmaru's Hollow Mask",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "lisa_yadomaru_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "lisa_yadomaru_mask",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.lisa_yadomaru_mask"
+        }
+      ]
+    },
+    {
+      "id": "hachigen_ushoda_mask",
+      "ns": "bleach",
+      "name": "Hachigen Ushōda's Hollow Mask",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "hachigen_ushoda_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "hachigen_ushoda_mask",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.hachigen_ushoda_mask"
+        }
+      ]
+    },
+    {
+      "id": "ichigo_visored_mask",
+      "ns": "bleach",
+      "name": "Ichigo's Visored Mask",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "ichigo_visored_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "ichigo_visored_mask",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.ichigo_visored_mask"
+        }
+      ]
+    },
+    {
+      "id": "starrk_mask_remnant",
+      "ns": "bleach",
+      "name": "Coyote Starrk's Mask Remnant",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "starrk_mask_remnant",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "starrk_mask_remnant",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.starrk_mask_remnant"
+        }
+      ]
+    },
+    {
+      "id": "barragan_crown",
+      "ns": "bleach",
+      "name": "Baraggan Louisenbairn's Bone Crown",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "barragan_crown",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "barragan_crown",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.barragan_crown"
+        }
+      ]
+    },
+    {
+      "id": "harribel_jaw_guard",
+      "ns": "bleach",
+      "name": "Tier Harribel's Jaw Guard",
+      "bonus": [
+        {
+          "effect": "minecraft:water_breathing",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "harribel_jaw_guard",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "harribel_jaw_guard",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.harribel_jaw_guard"
+        }
+      ]
+    },
+    {
+      "id": "ulquiorra_helmet",
+      "ns": "bleach",
+      "name": "Ulquiorra Cifer's Horned Helmet",
+      "bonus": [
+        {
+          "effect": "minecraft:night_vision",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "ulquiorra_helmet",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "ulquiorra_helmet",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.ulquiorra_helmet"
+        }
+      ]
+    },
+    {
+      "id": "nnoitra_eyepatch",
+      "ns": "bleach",
+      "name": "Nnoitra Gilga's Eyepatch and Crest",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "nnoitra_eyepatch",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "nnoitra_eyepatch",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.nnoitra_eyepatch"
+        }
+      ]
+    },
+    {
+      "id": "grimmjow_jaw",
+      "ns": "bleach",
+      "name": "Grimmjow Jaegerjaquez's Jaw Fragment",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "grimmjow_jaw",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "grimmjow_jaw",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.grimmjow_jaw"
+        }
+      ]
+    },
+    {
+      "id": "zommari_crest",
+      "ns": "bleach",
+      "name": "Zommari Rureaux's Crest",
+      "bonus": [
+        {
+          "effect": "minecraft:slow_falling",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "zommari_crest",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "zommari_crest",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.zommari_crest"
+        }
+      ]
+    },
+    {
+      "id": "szayelaporro_glasses",
+      "ns": "bleach",
+      "name": "Szayelaporro Granz's Mask Glasses",
+      "bonus": [
+        {
+          "effect": "minecraft:night_vision",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "szayelaporro_glasses",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "szayelaporro_glasses",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.szayelaporro_glasses"
+        }
+      ]
+    },
+    {
+      "id": "aaroniero_capsule",
+      "ns": "bleach",
+      "name": "Aaroniero Arruruerie's Glass Capsule",
+      "bonus": [
+        {
+          "effect": "minecraft:water_breathing",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "aaroniero_capsule",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "aaroniero_capsule",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.aaroniero_capsule"
+        }
+      ]
+    },
+    {
+      "id": "yammy_jaw",
+      "ns": "bleach",
+      "name": "Yammy Llargo's Jaw Fragment",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "yammy_jaw",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "yammy_jaw",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.yammy_jaw"
+        }
+      ]
+    },
+    {
+      "id": "nelliel_skull",
+      "ns": "bleach",
+      "name": "Nelliel Tu Odelschwanck's Ram Skull",
+      "bonus": [
+        {
+          "effect": "minecraft:regeneration",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "nelliel_skull",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "nelliel_skull",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.nelliel_skull"
+        }
+      ]
+    },
+    {
+      "id": "luppi_fragment",
+      "ns": "bleach",
+      "name": "Luppi Antenor's Mask Fragment",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "luppi_fragment",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "luppi_fragment",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              3,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "bleach.armor_set.luppi_fragment"
         }
       ]
     }

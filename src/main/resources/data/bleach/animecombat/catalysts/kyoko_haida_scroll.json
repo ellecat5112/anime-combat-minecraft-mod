@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Kyōko Haida",
+  "hint": "Holds all of Kyōko Haida. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:kyoko_haida"
+    ],
+    "abilities": [
+      "bleach:kyoko_haida/spirit_awareness",
+      "bleach:kyoko_haida/desperate_punch",
+      "bleach:kyoko_haida/psychic_power",
+      "bleach:kyoko_haida/possession"
+    ],
+    "modes": []
+  }
+}

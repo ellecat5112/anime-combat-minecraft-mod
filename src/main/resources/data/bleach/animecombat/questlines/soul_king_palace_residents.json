@@ -1,0 +1,13 @@
+{
+  "name": "Path of Soul King Palace Residents (Spirit)",
+  "description": "Every stage of Soul King Palace Residents (Spirit): Trial.",
+  "steps": [
+    "bleach:soul_king_palace_residents/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

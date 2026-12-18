@@ -1,0 +1,309 @@
+{
+  "name": "Gerard Valkyrie",
+  "description": "Gerard Valkyrie is a Quincy, one of the Wandenreich's Sternritter with the designation M: The Miracle, and part of Yhwach's elite guard: the Schutzstaffel. He is also the Soul King#Sentient Body Parts.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:gerard_valkyrie/trial",
+      "hint": "Complete the quest 'Gerard Valkyrie — Quincy Cross'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hirenkyaku",
+      "name": "Hirenkyaku",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.0
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 23.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:gerard_valkyrie/hirenkyaku",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gerard_valkyrie/trial",
+          "hint": "Complete the quest 'Gerard Valkyrie — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "heilig_pfeil",
+      "name": "Heilig Pfeil",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.0
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 23.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:gerard_valkyrie/heilig_pfeil",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gerard_valkyrie/trial",
+          "hint": "Complete the quest 'Gerard Valkyrie — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "blut_vene",
+      "name": "Blut Vene",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 30
+      },
+      "vfx": "bleach:gerard_valkyrie/blut_vene",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gerard_valkyrie/trial",
+          "hint": "Complete the quest 'Gerard Valkyrie — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "precognitive_immunity",
+      "name": "Precognitive Immunity",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:gerard_valkyrie/precognitive_immunity",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gerard_valkyrie/trial",
+          "hint": "Complete the quest 'Gerard Valkyrie — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "damage_empowerment",
+      "name": "Damage Empowerment",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:gerard_valkyrie/damage_empowerment",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gerard_valkyrie/release",
+          "hint": "Complete the quest 'Gerard Valkyrie — Spirit Weapon'."
+        }
+      ]
+    },
+    {
+      "id": "regeneration",
+      "name": "Regeneration",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40
+      },
+      "vfx": "bleach:gerard_valkyrie/regeneration",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gerard_valkyrie/release",
+          "hint": "Complete the quest 'Gerard Valkyrie — Spirit Weapon'."
+        }
+      ]
+    },
+    {
+      "id": "hope_infusion",
+      "name": "Hope Infusion",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 24.7
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 47.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:gerard_valkyrie/hope_infusion",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gerard_valkyrie/release",
+          "hint": "Complete the quest 'Gerard Valkyrie — Spirit Weapon'."
+        }
+      ]
+    },
+    {
+      "id": "damage_reflection",
+      "name": "Damage Reflection",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 24.7
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 47.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:gerard_valkyrie/damage_reflection",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gerard_valkyrie/release",
+          "hint": "Complete the quest 'Gerard Valkyrie — Spirit Weapon'."
+        }
+      ]
+    },
+    {
+      "id": "heiligen_fliegen",
+      "name": "Heiligen Fliegen",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "stamina": 33.5
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 72.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:gerard_valkyrie/heiligen_fliegen",
+      "tags": [
+        "category/final"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gerard_valkyrie/final",
+          "hint": "Complete the quest 'Gerard Valkyrie — Vollstandig'."
+        }
+      ]
+    },
+    {
+      "id": "energy_beams",
+      "name": "Energy Beams",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 72.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:gerard_valkyrie/energy_beams",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gerard_valkyrie/final",
+          "hint": "Complete the quest 'Gerard Valkyrie — Vollstandig'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

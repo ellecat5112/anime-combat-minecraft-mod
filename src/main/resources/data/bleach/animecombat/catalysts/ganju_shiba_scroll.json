@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Ganju Shiba",
+  "hint": "Holds all of Ganju Shiba. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:ganju_shiba"
+    ],
+    "abilities": [
+      "bleach:ganju_shiba/spirit_strike",
+      "bleach:ganju_shiba/reiatsu_flare",
+      "bleach:ganju_shiba/earth_magic"
+    ],
+    "modes": []
+  }
+}

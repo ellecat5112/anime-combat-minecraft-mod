@@ -1,0 +1,114 @@
+{
+  "name": "Aaroniero Arruruerie",
+  "description": "Aaroniero Arruruerie, Noveno Espada",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:aaroniero_arruruerie/trial",
+      "hint": "Complete the quest 'Aaroniero Arruruerie — Sealed'."
+    },
+    {
+      "boss": "bleach:aaroniero_arruruerie",
+      "hint": "Defeat Aaroniero Arruruerie (/function bleach:summon/aaroniero_arruruerie)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "stolen_kaien",
+      "name": "Stolen Form: Nejibana",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.4
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 10,
+        "knockback": 1.2,
+        "damage": 24,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:aaroniero_arruruerie/stolen_kaien",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:aaroniero_arruruerie/trial",
+          "hint": "Complete the quest 'Aaroniero Arruruerie — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "absorb",
+      "name": "Devour",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.4,
+        "lifesteal": 0.8,
+        "damage": 18,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:aaroniero_arruruerie/absorb",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:aaroniero_arruruerie/release",
+          "hint": "Complete the quest 'Aaroniero Arruruerie — Resurreccion'."
+        }
+      ]
+    },
+    {
+      "id": "glotoneria_mass",
+      "name": "Glotoneria: 33,650 Hollows",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1800,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:zombie",
+        "count": 5,
+        "duration": 300,
+        "health": 30
+      },
+      "vfx": "bleach:aaroniero_arruruerie/glotoneria_mass",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:aaroniero_arruruerie/release",
+          "hint": "Complete the quest 'Aaroniero Arruruerie — Resurreccion'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

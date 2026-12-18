@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Garogai",
+  "hint": "Holds all of Garogai. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:garogai"
+    ],
+    "abilities": [
+      "bleach:garogai/kushanada_chains",
+      "bleach:garogai/hellfire",
+      "bleach:garogai/arm_detachment",
+      "bleach:garogai/energy_pulse"
+    ],
+    "modes": []
+  }
+}

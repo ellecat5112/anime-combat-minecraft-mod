@@ -1,9 +1,9 @@
 {
   "layers": [
     {
-      "kind": "skin",
-      "texture": "jjk:textures/look/armor/white_uniform_trousers_0.png",
-      "inflate": 0.28,
+      "kind": "rig",
+      "rig": "jjk:rigs/armor/white_uniform_trousers_3d",
+      "texture": "jjk:textures/look/armor/white_uniform_trousers_3d.png",
       "render": "cutout"
     }
   ]

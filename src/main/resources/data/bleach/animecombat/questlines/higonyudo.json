@@ -1,0 +1,13 @@
+{
+  "name": "Path of Higonyūdō",
+  "description": "Every stage of Higonyūdō: Trial.",
+  "steps": [
+    "bleach:higonyudo/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

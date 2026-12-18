@@ -1,0 +1,14 @@
+{
+  "name": "Path of Zommari Rureaux",
+  "description": "Every stage of Zommari Rureaux: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:zommari_rureaux/trial",
+    "bleach:zommari_rureaux/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Sosuke Aizen — Hogyoku Fusion",
+  "description": "Draw out Hogyoku Fusion. Unlocks: Hogyoku: Rebirth, Kurohitsugi (Full Incantation).",
+  "requirements": {
+    "stamina": 70
+  },
+  "objectives": [
+    {
+      "id": "stat",
+      "type": "reach_stat",
+      "target": "animecombat:spirit",
+      "count": 70,
+      "description": "Reach 70 Spirit"
+    },
+    {
+      "id": "a0",
+      "type": "use_ability",
+      "target": "bleach:sosuke_aizen/kanzen_saimin",
+      "count": 16,
+      "description": "Use Kanzen Saimin: Complete Hypnosis 16 times"
+    },
+    {
+      "id": "a1",
+      "type": "use_ability",
+      "target": "bleach:sosuke_aizen/hado_99",
+      "count": 16,
+      "description": "Use Hado #99: Goryutenmetsu 16 times"
+    },
+    {
+      "id": "hunt",
+      "type": "kill_entity",
+      "target": "#bleach:enemies",
+      "count": 30,
+      "description": "Defeat 30 enemies"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 11
+    },
+    {
+      "type": "resource",
+      "resource": "animecombat:spirit"
+    }
+  ],
+  "prerequisites": [
+    "bleach:sosuke_aizen/release"
+  ]
+}

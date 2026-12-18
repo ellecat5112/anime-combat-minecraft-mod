@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Don Kanonji",
+  "hint": "Holds all of Don Kanonji. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:don_kanonji"
+    ],
+    "abilities": [
+      "bleach:don_kanonji/spirit_awareness",
+      "bleach:don_kanonji/desperate_punch"
+    ],
+    "modes": []
+  }
+}

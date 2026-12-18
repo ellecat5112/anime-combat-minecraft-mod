@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Higanbana }}",
+  "hint": "Holds all of Higanbana }}. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:higanbana"
+    ],
+    "abilities": [
+      "bleach:higanbana/spirit_strike",
+      "bleach:higanbana/reiatsu_flare",
+      "bleach:higanbana/hollow_summon",
+      "bleach:higanbana/infection_control"
+    ],
+    "modes": []
+  }
+}

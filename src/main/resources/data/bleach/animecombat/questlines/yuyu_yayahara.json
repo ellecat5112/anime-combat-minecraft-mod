@@ -1,0 +1,15 @@
+{
+  "name": "Path of Yuyu Yayahara",
+  "description": "Every stage of Yuyu Yayahara: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:yuyu_yayahara/trial",
+    "bleach:yuyu_yayahara/release",
+    "bleach:yuyu_yayahara/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

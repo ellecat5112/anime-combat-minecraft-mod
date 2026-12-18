@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Jinnai Dōko",
+  "hint": "Holds all of Jinnai Dōko. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:jinnai_doko"
+    ],
+    "abilities": [
+      "bleach:jinnai_doko/spirit_strike",
+      "bleach:jinnai_doko/reiatsu_flare"
+    ],
+    "modes": []
+  }
+}

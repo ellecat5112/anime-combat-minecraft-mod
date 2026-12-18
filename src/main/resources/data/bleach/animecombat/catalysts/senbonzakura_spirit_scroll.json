@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Senbonzakura (Spirit)",
+  "hint": "Holds all of Senbonzakura (Spirit). Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:senbonzakura_spirit"
+    ],
+    "abilities": [
+      "bleach:senbonzakura_spirit/spirit_form",
+      "bleach:senbonzakura_spirit/spirit_blade",
+      "bleach:senbonzakura_spirit/sword_manifestation"
+    ],
+    "modes": []
+  }
+}

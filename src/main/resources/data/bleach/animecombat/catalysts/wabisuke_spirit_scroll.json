@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Wabisuke (Spirit)",
+  "hint": "Holds all of Wabisuke (Spirit). Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:wabisuke_spirit"
+    ],
+    "abilities": [
+      "bleach:wabisuke_spirit/spirit_form",
+      "bleach:wabisuke_spirit/spirit_blade"
+    ],
+    "modes": []
+  }
+}

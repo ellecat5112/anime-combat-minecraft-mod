@@ -1,0 +1,14 @@
+{
+  "name": "Path of White",
+  "description": "Every stage of White: Hunt > Evolve.",
+  "steps": [
+    "bleach:white/trial",
+    "bleach:white/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

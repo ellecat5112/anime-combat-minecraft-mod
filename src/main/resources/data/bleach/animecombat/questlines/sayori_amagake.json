@@ -1,0 +1,13 @@
+{
+  "name": "Path of Sayori Amagake",
+  "description": "Every stage of Sayori Amagake: Trial.",
+  "steps": [
+    "bleach:sayori_amagake/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

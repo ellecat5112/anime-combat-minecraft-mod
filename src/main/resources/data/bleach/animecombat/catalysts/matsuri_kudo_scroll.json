@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Matsuri Kudō",
+  "hint": "Holds all of Matsuri Kudō. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:matsuri_kudo"
+    ],
+    "abilities": [
+      "bleach:matsuri_kudo/shunpo",
+      "bleach:matsuri_kudo/hado_31_shakkaho",
+      "bleach:matsuri_kudo/zanjutsu",
+      "bleach:matsuri_kudo/shikai_released_strike",
+      "bleach:matsuri_kudo/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

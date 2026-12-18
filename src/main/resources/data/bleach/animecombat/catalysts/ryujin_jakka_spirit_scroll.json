@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Ryūjin Jakka (Spirit)",
+  "hint": "Holds all of Ryūjin Jakka (Spirit). Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:ryujin_jakka_spirit"
+    ],
+    "abilities": [
+      "bleach:ryujin_jakka_spirit/spirit_form",
+      "bleach:ryujin_jakka_spirit/spirit_blade"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Path of Edrad Liones",
+  "description": "Every stage of Edrad Liones: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:edrad_liones/trial",
+    "bleach:edrad_liones/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

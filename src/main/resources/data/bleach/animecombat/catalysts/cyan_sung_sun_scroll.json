@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Cyan Sung-Sun",
+  "hint": "Holds all of Cyan Sung-Sun. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:cyan_sung_sun"
+    ],
+    "abilities": [
+      "bleach:cyan_sung_sun/sonido",
+      "bleach:cyan_sung_sun/bala",
+      "bleach:cyan_sung_sun/cero",
+      "bleach:cyan_sung_sun/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

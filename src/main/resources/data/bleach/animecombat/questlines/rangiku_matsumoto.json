@@ -1,0 +1,14 @@
+{
+  "name": "Path of Rangiku Matsumoto",
+  "description": "Every stage of Rangiku Matsumoto: Sealed > Shikai.",
+  "steps": [
+    "bleach:rangiku_matsumoto/trial",
+    "bleach:rangiku_matsumoto/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

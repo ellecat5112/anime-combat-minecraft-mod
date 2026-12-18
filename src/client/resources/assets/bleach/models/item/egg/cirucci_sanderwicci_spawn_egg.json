@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bleach:item/egg/cirucci_sanderwicci_spawn_egg"
+  }
+}

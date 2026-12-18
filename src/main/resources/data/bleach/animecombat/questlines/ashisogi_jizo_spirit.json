@@ -1,0 +1,13 @@
+{
+  "name": "Path of Ashisogi Jizō (Spirit)",
+  "description": "Every stage of Ashisogi Jizō (Spirit): Trial.",
+  "steps": [
+    "bleach:ashisogi_jizo_spirit/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

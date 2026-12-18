@@ -1,0 +1,116 @@
+{
+  "name": "Rangiku Matsumoto",
+  "description": "Rangiku Matsumoto, Lieutenant of the 10th Division",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:rangiku_matsumoto/trial",
+      "hint": "Complete the quest 'Rangiku Matsumoto — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shunpo",
+      "name": "Shunpo",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 11.5
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 10,
+        "radius": 0,
+        "damage": 10,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:rangiku_matsumoto/shunpo",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:rangiku_matsumoto/trial",
+          "hint": "Complete the quest 'Rangiku Matsumoto — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "growl",
+      "name": "Growl, Haineko",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 11.5
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 80,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "slowness:3:1",
+        "damage": 10,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:rangiku_matsumoto/growl",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:rangiku_matsumoto/release",
+          "hint": "Complete the quest 'Rangiku Matsumoto — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "nekogami",
+      "name": "Haineko: Ash Cyclone",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 660,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 20,
+        "radius": 5,
+        "duration": 60,
+        "pull": 0.4,
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:rangiku_matsumoto/nekogami",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:rangiku_matsumoto/release",
+          "hint": "Complete the quest 'Rangiku Matsumoto — Shikai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

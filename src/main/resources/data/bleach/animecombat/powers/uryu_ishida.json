@@ -1,0 +1,200 @@
+{
+  "name": "Uryu Ishida",
+  "description": "Uryu Ishida, the Last Quincy",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/quincy",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:uryu_ishida/trial",
+      "hint": "Complete the quest 'Uryu Ishida — Quincy Cross'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hirenkyaku",
+      "name": "Hirenkyaku",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 30
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:uryu_ishida/hirenkyaku",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:uryu_ishida/trial",
+          "hint": "Complete the quest 'Uryu Ishida — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "heilig_pfeil",
+      "name": "Heilig Pfeil",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 13.6
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 40,
+        "damage": 16,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:uryu_ishida/heilig_pfeil",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:uryu_ishida/trial",
+          "hint": "Complete the quest 'Uryu Ishida — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "licht_regen",
+      "name": "Licht Regen",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 12.2
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 10,
+        "spread": 26,
+        "range": 34,
+        "knockback": 0.6,
+        "damage": 12,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:uryu_ishida/licht_regen",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:uryu_ishida/release",
+          "hint": "Complete the quest 'Uryu Ishida — Ginrei Kojaku'."
+        }
+      ]
+    },
+    {
+      "id": "seele_schneider",
+      "name": "Seele Schneider",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 18.5
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 30,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:uryu_ishida/seele_schneider",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:uryu_ishida/release",
+          "hint": "Complete the quest 'Uryu Ishida — Ginrei Kojaku'."
+        }
+      ]
+    },
+    {
+      "id": "sprenger",
+      "name": "Sprenger",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 22.0
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 6,
+        "knockback": 0.8,
+        "explode": 2,
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:uryu_ishida/sprenger",
+      "tags": [
+        "category/final"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:uryu_ishida/final",
+          "hint": "Complete the quest 'Uryu Ishida — Letzt Stil'."
+        }
+      ]
+    },
+    {
+      "id": "letzt_shot",
+      "name": "Letzt Stil: Arrow of Light",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 60,
+        "width": 1.6,
+        "pierce": 1,
+        "damage": 85,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:uryu_ishida/letzt_shot",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:uryu_ishida/final",
+          "hint": "Complete the quest 'Uryu Ishida — Letzt Stil'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

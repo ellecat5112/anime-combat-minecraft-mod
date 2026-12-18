@@ -1,0 +1,14 @@
+{
+  "name": "Path of Moe Shishigawara",
+  "description": "Every stage of Moe Shishigawara: Base > Fullbring.",
+  "steps": [
+    "bleach:moe_shishigawara/trial",
+    "bleach:moe_shishigawara/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

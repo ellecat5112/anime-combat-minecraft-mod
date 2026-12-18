@@ -1,0 +1,23 @@
+{
+  "name": "Soul Scroll: Kōga Kuchiki",
+  "hint": "Holds all of Kōga Kuchiki. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:koga_kuchiki"
+    ],
+    "abilities": [
+      "bleach:koga_kuchiki/shunpo",
+      "bleach:koga_kuchiki/hado_31_shakkaho",
+      "bleach:koga_kuchiki/zanjutsu",
+      "bleach:koga_kuchiki/spiritual_threads",
+      "bleach:koga_kuchiki/illusions",
+      "bleach:koga_kuchiki/shikai_released_strike",
+      "bleach:koga_kuchiki/bankai_released_strike"
+    ],
+    "modes": []
+  }
+}

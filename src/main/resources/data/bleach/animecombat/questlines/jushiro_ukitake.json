@@ -1,0 +1,14 @@
+{
+  "name": "Path of Jushiro Ukitake",
+  "description": "Every stage of Jushiro Ukitake: Sealed > Shikai.",
+  "steps": [
+    "bleach:jushiro_ukitake/trial",
+    "bleach:jushiro_ukitake/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Path of Reiichi Ōshima",
+  "description": "Every stage of Reiichi Ōshima: Trial.",
+  "steps": [
+    "bleach:reiichi_oshima/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

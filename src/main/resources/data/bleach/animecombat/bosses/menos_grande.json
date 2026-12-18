@@ -1,0 +1,12 @@
+{
+  "name": "Menos Grande",
+  "description": "The powers of the Menos Grande, a Hollow.",
+  "entity": "bleach:menos_grande",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

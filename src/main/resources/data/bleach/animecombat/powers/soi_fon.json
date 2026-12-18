@@ -1,0 +1,202 @@
+{
+  "name": "Soi Fon",
+  "description": "Soi Fon, Captain of the 2nd Division",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:soi_fon/trial",
+      "hint": "Complete the quest 'Soi Fon — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shunpo",
+      "name": "Onmitsukido Shunpo",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.9
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 14,
+        "radius": 0,
+        "behind": 1,
+        "damage": 14,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:soi_fon/shunpo",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:soi_fon/trial",
+          "hint": "Complete the quest 'Soi Fon — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "hakuda_combo",
+      "name": "Hakuda: Sting Combo",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 10.8
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 6,
+        "spread": 10,
+        "range": 5,
+        "knockback": 0.6,
+        "damage": 8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:soi_fon/hakuda_combo",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:soi_fon/trial",
+          "hint": "Complete the quest 'Soi Fon — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "nigeki_kessatsu",
+      "name": "Nigeki Kessatsu",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 29.0
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "chance": 0.3,
+        "crit": 4,
+        "knockback": 0.8,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:soi_fon/nigeki_kessatsu",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:soi_fon/release",
+          "hint": "Complete the quest 'Soi Fon — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "homonka",
+      "name": "Homonka",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 12.2
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:mark",
+      "params": {
+        "range": 28,
+        "duration": 200,
+        "count": 1,
+        "spread": 10,
+        "effects": "glowing:15:0",
+        "damage": 12,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:soi_fon/homonka",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:soi_fon/release",
+          "hint": "Complete the quest 'Soi Fon — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "shunko_soi",
+      "name": "Shunko",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:12:2,strength:12:1"
+      },
+      "vfx": "bleach:soi_fon/shunko_soi",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:soi_fon/release",
+          "hint": "Complete the quest 'Soi Fon — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "jakuho_raikoben",
+      "name": "Jakuho Raikoben",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50.0,
+        "mode": 50
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 40,
+        "radius": 7,
+        "launch": 0.5,
+        "explode": 5,
+        "damage": 120,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:soi_fon/jakuho_raikoben",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:soi_fon/final",
+          "hint": "Complete the quest 'Soi Fon — Bankai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

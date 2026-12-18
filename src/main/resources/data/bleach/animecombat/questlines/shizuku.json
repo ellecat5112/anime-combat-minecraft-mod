@@ -1,0 +1,14 @@
+{
+  "name": "Path of Shizuku",
+  "description": "Every stage of Shizuku: Hunt > Evolve.",
+  "steps": [
+    "bleach:shizuku/trial",
+    "bleach:shizuku/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

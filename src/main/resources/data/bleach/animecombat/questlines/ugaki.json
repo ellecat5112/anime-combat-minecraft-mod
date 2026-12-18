@@ -1,0 +1,13 @@
+{
+  "name": "Path of Ugaki",
+  "description": "Every stage of Ugaki: Trial.",
+  "steps": [
+    "bleach:ugaki/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

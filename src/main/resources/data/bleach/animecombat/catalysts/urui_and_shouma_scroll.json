@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Urui and Shouma",
+  "hint": "Holds all of Urui and Shouma. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:urui_and_shouma"
+    ],
+    "abilities": [
+      "bleach:urui_and_shouma/shunpo",
+      "bleach:urui_and_shouma/hado_31_shakkaho",
+      "bleach:urui_and_shouma/zanjutsu"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,5561 @@
+{
+  "_comment": "Evolving Bleach weapons: stage order, stats, and the ability that unlocks each stage for players. Character mobs release at mob_health.",
+  "weapons": {
+    "bleach:zangetsu": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Zangetsu (Sealed)",
+          "damage": 7,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Zangetsu (Shikai)",
+          "damage": 11,
+          "speed": -2.9,
+          "reach": 0.75,
+          "mob_health": 0.7,
+          "shout": "Slay, Zangetsu! Getsuga Tensho!",
+          "rarity": "rare",
+          "ability": "bleach:ichigo_kurosaki/getsuga_tensho"
+        },
+        {
+          "id": "bankai",
+          "name": "Tensa Zangetsu (Bankai)",
+          "damage": 13,
+          "speed": -1.6,
+          "reach": 0.5,
+          "mob_health": 0.35,
+          "shout": "Ban... kai! Tensa Zangetsu!",
+          "rarity": "epic",
+          "ability": "bleach:ichigo_kurosaki/tensa_speed"
+        }
+      ]
+    },
+    "bleach:white_zangetsu": {
+      "stages": [
+        {
+          "id": "shikai",
+          "name": "White Zangetsu",
+          "damage": 11,
+          "speed": -2.8,
+          "reach": 0.75,
+          "mob_health": 1.0,
+          "rarity": "rare"
+        },
+        {
+          "id": "bankai",
+          "name": "White Tensa Zangetsu (Bankai)",
+          "damage": 14,
+          "speed": -1.6,
+          "reach": 0.5,
+          "mob_health": 0.45,
+          "shout": "Bankai! Hah, King, watch this!",
+          "rarity": "epic",
+          "ability": "bleach:hollow_ichigo/cero"
+        }
+      ]
+    },
+    "bleach:sode_no_shirayuki": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Sode no Shirayuki (Sealed)",
+          "damage": 6,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Sode no Shirayuki (Shikai)",
+          "damage": 9,
+          "speed": -2.2,
+          "reach": 0.25,
+          "mob_health": 0.7,
+          "shout": "Dance, Sode no Shirayuki!",
+          "rarity": "rare",
+          "ability": "bleach:rukia_kuchiki/tsukishiro"
+        },
+        {
+          "id": "bankai",
+          "name": "Hakka no Togame (Bankai)",
+          "damage": 12,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.35,
+          "shout": "Bankai. Hakka no Togame.",
+          "rarity": "epic",
+          "ability": "bleach:rukia_kuchiki/absolute_zero"
+        }
+      ]
+    },
+    "bleach:zabimaru": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Zabimaru (Sealed)",
+          "damage": 7,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Zabimaru (Shikai)",
+          "damage": 9,
+          "speed": -2.7,
+          "reach": 2.5,
+          "mob_health": 0.7,
+          "shout": "Roar, Zabimaru!",
+          "rarity": "rare",
+          "ability": "bleach:renji_abarai/higa_zekko"
+        },
+        {
+          "id": "bankai",
+          "name": "Soo Zabimaru (Bankai)",
+          "damage": 13,
+          "speed": -3.0,
+          "reach": 3.5,
+          "mob_health": 0.35,
+          "shout": "Bankai! Soo Zabimaru!",
+          "rarity": "epic",
+          "ability": "bleach:renji_abarai/hikotsu_taiho"
+        }
+      ]
+    },
+    "bleach:senbonzakura": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Senbonzakura (Sealed)",
+          "damage": 7,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Senbonzakura (Shikai)",
+          "damage": 9,
+          "speed": -2.0,
+          "reach": 3.0,
+          "mob_health": 0.7,
+          "shout": "Scatter, Senbonzakura.",
+          "rarity": "rare",
+          "ability": "bleach:byakuya_kuchiki/scatter"
+        },
+        {
+          "id": "bankai",
+          "name": "Senbonzakura Kageyoshi (Bankai)",
+          "damage": 13,
+          "speed": -1.8,
+          "reach": 3.0,
+          "mob_health": 0.35,
+          "shout": "Bankai. Senbonzakura Kageyoshi.",
+          "rarity": "epic",
+          "ability": "bleach:byakuya_kuchiki/kageyoshi"
+        }
+      ]
+    },
+    "bleach:hyorinmaru": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Hyorinmaru (Sealed)",
+          "damage": 7,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Hyorinmaru (Shikai)",
+          "damage": 9,
+          "speed": -2.4,
+          "reach": 2.0,
+          "mob_health": 0.7,
+          "shout": "Reign over the frosted heavens, Hyorinmaru!",
+          "rarity": "rare",
+          "ability": "bleach:toshiro_hitsugaya/ice_dragon"
+        },
+        {
+          "id": "bankai",
+          "name": "Daiguren Hyorinmaru (Bankai)",
+          "damage": 13,
+          "speed": -2.2,
+          "reach": 2.0,
+          "mob_health": 0.35,
+          "shout": "Bankai! Daiguren Hyorinmaru!",
+          "rarity": "epic",
+          "ability": "bleach:toshiro_hitsugaya/hyoten_hyakkaso"
+        }
+      ]
+    },
+    "bleach:nozarashi": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Nozarashi (Sealed)",
+          "damage": 9,
+          "speed": -2.6,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Nozarashi (Shikai)",
+          "damage": 15,
+          "speed": -3.1,
+          "reach": 1.0,
+          "mob_health": 0.6,
+          "shout": "Drink, Nozarashi!",
+          "rarity": "rare",
+          "ability": "bleach:kenpachi_zaraki/drink_nozarashi"
+        },
+        {
+          "id": "bankai",
+          "name": "Kenpachi's Bankai",
+          "damage": 19,
+          "speed": -3.0,
+          "reach": 1.0,
+          "mob_health": 0.3,
+          "shout": "BANKAI!!",
+          "rarity": "epic",
+          "ability": "bleach:kenpachi_zaraki/kenpachi_bankai"
+        }
+      ]
+    },
+    "bleach:ryujin_jakka": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Ryujin Jakka (Sealed)",
+          "damage": 8,
+          "speed": -2.6,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Ryujin Jakka (Shikai)",
+          "damage": 13,
+          "speed": -2.4,
+          "reach": 0.5,
+          "mob_health": 0.7,
+          "shout": "All things in creation, turn to ash. Ryujin Jakka!",
+          "rarity": "rare",
+          "ability": "bleach:genryusai_yamamoto/jokaku_enjo"
+        },
+        {
+          "id": "bankai",
+          "name": "Zanka no Tachi (Bankai)",
+          "damage": 20,
+          "speed": -2.0,
+          "reach": 0.0,
+          "mob_health": 0.35,
+          "shout": "Bankai. Zanka no Tachi.",
+          "rarity": "epic",
+          "ability": "bleach:genryusai_yamamoto/kyokujitsujin"
+        }
+      ]
+    },
+    "bleach:suzumebachi": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Suzumebachi (Sealed)",
+          "damage": 5,
+          "speed": -1.8,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Suzumebachi (Shikai)",
+          "damage": 7,
+          "speed": -0.8,
+          "reach": -0.5,
+          "mob_health": 0.7,
+          "shout": "Sting all enemies to death, Suzumebachi!",
+          "rarity": "rare",
+          "ability": "bleach:soi_fon/nigeki_kessatsu"
+        },
+        {
+          "id": "bankai",
+          "name": "Jakuho Raikoben (Bankai)",
+          "damage": 12,
+          "speed": -3.4,
+          "reach": 0.0,
+          "mob_health": 0.35,
+          "shout": "Bankai. Jakuho Raikoben.",
+          "rarity": "epic",
+          "ability": "bleach:soi_fon/jakuho_raikoben"
+        }
+      ]
+    },
+    "bleach:shinso": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Shinso (Sealed)",
+          "damage": 6,
+          "speed": -2.0,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Shinso (Shikai)",
+          "damage": 8,
+          "speed": -2.4,
+          "reach": 4.0,
+          "mob_health": 0.7,
+          "shout": "Shoot to kill, Shinso.",
+          "rarity": "rare",
+          "ability": "bleach:gin_ichimaru/ikorose"
+        },
+        {
+          "id": "bankai",
+          "name": "Kamishini no Yari (Bankai)",
+          "damage": 12,
+          "speed": -2.6,
+          "reach": 6.0,
+          "mob_health": 0.35,
+          "shout": "Bankai. Kamishini no Yari.",
+          "rarity": "epic",
+          "ability": "bleach:gin_ichimaru/kamishini_no_yari"
+        }
+      ]
+    },
+    "bleach:kyoka_suigetsu": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Kyoka Suigetsu (Sealed)",
+          "damage": 8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Kyoka Suigetsu (Shikai)",
+          "damage": 11,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.7,
+          "shout": "Shatter, Kyoka Suigetsu.",
+          "rarity": "rare",
+          "ability": "bleach:sosuke_aizen/kanzen_saimin"
+        },
+        {
+          "id": "hogyoku",
+          "name": "Kyoka Suigetsu (Hogyoku Fusion)",
+          "damage": 16,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "The Hogyoku answers my will.",
+          "rarity": "epic",
+          "ability": "bleach:sosuke_aizen/hogyoku_rebirth"
+        }
+      ]
+    },
+    "bleach:minazuki": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Minazuki (Sealed)",
+          "damage": 7,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Minazuki (Shikai)",
+          "damage": 8,
+          "speed": -2.4,
+          "reach": 0.5,
+          "mob_health": 0.7,
+          "shout": "Minazuki.",
+          "rarity": "rare",
+          "ability": "bleach:retsu_unohana/minazuki_flight"
+        },
+        {
+          "id": "bankai",
+          "name": "Minazuki (Bankai)",
+          "damage": 15,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.35,
+          "shout": "Bankai. Minazuki.",
+          "rarity": "epic",
+          "ability": "bleach:retsu_unohana/first_kenpachi"
+        }
+      ]
+    },
+    "bleach:tenken": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Tenken (Sealed)",
+          "damage": 9,
+          "speed": -2.8,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Tenken (Shikai)",
+          "damage": 12,
+          "speed": -3.0,
+          "reach": 2.0,
+          "mob_health": 0.7,
+          "shout": "Roar, Tenken!",
+          "rarity": "rare",
+          "ability": "bleach:sajin_komamura/tenken_slash"
+        },
+        {
+          "id": "bankai",
+          "name": "Kokujo Tengen Myo'o (Bankai)",
+          "damage": 17,
+          "speed": -3.3,
+          "reach": 3.0,
+          "mob_health": 0.35,
+          "shout": "Bankai! Kokujo Tengen Myo'o!",
+          "rarity": "epic",
+          "ability": "bleach:sajin_komamura/kokujo"
+        }
+      ]
+    },
+    "bleach:katen_kyokotsu": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Katen Kyokotsu (Sealed)",
+          "damage": 8,
+          "speed": -2.2,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Katen Kyokotsu (Shikai)",
+          "damage": 11,
+          "speed": -2.0,
+          "reach": 0.5,
+          "mob_health": 0.7,
+          "shout": "When the flower winds are violent, when the flower gods roar... Katen Kyokotsu.",
+          "rarity": "rare",
+          "ability": "bleach:shunsui_kyoraku/bushogoma"
+        },
+        {
+          "id": "bankai",
+          "name": "Katen Kyokotsu: Karamatsu Shinju (Bankai)",
+          "damage": 15,
+          "speed": -2.0,
+          "reach": 0.5,
+          "mob_health": 0.35,
+          "shout": "Bankai. Katen Kyokotsu: Karamatsu Shinju.",
+          "rarity": "epic",
+          "ability": "bleach:shunsui_kyoraku/karamatsu_shinju"
+        }
+      ]
+    },
+    "bleach:sogyo_no_kotowari": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Sogyo no Kotowari (Sealed)",
+          "damage": 7,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Sogyo no Kotowari (Shikai)",
+          "damage": 10,
+          "speed": -2.0,
+          "reach": 0.5,
+          "mob_health": 0.6,
+          "shout": "All waves, rise now and become my shield. Sogyo no Kotowari!",
+          "rarity": "rare",
+          "ability": "bleach:jushiro_ukitake/absorb"
+        }
+      ]
+    },
+    "bleach:ashisogi_jizo": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Ashisogi Jizo (Sealed)",
+          "damage": 6,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Ashisogi Jizo (Shikai)",
+          "damage": 9,
+          "speed": -2.6,
+          "reach": 1.0,
+          "mob_health": 0.7,
+          "shout": "Rip, Ashisogi Jizo.",
+          "rarity": "rare",
+          "ability": "bleach:mayuri_kurotsuchi/rip"
+        },
+        {
+          "id": "bankai",
+          "name": "Konjiki Ashisogi Jizo (Bankai)",
+          "damage": 13,
+          "speed": -2.8,
+          "reach": 1.5,
+          "mob_health": 0.35,
+          "shout": "Bankai. Konjiki Ashisogi Jizo.",
+          "rarity": "epic",
+          "ability": "bleach:mayuri_kurotsuchi/konjiki"
+        }
+      ]
+    },
+    "bleach:suzumushi": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Suzumushi (Sealed)",
+          "damage": 7,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Suzumushi (Shikai)",
+          "damage": 9,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.7,
+          "shout": "Cry, Suzumushi.",
+          "rarity": "rare",
+          "ability": "bleach:kaname_tosen/cry"
+        },
+        {
+          "id": "bankai",
+          "name": "Suzumushi Tsuishiki: Enma Korogi (Bankai)",
+          "damage": 13,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.35,
+          "shout": "Bankai. Suzumushi Tsuishiki: Enma Korogi.",
+          "rarity": "epic",
+          "ability": "bleach:kaname_tosen/enma_korogi"
+        }
+      ]
+    },
+    "bleach:hozukimaru": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Hozukimaru (Sealed)",
+          "damage": 7,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Hozukimaru (Shikai)",
+          "damage": 10,
+          "speed": -2.6,
+          "reach": 2.0,
+          "mob_health": 0.7,
+          "shout": "Extend, Hozukimaru!",
+          "rarity": "rare",
+          "ability": "bleach:ikkaku_madarame/three_section"
+        },
+        {
+          "id": "bankai",
+          "name": "Ryumon Hozukimaru (Bankai)",
+          "damage": 15,
+          "speed": -3.1,
+          "reach": 2.0,
+          "mob_health": 0.35,
+          "shout": "Bankai! Ryumon Hozukimaru!",
+          "rarity": "epic",
+          "ability": "bleach:ikkaku_madarame/ryumon"
+        }
+      ]
+    },
+    "bleach:ruriiro_kujaku": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Fuji Kujaku (Sealed)",
+          "damage": 6,
+          "speed": -2.2,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Fuji Kujaku (Shikai)",
+          "damage": 8,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.7,
+          "shout": "Bloom, Fuji Kujaku.",
+          "rarity": "rare",
+          "ability": "bleach:yumichika_ayasegawa/fuji_kujaku"
+        },
+        {
+          "id": "true",
+          "name": "Ruri'iro Kujaku (True Shikai)",
+          "damage": 11,
+          "speed": -2.2,
+          "reach": 1.5,
+          "mob_health": 0.35,
+          "shout": "Bloom, Ruri'iro Kujaku.",
+          "rarity": "epic",
+          "ability": "bleach:yumichika_ayasegawa/kujaku_vines"
+        }
+      ]
+    },
+    "bleach:haineko": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Haineko (Sealed)",
+          "damage": 6,
+          "speed": -2.2,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Haineko (Shikai)",
+          "damage": 9,
+          "speed": -2.0,
+          "reach": 2.5,
+          "mob_health": 0.6,
+          "shout": "Growl, Haineko.",
+          "rarity": "rare",
+          "ability": "bleach:rangiku_matsumoto/growl"
+        }
+      ]
+    },
+    "bleach:tobiume": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Tobiume (Sealed)",
+          "damage": 6,
+          "speed": -2.2,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Tobiume (Shikai)",
+          "damage": 8,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.6,
+          "shout": "Snap, Tobiume!",
+          "rarity": "rare",
+          "ability": "bleach:momo_hinamori/snap"
+        }
+      ]
+    },
+    "bleach:wabisuke": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Wabisuke (Sealed)",
+          "damage": 6,
+          "speed": -2.2,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Wabisuke (Shikai)",
+          "damage": 8,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.6,
+          "shout": "Raise your head, Wabisuke.",
+          "rarity": "rare",
+          "ability": "bleach:izuru_kira/raise_head"
+        }
+      ]
+    },
+    "bleach:kazeshini": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Kazeshini (Sealed)",
+          "damage": 7,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Kazeshini (Shikai)",
+          "damage": 9,
+          "speed": -2.2,
+          "reach": 2.5,
+          "mob_health": 0.7,
+          "shout": "Reap, Kazeshini.",
+          "rarity": "rare",
+          "ability": "bleach:shuhei_hisagi/reap"
+        },
+        {
+          "id": "bankai",
+          "name": "Fushi (Bankai)",
+          "damage": 13,
+          "speed": -2.6,
+          "reach": 3.0,
+          "mob_health": 0.35,
+          "shout": "Bankai. Fushi.",
+          "rarity": "epic",
+          "ability": "bleach:shuhei_hisagi/fushi"
+        }
+      ]
+    },
+    "bleach:sakanade": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Sakanade (Sealed)",
+          "damage": 7,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Sakanade (Shikai)",
+          "damage": 10,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.6,
+          "shout": "Collapse, Sakanade.",
+          "rarity": "rare",
+          "ability": "bleach:shinji_hirako/collapse"
+        }
+      ]
+    },
+    "bleach:benihime": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Benihime (Sealed Cane)",
+          "damage": 6,
+          "speed": -2.2,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Benihime (Shikai)",
+          "damage": 10,
+          "speed": -2.0,
+          "reach": 0.5,
+          "mob_health": 0.7,
+          "shout": "Awaken, Benihime.",
+          "rarity": "rare",
+          "ability": "bleach:kisuke_urahara/nake"
+        },
+        {
+          "id": "bankai",
+          "name": "Kannonbiraki Benihime Aratame (Bankai)",
+          "damage": 14,
+          "speed": -2.0,
+          "reach": 0.5,
+          "mob_health": 0.35,
+          "shout": "Bankai. Kannonbiraki Benihime Aratame.",
+          "rarity": "epic",
+          "ability": "bleach:kisuke_urahara/aratame"
+        }
+      ]
+    },
+    "bleach:kojaku": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 4,
+          "speed": -1.0,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "ginrei",
+          "name": "Ginrei Kojaku",
+          "damage": 7,
+          "speed": -1.0,
+          "reach": 0.0,
+          "mob_health": 0.7,
+          "shout": "Ginrei Kojaku.",
+          "rarity": "rare",
+          "ability": "bleach:uryu_ishida/licht_regen"
+        },
+        {
+          "id": "letzt",
+          "name": "Letzt Stil",
+          "damage": 11,
+          "speed": -0.8,
+          "reach": 0.0,
+          "mob_health": 0.35,
+          "shout": "Letzt Stil!",
+          "rarity": "epic",
+          "ability": "bleach:uryu_ishida/sprenger"
+        }
+      ]
+    },
+    "bleach:almighty_blade": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Sword of the Almighty",
+          "damage": 10,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "almighty",
+          "name": "The Almighty",
+          "damage": 18,
+          "speed": -2.0,
+          "reach": 1.5,
+          "mob_health": 0.5,
+          "shout": "I see it. The Almighty.",
+          "rarity": "epic",
+          "ability": "bleach:yhwach/auswahlen"
+        }
+      ]
+    },
+    "bleach:pantera": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Pantera (Sealed)",
+          "damage": 8,
+          "speed": -2.2,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Pantera (Resurreccion)",
+          "damage": 12,
+          "speed": -0.8,
+          "reach": -0.5,
+          "mob_health": 0.5,
+          "shout": "Grind, Pantera!",
+          "rarity": "epic",
+          "ability": "bleach:grimmjow_jaegerjaquez/garra"
+        }
+      ]
+    },
+    "bleach:murcielago": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Murcielago (Sealed)",
+          "damage": 8,
+          "speed": -2.2,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Lanza del Relampago (Resurreccion)",
+          "damage": 12,
+          "speed": -2.4,
+          "reach": 1.5,
+          "mob_health": 0.6,
+          "shout": "Enclose, Murcielago.",
+          "rarity": "rare",
+          "ability": "bleach:ulquiorra_cifer/lanza"
+        },
+        {
+          "id": "segunda",
+          "name": "Murcielago (Segunda Etapa)",
+          "damage": 16,
+          "speed": -2.2,
+          "reach": 2.0,
+          "mob_health": 0.3,
+          "shout": "Resurreccion: Segunda Etapa.",
+          "rarity": "epic",
+          "ability": "bleach:ulquiorra_cifer/segunda_etapa"
+        }
+      ]
+    },
+    "bleach:santa_teresa": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Santa Teresa (Sealed)",
+          "damage": 11,
+          "speed": -3.0,
+          "reach": 1.5,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Santa Teresa (Resurreccion)",
+          "damage": 15,
+          "speed": -2.8,
+          "reach": 2.0,
+          "mob_health": 0.5,
+          "shout": "Pray, Santa Teresa.",
+          "rarity": "epic",
+          "ability": "bleach:nnoitra_gilga/six_arms"
+        }
+      ]
+    },
+    "bleach:los_lobos": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Los Lobos (Sealed)",
+          "damage": 8,
+          "speed": -2.2,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Los Lobos (Resurreccion)",
+          "damage": 12,
+          "speed": -1.0,
+          "reach": 0.0,
+          "mob_health": 0.5,
+          "shout": "Kick about, Los Lobos.",
+          "rarity": "epic",
+          "ability": "bleach:coyote_starrk/cero_starrk"
+        }
+      ]
+    },
+    "bleach:arrogante": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Arrogante (Sealed)",
+          "damage": 11,
+          "speed": -3.0,
+          "reach": 1.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Gran Caida (Resurreccion)",
+          "damage": 15,
+          "speed": -3.0,
+          "reach": 1.0,
+          "mob_health": 0.5,
+          "shout": "Rot, Arrogante.",
+          "rarity": "epic",
+          "ability": "bleach:baraggan_louisenbairn/respira"
+        }
+      ]
+    },
+    "bleach:tiburon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Tiburon (Sealed)",
+          "damage": 9,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Tiburon (Resurreccion)",
+          "damage": 13,
+          "speed": -2.6,
+          "reach": 1.0,
+          "mob_health": 0.5,
+          "shout": "Destroy, Tiburon.",
+          "rarity": "epic",
+          "ability": "bleach:tier_harribel/cascada"
+        }
+      ]
+    },
+    "bleach:fornicaras": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Fornicaras (Sealed)",
+          "damage": 7,
+          "speed": -2.2,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Fornicaras (Resurreccion)",
+          "damage": 10,
+          "speed": -2.0,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Sip, Fornicaras.",
+          "rarity": "epic",
+          "ability": "bleach:szayelaporro_granz/voodoo_doll"
+        }
+      ]
+    },
+    "bleach:brujeria": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Brujeria (Sealed)",
+          "damage": 7,
+          "speed": -2.2,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Brujeria (Resurreccion)",
+          "damage": 10,
+          "speed": -2.2,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Sing, Brujeria.",
+          "rarity": "epic",
+          "ability": "bleach:zommari_rureaux/amor"
+        }
+      ]
+    },
+    "bleach:glotoneria": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Glotoneria (Sealed)",
+          "damage": 7,
+          "speed": -2.2,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Glotoneria (Resurreccion)",
+          "damage": 11,
+          "speed": -2.6,
+          "reach": 1.0,
+          "mob_health": 0.5,
+          "shout": "Devour, Glotoneria.",
+          "rarity": "epic",
+          "ability": "bleach:aaroniero_arruruerie/absorb"
+        }
+      ]
+    },
+    "bleach:ira": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Ira (Sealed)",
+          "damage": 10,
+          "speed": -2.8,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Ira (Resurreccion)",
+          "damage": 17,
+          "speed": -3.2,
+          "reach": 1.0,
+          "mob_health": 0.5,
+          "shout": "Enrage, Ira!",
+          "rarity": "epic",
+          "ability": "bleach:yammy_llargo/rage_stomp"
+        }
+      ]
+    },
+    "bleach:asauchi": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Asauchi",
+          "damage": 6,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Asauchi (Shikai)",
+          "damage": 8,
+          "speed": -2.4,
+          "reach": 0.5,
+          "mob_health": 0.5,
+          "shout": "Awaken!",
+          "rarity": "uncommon"
+        }
+      ]
+    },
+    "bleach:numeros_blade": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Numeros Blade",
+          "damage": 7,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        }
+      ]
+    },
+    "bleach:abirama_redder_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Águila (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Águila (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Águila (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:abirama_redder/flight"
+        }
+      ]
+    },
+    "bleach:aisslinger_wernarr_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Aisslinger Wernarr's Weapon (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Aisslinger Wernarr's Weapon (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Aisslinger Wernarr's Weapon (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:aisslinger_wernarr/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:akon_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Akon's Weapon (Sealed)",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Akon's Weapon (Shikai)",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Akon's Weapon (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:akon/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:akon/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:aldegor_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Jabalí (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Jabalí (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Jabalí (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:aldegor/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:algora_lallau_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Unnamned dual axes",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Unnamned dual axes!",
+          "rarity": "rare",
+          "ability": "bleach:algora_lallau/spirit_weapon_released_strike"
+        }
+      ]
+    },
+    "bleach:aoga_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Aoga's Weapon (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Aoga's Weapon (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Aoga's Weapon (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:aoga/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 13.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:aoga/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:arturo_plateado_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Fénix (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Fénix (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Fénix (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:arturo_plateado/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:asguiaro_ebern_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Asguiaro Ebern's Weapon (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Asguiaro Ebern's Weapon (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Asguiaro Ebern's Weapon (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:asguiaro_ebern/reishi_cannons"
+        }
+      ]
+    },
+    "bleach:askin_nakk_le_vaar_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Heilig Bogen",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Heilig Bogen!",
+          "rarity": "rare",
+          "ability": "bleach:askin_nakk_le_vaar/healing_factor"
+        },
+        {
+          "id": "vollstandig",
+          "name": "Hasshein (Vollstandig)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Hasshein (Vollstandig)!",
+          "rarity": "epic",
+          "ability": "bleach:askin_nakk_le_vaar/flight"
+        }
+      ]
+    },
+    "bleach:asuka_katakura_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Katakage (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Katakage (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Katakage (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:asuka_katakura/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Achieved (Bankai)",
+          "damage": 13.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:asuka_katakura/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:atau_rindo_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Atau Rindō's Weapon (Sealed)",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Atau Rindō's Weapon (Shikai)",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Atau Rindō's Weapon (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:atau_rindo/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:atau_rindo/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:bg9_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Reishi Minigun",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Reishi Minigun!",
+          "rarity": "rare",
+          "ability": "bleach:bg9/reishi_minigun"
+        },
+        {
+          "id": "vollstandig",
+          "name": "Unknown}} (Vollstandig)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Unknown}} (Vollstandig)!",
+          "rarity": "epic",
+          "ability": "bleach:bg9/vollstandig_released_strike"
+        }
+      ]
+    },
+    "bleach:bambietta_basterbine_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Reishi Sword",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Reishi Sword!",
+          "rarity": "rare",
+          "ability": "bleach:bambietta_basterbine/reishi_sword"
+        },
+        {
+          "id": "vollstandig",
+          "name": "Zofiel (Vollstandig)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Zofiel (Vollstandig)!",
+          "rarity": "epic",
+          "ability": "bleach:bambietta_basterbine/flight"
+        }
+      ]
+    },
+    "bleach:bazz_b_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Heilig Bogen",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Heilig Bogen!",
+          "rarity": "rare",
+          "ability": "bleach:bazz_b/spirit_weapon_released_strike"
+        },
+        {
+          "id": "vollstandig",
+          "name": "Unknown}} (Vollstandig)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Unknown}} (Vollstandig)!",
+          "rarity": "epic",
+          "ability": "bleach:bazz_b/flight"
+        }
+      ]
+    },
+    "bleach:berenice_gabrielli_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Berenice Gabrielli's Weapon",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Berenice Gabrielli's Weapon!",
+          "rarity": "rare",
+          "ability": "bleach:berenice_gabrielli/spirit_weapon_released_strike"
+        }
+      ]
+    },
+    "bleach:candice_catnipp_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Heilig Bogen",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Heilig Bogen!",
+          "rarity": "rare",
+          "ability": "bleach:candice_catnipp/lightning_jump"
+        },
+        {
+          "id": "vollstandig",
+          "name": "Barbarriel (Vollstandig)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Barbarriel (Vollstandig)!",
+          "rarity": "epic",
+          "ability": "bleach:candice_catnipp/flight"
+        }
+      ]
+    },
+    "bleach:cang_du_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Reishi Claws",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Reishi Claws!",
+          "rarity": "rare",
+          "ability": "bleach:cang_du/reishi_claws"
+        },
+        {
+          "id": "vollstandig",
+          "name": "Unknown}} (Vollstandig)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Unknown}} (Vollstandig)!",
+          "rarity": "epic",
+          "ability": "bleach:cang_du/vollstandig_released_strike"
+        }
+      ]
+    },
+    "bleach:charlotte_chuhlhourne_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Reina De Rosas (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Reina De Rosas (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Reina De Rosas (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:charlotte_chuhlhourne/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:choe_neng_poww_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Calderón (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Calderón (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Calderón (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:choe_neng_poww/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:chojiro_sasakibe_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Gonryōmaru (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Gonryōmaru (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Gonryōmaru (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:chojiro_sasakibe/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Kōkō Gonryō Rikyū (Bankai)",
+          "damage": 13.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Kōkō Gonryō Rikyū (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:chojiro_sasakibe/lightning_infusion"
+        }
+      ]
+    },
+    "bleach:cien_granz_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Fornicarás (Sealed)",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Fornicarás (Resurreccion)",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Fornicarás (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:cien_granz/carbon_copy"
+        }
+      ]
+    },
+    "bleach:cirucci_sanderwicci_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Golondrina (Sealed)",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Golondrina (Resurreccion)",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Golondrina (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:cirucci_sanderwicci/body_alteration"
+        }
+      ]
+    },
+    "bleach:cloning_arrancar_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Dientes (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Dientes (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Dientes (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:cloning_arrancar/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:cyan_sung_sun_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Anaconda (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Anaconda (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Anaconda (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:cyan_sung_sun/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:demoura_zodd_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Demoura Zodd's Weapon (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Demoura Zodd's Weapon (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Demoura Zodd's Weapon (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:demoura_zodd/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:di_roy_rinker_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Di Roy Rinker's Weapon (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Di Roy Rinker's Weapon (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Di Roy Rinker's Weapon (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:di_roy_rinker/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:dondochakka_birstanne_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Dondochakka Birstanne's Weapon (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Dondochakka Birstanne's Weapon (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Dondochakka Birstanne's Weapon (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:dondochakka_birstanne/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:dordoni_alessandro_del_socaccio_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Giralda (Sealed)",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Giralda (Resurreccion)",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Giralda (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:dordoni_alessandro_del_socaccio/cyclones"
+        }
+      ]
+    },
+    "bleach:driscoll_berci_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Reishi Tekkō",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Reishi Tekkō!",
+          "rarity": "rare",
+          "ability": "bleach:driscoll_berci/reishi_tekko"
+        }
+      ]
+    },
+    "bleach:edrad_liones_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Volcánica (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Volcánica (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Volcánica (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:edrad_liones/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:emilou_apacci_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Cierva (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Cierva (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Cierva (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:emilou_apacci/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:findorr_calius_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Pinza Aguda (Sealed)",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Pinza Aguda (Resurreccion)",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Pinza Aguda (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:findorr_calius/crushing_water_sphere"
+        }
+      ]
+    },
+    "bleach:franceska_mila_rose_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Leona (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Leona (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Leona (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:franceska_mila_rose/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:fujimaru_kudo_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Ryūjōmaru (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Ryūjōmaru (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Ryūjōmaru (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:fujimaru_kudo/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Kokyū Ryūjōmaru (Bankai)",
+          "damage": 13.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Kokyū Ryūjōmaru (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:fujimaru_kudo/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:gantenbainne_mosqueda_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Dragra (Sealed)",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Dragra (Resurreccion)",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Dragra (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:gantenbainne_mosqueda/energy_blast"
+        }
+      ]
+    },
+    "bleach:genji_isawa_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Genji Isawa's Weapon (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Genji Isawa's Weapon (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Genji Isawa's Weapon (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:genji_isawa/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 13.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:genji_isawa/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:genshiro_okikiba_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Genshirō Okikiba's Weapon (Sealed)",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Genshirō Okikiba's Weapon (Shikai)",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Genshirō Okikiba's Weapon (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:genshiro_okikiba/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:genshiro_okikiba/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:gerard_valkyrie_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Hoffnung",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Hoffnung!",
+          "rarity": "rare",
+          "ability": "bleach:gerard_valkyrie/damage_empowerment"
+        },
+        {
+          "id": "vollstandig",
+          "name": "Aschtonig (Vollstandig)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Aschtonig (Vollstandig)!",
+          "rarity": "epic",
+          "ability": "bleach:gerard_valkyrie/heiligen_fliegen"
+        }
+      ]
+    },
+    "bleach:ggio_vega_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Tigre Estoque (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Tigre Estoque (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Tigre Estoque (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:ggio_vega/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:giriko_kutsuzawa_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Time Tells No Lies (Dormant)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "fullbring",
+          "name": "Time Tells No Lies (Fullbring)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Time Tells No Lies (Fullbring)!",
+          "rarity": "rare",
+          "ability": "bleach:giriko_kutsuzawa/number_attack"
+        }
+      ]
+    },
+    "bleach:giselle_gewelle_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Heilig Bogen",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Heilig Bogen!",
+          "rarity": "rare",
+          "ability": "bleach:giselle_gewelle/healing"
+        },
+        {
+          "id": "vollstandig",
+          "name": "Azhalbiora (Vollstandig)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Azhalbiora (Vollstandig)!",
+          "rarity": "epic",
+          "ability": "bleach:giselle_gewelle/vollstandig_released_strike"
+        }
+      ]
+    },
+    "bleach:grand_fisher_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Grand Fisher's Weapon (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Grand Fisher's Weapon (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Grand Fisher's Weapon (Resurreccion)!",
+          "rarity": "rare"
+        }
+      ]
+    },
+    "bleach:gremmy_thoumeaux_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Gremmy Thoumeaux's Weapon",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Gremmy Thoumeaux's Weapon!",
+          "rarity": "rare",
+          "ability": "bleach:gremmy_thoumeaux/life_creation"
+        }
+      ]
+    },
+    "bleach:guenael_lee_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Reishi Dagger",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Reishi Dagger!",
+          "rarity": "rare",
+          "ability": "bleach:guenael_lee/reishi_dagger"
+        }
+      ]
+    },
+    "bleach:hammerhead_arrancar_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Hammerhead Arrancar's Weapon (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Hammerhead Arrancar's Weapon (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Hammerhead Arrancar's Weapon (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:hammerhead_arrancar/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:hanataro_yamada_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Hisagomaru (Sealed)",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Hisagomaru (Shikai)",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Hisagomaru (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:hanataro_yamada/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:hanataro_yamada/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:hidetomo_kajomaru_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Hidetomo Kajōmaru's Weapon (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Hidetomo Kajōmaru's Weapon (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Hidetomo Kajōmaru's Weapon (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:hidetomo_kajomaru/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Achieved (Bankai)",
+          "damage": 13.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:hidetomo_kajomaru/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:hiyori_sarugaki_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Kubikiri Orochi (Sealed)",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Kubikiri Orochi (Shikai)",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Kubikiri Orochi (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:hiyori_sarugaki/hollow_mask"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:hiyori_sarugaki/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:huburt_alexander_kleich_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Huburt Alexander Kleich's Weapon",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Huburt Alexander Kleich's Weapon!",
+          "rarity": "rare",
+          "ability": "bleach:huburt_alexander_kleich/reishi_saber"
+        }
+      ]
+    },
+    "bleach:ichibe_e_hyosube_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Ichimonji (Sealed)",
+          "damage": 11.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Ichimonji (Shikai)",
+          "damage": 17.7,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Ichimonji (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:ichibe_e_hyosube/power_absorption_immunity"
+        }
+      ]
+    },
+    "bleach:ichika_abarai_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Ichika Abarai's Weapon (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Ichika Abarai's Weapon (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Ichika Abarai's Weapon (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:ichika_abarai/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 13.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:ichika_abarai/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:isane_kotetsu_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Itegumo (Sealed)",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Itegumo (Shikai)",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Itegumo (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:isane_kotetsu/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Revealed (Bankai)",
+          "damage": 22.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Revealed (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:isane_kotetsu/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:isshin_kurosaki_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Engetsu (Sealed)",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Engetsu (Shikai)",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Engetsu (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:isshin_kurosaki/blood_flame_attack"
+        }
+      ]
+    },
+    "bleach:isuzu_ise_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Shinken Hakkyōken (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Shinken Hakkyōken (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Shinken Hakkyōken (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:isuzu_ise/shikai_released_strike"
+        }
+      ]
+    },
+    "bleach:izumi_ishida_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Izumi Ishida's Weapon",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Izumi Ishida's Weapon!",
+          "rarity": "rare",
+          "ability": "bleach:izumi_ishida/spirit_weapon_released_strike"
+        }
+      ]
+    },
+    "bleach:jackie_tristan_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Dirty Boots (Dormant)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "fullbring",
+          "name": "Dirty Boots (Fullbring)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Dirty Boots (Fullbring)!",
+          "rarity": "rare",
+          "ability": "bleach:jackie_tristan/fullbring_released_strike"
+        }
+      ]
+    },
+    "bleach:james_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "James's Weapon",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: James's Weapon!",
+          "rarity": "rare",
+          "ability": "bleach:james/immortality"
+        }
+      ]
+    },
+    "bleach:jerome_guizbatt_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Jerome Guizbatt's Weapon",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Jerome Guizbatt's Weapon!",
+          "rarity": "rare",
+          "ability": "bleach:jerome_guizbatt/spirit_weapon_released_strike"
+        }
+      ]
+    },
+    "bleach:jirobo_ikkanzaka_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Tsunzakigarasu (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Tsunzakigarasu (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Tsunzakigarasu (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:jirobo_ikkanzaka/blade_recreation"
+        }
+      ]
+    },
+    "bleach:johann_seydlitz_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Johann Seydlitz's Weapon",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Johann Seydlitz's Weapon!",
+          "rarity": "rare",
+          "ability": "bleach:johann_seydlitz/reishi_pistols"
+        }
+      ]
+    },
+    "bleach:jugram_haschwalth_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Freund Schild",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Freund Schild!",
+          "rarity": "rare",
+          "ability": "bleach:jugram_haschwalth/misfortune_absorption"
+        }
+      ]
+    },
+    "bleach:kageroza_inaba_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Raikū (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Raikū (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Raikū (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:kageroza_inaba/clones"
+        }
+      ]
+    },
+    "bleach:kaien_shiba_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Nejibana (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Nejibana (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Nejibana (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:kaien_shiba/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Achieved (Bankai)",
+          "damage": 13.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:kaien_shiba/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:kanae_katagiri_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Reishi Bow",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Reishi Bow!",
+          "rarity": "rare",
+          "ability": "bleach:kanae_katagiri/spirit_weapon_released_strike"
+        }
+      ]
+    },
+    "bleach:kazui_kurosaki_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Kazui Kurosaki's Weapon (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Kazui Kurosaki's Weapon (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Kazui Kurosaki's Weapon (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:kazui_kurosaki/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 13.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:kazui_kurosaki/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:kenpachi_kuruyashiki_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Gagaku Kairō (Sealed)",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Gagaku Kairō (Shikai)",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Gagaku Kairō (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:kenpachi_kuruyashiki/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Gagaku Kairō (Bankai)",
+          "damage": 22.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Gagaku Kairō (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:kenpachi_kuruyashiki/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:kensei_muguruma_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Tachikaze (Sealed)",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Tachikaze (Shikai)",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Tachikaze (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:kensei_muguruma/air_blades"
+        },
+        {
+          "id": "bankai",
+          "name": "Tekken Tachikaze (Bankai)",
+          "damage": 22.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Tekken Tachikaze (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:kensei_muguruma/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:kirio_hikifune_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Not Revealed (Sealed)",
+          "damage": 11.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Not Revealed (Shikai)",
+          "damage": 17.7,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Not Revealed (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:kirio_hikifune/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Revealed (Bankai)",
+          "damage": 24.2,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Revealed (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:kirio_hikifune/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:kiyone_kotetsu_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Kiyone Kotetsu's Weapon (Sealed)",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Kiyone Kotetsu's Weapon (Shikai)",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Kiyone Kotetsu's Weapon (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:kiyone_kotetsu/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:kiyone_kotetsu/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:kukkapuro_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Kukkapūro's Weapon (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Kukkapūro's Weapon (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Kukkapūro's Weapon (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:kukkapuro/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:kuon_hoshimura_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Not Revealed (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Not Revealed (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Not Revealed (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:kuon_hoshimura/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 13.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:kuon_hoshimura/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:koga_kuchiki_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Muramasa (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Muramasa (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Muramasa (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:koga_kuchiki/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Mukōjōchū Muramasa (Bankai)",
+          "damage": 13.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Mukōjōchū Muramasa (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:koga_kuchiki/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:kugo_ginjo_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Cross of Scaffold (Dormant)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "fullbring",
+          "name": "Cross of Scaffold (Fullbring)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Cross of Scaffold (Fullbring)!",
+          "rarity": "rare",
+          "ability": "bleach:kugo_ginjo/energy_blade"
+        }
+      ]
+    },
+    "bleach:lille_barro_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Diagramm",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Diagramm!",
+          "rarity": "rare",
+          "ability": "bleach:lille_barro/intangibility"
+        },
+        {
+          "id": "vollstandig",
+          "name": "Jilliel (Vollstandig)",
+          "damage": 22.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Jilliel (Vollstandig)!",
+          "rarity": "epic",
+          "ability": "bleach:lille_barro/flight"
+        }
+      ]
+    },
+    "bleach:liltotto_lamperd_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Heilig Bogen",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Heilig Bogen!",
+          "rarity": "rare",
+          "ability": "bleach:liltotto_lamperd/spirit_weapon_released_strike"
+        },
+        {
+          "id": "vollstandig",
+          "name": "Gagael (Vollstandig)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Gagael (Vollstandig)!",
+          "rarity": "epic",
+          "ability": "bleach:liltotto_lamperd/flight"
+        }
+      ]
+    },
+    "bleach:lilynette_gingerbuck_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Los Lobos (Sealed)",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Los Lobos (Resurreccion)",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Los Lobos (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:lilynette_gingerbuck/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:lisa_yadomaru_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Haguro Tonbo (Sealed)",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Haguro Tonbo (Shikai)",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Haguro Tonbo (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:lisa_yadomaru/hollow_mask"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Revealed (Bankai)",
+          "damage": 22.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Revealed (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:lisa_yadomaru/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:loly_aivirrne_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Escolopendra (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Escolopendra (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Escolopendra (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:loly_aivirrne/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:love_aikawa_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Tengumaru (Sealed)",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Tengumaru (Shikai)",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Tengumaru (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:love_aikawa/hollow_mask"
+        }
+      ]
+    },
+    "bleach:loyd_lloyd_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Loyd Lloyd's Weapon",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Loyd Lloyd's Weapon!",
+          "rarity": "rare",
+          "ability": "bleach:loyd_lloyd/spirit_weapon_released_strike"
+        }
+      ]
+    },
+    "bleach:luders_friegen_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Luders Friegen's Weapon (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Luders Friegen's Weapon (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Luders Friegen's Weapon (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:luders_friegen/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:lumina_and_verona_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Lumina and Verona's Weapon (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Lumina and Verona's Weapon (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Lumina and Verona's Weapon (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:lumina_and_verona/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:luppi_antenor_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Trepadora (Sealed)",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Trepadora (Resurreccion)",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Trepadora (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:luppi_antenor/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:maiko_tokishima_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Not Revealed (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Not Revealed (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Not Revealed (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:maiko_tokishima/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 13.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:maiko_tokishima/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:maki_ichinose_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Nijigasumi (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Nijigasumi (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Nijigasumi (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:maki_ichinose/invisibility"
+        }
+      ]
+    },
+    "bleach:makizo_aramaki_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Makizō Aramaki's Weapon (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Makizō Aramaki's Weapon (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Makizō Aramaki's Weapon (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:makizo_aramaki/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 13.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:makizo_aramaki/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:makoto_kibune_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Reppū (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Reppū (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Reppū (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:makoto_kibune/shikai_released_strike"
+        }
+      ]
+    },
+    "bleach:marechiyo_omaeda_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Gegetsuburi (Sealed)",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Gegetsuburi (Shikai)",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Gegetsuburi (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:marechiyo_omaeda/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:marechiyo_omaeda/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:masaki_kurosaki_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Heilig Bogen",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Heilig Bogen!",
+          "rarity": "rare",
+          "ability": "bleach:masaki_kurosaki/spirit_weapon_released_strike"
+        }
+      ]
+    },
+    "bleach:masayoshi_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Masayoshi's Weapon (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Masayoshi's Weapon (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Masayoshi's Weapon (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:masayoshi/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Achieved (Bankai)",
+          "damage": 13.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:masayoshi/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:mashiro_kuna_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Mashiro Kuna's Weapon (Sealed)",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Mashiro Kuna's Weapon (Shikai)",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Mashiro Kuna's Weapon (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:mashiro_kuna/hollow_mask"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:mashiro_kuna/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:mask_de_masculine_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Mask De Masculine's Weapon",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Mask De Masculine's Weapon!",
+          "rarity": "rare",
+          "ability": "bleach:mask_de_masculine/life_link"
+        }
+      ]
+    },
+    "bleach:matsuri_kudo_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Kotōmaru (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Kotōmaru (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Kotōmaru (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:matsuri_kudo/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Ryūkyū Kotōmaru (Bankai)",
+          "damage": 13.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Ryūkyū Kotōmaru (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:matsuri_kudo/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:medazeppi_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Medazeppi's Weapon (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Medazeppi's Weapon (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Medazeppi's Weapon (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:medazeppi/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:meninas_mcallon_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Heilig Bogen",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Heilig Bogen!",
+          "rarity": "rare",
+          "ability": "bleach:meninas_mcallon/spirit_weapon_released_strike"
+        },
+        {
+          "id": "vollstandig",
+          "name": "Pornipora (Vollstandig)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Pornipora (Vollstandig)!",
+          "rarity": "epic",
+          "ability": "bleach:meninas_mcallon/flight"
+        }
+      ]
+    },
+    "bleach:menis_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Erizo (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Erizo (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Erizo (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:menis/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:menoly_mallia_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Menoly Mallia's Weapon (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Menoly Mallia's Weapon (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Menoly Mallia's Weapon (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:menoly_mallia/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:miscellaneous_quincy_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Marcel Halpmann's Weapon",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Marcel Halpmann's Weapon!",
+          "rarity": "rare",
+          "ability": "bleach:miscellaneous_quincy/spirit_weapon_released_strike"
+        }
+      ]
+    },
+    "bleach:moe_shishigawara_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Jackpot Knuckle (Dormant)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "fullbring",
+          "name": "Jackpot Knuckle (Fullbring)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Jackpot Knuckle (Fullbring)!",
+          "rarity": "rare",
+          "ability": "bleach:moe_shishigawara/fullbring_released_strike"
+        }
+      ]
+    },
+    "bleach:nanana_najahkoop_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Heilig Bogen",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Heilig Bogen!",
+          "rarity": "rare",
+          "ability": "bleach:nanana_najahkoop/flight"
+        }
+      ]
+    },
+    "bleach:nakeem_grindina_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Nakeem Grindina's Weapon (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Nakeem Grindina's Weapon (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Nakeem Grindina's Weapon (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:nakeem_grindina/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:naru_jurinna_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Not Revealed (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Not Revealed (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Not Revealed (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:naru_jurinna/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 13.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:naru_jurinna/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:nelliel_tu_odelschwanck_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Gamuza (Sealed)",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Gamuza (Resurreccion)",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Gamuza (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:nelliel_tu_odelschwanck/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:nianzol_weizol_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Nianzol Weizol's Weapon",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Nianzol Weizol's Weapon!",
+          "rarity": "rare",
+          "ability": "bleach:nianzol_weizol/spirit_weapon_released_strike"
+        }
+      ]
+    },
+    "bleach:nikita_deslock_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Unnamed Rifle",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Unnamed Rifle!",
+          "rarity": "rare",
+          "ability": "bleach:nikita_deslock/reishi_rifle"
+        }
+      ]
+    },
+    "bleach:nirgge_parduoc_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Mamut (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Mamut (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Mamut (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:nirgge_parduoc/extendable_trunk"
+        }
+      ]
+    },
+    "bleach:nozomi_kujo_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Arazome Shigure (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Arazome Shigure (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Arazome Shigure (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:nozomi_kujo/shikai_released_strike"
+        }
+      ]
+    },
+    "bleach:patros_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Gerifalte (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Gerifalte (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Gerifalte (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:patros/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:pepe_waccabrada_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Heilig Bogen",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Heilig Bogen!",
+          "rarity": "rare",
+          "ability": "bleach:pepe_waccabrada/spirit_weapon_released_strike"
+        },
+        {
+          "id": "vollstandig",
+          "name": "Gudoero (Vollstandig)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Gudoero (Vollstandig)!",
+          "rarity": "epic",
+          "ability": "bleach:pepe_waccabrada/flight"
+        }
+      ]
+    },
+    "bleach:pernida_parnkgjas_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 11.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Heilig Bogen",
+          "damage": 17.7,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Heilig Bogen!",
+          "rarity": "rare",
+          "ability": "bleach:pernida_parnkgjas/evolution_governance"
+        }
+      ]
+    },
+    "bleach:pesche_guatiche_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Última (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Última (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Última (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:pesche_guatiche/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:player_character_bleach_online_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Male Spirit Blade's Weapon",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Male Spirit Blade's Weapon!",
+          "rarity": "rare",
+          "ability": "bleach:player_character_bleach_online/spirit_weapon_released_strike"
+        }
+      ]
+    },
+    "bleach:picaro_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Langosta Migratoria (Sealed)",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Langosta Migratoria (Resurreccion)",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Langosta Migratoria (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:picaro/razor_winds"
+        }
+      ]
+    },
+    "bleach:quilge_opie_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Reishi Sword",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Reishi Sword!",
+          "rarity": "rare",
+          "ability": "bleach:quilge_opie/reishi_sword"
+        },
+        {
+          "id": "vollstandig",
+          "name": "Piskiel (Vollstandig)",
+          "damage": 22.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Piskiel (Vollstandig)!",
+          "rarity": "epic",
+          "ability": "bleach:quilge_opie/flight"
+        }
+      ]
+    },
+    "bleach:riku_togakushi_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Shunjin (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Shunjin (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Shunjin (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:riku_togakushi/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Achieved (Bankai)",
+          "damage": 13.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:riku_togakushi/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:riruka_dokugamine_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Dollhouse (Dormant)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "fullbring",
+          "name": "Dollhouse (Fullbring)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Dollhouse (Fullbring)!",
+          "rarity": "rare",
+          "ability": "bleach:riruka_dokugamine/human_container"
+        }
+      ]
+    },
+    "bleach:robert_accutrone_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Reishi Pistol",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Reishi Pistol!",
+          "rarity": "rare",
+          "ability": "bleach:robert_accutrone/reishi_pistol"
+        },
+        {
+          "id": "vollstandig",
+          "name": "Grimaniel (Vollstandig)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Grimaniel (Vollstandig)!",
+          "rarity": "epic",
+          "ability": "bleach:robert_accutrone/flight"
+        }
+      ]
+    },
+    "bleach:roka_paramia_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Not Revealed (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Not Revealed (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Not Revealed (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:roka_paramia/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:royd_lloyd_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Reishi Sword",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Reishi Sword!",
+          "rarity": "rare",
+          "ability": "bleach:royd_lloyd/reishi_sword"
+        }
+      ]
+    },
+    "bleach:rudbornn_chelute_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Árbol (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Árbol (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Árbol (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:rudbornn_chelute/calavera_wall"
+        }
+      ]
+    },
+    "bleach:rusaburo_enkogawa_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Daichimaru (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Daichimaru (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Daichimaru (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:rusaburo_enkogawa/shikai_released_strike"
+        }
+      ]
+    },
+    "bleach:ryuken_ishida_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Heilig Bogen",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Heilig Bogen!",
+          "rarity": "rare",
+          "ability": "bleach:ryuken_ishida/spirit_weapon_released_strike"
+        }
+      ]
+    },
+    "bleach:ryusei_kenzaki_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Benishidare (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Benishidare (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Benishidare (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:ryusei_kenzaki/shikai_released_strike"
+        }
+      ]
+    },
+    "bleach:rojuro_otoribashi_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Kinshara (Sealed)",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Kinshara (Shikai)",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Kinshara (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:rojuro_otoribashi/hollow_mask"
+        },
+        {
+          "id": "bankai",
+          "name": "Kinshara Butōdan (Bankai)",
+          "damage": 22.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Kinshara Butōdan (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:rojuro_otoribashi/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:seigen_suzunami_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Shiden (Sealed)",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Shiden (Shikai)",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Shiden (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:seigen_suzunami/cero"
+        }
+      ]
+    },
+    "bleach:senjumaru_shutara_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Shigarami (Sealed)",
+          "damage": 11.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Shigarami (Shikai)",
+          "damage": 17.7,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Shigarami (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:senjumaru_shutara/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Shatatsu Karagara Shigarami no Tsuji (Bankai)",
+          "damage": 24.2,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Shatatsu Karagara Shigarami no Tsuji (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:senjumaru_shutara/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:senna_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Mirokumaru (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Mirokumaru (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Mirokumaru (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:senna/shikai_released_strike"
+        }
+      ]
+    },
+    "bleach:sentaro_kotsubaki_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Sentarō Kotsubaki's Weapon (Sealed)",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Sentarō Kotsubaki's Weapon (Shikai)",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Sentarō Kotsubaki's Weapon (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:sentaro_kotsubaki/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:sentaro_kotsubaki/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:shawlong_koufang_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Tijereta (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Tijereta (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Tijereta (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:shawlong_koufang/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:shaz_domino_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Reishi Knives",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Reishi Knives!",
+          "rarity": "rare",
+          "ability": "bleach:shaz_domino/reishi_knives"
+        }
+      ]
+    },
+    "bleach:shirin_migishima_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Shingetsu (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Shingetsu (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Shingetsu (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:shirin_migishima/replicated_abilities"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 13.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:shirin_migishima/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:shukuro_tsukishima_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Book of the End (Dormant)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "fullbring",
+          "name": "Book of the End (Fullbring)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Book of the End (Fullbring)!",
+          "rarity": "rare",
+          "ability": "bleach:shukuro_tsukishima/insert_presence"
+        }
+      ]
+    },
+    "bleach:shusuke_amagai_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Raika (Sealed)",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Raika (Shikai)",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Raika (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:shusuke_amagai/fireball"
+        },
+        {
+          "id": "bankai",
+          "name": "Raika Gōen Kaku (Bankai)",
+          "damage": 22.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Raika Gōen Kaku (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:shusuke_amagai/flamethrower"
+        }
+      ]
+    },
+    "bleach:sui_feng_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Suzumebachi (Sealed)",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Suzumebachi (Shikai)",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Suzumebachi (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:sui_feng/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Jakuhō Raikōben (Bankai)",
+          "damage": 22.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Jakuhō Raikōben (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:sui_feng/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:sojiro_kusaka_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Hyōrinmaru (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Hyōrinmaru (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Hyōrinmaru (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:sojiro_kusaka/shikai_released_strike"
+        }
+      ]
+    },
+    "bleach:soken_ishida_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Reishi Bow",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Reishi Bow!",
+          "rarity": "rare",
+          "ability": "bleach:soken_ishida/spirit_weapon_released_strike"
+        }
+      ]
+    },
+    "bleach:soya_azashiro_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Sōya Azashiro's Weapon (Sealed)",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Sōya Azashiro's Weapon (Shikai)",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Sōya Azashiro's Weapon (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:soya_azashiro/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Urozakuro (Bankai)",
+          "damage": 22.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Urozakuro (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:soya_azashiro/environmental_control"
+        }
+      ]
+    },
+    "bleach:taketsuna_gori_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Mogaribue (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Mogaribue (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Mogaribue (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:taketsuna_gori/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 13.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:taketsuna_gori/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:tatsufusa_enjoji_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Hōzan (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Hōzan (Shikai)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Hōzan (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:tatsufusa_enjoji/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 15.2,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:tatsufusa_enjoji/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:tenjiro_kirinji_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Kinpika (Sealed)",
+          "damage": 11.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Kinpika (Shikai)",
+          "damage": 17.7,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Kinpika (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:tenjiro_kirinji/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Revealed (Bankai)",
+          "damage": 24.2,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Revealed (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:tenjiro_kirinji/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:tesra_lindocruz_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Verruga (Sealed)",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Verruga (Resurreccion)",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Verruga (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:tesra_lindocruz/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:tetsuzaemon_iba_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Tetsuzaemon Iba's Weapon (Sealed)",
+          "damage": 10.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Tetsuzaemon Iba's Weapon (Shikai)",
+          "damage": 16.4,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Tetsuzaemon Iba's Weapon (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:tetsuzaemon_iba/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Revealed (Bankai)",
+          "damage": 22.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Revealed (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:tetsuzaemon_iba/energy_release"
+        }
+      ]
+    },
+    "bleach:tokinada_tsunayashiro_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Tokinada Tsunayashiro's Weapon (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Tokinada Tsunayashiro's Weapon (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Tokinada Tsunayashiro's Weapon (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:tokinada_tsunayashiro/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Achieved (Bankai)",
+          "damage": 13.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:tokinada_tsunayashiro/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:wonderweiss_margela_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Extinguir (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Extinguir (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Extinguir (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:wonderweiss_margela/ryujin_jakka_seal"
+        }
+      ]
+    },
+    "bleach:yachiru_kusajishi_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Sanpo Kenjū (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Sanpo Kenjū (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Sanpo Kenjū (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:yachiru_kusajishi/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 13.4,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:yachiru_kusajishi/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:yasochika_iemura_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Yasochika Iemura's Weapon (Sealed)",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Yasochika Iemura's Weapon (Shikai)",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Yasochika Iemura's Weapon (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:yasochika_iemura/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:yasochika_iemura/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:yin_and_yang_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Yin: Unnamed (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Yin: Unnamed (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Yin: Unnamed (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:yin_and_yang/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:yukio_hans_vorarlberna_weapon": {
+      "stages": [
+        {
+          "id": "base",
+          "name": "Invaders Must Die (Dormant)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "fullbring",
+          "name": "Invaders Must Die (Fullbring)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Invaders Must Die (Fullbring)!",
+          "rarity": "rare",
+          "ability": "bleach:yukio_hans_vorarlberna/sealing"
+        }
+      ]
+    },
+    "bleach:yuyu_yayahara_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Yuyu Yayahara's Weapon (Sealed)",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Yuyu Yayahara's Weapon (Shikai)",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Yuyu Yayahara's Weapon (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:yuyu_yayahara/ursine_manifestation"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:yuyu_yayahara/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:yylfordt_granz_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Del Toro (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "resurreccion",
+          "name": "Del Toro (Resurreccion)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Del Toro (Resurreccion)!",
+          "rarity": "rare",
+          "ability": "bleach:yylfordt_granz/resurreccion_released_strike"
+        }
+      ]
+    },
+    "bleach:zangetsu_quincy_powers_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Zangetsu's Weapon",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Zangetsu's Weapon!",
+          "rarity": "rare",
+          "ability": "bleach:zangetsu_quincy_powers/spirit_weapon_released_strike"
+        }
+      ]
+    },
+    "bleach:zennosuke_kurumadani_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Tsuchinamazu (Sealed)",
+          "damage": 7.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Tsuchinamazu (Shikai)",
+          "damage": 11.2,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Tsuchinamazu (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:zennosuke_kurumadani/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Yet Achieved (Bankai)",
+          "damage": 15.2,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Yet Achieved (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:zennosuke_kurumadani/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:as_nodt_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Quincy Cross",
+          "damage": 8.8,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "weapon",
+          "name": "Reishi Thorns",
+          "damage": 13.8,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Reishi Thorns!",
+          "rarity": "rare",
+          "ability": "bleach:as_nodt/reishi_thorns"
+        },
+        {
+          "id": "vollstandig",
+          "name": "Tatarforas (Vollstandig)",
+          "damage": 18.8,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Tatarforas (Vollstandig)!",
+          "rarity": "epic",
+          "ability": "bleach:as_nodt/the_fear"
+        }
+      ]
+    },
+    "bleach:oetsu_nimaiya_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Not Revealed (Sealed)",
+          "damage": 11.2,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Not Revealed (Shikai)",
+          "damage": 17.7,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Not Revealed (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:oetsu_nimaiya/shikai_released_strike"
+        },
+        {
+          "id": "bankai",
+          "name": "Not Revealed (Bankai)",
+          "damage": 24.2,
+          "speed": -2.0,
+          "reach": 1.0,
+          "mob_health": 0.35,
+          "shout": "Final release: Not Revealed (Bankai)!",
+          "rarity": "epic",
+          "ability": "bleach:oetsu_nimaiya/bankai_released_strike"
+        }
+      ]
+    },
+    "bleach:oko_yushima_weapon": {
+      "stages": [
+        {
+          "id": "sealed",
+          "name": "Sumitsukigasa (Sealed)",
+          "damage": 6.4,
+          "speed": -2.4,
+          "reach": 0.0,
+          "mob_health": 1.0,
+          "rarity": "common"
+        },
+        {
+          "id": "shikai",
+          "name": "Sumitsukigasa (Shikai)",
+          "damage": 9.9,
+          "speed": -2.1999999999999997,
+          "reach": 0.5,
+          "mob_health": 0.65,
+          "shout": "Release: Sumitsukigasa (Shikai)!",
+          "rarity": "rare",
+          "ability": "bleach:oko_yushima/portal_generation"
+        }
+      ]
+    }
+  }
+}

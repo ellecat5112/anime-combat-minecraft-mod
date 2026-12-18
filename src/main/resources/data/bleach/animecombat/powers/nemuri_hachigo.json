@@ -1,0 +1,110 @@
+{
+  "name": "Nemuri Hachigō",
+  "description": "Nemuri Hachigō, also known as Nemu Kurotsuchi, is Mayuri Kurotsuchi's artificially created \"daughter\", and the eighth \"Nemu\" of the Nemuri Project after Nemu Kurotsuchi.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:nemuri_hachigo/trial",
+      "hint": "Complete the quest 'Nemuri Hachigō — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shunpo",
+      "name": "Shunpo",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 13.4
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 15.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:nemuri_hachigo/shunpo",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:nemuri_hachigo/trial",
+          "hint": "Complete the quest 'Nemuri Hachigō — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "hado_31_shakkaho",
+      "name": "Hado #31: Shakkaho",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 13.4
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "fire_seconds": 2,
+        "damage": 15.5,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:nemuri_hachigo/hado_31_shakkaho",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:nemuri_hachigo/trial",
+          "hint": "Complete the quest 'Nemuri Hachigō — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "zanjutsu",
+      "name": "Zanjutsu",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 15.5,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:nemuri_hachigo/zanjutsu",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:nemuri_hachigo/trial",
+          "hint": "Complete the quest 'Nemuri Hachigō — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

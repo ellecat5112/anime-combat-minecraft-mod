@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Shemihaza",
+  "hint": "Holds all of Shemihaza. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:shemihaza"
+    ],
+    "abilities": [
+      "bleach:shemihaza/devour",
+      "bleach:shemihaza/cero",
+      "bleach:shemihaza/breath",
+      "bleach:shemihaza/special_bomb",
+      "bleach:shemihaza/claws",
+      "bleach:shemihaza/black_mist"
+    ],
+    "modes": []
+  }
+}

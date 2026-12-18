@@ -1,0 +1,15 @@
+{
+  "name": "Path of Fujimaru Kudō",
+  "description": "Every stage of Fujimaru Kudō: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:fujimaru_kudo/trial",
+    "bleach:fujimaru_kudo/release",
+    "bleach:fujimaru_kudo/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

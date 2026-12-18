@@ -1,0 +1,15 @@
+{
+  "name": "Path of Byakuya Kuchiki",
+  "description": "Every stage of Byakuya Kuchiki: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:byakuya_kuchiki/trial",
+    "bleach:byakuya_kuchiki/release",
+    "bleach:byakuya_kuchiki/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

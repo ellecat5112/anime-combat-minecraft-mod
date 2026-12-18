@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Aldegor",
+  "hint": "Holds all of Aldegor. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:aldegor"
+    ],
+    "abilities": [
+      "bleach:aldegor/sonido",
+      "bleach:aldegor/bala",
+      "bleach:aldegor/cero",
+      "bleach:aldegor/hand_to_hand_combat",
+      "bleach:aldegor/hierro",
+      "bleach:aldegor/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

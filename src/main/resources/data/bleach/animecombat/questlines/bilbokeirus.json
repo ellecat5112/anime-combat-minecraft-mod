@@ -1,0 +1,14 @@
+{
+  "name": "Path of Bilbokeirus",
+  "description": "Every stage of Bilbokeirus: Hunt > Evolve.",
+  "steps": [
+    "bleach:bilbokeirus/trial",
+    "bleach:bilbokeirus/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

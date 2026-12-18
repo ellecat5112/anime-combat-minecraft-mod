@@ -1,0 +1,13 @@
+{
+  "name": "Path of Niko Kuna",
+  "description": "Every stage of Niko Kuna: Trial.",
+  "steps": [
+    "bleach:niko_kuna/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

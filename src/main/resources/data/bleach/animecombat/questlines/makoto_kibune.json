@@ -1,0 +1,14 @@
+{
+  "name": "Path of Makoto Kibune",
+  "description": "Every stage of Makoto Kibune: Sealed > Shikai.",
+  "steps": [
+    "bleach:makoto_kibune/trial",
+    "bleach:makoto_kibune/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

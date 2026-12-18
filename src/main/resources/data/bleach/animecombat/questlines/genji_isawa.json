@@ -1,0 +1,15 @@
+{
+  "name": "Path of Genji Isawa",
+  "description": "Every stage of Genji Isawa: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:genji_isawa/trial",
+    "bleach:genji_isawa/release",
+    "bleach:genji_isawa/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

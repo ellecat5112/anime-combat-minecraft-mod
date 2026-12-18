@@ -1,0 +1,15 @@
+{
+  "name": "Path of Matsuri Kudō",
+  "description": "Every stage of Matsuri Kudō: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:matsuri_kudo/trial",
+    "bleach:matsuri_kudo/release",
+    "bleach:matsuri_kudo/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

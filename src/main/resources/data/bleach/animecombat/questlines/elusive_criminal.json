@@ -1,0 +1,14 @@
+{
+  "name": "Path of Elusive Criminal",
+  "description": "Every stage of Elusive Criminal: Hunt > Evolve.",
+  "steps": [
+    "bleach:elusive_criminal/trial",
+    "bleach:elusive_criminal/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

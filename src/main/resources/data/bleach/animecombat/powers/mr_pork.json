@@ -1,0 +1,78 @@
+{
+  "name": "Mr. Pork",
+  "description": "Mr. Pork is a stuffed toy that Riruka Dokugamine inserted a kidnapped Yakuza member into and placed inside her doll house.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:mr_pork/trial",
+      "hint": "Complete the quest 'Mr. Pork — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "spirit_awareness",
+      "name": "Spirit Awareness",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:8:0"
+      },
+      "vfx": "bleach:mr_pork/spirit_awareness",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:mr_pork/trial",
+          "hint": "Complete the quest 'Mr. Pork — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "desperate_punch",
+      "name": "Desperate Punch",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 240,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:mr_pork/desperate_punch",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:mr_pork/trial",
+          "hint": "Complete the quest 'Mr. Pork — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

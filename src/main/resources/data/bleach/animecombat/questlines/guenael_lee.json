@@ -1,0 +1,14 @@
+{
+  "name": "Path of Guenael Lee",
+  "description": "Every stage of Guenael Lee: Quincy Cross > Spirit Weapon.",
+  "steps": [
+    "bleach:guenael_lee/trial",
+    "bleach:guenael_lee/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "name": "Yoruichi Shihoin",
+  "description": "Yoruichi Shihoin, Goddess of Flash",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:yoruichi_shihoin/trial",
+      "hint": "Complete the quest 'Yoruichi Shihoin — Hakuda'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "flash_goddess",
+      "name": "Shunpo: Goddess of Flash",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 13.6
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 16,
+        "radius": 0,
+        "behind": 1,
+        "damage": 16,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:yoruichi_shihoin/flash_goddess",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yoruichi_shihoin/trial",
+          "hint": "Complete the quest 'Yoruichi Shihoin — Hakuda'."
+        }
+      ]
+    },
+    {
+      "id": "hakuda",
+      "name": "Hakuda Barrage",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 11.2
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:barrage",
+      "params": {
+        "count": 8,
+        "spread": 12,
+        "range": 6,
+        "knockback": 0.6,
+        "damage": 9,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:yoruichi_shihoin/hakuda",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yoruichi_shihoin/trial",
+          "hint": "Complete the quest 'Yoruichi Shihoin — Hakuda'."
+        }
+      ]
+    },
+    {
+      "id": "shunko",
+      "name": "Shunko",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "speed:15:2,strength:15:2"
+      },
+      "vfx": "bleach:yoruichi_shihoin/shunko",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yoruichi_shihoin/release",
+          "hint": "Complete the quest 'Yoruichi Shihoin — Shunko'."
+        }
+      ]
+    },
+    {
+      "id": "raijin_senko",
+      "name": "Shunko: Raiju Senko",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 22.0
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 8,
+        "angle": 60,
+        "knockback": 1.2,
+        "effects": "slowness:3:2",
+        "damage": 40,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:yoruichi_shihoin/raijin_senko",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yoruichi_shihoin/release",
+          "hint": "Complete the quest 'Yoruichi Shihoin — Shunko'."
+        }
+      ]
+    },
+    {
+      "id": "raiju_senkei",
+      "name": "Shunko: Raiju Senkei",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 300,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 8,
+        "radius": 6,
+        "damage": 60,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:yoruichi_shihoin/raiju_senkei",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yoruichi_shihoin/final",
+          "hint": "Complete the quest 'Yoruichi Shihoin — Raiju Senkei'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

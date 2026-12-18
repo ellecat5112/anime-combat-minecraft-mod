@@ -1,0 +1,13 @@
+{
+  "name": "Path of Kaiwan",
+  "description": "Every stage of Kaiwan: Trial.",
+  "steps": [
+    "bleach:kaiwan/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

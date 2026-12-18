@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Demoura Zodd",
+  "hint": "Holds all of Demoura Zodd. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:demoura_zodd"
+    ],
+    "abilities": [
+      "bleach:demoura_zodd/sonido",
+      "bleach:demoura_zodd/bala",
+      "bleach:demoura_zodd/cero",
+      "bleach:demoura_zodd/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

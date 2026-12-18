@@ -1,0 +1,133 @@
+{
+  "name": "Huburt Alexander Kleich",
+  "description": "Huburt Alexander Kleich was a member of Yhwach's original Schutzstaffel 1,000 years ago. He was also the vice-captain of the Sternritter, serving under Jugram Haschwalth.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:huburt_alexander_kleich/trial",
+      "hint": "Complete the quest 'Huburt Alexander Kleich — Quincy Cross'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hirenkyaku",
+      "name": "Hirenkyaku",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:huburt_alexander_kleich/hirenkyaku",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:huburt_alexander_kleich/trial",
+          "hint": "Complete the quest 'Huburt Alexander Kleich — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "heilig_pfeil",
+      "name": "Heilig Pfeil",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:huburt_alexander_kleich/heilig_pfeil",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:huburt_alexander_kleich/trial",
+          "hint": "Complete the quest 'Huburt Alexander Kleich — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "blut_vene",
+      "name": "Blut Vene",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 30
+      },
+      "vfx": "bleach:huburt_alexander_kleich/blut_vene",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:huburt_alexander_kleich/trial",
+          "hint": "Complete the quest 'Huburt Alexander Kleich — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "reishi_saber",
+      "name": "Reishi Saber",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 57.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:huburt_alexander_kleich/reishi_saber",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:huburt_alexander_kleich/release",
+          "hint": "Complete the quest 'Huburt Alexander Kleich — Spirit Weapon'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

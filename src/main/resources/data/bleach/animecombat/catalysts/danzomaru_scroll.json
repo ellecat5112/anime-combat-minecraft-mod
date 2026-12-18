@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Danzōmaru",
+  "hint": "Holds all of Danzōmaru. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:danzomaru"
+    ],
+    "abilities": [
+      "bleach:danzomaru/spirit_strike",
+      "bleach:danzomaru/reiatsu_flare"
+    ],
+    "modes": []
+  }
+}

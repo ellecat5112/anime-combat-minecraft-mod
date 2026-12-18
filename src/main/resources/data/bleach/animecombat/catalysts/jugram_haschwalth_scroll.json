@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Jugram Haschwalth",
+  "hint": "Holds all of Jugram Haschwalth. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:jugram_haschwalth"
+    ],
+    "abilities": [
+      "bleach:jugram_haschwalth/hirenkyaku",
+      "bleach:jugram_haschwalth/heilig_pfeil",
+      "bleach:jugram_haschwalth/blut_vene",
+      "bleach:jugram_haschwalth/archer",
+      "bleach:jugram_haschwalth/power_amplification",
+      "bleach:jugram_haschwalth/misfortune_absorption"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Kaname Tosen",
+  "description": "Kaname Tosen, former Captain of the 9th Division",
+  "entity": "bleach:kaname_tosen",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

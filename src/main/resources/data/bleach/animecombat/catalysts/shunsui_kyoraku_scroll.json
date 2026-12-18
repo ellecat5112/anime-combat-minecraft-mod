@@ -1,0 +1,23 @@
+{
+  "name": "Soul Scroll: Shunsui Kyoraku",
+  "hint": "Holds all of Shunsui Kyoraku. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:shunsui_kyoraku"
+    ],
+    "abilities": [
+      "bleach:shunsui_kyoraku/shunpo",
+      "bleach:shunsui_kyoraku/bushogoma",
+      "bleach:shunsui_kyoraku/kageoni",
+      "bleach:shunsui_kyoraku/takaoni",
+      "bleach:shunsui_kyoraku/irooni",
+      "bleach:shunsui_kyoraku/karamatsu_shinju",
+      "bleach:shunsui_kyoraku/itodome"
+    ],
+    "modes": []
+  }
+}

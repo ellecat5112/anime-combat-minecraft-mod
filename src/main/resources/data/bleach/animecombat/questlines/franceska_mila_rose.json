@@ -1,0 +1,14 @@
+{
+  "name": "Path of Franceska Mila Rose",
+  "description": "Every stage of Franceska Mila Rose: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:franceska_mila_rose/trial",
+    "bleach:franceska_mila_rose/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

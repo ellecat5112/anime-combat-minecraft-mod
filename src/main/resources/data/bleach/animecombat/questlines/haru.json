@@ -1,0 +1,13 @@
+{
+  "name": "Path of Haru",
+  "description": "Every stage of Haru: Trial.",
+  "steps": [
+    "bleach:haru/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

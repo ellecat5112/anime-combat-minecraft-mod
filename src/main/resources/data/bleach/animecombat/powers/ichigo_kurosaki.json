@@ -1,0 +1,258 @@
+{
+  "name": "Ichigo Kurosaki",
+  "description": "A human with the powers of a Soul Reaper, a Hollow and a Quincy, and a blade that grew with him.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:ichigo_kurosaki/trial",
+      "hint": "Complete the quest 'Ichigo Kurosaki — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shunpo",
+      "name": "Shunpo",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.2
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 12,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:ichigo_kurosaki/shunpo",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ichigo_kurosaki/trial",
+          "hint": "Complete the quest 'Ichigo Kurosaki — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "slash_combo",
+      "name": "Zanjutsu: Heavy Cleave",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 5,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 18,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:ichigo_kurosaki/slash_combo",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ichigo_kurosaki/trial",
+          "hint": "Complete the quest 'Ichigo Kurosaki — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "getsuga_tensho",
+      "name": "Getsuga Tensho",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 18.5
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 34,
+        "explode": 1.5,
+        "damage": 30,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:ichigo_kurosaki/getsuga_tensho",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ichigo_kurosaki/release",
+          "hint": "Complete the quest 'Ichigo Kurosaki — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "reiatsu_burst",
+      "name": "Reiatsu Burst",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 15.0
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "damage": 20,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:ichigo_kurosaki/reiatsu_burst",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ichigo_kurosaki/release",
+          "hint": "Complete the quest 'Ichigo Kurosaki — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "tensa_speed",
+      "name": "Tensa Zangetsu: Flash Step",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "stamina": 19.9
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 14,
+        "knockback": 1.2,
+        "damage": 34,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:ichigo_kurosaki/tensa_speed",
+      "tags": [
+        "category/final"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ichigo_kurosaki/final",
+          "hint": "Complete the quest 'Ichigo Kurosaki — Bankai'."
+        }
+      ]
+    },
+    {
+      "id": "black_getsuga",
+      "name": "Black Getsuga Tensho",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 32.5
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 45,
+        "width": 1.2,
+        "pierce": 1,
+        "damage": 70,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:ichigo_kurosaki/black_getsuga",
+      "tags": [
+        "category/final"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ichigo_kurosaki/final",
+          "hint": "Complete the quest 'Ichigo Kurosaki — Bankai'."
+        }
+      ]
+    },
+    {
+      "id": "hollow_mask",
+      "name": "Hollowfication",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 20,
+        "absorption": 20,
+        "self_effects": "strength:12:2,speed:12:1"
+      },
+      "vfx": "bleach:ichigo_kurosaki/hollow_mask",
+      "tags": [
+        "category/final"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ichigo_kurosaki/final",
+          "hint": "Complete the quest 'Ichigo Kurosaki — Bankai'."
+        }
+      ]
+    },
+    {
+      "id": "mugetsu",
+      "name": "Final Getsuga Tensho: Mugetsu",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50.0,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 60,
+        "width": 2.4,
+        "pierce": 1,
+        "explode": 3,
+        "damage": 120,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:ichigo_kurosaki/mugetsu",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ichigo_kurosaki/final",
+          "hint": "Complete the quest 'Ichigo Kurosaki — Bankai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

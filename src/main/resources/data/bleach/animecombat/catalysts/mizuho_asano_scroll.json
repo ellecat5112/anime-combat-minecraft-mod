@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Mizuho Asano",
+  "hint": "Holds all of Mizuho Asano. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:mizuho_asano"
+    ],
+    "abilities": [
+      "bleach:mizuho_asano/spirit_awareness",
+      "bleach:mizuho_asano/desperate_punch"
+    ],
+    "modes": []
+  }
+}

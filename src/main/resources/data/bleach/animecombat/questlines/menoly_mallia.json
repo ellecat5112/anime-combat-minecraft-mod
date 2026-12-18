@@ -1,0 +1,14 @@
+{
+  "name": "Path of Menoly Mallia",
+  "description": "Every stage of Menoly Mallia: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:menoly_mallia/trial",
+    "bleach:menoly_mallia/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

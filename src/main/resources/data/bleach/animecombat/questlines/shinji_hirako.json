@@ -1,0 +1,14 @@
+{
+  "name": "Path of Shinji Hirako",
+  "description": "Every stage of Shinji Hirako: Sealed > Shikai.",
+  "steps": [
+    "bleach:shinji_hirako/trial",
+    "bleach:shinji_hirako/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

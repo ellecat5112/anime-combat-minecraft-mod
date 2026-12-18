@@ -1,0 +1,218 @@
+{
+  "name": "Mashiro Kuna",
+  "description": "Mashiro Kuna",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:mashiro_kuna/trial",
+      "hint": "Complete the quest 'Mashiro Kuna — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "shunpo",
+      "name": "Shunpo",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.0
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 23.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:mashiro_kuna/shunpo",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:mashiro_kuna/trial",
+          "hint": "Complete the quest 'Mashiro Kuna — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "hado_31_shakkaho",
+      "name": "Hado #31: Shakkaho",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.0
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "fire_seconds": 2,
+        "damage": 23.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:mashiro_kuna/hado_31_shakkaho",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:mashiro_kuna/trial",
+          "hint": "Complete the quest 'Mashiro Kuna — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "zanjutsu",
+      "name": "Zanjutsu",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.0
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 23.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:mashiro_kuna/zanjutsu",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:mashiro_kuna/trial",
+          "hint": "Complete the quest 'Mashiro Kuna — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "hollow_mask",
+      "name": "Hollow Mask",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:mashiro_kuna/hollow_mask",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:mashiro_kuna/release",
+          "hint": "Complete the quest 'Mashiro Kuna — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "power_augmentation",
+      "name": "Power Augmentation",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:mashiro_kuna/power_augmentation",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:mashiro_kuna/release",
+          "hint": "Complete the quest 'Mashiro Kuna — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "hollowfied_form",
+      "name": "Hollowfied Form",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:mashiro_kuna/hollowfied_form",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:mashiro_kuna/release",
+          "hint": "Complete the quest 'Mashiro Kuna — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "bankai_released_strike",
+      "name": "Bankai: Released Strike",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 89.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:mashiro_kuna/bankai_released_strike",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:mashiro_kuna/final",
+          "hint": "Complete the quest 'Mashiro Kuna — Bankai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

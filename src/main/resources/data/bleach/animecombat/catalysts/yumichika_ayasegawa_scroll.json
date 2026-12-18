@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Yumichika Ayasegawa",
+  "hint": "Holds all of Yumichika Ayasegawa. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:yumichika_ayasegawa"
+    ],
+    "abilities": [
+      "bleach:yumichika_ayasegawa/elegant_cut",
+      "bleach:yumichika_ayasegawa/fuji_kujaku",
+      "bleach:yumichika_ayasegawa/kujaku_vines"
+    ],
+    "modes": []
+  }
+}

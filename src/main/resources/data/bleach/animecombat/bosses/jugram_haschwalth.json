@@ -1,0 +1,12 @@
+{
+  "name": "Jugram Haschwalth",
+  "description": "Jugram Haschwalth",
+  "entity": "bleach:jugram_haschwalth",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

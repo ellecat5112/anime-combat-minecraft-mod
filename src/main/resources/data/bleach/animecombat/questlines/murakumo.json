@@ -1,0 +1,13 @@
+{
+  "name": "Path of Murakumo",
+  "description": "Every stage of Murakumo: Trial.",
+  "steps": [
+    "bleach:murakumo/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

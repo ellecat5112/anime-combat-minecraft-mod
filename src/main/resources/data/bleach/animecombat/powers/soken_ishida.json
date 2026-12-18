@@ -1,0 +1,195 @@
+{
+  "name": "Sōken Ishida",
+  "description": "Sōken Ishida was an Echt Quincy as well as the father of Ryūken Ishida, the father-in-law of Kanae Ishida and the paternal grandfather of Uryū Ishida. He was once a member of Wandenreich before his exile.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:soken_ishida/trial",
+      "hint": "Complete the quest 'Sōken Ishida — Quincy Cross'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hirenkyaku",
+      "name": "Hirenkyaku",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:soken_ishida/hirenkyaku",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:soken_ishida/trial",
+          "hint": "Complete the quest 'Sōken Ishida — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "heilig_pfeil",
+      "name": "Heilig Pfeil",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:soken_ishida/heilig_pfeil",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:soken_ishida/trial",
+          "hint": "Complete the quest 'Sōken Ishida — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "blut_vene",
+      "name": "Blut Vene",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 30
+      },
+      "vfx": "bleach:soken_ishida/blut_vene",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:soken_ishida/trial",
+          "hint": "Complete the quest 'Sōken Ishida — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "reishi_absorption",
+      "name": "Reishi Absorption",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.7
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "lifesteal": 0.5,
+        "damage": 22.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:soken_ishida/reishi_absorption",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:soken_ishida/trial",
+          "hint": "Complete the quest 'Sōken Ishida — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "blut",
+      "name": "Blut",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 15.7
+      },
+      "cooldown": 70,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 22.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:soken_ishida/blut",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:soken_ishida/trial",
+          "hint": "Complete the quest 'Sōken Ishida — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "spirit_weapon_released_strike",
+      "name": "Spirit Weapon: Released Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 52.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:soken_ishida/spirit_weapon_released_strike",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:soken_ishida/release",
+          "hint": "Complete the quest 'Sōken Ishida — Spirit Weapon'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

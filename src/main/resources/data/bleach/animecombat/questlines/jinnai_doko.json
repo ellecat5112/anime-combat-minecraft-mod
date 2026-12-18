@@ -1,0 +1,13 @@
+{
+  "name": "Path of Jinnai Dōko",
+  "description": "Every stage of Jinnai Dōko: Trial.",
+  "steps": [
+    "bleach:jinnai_doko/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

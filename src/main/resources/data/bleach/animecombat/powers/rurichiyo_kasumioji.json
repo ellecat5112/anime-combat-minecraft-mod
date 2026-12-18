@@ -1,0 +1,110 @@
+{
+  "name": "Rurichiyo Kasumiōji",
+  "description": "Rurichiyo Kasumiōji is the clan head of the Kasumiōji Clan, as well as a central figure in the Kasumiōji Conspiracy.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/2"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:rurichiyo_kasumioji/trial",
+      "hint": "Complete the quest 'Rurichiyo Kasumiōji — Trial'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "spirit_strike",
+      "name": "Spirit Strike",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.6
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 13.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:rurichiyo_kasumioji/spirit_strike",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:rurichiyo_kasumioji/trial",
+          "hint": "Complete the quest 'Rurichiyo Kasumiōji — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "reiatsu_flare",
+      "name": "Reiatsu Flare",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 12.6
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "damage": 13.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:rurichiyo_kasumioji/reiatsu_flare",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:rurichiyo_kasumioji/trial",
+          "hint": "Complete the quest 'Rurichiyo Kasumiōji — Trial'."
+        }
+      ]
+    },
+    {
+      "id": "reishi_drainage",
+      "name": "Reishi Drainage",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "lifesteal": 0.5,
+        "damage": 16.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:rurichiyo_kasumioji/reishi_drainage",
+      "tags": [
+        "category/sealed",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:rurichiyo_kasumioji/trial",
+          "hint": "Complete the quest 'Rurichiyo Kasumiōji — Trial'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

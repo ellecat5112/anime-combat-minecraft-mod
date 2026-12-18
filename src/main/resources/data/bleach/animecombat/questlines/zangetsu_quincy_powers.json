@@ -1,0 +1,14 @@
+{
+  "name": "Path of Zangetsu",
+  "description": "Every stage of Zangetsu: Quincy Cross > Spirit Weapon.",
+  "steps": [
+    "bleach:zangetsu_quincy_powers/trial",
+    "bleach:zangetsu_quincy_powers/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

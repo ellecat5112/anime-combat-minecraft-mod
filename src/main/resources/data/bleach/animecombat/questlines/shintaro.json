@@ -1,0 +1,14 @@
+{
+  "name": "Path of Shintarō",
+  "description": "Every stage of Shintarō: Hunt > Evolve.",
+  "steps": [
+    "bleach:shintaro/trial",
+    "bleach:shintaro/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

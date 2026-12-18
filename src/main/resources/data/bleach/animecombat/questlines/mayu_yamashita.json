@@ -1,0 +1,13 @@
+{
+  "name": "Path of Mayu Yamashita",
+  "description": "Every stage of Mayu Yamashita: Trial.",
+  "steps": [
+    "bleach:mayu_yamashita/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

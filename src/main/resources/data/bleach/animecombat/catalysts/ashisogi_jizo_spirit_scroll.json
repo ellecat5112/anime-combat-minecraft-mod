@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Ashisogi Jizō (Spirit)",
+  "hint": "Holds all of Ashisogi Jizō (Spirit). Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:ashisogi_jizo_spirit"
+    ],
+    "abilities": [
+      "bleach:ashisogi_jizo_spirit/spirit_form",
+      "bleach:ashisogi_jizo_spirit/spirit_blade",
+      "bleach:ashisogi_jizo_spirit/paralyzing_retractable_blades",
+      "bleach:ashisogi_jizo_spirit/poison_breath"
+    ],
+    "modes": []
+  }
+}

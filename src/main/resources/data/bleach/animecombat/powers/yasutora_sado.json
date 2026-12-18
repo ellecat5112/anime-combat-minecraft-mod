@@ -1,0 +1,171 @@
+{
+  "name": "Yasutora 'Chad' Sado",
+  "description": "Yasutora \"Chad\" Sado, Fullbringer",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:yasutora_sado/trial",
+      "hint": "Complete the quest 'Yasutora 'Chad' Sado — Brazo Derecha'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "el_directo",
+      "name": "El Directo",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.1
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 26,
+        "knockback": 1.6,
+        "damage": 26,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:yasutora_sado/el_directo",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yasutora_sado/trial",
+          "hint": "Complete the quest 'Yasutora 'Chad' Sado — Brazo Derecha'."
+        }
+      ]
+    },
+    {
+      "id": "brazo_derecha",
+      "name": "Brazo Derecha de Gigante",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 19.9
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 34,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:yasutora_sado/brazo_derecha",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yasutora_sado/trial",
+          "hint": "Complete the quest 'Yasutora 'Chad' Sado — Brazo Derecha'."
+        }
+      ]
+    },
+    {
+      "id": "la_muerte",
+      "name": "La Muerte",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 24.1
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 24,
+        "radius": 4,
+        "launch": 0.5,
+        "explode": 2,
+        "damage": 46,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:yasutora_sado/la_muerte",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yasutora_sado/release",
+          "hint": "Complete the quest 'Yasutora 'Chad' Sado — Brazo Izquierda'."
+        }
+      ]
+    },
+    {
+      "id": "brazo_izquierda",
+      "name": "Brazo Izquierda del Diablo",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 22.0
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 8,
+        "radius": 5,
+        "damage": 40,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:yasutora_sado/brazo_izquierda",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yasutora_sado/release",
+          "hint": "Complete the quest 'Yasutora 'Chad' Sado — Brazo Izquierda'."
+        }
+      ]
+    },
+    {
+      "id": "el_diablo",
+      "name": "El Diablo",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 1.8,
+        "pierce": 1,
+        "damage": 80,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:yasutora_sado/el_diablo",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:yasutora_sado/final",
+          "hint": "Complete the quest 'Yasutora 'Chad' Sado — Full Release'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

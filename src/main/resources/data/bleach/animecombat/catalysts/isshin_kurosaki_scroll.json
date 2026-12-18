@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Isshin Kurosaki",
+  "hint": "Holds all of Isshin Kurosaki. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:isshin_kurosaki"
+    ],
+    "abilities": [
+      "bleach:isshin_kurosaki/shunpo",
+      "bleach:isshin_kurosaki/hado_31_shakkaho",
+      "bleach:isshin_kurosaki/zanjutsu",
+      "bleach:isshin_kurosaki/blood_flame_attack"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "name": "Gantenbainne Mosqueda",
+  "description": "Gantenbainne Mosqueda",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:gantenbainne_mosqueda/trial",
+      "hint": "Complete the quest 'Gantenbainne Mosqueda — Sealed'."
+    },
+    {
+      "boss": "bleach:gantenbainne_mosqueda",
+      "hint": "Defeat Gantenbainne Mosqueda (/function bleach:summon/gantenbainne_mosqueda)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sonido",
+      "name": "Sonido",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 17.8
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 28.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:gantenbainne_mosqueda/sonido",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gantenbainne_mosqueda/trial",
+          "hint": "Complete the quest 'Gantenbainne Mosqueda — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "bala",
+      "name": "Bala",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:gantenbainne_mosqueda/bala",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gantenbainne_mosqueda/trial",
+          "hint": "Complete the quest 'Gantenbainne Mosqueda — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 17.8
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 28.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:gantenbainne_mosqueda/cero",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gantenbainne_mosqueda/trial",
+          "hint": "Complete the quest 'Gantenbainne Mosqueda — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "spiritual_energy_generation",
+      "name": "Spiritual Energy Generation",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:summon",
+      "params": {
+        "entity": "minecraft:wolf",
+        "count": 3,
+        "duration": 400,
+        "health": 30
+      },
+      "vfx": "bleach:gantenbainne_mosqueda/spiritual_energy_generation",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gantenbainne_mosqueda/trial",
+          "hint": "Complete the quest 'Gantenbainne Mosqueda — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "energy_blast",
+      "name": "Energy Blast",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:area_burst",
+      "params": {
+        "radius": 5,
+        "knockback": 0.8,
+        "explode": 2,
+        "damage": 57.8,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:gantenbainne_mosqueda/energy_blast",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:gantenbainne_mosqueda/release",
+          "hint": "Complete the quest 'Gantenbainne Mosqueda — Resurreccion'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

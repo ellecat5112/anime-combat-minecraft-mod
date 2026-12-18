@@ -1,0 +1,13 @@
+{
+  "name": "Path of Inose",
+  "description": "Every stage of Inose: Trial.",
+  "steps": [
+    "bleach:inose/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

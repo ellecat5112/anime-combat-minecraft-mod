@@ -1,0 +1,14 @@
+{
+  "name": "Path of Lilynette Gingerbuck",
+  "description": "Every stage of Lilynette Gingerbuck: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:lilynette_gingerbuck/trial",
+    "bleach:lilynette_gingerbuck/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

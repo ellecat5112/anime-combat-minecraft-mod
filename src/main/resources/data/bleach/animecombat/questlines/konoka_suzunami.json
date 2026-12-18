@@ -1,0 +1,13 @@
+{
+  "name": "Path of Konoka Suzunami",
+  "description": "Every stage of Konoka Suzunami: Trial.",
+  "steps": [
+    "bleach:konoka_suzunami/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

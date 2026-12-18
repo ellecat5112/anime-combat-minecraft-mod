@@ -1,0 +1,15 @@
+{
+  "name": "Path of Kensei Muguruma",
+  "description": "Every stage of Kensei Muguruma: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:kensei_muguruma/trial",
+    "bleach:kensei_muguruma/release",
+    "bleach:kensei_muguruma/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

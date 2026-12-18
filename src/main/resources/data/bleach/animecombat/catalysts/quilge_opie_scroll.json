@@ -1,0 +1,23 @@
+{
+  "name": "Soul Scroll: Quilge Opie",
+  "hint": "Holds all of Quilge Opie. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:quilge_opie"
+    ],
+    "abilities": [
+      "bleach:quilge_opie/hirenkyaku",
+      "bleach:quilge_opie/heilig_pfeil",
+      "bleach:quilge_opie/blut_vene",
+      "bleach:quilge_opie/reishi_sword",
+      "bleach:quilge_opie/reishi_daggers",
+      "bleach:quilge_opie/flight",
+      "bleach:quilge_opie/complete_reishi_dominance"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Gantenbainne Mosqueda",
+  "hint": "Holds all of Gantenbainne Mosqueda. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:gantenbainne_mosqueda"
+    ],
+    "abilities": [
+      "bleach:gantenbainne_mosqueda/sonido",
+      "bleach:gantenbainne_mosqueda/bala",
+      "bleach:gantenbainne_mosqueda/cero",
+      "bleach:gantenbainne_mosqueda/spiritual_energy_generation",
+      "bleach:gantenbainne_mosqueda/energy_blast"
+    ],
+    "modes": []
+  }
+}

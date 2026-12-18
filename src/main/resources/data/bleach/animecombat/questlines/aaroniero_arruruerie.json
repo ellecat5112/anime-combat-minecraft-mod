@@ -1,0 +1,14 @@
+{
+  "name": "Path of Aaroniero Arruruerie",
+  "description": "Every stage of Aaroniero Arruruerie: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:aaroniero_arruruerie/trial",
+    "bleach:aaroniero_arruruerie/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

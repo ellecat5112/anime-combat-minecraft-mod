@@ -1,0 +1,201 @@
+{
+  "name": "Ulquiorra Cifer",
+  "description": "Ulquiorra Cifer, Cuatro Espada",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:ulquiorra_cifer/trial",
+      "hint": "Complete the quest 'Ulquiorra Cifer — Sealed'."
+    },
+    {
+      "boss": "bleach:ulquiorra_cifer",
+      "hint": "Defeat Ulquiorra Cifer (/function bleach:summon/ulquiorra_cifer)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sonido",
+      "name": "Sonido",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 12.9
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 14,
+        "radius": 0,
+        "damage": 14,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:ulquiorra_cifer/sonido",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ulquiorra_cifer/trial",
+          "hint": "Complete the quest 'Ulquiorra Cifer — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "cero_ulq",
+      "name": "Cero",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 24.1
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 38,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 46,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:ulquiorra_cifer/cero_ulq",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ulquiorra_cifer/trial",
+          "hint": "Complete the quest 'Ulquiorra Cifer — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "lanza",
+      "name": "Luz de la Luna",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 22.0
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 34,
+        "explode": 1.5,
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:ulquiorra_cifer/lanza",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ulquiorra_cifer/release",
+          "hint": "Complete the quest 'Ulquiorra Cifer — Resurreccion'."
+        }
+      ]
+    },
+    {
+      "id": "lanza_relampago",
+      "name": "Lanza del Relampago",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 39.5
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 40,
+        "explode": 5,
+        "damage": 90,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:ulquiorra_cifer/lanza_relampago",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ulquiorra_cifer/release",
+          "hint": "Complete the quest 'Ulquiorra Cifer — Resurreccion'."
+        }
+      ]
+    },
+    {
+      "id": "segunda_etapa",
+      "name": "Resurreccion: Segunda Etapa",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 100,
+        "absorption": 40,
+        "self_effects": "strength:15:2,speed:15:1"
+      },
+      "vfx": "bleach:ulquiorra_cifer/segunda_etapa",
+      "tags": [
+        "category/final"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ulquiorra_cifer/final",
+          "hint": "Complete the quest 'Ulquiorra Cifer — Segunda Etapa'."
+        }
+      ]
+    },
+    {
+      "id": "cero_oscuras",
+      "name": "Cero Oscuras",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50.0,
+        "mode": 50
+      },
+      "cooldown": 480,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 55,
+        "width": 2,
+        "pierce": 1,
+        "explode": 3,
+        "damage": 120,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:ulquiorra_cifer/cero_oscuras",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:ulquiorra_cifer/final",
+          "hint": "Complete the quest 'Ulquiorra Cifer — Segunda Etapa'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

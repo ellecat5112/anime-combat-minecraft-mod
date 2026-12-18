@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "bleach:item/egg/kenpachi_kiganjo_spawn_egg"
+  }
+}

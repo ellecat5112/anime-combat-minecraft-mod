@@ -1,0 +1,13 @@
+{
+  "name": "Path of Misato Ochi",
+  "description": "Every stage of Misato Ochi: Trial.",
+  "steps": [
+    "bleach:misato_ochi/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

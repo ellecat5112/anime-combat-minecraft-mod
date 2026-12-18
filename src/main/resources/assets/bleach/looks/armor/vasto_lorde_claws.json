@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "bleach:rigs/armor/vasto_lorde_claws_3d",
+      "texture": "bleach:textures/look/armor/vasto_lorde_claws_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

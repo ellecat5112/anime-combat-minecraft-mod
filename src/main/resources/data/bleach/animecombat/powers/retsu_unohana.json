@@ -1,0 +1,200 @@
+{
+  "name": "Retsu Unohana",
+  "description": "Retsu Unohana, Captain of the 4th Division",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:retsu_unohana/trial",
+      "hint": "Complete the quest 'Retsu Unohana — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "kaido",
+      "name": "Kaido Healing",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 40,
+        "self_effects": "regeneration:10:2"
+      },
+      "vfx": "bleach:retsu_unohana/kaido",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:retsu_unohana/trial",
+          "hint": "Complete the quest 'Retsu Unohana — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "bakudo_dome",
+      "name": "Kaido Dome",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:infinity",
+      "params": {
+        "duration": 140,
+        "radius": 4,
+        "absorption": 30
+      },
+      "vfx": "bleach:retsu_unohana/bakudo_dome",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:retsu_unohana/trial",
+          "hint": "Complete the quest 'Retsu Unohana — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "minazuki_flight",
+      "name": "Minazuki: Manta Flight",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 15.0
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:dash",
+      "params": {
+        "distance": 14,
+        "knockback": 1.2,
+        "damage": 20,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:retsu_unohana/minazuki_flight",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:retsu_unohana/release",
+          "hint": "Complete the quest 'Retsu Unohana — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "minazuki_swallow",
+      "name": "Minazuki: Swallow",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 12.2
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:pull",
+      "params": {
+        "radius": 8,
+        "pull": 1.2,
+        "lifesteal": 0.6,
+        "damage": 12,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:retsu_unohana/minazuki_swallow",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:retsu_unohana/release",
+          "hint": "Complete the quest 'Retsu Unohana — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "first_kenpachi",
+      "name": "Yachiru Unohana, the First Kenpachi",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "stamina": 32.5
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:cone",
+      "params": {
+        "range": 6,
+        "angle": 90,
+        "knockback": 1.2,
+        "damage": 70,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:retsu_unohana/first_kenpachi",
+      "tags": [
+        "category/final"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:retsu_unohana/final",
+          "hint": "Complete the quest 'Retsu Unohana — Bankai'."
+        }
+      ]
+    },
+    {
+      "id": "minazuki_bankai",
+      "name": "Minazuki Bankai: Blood Rain",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 1200,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 8,
+        "duration": 120,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "lifesteal": 0.5,
+        "effects": "wither:4:1",
+        "damage": 18,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:retsu_unohana/minazuki_bankai",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:retsu_unohana/final",
+          "hint": "Complete the quest 'Retsu Unohana — Bankai'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

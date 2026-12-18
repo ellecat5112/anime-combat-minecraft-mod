@@ -1,0 +1,13 @@
+{
+  "name": "Path of Midoriko Tōno",
+  "description": "Every stage of Midoriko Tōno: Trial.",
+  "steps": [
+    "bleach:midoriko_tono/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

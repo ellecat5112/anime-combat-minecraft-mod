@@ -1,0 +1,15 @@
+{
+  "name": "Path of Shūsuke Amagai",
+  "description": "Every stage of Shūsuke Amagai: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:shusuke_amagai/trial",
+    "bleach:shusuke_amagai/release",
+    "bleach:shusuke_amagai/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

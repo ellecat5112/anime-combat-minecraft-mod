@@ -1,0 +1,14 @@
+{
+  "name": "Path of Zonzain",
+  "description": "Every stage of Zonzain: Hunt > Evolve.",
+  "steps": [
+    "bleach:zonzain/trial",
+    "bleach:zonzain/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

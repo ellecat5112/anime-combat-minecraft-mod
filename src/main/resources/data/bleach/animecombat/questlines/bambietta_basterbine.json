@@ -1,0 +1,15 @@
+{
+  "name": "Path of Bambietta Basterbine",
+  "description": "Every stage of Bambietta Basterbine: Quincy Cross > Spirit Weapon > Vollstandig.",
+  "steps": [
+    "bleach:bambietta_basterbine/trial",
+    "bleach:bambietta_basterbine/release",
+    "bleach:bambietta_basterbine/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

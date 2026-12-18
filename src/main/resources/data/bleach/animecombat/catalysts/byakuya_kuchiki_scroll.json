@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Byakuya Kuchiki",
+  "hint": "Holds all of Byakuya Kuchiki. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:byakuya_kuchiki"
+    ],
+    "abilities": [
+      "bleach:byakuya_kuchiki/senka",
+      "bleach:byakuya_kuchiki/hado_4b",
+      "bleach:byakuya_kuchiki/scatter",
+      "bleach:byakuya_kuchiki/yoshi",
+      "bleach:byakuya_kuchiki/kageyoshi",
+      "bleach:byakuya_kuchiki/senkei"
+    ],
+    "modes": []
+  }
+}

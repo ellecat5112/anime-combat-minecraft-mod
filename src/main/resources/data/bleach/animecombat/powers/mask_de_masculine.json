@@ -1,0 +1,191 @@
+{
+  "name": "Mask De Masculine",
+  "description": "Mask De Masculine is a Quincy and a member of the Wandenreich's Sternritter with the designation S: The Superstar. He is also a creation of his partner James who shares the same Schrift as him, manifesting as the latter’s ideal hero.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:mask_de_masculine/trial",
+      "hint": "Complete the quest 'Mask De Masculine — Quincy Cross'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hirenkyaku",
+      "name": "Hirenkyaku",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 16.0
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 23.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:mask_de_masculine/hirenkyaku",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:mask_de_masculine/trial",
+          "hint": "Complete the quest 'Mask De Masculine — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "heilig_pfeil",
+      "name": "Heilig Pfeil",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 16.0
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 23.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:mask_de_masculine/heilig_pfeil",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:mask_de_masculine/trial",
+          "hint": "Complete the quest 'Mask De Masculine — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "blut_vene",
+      "name": "Blut Vene",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "absorption": 30
+      },
+      "vfx": "bleach:mask_de_masculine/blut_vene",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:mask_de_masculine/trial",
+          "hint": "Complete the quest 'Mask De Masculine — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "shadow",
+      "name": "Shadow",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:mask_de_masculine/shadow",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:mask_de_masculine/trial",
+          "hint": "Complete the quest 'Mask De Masculine — Quincy Cross'."
+        }
+      ]
+    },
+    {
+      "id": "life_link",
+      "name": "Life Link",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 360,
+      "behavior": "animecombat:construct",
+      "params": {
+        "shape": "spikes",
+        "range": 16,
+        "height": 3,
+        "duration": 60,
+        "launch": 0.6,
+        "block": "minecraft:packed_ice",
+        "freeze_seconds": 5,
+        "damage": 47.6,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:mask_de_masculine/life_link",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:mask_de_masculine/release",
+          "hint": "Complete the quest 'Mask De Masculine — Spirit Weapon'."
+        }
+      ]
+    },
+    {
+      "id": "flight",
+      "name": "Flight",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 24.7
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 47.6,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:mask_de_masculine/flight",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:mask_de_masculine/release",
+          "hint": "Complete the quest 'Mask De Masculine — Spirit Weapon'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

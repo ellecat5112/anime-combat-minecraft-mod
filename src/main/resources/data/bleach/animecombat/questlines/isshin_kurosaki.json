@@ -1,0 +1,14 @@
+{
+  "name": "Path of Isshin Kurosaki",
+  "description": "Every stage of Isshin Kurosaki: Sealed > Shikai.",
+  "steps": [
+    "bleach:isshin_kurosaki/trial",
+    "bleach:isshin_kurosaki/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

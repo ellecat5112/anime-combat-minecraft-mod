@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Bansui Amatsuki }}",
+  "hint": "Holds all of Bansui Amatsuki }}. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:bansui_amatsuki"
+    ],
+    "abilities": [
+      "bleach:bansui_amatsuki/shunpo",
+      "bleach:bansui_amatsuki/hado_31_shakkaho",
+      "bleach:bansui_amatsuki/zanjutsu",
+      "bleach:bansui_amatsuki/cloning",
+      "bleach:bansui_amatsuki/beams"
+    ],
+    "modes": []
+  }
+}

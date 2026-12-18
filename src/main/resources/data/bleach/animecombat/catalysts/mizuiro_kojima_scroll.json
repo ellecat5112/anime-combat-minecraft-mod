@@ -1,0 +1,18 @@
+{
+  "name": "Soul Scroll: Mizuiro Kojima",
+  "hint": "Holds all of Mizuiro Kojima. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:mizuiro_kojima"
+    ],
+    "abilities": [
+      "bleach:mizuiro_kojima/spirit_awareness",
+      "bleach:mizuiro_kojima/desperate_punch"
+    ],
+    "modes": []
+  }
+}

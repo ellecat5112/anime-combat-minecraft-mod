@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Sajin Komamura",
+  "hint": "Holds all of Sajin Komamura. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:sajin_komamura"
+    ],
+    "abilities": [
+      "bleach:sajin_komamura/fist",
+      "bleach:sajin_komamura/howl",
+      "bleach:sajin_komamura/tenken_slash",
+      "bleach:sajin_komamura/tenken_fist",
+      "bleach:sajin_komamura/kokujo",
+      "bleach:sajin_komamura/kokujo_cleave"
+    ],
+    "modes": []
+  }
+}

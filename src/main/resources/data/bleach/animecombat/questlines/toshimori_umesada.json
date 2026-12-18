@@ -1,0 +1,13 @@
+{
+  "name": "Path of Toshimori Umesada",
+  "description": "Every stage of Toshimori Umesada: Trial.",
+  "steps": [
+    "bleach:toshimori_umesada/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

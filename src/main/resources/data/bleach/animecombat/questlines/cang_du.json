@@ -1,0 +1,15 @@
+{
+  "name": "Path of Cang Du",
+  "description": "Every stage of Cang Du: Quincy Cross > Spirit Weapon > Vollstandig.",
+  "steps": [
+    "bleach:cang_du/trial",
+    "bleach:cang_du/release",
+    "bleach:cang_du/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

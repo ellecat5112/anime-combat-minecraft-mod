@@ -1,0 +1,13 @@
+{
+  "name": "Path of Miyuki",
+  "description": "Every stage of Miyuki: Trial.",
+  "steps": [
+    "bleach:miyuki/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

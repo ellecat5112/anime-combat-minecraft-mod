@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Gō Koga",
+  "hint": "Holds all of Gō Koga. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:go_koga"
+    ],
+    "abilities": [
+      "bleach:go_koga/doll_strike",
+      "bleach:go_koga/soul_absorption",
+      "bleach:go_koga/reishi_absorption",
+      "bleach:go_koga/axemanship"
+    ],
+    "modes": []
+  }
+}

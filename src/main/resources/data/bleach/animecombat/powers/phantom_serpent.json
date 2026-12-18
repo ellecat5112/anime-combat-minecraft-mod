@@ -1,0 +1,169 @@
+{
+  "name": "Phantom Serpent",
+  "description": "The powers of the Phantom Serpent, a Hollow.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/hollow",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:phantom_serpent/trial",
+      "hint": "Complete the quest 'Phantom Serpent — Hunt'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "devour",
+      "name": "Devour",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.6
+      },
+      "cooldown": 80,
+      "behavior": "animecombat:strike",
+      "params": {
+        "range": 4.5,
+        "chance": 0.3,
+        "crit": 2.0,
+        "knockback": 0.8,
+        "damage": 19,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:phantom_serpent/devour",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:phantom_serpent/trial",
+          "hint": "Complete the quest 'Phantom Serpent — Hunt'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 21.3
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 38,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:phantom_serpent/cero",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:phantom_serpent/release",
+          "hint": "Complete the quest 'Phantom Serpent — Evolve'."
+        }
+      ]
+    },
+    {
+      "id": "move_underground",
+      "name": "Move underground",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 18.9
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 8,
+        "radius": 5,
+        "damage": 31,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:phantom_serpent/move_underground",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:phantom_serpent/release",
+          "hint": "Complete the quest 'Phantom Serpent — Evolve'."
+        }
+      ]
+    },
+    {
+      "id": "headbutt",
+      "name": "Headbutt",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 18.9
+      },
+      "cooldown": 100,
+      "behavior": "animecombat:slam",
+      "params": {
+        "distance": 8,
+        "radius": 5,
+        "damage": 31,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:phantom_serpent/headbutt",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:phantom_serpent/release",
+          "hint": "Complete the quest 'Phantom Serpent — Evolve'."
+        }
+      ]
+    },
+    {
+      "id": "shooting_particle",
+      "name": "Shooting particle",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 135,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 31,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:phantom_serpent/shooting_particle",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:phantom_serpent/release",
+          "hint": "Complete the quest 'Phantom Serpent — Evolve'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

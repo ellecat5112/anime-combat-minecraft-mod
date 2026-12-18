@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Sora Inoue",
+  "hint": "Holds all of Sora Inoue. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:sora_inoue"
+    ],
+    "abilities": [
+      "bleach:sora_inoue/devour",
+      "bleach:sora_inoue/cero",
+      "bleach:sora_inoue/flight"
+    ],
+    "modes": []
+  }
+}

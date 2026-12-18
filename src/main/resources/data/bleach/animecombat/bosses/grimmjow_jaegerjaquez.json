@@ -1,0 +1,12 @@
+{
+  "name": "Grimmjow Jaegerjaquez",
+  "description": "Grimmjow Jaegerjaquez, Sexta Espada",
+  "entity": "bleach:grimmjow_jaegerjaquez",
+  "min_damage_share": 0.15,
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 10
+    }
+  ]
+}

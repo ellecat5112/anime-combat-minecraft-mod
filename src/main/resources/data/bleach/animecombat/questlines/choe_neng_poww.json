@@ -1,0 +1,14 @@
+{
+  "name": "Path of Choe Neng Poww",
+  "description": "Every stage of Choe Neng Poww: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:choe_neng_poww/trial",
+    "bleach:choe_neng_poww/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

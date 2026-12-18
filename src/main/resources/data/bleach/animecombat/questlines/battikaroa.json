@@ -1,0 +1,14 @@
+{
+  "name": "Path of Battikaroa",
+  "description": "Every stage of Battikaroa: Hunt > Evolve.",
+  "steps": [
+    "bleach:battikaroa/trial",
+    "bleach:battikaroa/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

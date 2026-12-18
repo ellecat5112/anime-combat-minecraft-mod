@@ -1,0 +1,22 @@
+{
+  "name": "Soul Scroll: Soi Fon",
+  "hint": "Holds all of Soi Fon. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:soi_fon"
+    ],
+    "abilities": [
+      "bleach:soi_fon/shunpo",
+      "bleach:soi_fon/hakuda_combo",
+      "bleach:soi_fon/nigeki_kessatsu",
+      "bleach:soi_fon/homonka",
+      "bleach:soi_fon/shunko_soi",
+      "bleach:soi_fon/jakuho_raikoben"
+    ],
+    "modes": []
+  }
+}

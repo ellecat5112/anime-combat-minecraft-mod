@@ -1,0 +1,14 @@
+{
+  "name": "Path of Mad Eater",
+  "description": "Every stage of Mad Eater: Hunt > Evolve.",
+  "steps": [
+    "bleach:mad_eater/trial",
+    "bleach:mad_eater/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

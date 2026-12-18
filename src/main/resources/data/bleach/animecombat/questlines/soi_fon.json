@@ -1,0 +1,15 @@
+{
+  "name": "Path of Soi Fon",
+  "description": "Every stage of Soi Fon: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:soi_fon/trial",
+    "bleach:soi_fon/release",
+    "bleach:soi_fon/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

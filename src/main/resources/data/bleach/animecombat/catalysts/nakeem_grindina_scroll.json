@@ -1,0 +1,21 @@
+{
+  "name": "Soul Scroll: Nakeem Grindina",
+  "hint": "Holds all of Nakeem Grindina. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:nakeem_grindina"
+    ],
+    "abilities": [
+      "bleach:nakeem_grindina/sonido",
+      "bleach:nakeem_grindina/bala",
+      "bleach:nakeem_grindina/cero",
+      "bleach:nakeem_grindina/size_increase",
+      "bleach:nakeem_grindina/resurreccion_released_strike"
+    ],
+    "modes": []
+  }
+}

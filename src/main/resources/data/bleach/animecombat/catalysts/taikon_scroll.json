@@ -1,0 +1,20 @@
+{
+  "name": "Soul Scroll: Taikon",
+  "hint": "Holds all of Taikon. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:taikon"
+    ],
+    "abilities": [
+      "bleach:taikon/kushanada_chains",
+      "bleach:taikon/hellfire",
+      "bleach:taikon/energy_blasts",
+      "bleach:taikon/mouth_manifestation"
+    ],
+    "modes": []
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Soul Scroll: Inose",
+  "hint": "Holds all of Inose. Found in the Soul Scrolls creative tab.",
+  "icon": "minecraft:paper",
+  "requirements": {
+    "stamina": 15
+  },
+  "unlocks": {
+    "powers": [
+      "bleach:inose"
+    ],
+    "abilities": [
+      "bleach:inose/shunpo",
+      "bleach:inose/hado_31_shakkaho",
+      "bleach:inose/zanjutsu"
+    ],
+    "modes": []
+  }
+}

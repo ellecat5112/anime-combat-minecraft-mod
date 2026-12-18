@@ -1,0 +1,208 @@
+{
+  "name": "Sosuke Aizen",
+  "description": "Sosuke Aizen, Lord of Hueco Mundo",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/shinigami",
+    "tier/4"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:sosuke_aizen/trial",
+      "hint": "Complete the quest 'Sosuke Aizen — Sealed'."
+    },
+    {
+      "boss": "bleach:sosuke_aizen",
+      "hint": "Defeat Sosuke Aizen (/function bleach:summon/sosuke_aizen)."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "hado_90",
+      "name": "Hado #90: Kurohitsugi",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 25.5
+      },
+      "cooldown": 220,
+      "behavior": "animecombat:vortex",
+      "params": {
+        "range": 30,
+        "radius": 4,
+        "duration": 60,
+        "pull": 0.4,
+        "damage": 50,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:sosuke_aizen/hado_90",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:sosuke_aizen/trial",
+          "hint": "Complete the quest 'Sosuke Aizen — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "hado_1",
+      "name": "Hado #1: Sho",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 120,
+      "behavior": "animecombat:repulse",
+      "params": {
+        "range": 20,
+        "radius": 4,
+        "knockback": 3,
+        "launch": 0.6,
+        "damage": 18,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:sosuke_aizen/hado_1",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:sosuke_aizen/trial",
+          "hint": "Complete the quest 'Sosuke Aizen — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "kanzen_saimin",
+      "name": "Kanzen Saimin: Complete Hypnosis",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 16.4
+      },
+      "cooldown": 60,
+      "behavior": "animecombat:swap",
+      "params": {
+        "range": 24,
+        "others": 1,
+        "effects": "blindness:4:0,nausea:5:0",
+        "damage": 24,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:sosuke_aizen/kanzen_saimin",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:sosuke_aizen/release",
+          "hint": "Complete the quest 'Sosuke Aizen — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "hado_99",
+      "name": "Hado #99: Goryutenmetsu",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "spirit": 32.5
+      },
+      "cooldown": 200,
+      "behavior": "animecombat:eruption",
+      "params": {
+        "range": 34,
+        "radius": 5,
+        "launch": 0.5,
+        "explode": 3,
+        "damage": 70,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:sosuke_aizen/hado_99",
+      "tags": [
+        "category/release"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:sosuke_aizen/release",
+          "hint": "Complete the quest 'Sosuke Aizen — Shikai'."
+        }
+      ]
+    },
+    {
+      "id": "hogyoku_rebirth",
+      "name": "Hogyoku: Rebirth",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "heal": 100,
+        "absorption": 60
+      },
+      "vfx": "bleach:sosuke_aizen/hogyoku_rebirth",
+      "tags": [
+        "category/final"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:sosuke_aizen/final",
+          "hint": "Complete the quest 'Sosuke Aizen — Hogyoku Fusion'."
+        }
+      ]
+    },
+    {
+      "id": "kurohitsugi_full",
+      "name": "Kurohitsugi (Full Incantation)",
+      "requirements": {
+        "stamina": 75,
+        "spirit": 70
+      },
+      "costs": {
+        "spirit": 50,
+        "mode": 50
+      },
+      "cooldown": 3600,
+      "behavior": "animecombat:domain",
+      "params": {
+        "radius": 11,
+        "duration": 200,
+        "interval": 20,
+        "burnout": 400,
+        "barrier": 1,
+        "block": "minecraft:obsidian",
+        "damage": 40,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:sosuke_aizen/kurohitsugi_full",
+      "tags": [
+        "category/final",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:sosuke_aizen/final",
+          "hint": "Complete the quest 'Sosuke Aizen — Hogyoku Fusion'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

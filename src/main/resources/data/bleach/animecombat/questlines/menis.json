@@ -1,0 +1,14 @@
+{
+  "name": "Path of Menis",
+  "description": "Every stage of Menis: Sealed > Resurreccion.",
+  "steps": [
+    "bleach:menis/trial",
+    "bleach:menis/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

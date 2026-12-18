@@ -1,0 +1,14 @@
+{
+  "name": "Path of Nozomi Kujō",
+  "description": "Every stage of Nozomi Kujō: Sealed > Shikai.",
+  "steps": [
+    "bleach:nozomi_kujo/trial",
+    "bleach:nozomi_kujo/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Path of Maiko Tokishima",
+  "description": "Every stage of Maiko Tokishima: Sealed > Shikai > Bankai.",
+  "steps": [
+    "bleach:maiko_tokishima/trial",
+    "bleach:maiko_tokishima/release",
+    "bleach:maiko_tokishima/final"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

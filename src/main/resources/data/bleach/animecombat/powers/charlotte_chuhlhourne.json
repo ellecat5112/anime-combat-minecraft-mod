@@ -1,0 +1,197 @@
+{
+  "name": "Charlotte Chuhlhourne",
+  "description": "Charlotte Chuhlhourne was the 20th Arrancar in Sousuke Aizen's army and one of Baraggan Louisenbairn's six Fracción prior to being killed by Yumichika Ayasegawa and later resurrected by Mayuri Kurotsuchi as a member of the Twelfth Division's Corpse Unit.",
+  "icon": "minecraft:netherite_sword",
+  "requirements": {
+    "stamina": 15
+  },
+  "tags": [
+    "bleach/arrancar",
+    "tier/3"
+  ],
+  "unlock": [
+    {
+      "quest": "bleach:charlotte_chuhlhourne/trial",
+      "hint": "Complete the quest 'Charlotte Chuhlhourne — Sealed'."
+    }
+  ],
+  "abilities": [
+    {
+      "id": "sonido",
+      "name": "Sonido",
+      "requirements": {
+        "stamina": 20
+      },
+      "costs": {
+        "stamina": 14.3
+      },
+      "cooldown": 40,
+      "behavior": "animecombat:blink",
+      "params": {
+        "distance": 12,
+        "radius": 0,
+        "damage": 18.0,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:charlotte_chuhlhourne/sonido",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:charlotte_chuhlhourne/trial",
+          "hint": "Complete the quest 'Charlotte Chuhlhourne — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "bala",
+      "name": "Bala",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 45,
+      "behavior": "animecombat:projectile",
+      "params": {
+        "range": 30,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:charlotte_chuhlhourne/bala",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:charlotte_chuhlhourne/trial",
+          "hint": "Complete the quest 'Charlotte Chuhlhourne — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "cero",
+      "name": "Cero",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 14.3
+      },
+      "cooldown": 160,
+      "behavior": "animecombat:beam",
+      "params": {
+        "range": 40,
+        "width": 0.8,
+        "pierce": 1,
+        "damage": 18.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:charlotte_chuhlhourne/cero",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:charlotte_chuhlhourne/trial",
+          "hint": "Complete the quest 'Charlotte Chuhlhourne — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "body_modification",
+      "name": "Body Modification",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 15.7
+      },
+      "cooldown": 400,
+      "behavior": "animecombat:field",
+      "params": {
+        "range": 16,
+        "radius": 5,
+        "duration": 100,
+        "interval": 20,
+        "on_self": 1,
+        "follow": 1,
+        "effects": "poison:6:1",
+        "damage": 22.0,
+        "scale_spirit": 0.012
+      },
+      "vfx": "bleach:charlotte_chuhlhourne/body_modification",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:charlotte_chuhlhourne/trial",
+          "hint": "Complete the quest 'Charlotte Chuhlhourne — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "postcognition_drug",
+      "name": "Postcognition Drug",
+      "requirements": {
+        "spirit": 15
+      },
+      "costs": {
+        "spirit": 30
+      },
+      "cooldown": 600,
+      "behavior": "animecombat:self",
+      "params": {
+        "self_effects": "strength:12:1,resistance:12:1"
+      },
+      "vfx": "bleach:charlotte_chuhlhourne/postcognition_drug",
+      "tags": [
+        "category/sealed"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:charlotte_chuhlhourne/trial",
+          "hint": "Complete the quest 'Charlotte Chuhlhourne — Sealed'."
+        }
+      ]
+    },
+    {
+      "id": "resurreccion_released_strike",
+      "name": "Resurreccion: Released Strike",
+      "requirements": {
+        "stamina": 45,
+        "spirit": 40
+      },
+      "costs": {
+        "stamina": 50,
+        "mode": 50
+      },
+      "cooldown": 210,
+      "behavior": "animecombat:slash",
+      "params": {
+        "range": 6,
+        "count": 1,
+        "percent": 0.1,
+        "width": 1,
+        "knockback": 1.2,
+        "damage": 52.8,
+        "scale_stamina": 0.012
+      },
+      "vfx": "bleach:charlotte_chuhlhourne/resurreccion_released_strike",
+      "tags": [
+        "category/release",
+        "animecombat:ultimate"
+      ],
+      "unlock": [
+        {
+          "quest": "bleach:charlotte_chuhlhourne/release",
+          "hint": "Complete the quest 'Charlotte Chuhlhourne — Resurreccion'."
+        }
+      ]
+    }
+  ],
+  "modes": []
+}

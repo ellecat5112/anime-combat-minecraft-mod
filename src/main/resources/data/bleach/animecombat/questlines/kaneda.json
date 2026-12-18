@@ -1,0 +1,13 @@
+{
+  "name": "Path of Kaneda",
+  "description": "Every stage of Kaneda: Trial.",
+  "steps": [
+    "bleach:kaneda/trial"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}

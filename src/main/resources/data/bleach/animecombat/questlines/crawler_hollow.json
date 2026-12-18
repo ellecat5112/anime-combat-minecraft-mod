@@ -1,0 +1,14 @@
+{
+  "name": "Path of Crawler Hollow",
+  "description": "Every stage of Crawler Hollow: Hunt > Evolve.",
+  "steps": [
+    "bleach:crawler_hollow/trial",
+    "bleach:crawler_hollow/release"
+  ],
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 12
+    }
+  ]
+}
