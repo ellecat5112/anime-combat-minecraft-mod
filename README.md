@@ -16,6 +16,7 @@ The original project folder was not available, so this source was rebuilt from t
 | `combat/` | Pure-Java combat engine |
 | `vfx/` | Pure-Java VFX definitions |
 | `tools/bleach`, `tools/armor3d` | Python generators that produced the Bleach pack (roster, evolving zanpakuto, rigs, armor) and the 3D armor models |
+| `tools/structures` | Generator for the anime landmarks that spawn in the world (templates, worldgen, loot); previews in `docs/structures` |
 | `tools/sds` | Python generator for the Seven Deadly Sins pack (wiki snapshot, hand-modelled sacred treasures, roster, transformations, creatures, armor); `tools/sds/build.sh` regenerates it into `src/main/resources`. Contents are listed in `docs/SDS_CONTENTS.md` |
 | `INSTALL.txt`, `docs/` | Player install guide and preview images from the playable build |
 

@@ -1,0 +1,10 @@
+{
+  "name": "Tokyo Jujutsu High",
+  "structure": "jjk:jujutsu_high",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Valley of the End",
+  "structure": "naruto:valley_of_the_end",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

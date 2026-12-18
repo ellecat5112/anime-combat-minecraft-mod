@@ -1,0 +1,10 @@
+{
+  "name": "Kurosaki Clinic",
+  "structure": "bleach:kurosaki_clinic",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Malevolent Shrine",
+  "structure": "jjk:malevolent_shrine",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

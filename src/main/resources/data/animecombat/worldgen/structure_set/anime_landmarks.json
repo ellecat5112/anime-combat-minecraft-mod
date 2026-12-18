@@ -1,0 +1,98 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 20261218,
+    "separation": 8,
+    "spacing": 24
+  },
+  "structures": [
+    {
+      "structure": "naruto:hokage_residence",
+      "weight": 2
+    },
+    {
+      "structure": "naruto:hokage_rock",
+      "weight": 1
+    },
+    {
+      "structure": "naruto:valley_of_the_end",
+      "weight": 1
+    },
+    {
+      "structure": "naruto:ichiraku_ramen",
+      "weight": 3
+    },
+    {
+      "structure": "naruto:forest_of_death_tower",
+      "weight": 2
+    },
+    {
+      "structure": "jjk:jujutsu_high",
+      "weight": 2
+    },
+    {
+      "structure": "jjk:malevolent_shrine",
+      "weight": 2
+    },
+    {
+      "structure": "jjk:shibuya_station",
+      "weight": 2
+    },
+    {
+      "structure": "fma:rockbell_automail",
+      "weight": 3
+    },
+    {
+      "structure": "fma:lior_church",
+      "weight": 2
+    },
+    {
+      "structure": "fma:central_command",
+      "weight": 2
+    },
+    {
+      "structure": "fma:fort_briggs",
+      "weight": 2
+    },
+    {
+      "structure": "fma:xerxes_ruins",
+      "weight": 2
+    },
+    {
+      "structure": "bleach:urahara_shop",
+      "weight": 3
+    },
+    {
+      "structure": "bleach:kurosaki_clinic",
+      "weight": 3
+    },
+    {
+      "structure": "bleach:senkaimon",
+      "weight": 2
+    },
+    {
+      "structure": "bleach:sokyoku_hill",
+      "weight": 1
+    },
+    {
+      "structure": "bleach:las_noches",
+      "weight": 1
+    },
+    {
+      "structure": "sds:boar_hat",
+      "weight": 3
+    },
+    {
+      "structure": "sds:liones_castle",
+      "weight": 1
+    },
+    {
+      "structure": "sds:sacred_tree",
+      "weight": 2
+    },
+    {
+      "structure": "sds:vaizel_arena",
+      "weight": 2
+    }
+  ]
+}
