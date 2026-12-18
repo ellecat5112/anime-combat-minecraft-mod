@@ -58,7 +58,13 @@ public final class PlayerDataManager {
    }
 
    void onJoin(ServerPlayer player) {
-      this.get(player);
+      PlayerDataManager.PlayerData data = this.get(player);
+      List<Feedback> questFb = CombatServer.engine().progression().quests().refreshStatObjectives(data.slot(), new ServerRewardSink(player));
+      if (!questFb.isEmpty()) {
+         tell(player, questFb);
+         this.markDirty(player);
+      }
+
       this.sendContent(player);
       this.sync(player);
       this.applyHealth(player, this.get(player));

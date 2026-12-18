@@ -80,9 +80,19 @@ public final class CombatEngine {
          }
 
          session.startCooldown(abilityId, now, a.cooldownTicks());
-         List<Feedback> fb = this.progression.postQuestEvent(slot, QuestEvent.of(ObjectiveTypes.USE_ABILITY, abilityId.toString()), sink);
+         List<Feedback> fb = this.progression.postQuestEvent(slot, new QuestEvent(ObjectiveTypes.USE_ABILITY, abilityId.toString(), abilityAliases(a), 1), sink);
          return new CombatEngine.Activation(g, Optional.of(a), fb);
       }
+   }
+
+   private static Set<String> abilityAliases(AbilityDef a) {
+      Set<String> aliases = new java.util.HashSet<>();
+      aliases.add(a.powerId().toString());
+      for (String tag : a.tags()) {
+         aliases.add("#" + tag);
+      }
+
+      return aliases;
    }
 
    public CombatEngine.Activation activateBar(CharacterSlot slot, CombatSession session, int barIndex, long now, RewardSink sink) {
@@ -95,6 +105,10 @@ public final class CombatEngine {
    }
 
    public ComboTracker.Step comboInput(CharacterSlot slot, CombatSession session, Input input, long now, RewardSink sink) {
+      return this.comboInput(slot, session, input, now, sink, null);
+   }
+
+   public ComboTracker.Step comboInput(CharacterSlot slot, CombatSession session, Input input, long now, RewardSink sink, List<Feedback> questFeedback) {
       if (!session.combatMode()) {
          return ComboTracker.Step.NONE;
       } else {
@@ -106,7 +120,10 @@ public final class CombatEngine {
             ComboTracker.Step step = session.combo().input(style.get(), input, now, c -> this.gate.checkCombo(slot, session, styleId, c.key()).allowed());
             if (step.finished()) {
                String comboKey = styleId + "/" + step.combo().<String>map(ComboDef::key).orElse("");
-               this.progression.postQuestEvent(slot, new QuestEvent(ObjectiveTypes.COMPLETE_COMBO, styleId.toString(), Set.of(comboKey), 1), sink);
+               List<Feedback> fb = this.progression.postQuestEvent(slot, new QuestEvent(ObjectiveTypes.COMPLETE_COMBO, styleId.toString(), Set.of(comboKey), 1), sink);
+               if (questFeedback != null) {
+                  questFeedback.addAll(fb);
+               }
             }
 
             return step;
@@ -123,9 +140,13 @@ public final class CombatEngine {
    }
 
    public MovementRules.Move dash(CharacterSlot slot, CombatSession session, long now, boolean airborne, RewardSink sink) {
+      return this.dash(slot, session, now, airborne, sink, null);
+   }
+
+   public MovementRules.Move dash(CharacterSlot slot, CombatSession session, long now, boolean airborne, RewardSink sink, List<Feedback> questFeedback) {
       MovementRules.Move m = this.movement.dash(slot, session, now, airborne);
       if (m.allowed()) {
-         this.comboInput(slot, session, Input.DASH, now, sink);
+         this.comboInput(slot, session, Input.DASH, now, sink, questFeedback);
       }
 
       return m;
