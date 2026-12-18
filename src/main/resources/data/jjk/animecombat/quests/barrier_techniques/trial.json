@@ -8,9 +8,9 @@
     {
       "id": "o0",
       "type": "use_ability",
-      "target": "#jjk:any",
+      "target": "jjk:barrier_techniques",
       "count": 30,
-      "description": "Use 30 any"
+      "description": "Use Barrier Techniques abilities 30 times"
     },
     {
       "id": "stat",

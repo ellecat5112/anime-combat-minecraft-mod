@@ -247,8 +247,8 @@ public final class CharacterBrain {
    public float spar(DamageSource source, float amount) {
       if (this.def.ally() && source.getEntity() instanceof ServerPlayer player && (!player.isCreative() || !(amount <= 0.0F))) {
          this.provoke(player, true);
-         boolean crosses = this.mob.getHealth() > this.mob.getMaxHealth() * 0.2F && this.mob.getHealth() - amount <= this.mob.getMaxHealth() * 0.2F;
-         if (crosses && this.mob.getHealth() - amount > 0.0F && this.sparWon.add(player.getUUID())) {
+         boolean beaten = amount > 0.0F && this.mob.getHealth() - amount <= this.mob.getMaxHealth() * 0.2F;
+         if (beaten && this.sparWon.add(player.getUUID())) {
             player.sendSystemMessage(Component.translatable("jjk.mob.spar_won", new Object[]{this.mob.getDisplayName()}).withStyle(ChatFormatting.GOLD));
             JjkContent.questTrigger(player, this.def.ns() + ":spar/" + this.def.id());
             JjkContent.questTrigger(player, this.def.ns() + ":spar");
