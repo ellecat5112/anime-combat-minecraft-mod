@@ -206,5 +206,9 @@
   "entity.fma.amestrian_soldier": "Amestrian Soldier",
   "item.fma.amestrian_soldier_spawn_egg": "Amestrian Soldier Spawn Egg",
   "entity.fma.failed_transmutation": "Failed Transmutation",
-  "item.fma.failed_transmutation_spawn_egg": "Failed Transmutation Spawn Egg"
+  "item.fma.failed_transmutation_spawn_egg": "Failed Transmutation Spawn Egg",
+  "item.fma.ishvalan_shamshir": "Ishvalan Shamshir",
+  "item.fma.ishvalan_shamshir.desc": "A sharply curved desert sabre, light in the hand and quick on the draw.",
+  "item.fma.briggs_battle_axe": "Briggs Battle Axe",
+  "item.fma.briggs_battle_axe.desc": "A long mountain-fortress axe, frosted along the edge. Briggs keeps its walls with these."
 }

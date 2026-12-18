@@ -4496,6 +4496,24 @@
     {
       "id": "prison_realm",
       "kind": "prison"
+    },
+    {
+      "id": "bound_blunt_cleaver",
+      "kind": "tool",
+      "damage": 8,
+      "speed": -2.6,
+      "reach": 0.3,
+      "durability": 2200,
+      "effect": "execute"
+    },
+    {
+      "id": "zenin_heirloom_katana",
+      "kind": "tool",
+      "damage": 8,
+      "speed": -2.2,
+      "reach": 0.5,
+      "durability": 2200,
+      "effect": "simple"
     }
   ]
 }
