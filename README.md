@@ -27,6 +27,10 @@ The original project folder was not available, so this source was rebuilt from t
 
 The jar lands in `build/libs/`. You need a Java 25 JDK.
 
+## Downloads
+
+Every push is built by GitHub Actions. The newest jar is always on the **Latest build** release on the [Releases page](https://github.com/ellecat5112/anime-combat-minecraft-mod/releases). Pushing a tag such as `v0.1.1` publishes a versioned release.
+
 ## Requirements
 
 - Minecraft Java Edition 26.4
