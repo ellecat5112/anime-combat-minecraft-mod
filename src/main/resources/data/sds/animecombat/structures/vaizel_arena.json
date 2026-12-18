@@ -1,0 +1,10 @@
+{
+  "name": "Great Vaizel Rock",
+  "structure": "sds:vaizel_arena",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

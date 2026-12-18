@@ -1,0 +1,10 @@
+{
+  "name": "Shibuya Station",
+  "structure": "jjk:shibuya_station",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

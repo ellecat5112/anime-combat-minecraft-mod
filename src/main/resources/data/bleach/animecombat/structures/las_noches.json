@@ -1,0 +1,10 @@
+{
+  "name": "Las Noches",
+  "structure": "bleach:las_noches",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

@@ -491,7 +491,8 @@
           "count": 1
         }
       ],
-      "ability_scale": 0.55
+      "ability_scale": 0.55,
+      "structure": "fma:xerxes_ruins"
     },
     {
       "id": "father_god",
@@ -589,7 +590,8 @@
           "count": 1
         }
       ],
-      "ability_scale": 0.55
+      "ability_scale": 0.55,
+      "structure": "fma:central_command"
     },
     {
       "id": "king_bradley",
