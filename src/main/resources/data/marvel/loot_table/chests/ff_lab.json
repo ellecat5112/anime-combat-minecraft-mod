@@ -10,6 +10,26 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "marvel:cosmic_ray_canister",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:fantastic_four_suit",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:fantasticar_key",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:pym_particles",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:redstone",
           "weight": 12,
           "functions": [

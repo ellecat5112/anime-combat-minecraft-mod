@@ -10,6 +10,11 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "marvel:kravens_spear",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:bone",
           "weight": 12,
           "functions": [

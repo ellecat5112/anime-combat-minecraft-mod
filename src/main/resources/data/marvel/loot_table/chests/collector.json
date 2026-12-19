@@ -10,6 +10,26 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "marvel:power_stone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:reality_stone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:soul_stone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:milano_key",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:diamond",
           "weight": 5,
           "functions": [

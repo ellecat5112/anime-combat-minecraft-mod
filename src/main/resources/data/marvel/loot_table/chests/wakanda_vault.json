@@ -10,6 +10,21 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "marvel:black_panther_claws",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:panther_mask",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:heart_shaped_herb",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:amethyst_shard",
           "weight": 14,
           "functions": [

@@ -10,6 +10,16 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "marvel:symbiote_sample",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:goblin_formula",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:iron_ingot",
           "weight": 10,
           "functions": [

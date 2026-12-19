@@ -10,6 +10,26 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "marvel:arc_reactor",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:iron_man_helmet",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:extremis_injector",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:hulkbuster_key",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:redstone",
           "weight": 12,
           "functions": [

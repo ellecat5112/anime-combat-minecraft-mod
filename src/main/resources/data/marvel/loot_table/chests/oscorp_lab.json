@@ -10,6 +10,21 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "marvel:goblin_formula",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:radioactive_spider",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:symbiote_sample",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:slime_ball",
           "weight": 10,
           "functions": [

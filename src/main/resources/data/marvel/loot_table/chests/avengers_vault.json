@@ -10,6 +10,21 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "marvel:captain_americas_shield",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:mjolnir",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:super_soldier_serum",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:diamond",
           "weight": 5,
           "functions": [
