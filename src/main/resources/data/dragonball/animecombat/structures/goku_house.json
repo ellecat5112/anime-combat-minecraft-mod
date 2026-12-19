@@ -1,0 +1,10 @@
+{
+  "name": "Goku's House, Mount Paozu",
+  "structure": "dragonball:goku_house",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

@@ -145,6 +145,246 @@
     {
       "structure": "onepiece:onigashima",
       "weight": 1
+    },
+    {
+      "structure": "dragonball:kame_house",
+      "weight": 1
+    },
+    {
+      "structure": "dragonball:capsule_corp",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:kami_lookout",
+      "weight": 1
+    },
+    {
+      "structure": "dragonball:world_tournament",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:red_ribbon_hq",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:namek_village",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:frieza_spaceship",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:cell_games_arena",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:pilaf_castle",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:muscle_tower",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:baba_palace",
+      "weight": 1
+    },
+    {
+      "structure": "dragonball:goku_house",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:king_kai_planet",
+      "weight": 1
+    },
+    {
+      "structure": "dragonball:saiyan_pod_crater",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:gero_lab",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:babidi_spaceship",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:majin_buu_house",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:m2_fortress",
+      "weight": 1
+    },
+    {
+      "structure": "dragonball:beerus_planet",
+      "weight": 1
+    },
+    {
+      "structure": "dragonball:tournament_of_power",
+      "weight": 1
+    },
+    {
+      "structure": "dragonball:zeno_palace",
+      "weight": 1
+    },
+    {
+      "structure": "dragonball:planet_vampa",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:time_nest",
+      "weight": 1
+    },
+    {
+      "structure": "dragonball:demon_palace",
+      "weight": 1
+    },
+    {
+      "structure": "dragonball:demon_volcano",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:avengers_mansion",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:avengers_tower",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:baxter_building",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:xavier_institute",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:sanctum_sanctorum",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:kamar_taj",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:wakanda_palace",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:castle_doom",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:bifrost_observatory",
+      "weight": 1
+    },
+    {
+      "structure": "marvel:helicarrier",
+      "weight": 1
+    },
+    {
+      "structure": "marvel:the_raft",
+      "weight": 1
+    },
+    {
+      "structure": "marvel:daily_bugle",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:oscorp_tower",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:savage_land",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:attilan",
+      "weight": 1
+    },
+    {
+      "structure": "marvel:knowhere",
+      "weight": 1
+    },
+    {
+      "structure": "marvel:weapon_x",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:krakoa",
+      "weight": 1
+    },
+    {
+      "structure": "dc:wayne_manor",
+      "weight": 2
+    },
+    {
+      "structure": "dc:arkham_asylum",
+      "weight": 2
+    },
+    {
+      "structure": "dc:blackgate",
+      "weight": 1
+    },
+    {
+      "structure": "dc:ace_chemicals",
+      "weight": 2
+    },
+    {
+      "structure": "dc:fortress_of_solitude",
+      "weight": 1
+    },
+    {
+      "structure": "dc:daily_planet",
+      "weight": 2
+    },
+    {
+      "structure": "dc:lexcorp_tower",
+      "weight": 2
+    },
+    {
+      "structure": "dc:kent_farm",
+      "weight": 2
+    },
+    {
+      "structure": "dc:hall_of_justice",
+      "weight": 2
+    },
+    {
+      "structure": "dc:watchtower",
+      "weight": 1
+    },
+    {
+      "structure": "dc:themyscira",
+      "weight": 1
+    },
+    {
+      "structure": "dc:atlantis",
+      "weight": 1
+    },
+    {
+      "structure": "dc:titans_tower",
+      "weight": 1
+    },
+    {
+      "structure": "dc:oa",
+      "weight": 1
+    },
+    {
+      "structure": "dc:apokolips_fire_pit",
+      "weight": 1
+    },
+    {
+      "structure": "dc:star_labs",
+      "weight": 2
+    },
+    {
+      "structure": "dc:belle_reve",
+      "weight": 2
     }
   ]
 }

@@ -1,0 +1,10 @@
+{
+  "name": "Cell Games Arena",
+  "structure": "dragonball:cell_games_arena",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

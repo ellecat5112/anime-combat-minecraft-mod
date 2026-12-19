@@ -1,0 +1,10 @@
+{
+  "name": "Titans Tower",
+  "structure": "dc:titans_tower",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

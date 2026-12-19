@@ -1,0 +1,10 @@
+{
+  "name": "Fortress of Solitude",
+  "structure": "dc:fortress_of_solitude",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

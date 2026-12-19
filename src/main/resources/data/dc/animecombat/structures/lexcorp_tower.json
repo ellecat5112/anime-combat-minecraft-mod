@@ -1,0 +1,10 @@
+{
+  "name": "LexCorp Tower",
+  "structure": "dc:lexcorp_tower",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

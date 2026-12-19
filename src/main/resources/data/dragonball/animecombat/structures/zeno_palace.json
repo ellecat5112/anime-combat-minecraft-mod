@@ -1,0 +1,10 @@
+{
+  "name": "Zeno's Palace",
+  "structure": "dragonball:zeno_palace",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

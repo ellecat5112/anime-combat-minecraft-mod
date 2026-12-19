@@ -1,0 +1,10 @@
+{
+  "name": "Saiyan Pod Crater",
+  "structure": "dragonball:saiyan_pod_crater",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

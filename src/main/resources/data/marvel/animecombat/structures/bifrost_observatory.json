@@ -1,0 +1,10 @@
+{
+  "name": "Bifrost Observatory",
+  "structure": "marvel:bifrost_observatory",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}
