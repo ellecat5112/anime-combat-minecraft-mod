@@ -741,7 +741,7 @@ for s in SETS:
         LANG[f'item.{NS}.{p.id}.desc'] = f'Part of {s["name"]}, modelled in 3D.'
         pieces.append({'id': p.id, 'kind': 'armor', 'slot': slot, 'asset': s['id'], 'rarity': rar, 'tier': tier, 'label': f'{NS}.armor_set.{s["id"]}'})
         look_armor[f'{NS}:{p.id}'] = f'armor/{p.id}'
-    w(f'assets/{NS}/equipment/{s["id"]}.json', {'layers': {}})
+    # no equipment asset: an empty one is rejected by the game, and a missing one draws nothing (the 3D look does)
     bonus_names = [e.split(':')[1].replace('_', ' ').title() + ('' if a == 0 else ' ' + 'I' * (a + 1)) for e, a in s['bonus']]
     LANG[f'{NS}.armor_set.{s["id"]}'] = f'{s["name"]} — Full set: ' + (', '.join(bonus_names[:-1]) + ' and ' + bonus_names[-1]
                                                                        if len(bonus_names) > 1 else bonus_names[0])
