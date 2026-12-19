@@ -32,7 +32,7 @@ from core import validate, write_nbt  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 DATA = os.path.join(ROOT, "src", "main", "resources", "data")
-PACKS = {"naruto": "naruto", "jjk": "jjk", "fma": "fma", "bleach": "bleach", "sds": "sds", "codegeass": "code_geass"}
+PACKS = {"naruto": "naruto", "jjk": "jjk", "fma": "fma", "bleach": "bleach", "sds": "sds", "codegeass": "code_geass", "onepiece": "one_piece"}
 
 
 def dump(path, obj):

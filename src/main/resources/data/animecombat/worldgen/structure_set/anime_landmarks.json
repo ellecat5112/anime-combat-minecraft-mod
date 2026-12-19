@@ -113,6 +113,38 @@
     {
       "structure": "codegeass:geass_order",
       "weight": 2
+    },
+    {
+      "structure": "onepiece:thousand_sunny",
+      "weight": 2
+    },
+    {
+      "structure": "onepiece:baratie",
+      "weight": 1
+    },
+    {
+      "structure": "onepiece:marineford",
+      "weight": 1
+    },
+    {
+      "structure": "onepiece:arlong_park",
+      "weight": 2
+    },
+    {
+      "structure": "onepiece:alubarna_palace",
+      "weight": 2
+    },
+    {
+      "structure": "onepiece:tower_of_justice",
+      "weight": 2
+    },
+    {
+      "structure": "onepiece:shandora",
+      "weight": 2
+    },
+    {
+      "structure": "onepiece:onigashima",
+      "weight": 1
     }
   ]
 }
