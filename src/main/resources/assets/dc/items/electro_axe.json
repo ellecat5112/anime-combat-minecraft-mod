@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"axe","model":{"type":"minecraft:model","model":"dc:item/weapon/electro_axe_axe"}}],"fallback":{"type":"minecraft:model","model":"dc:item/weapon/electro_axe_axe"}}}

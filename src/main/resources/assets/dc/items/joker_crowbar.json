@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"crowbar","model":{"type":"minecraft:model","model":"dc:item/weapon/joker_crowbar_crowbar"}}],"fallback":{"type":"minecraft:model","model":"dc:item/weapon/joker_crowbar_crowbar"}}}

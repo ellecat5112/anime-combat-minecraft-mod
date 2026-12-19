@@ -1,0 +1,3 @@
+# Summons Hawkgirl (Teen Titans) (ally).
+summon dc:hawkgirl_teen_titans_tv_series ~ ~ ~ {Tags:["dc_ally","dc_summoned"],PersistenceRequired:1b}
+tellraw @s {text:"Hawkgirl (Teen Titans) joins you, ready to spar.",color:"gold"}

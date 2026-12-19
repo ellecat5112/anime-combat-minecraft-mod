@@ -1,0 +1,1 @@
+{"name":"Vyrgans","description":"Vyrgans are a race of insectoid beings from the planet Vyrga.","group":"DC: Alien Races","color":"#8A8A92","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":1},{"stat":"animecombat:spirit","add":0}],"effects":[],"traits":["Home: Vyrga."],"powers":[],"transformations":[],"tags":["dc"],"hidden":false}

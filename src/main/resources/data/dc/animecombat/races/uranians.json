@@ -1,0 +1,1 @@
+{"name":"Uranians","description":"Uranians are the inhabitants of the planet Uranus.","group":"DC: Alien Races","color":"#8A8E96","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":1},{"stat":"animecombat:spirit","add":0}],"effects":[],"traits":["Home: Uranus (planet)."],"powers":[],"transformations":[],"tags":["dc"],"hidden":false}

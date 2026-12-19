@@ -1,0 +1,1 @@
+{"name":"Cetaceans","description":"The Cetaceans were a scientifically advanced humanoid race from Earth-265.","group":"DC: Earth Peoples","color":"#6A3A9A","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":1},{"stat":"animecombat:spirit","add":0}],"effects":[],"traits":["Home: Earth."],"powers":[],"transformations":[],"tags":["dc"],"hidden":false}

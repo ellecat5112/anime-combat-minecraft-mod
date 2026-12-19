@@ -1,0 +1,1 @@
+{"name":"Zodanians","description":"The Zodanians are a thievish race from planet Zodan.","group":"DC: Alien Races","color":"#2E8A4A","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":1},{"stat":"animecombat:spirit","add":0}],"effects":[],"traits":["Home: Zodan.","Weakness: kleptomania."],"powers":[],"transformations":[],"tags":["dc"],"hidden":false}

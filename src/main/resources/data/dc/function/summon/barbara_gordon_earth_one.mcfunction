@@ -1,0 +1,3 @@
+# Summons Batgirl (Barbara Gordon, Earth-One) (ally).
+summon dc:barbara_gordon_earth_one ~ ~ ~ {Tags:["dc_ally","dc_summoned"],PersistenceRequired:1b}
+tellraw @s {text:"Batgirl (Barbara Gordon, Earth-One) joins you, ready to spar.",color:"gold"}

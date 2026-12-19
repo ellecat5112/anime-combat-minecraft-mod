@@ -1,0 +1,3 @@
+# Summons Batwoman (Selina Kyle, The Nail) (ally).
+summon dc:selina_kyle_the_nail ~ ~ ~ {Tags:["dc_ally","dc_summoned"],PersistenceRequired:1b}
+tellraw @s {text:"Batwoman (Selina Kyle, The Nail) joins you, ready to spar.",color:"gold"}

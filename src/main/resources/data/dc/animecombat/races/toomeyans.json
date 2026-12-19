@@ -1,0 +1,1 @@
+{"name":"Toomeyans","description":"The Toomeyans of the DC Multiverse.","group":"DC: Alien Races","color":"#C8202C","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":2},{"stat":"animecombat:spirit","add":1}],"effects":[],"traits":["Home: Toomey VI.","Powers: Fangs."],"powers":["dc:race_toomeyans"],"transformations":[],"tags":["dc"],"hidden":false}

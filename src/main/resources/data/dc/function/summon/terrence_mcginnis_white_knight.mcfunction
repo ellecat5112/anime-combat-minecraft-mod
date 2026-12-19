@@ -1,0 +1,3 @@
+# Summons Batman (Terrence McGinnis, Batman: White Knight) (ally).
+summon dc:terrence_mcginnis_white_knight ~ ~ ~ {Tags:["dc_ally","dc_summoned"],PersistenceRequired:1b}
+tellraw @s {text:"Batman (Terrence McGinnis, Batman: White Knight) joins you, ready to spar.",color:"gold"}

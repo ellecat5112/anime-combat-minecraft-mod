@@ -82,8 +82,22 @@ public final class JjkRenderers {
          this.slim = def.slim() ? (HumanoidModel)this.model : mesh(true);
       }
 
+      // tens of thousands of character types share two baked meshes: a model is posed from the render state each time
+      // it is drawn, so sharing is as safe as the many mobs of one type sharing their renderer's model
+      private static HumanoidModel<CharacterRenderState> sharedClassic;
+      private static HumanoidModel<CharacterRenderState> sharedSlim;
+
       private static HumanoidModel<CharacterRenderState> mesh(boolean slimArms) {
-         return new HumanoidModel(LayerDefinition.create(PlayerModel.createMesh(CubeDeformation.NONE, slimArms), 64, 64).bakeRoot());
+         if (slimArms) {
+            if (sharedSlim == null) {
+               sharedSlim = new HumanoidModel(LayerDefinition.create(PlayerModel.createMesh(CubeDeformation.NONE, true), 64, 64).bakeRoot());
+            }
+            return sharedSlim;
+         }
+         if (sharedClassic == null) {
+            sharedClassic = new HumanoidModel(LayerDefinition.create(PlayerModel.createMesh(CubeDeformation.NONE, false), 64, 64).bakeRoot());
+         }
+         return sharedClassic;
       }
 
       private boolean pickModel() {

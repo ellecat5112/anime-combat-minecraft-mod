@@ -1,0 +1,1 @@
+{"name":"Kahloans","description":"Kahloans are the indigenous people of the planet Kahlo in Sector 3897.","group":"DC: Alien Races","color":"#3A6AD0","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":1},{"stat":"animecombat:spirit","add":0}],"effects":[],"traits":["Home: Kahlo."],"powers":[],"transformations":[],"tags":["dc"],"hidden":false}

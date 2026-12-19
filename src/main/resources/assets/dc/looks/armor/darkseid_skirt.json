@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dc:rigs/armor/darkseid_skirt_3d",
+      "texture": "dc:textures/look/armor/darkseid_skirt_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

@@ -126,7 +126,7 @@ def emit(ns, s, build, blocks_report, preview, textures):
     print(f"  {ns}:{sid:<26} {w}x{h}x{d}  {len(build.blocks)} blocks")
 
 
-PACK_FILES = {"naruto": None, "jjk": "jjk.json", "fma": "fma.json", "bleach": "bleach.json", "codegeass": "codegeass.json", "onepiece": "onepiece.json"}
+PACK_FILES = {"naruto": None, "jjk": "jjk.json", "fma": "fma.json", "bleach": "bleach.json", "codegeass": "codegeass.json", "onepiece": "onepiece.json", "dc": "dc.json"}
 
 
 def set_guardians(ns, structures):

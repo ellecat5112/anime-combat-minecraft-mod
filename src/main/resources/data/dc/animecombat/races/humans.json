@@ -1,0 +1,1 @@
+{"name":"Humans","description":"Human beings, humans, or man are the predominant lifeform on Earth.","group":"DC: Earth Peoples","color":"#8A8E96","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":1},{"stat":"animecombat:spirit","add":0}],"effects":[],"traits":["Home: Earth."],"powers":[],"transformations":[],"tags":["dc"],"hidden":false}

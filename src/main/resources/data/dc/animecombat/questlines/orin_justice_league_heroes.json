@@ -1,0 +1,1 @@
+{"name":"Path of Aquaman (Orin, Justice League Heroes)","description":"Every stage of Aquaman (Orin, Justice League Heroes): King of the Seven Seas > Trident of Neptune > Ocean Master.","steps":["dc:orin_justice_league_heroes/trial","dc:orin_justice_league_heroes/awaken","dc:orin_justice_league_heroes/final"],"rewards":[{"type":"stat_points","amount":12}]}

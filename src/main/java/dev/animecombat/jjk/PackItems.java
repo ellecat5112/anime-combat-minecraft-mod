@@ -57,6 +57,9 @@ final class PackItems {
             props.stacksTo(1).rarity(rarity).fireResistant(), o.get("power").getAsString()
          );
          case "cola" -> new dev.animecombat.mecha.EnergyFillerItem(props.stacksTo(16).rarity(rarity));
+         case "power_relic" -> new dev.animecombat.dc.PowerRelicItem(
+            props.stacksTo(1).rarity(rarity).fireResistant().component(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, true), o.get("power").getAsString()
+         );
          default -> throw new IllegalStateException("unknown item kind " + kind + " for " + ns + ":" + o.get("id").getAsString());
       });
    }

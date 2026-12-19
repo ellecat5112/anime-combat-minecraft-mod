@@ -1,0 +1,1 @@
+{"name":"Plutonians","description":"The Plutonians are the natives of the dwarf planet Pluto.","group":"DC: Alien Races","color":"#E890B0","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":1},{"stat":"animecombat:spirit","add":0}],"effects":[],"traits":["Home: Pluto (planet)."],"powers":[],"transformations":[],"tags":["dc"],"hidden":false}

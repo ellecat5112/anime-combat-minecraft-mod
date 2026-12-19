@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dc:rigs/armor/hawk_helmet_3d",
+      "texture": "dc:textures/look/armor/hawk_helmet_3d.png",
+      "render": "cutout"
+    }
+  ]
+}
