@@ -432,11 +432,42 @@ final class RegistryValidator {
       };
    }
 
+   // ability and mode ids of every power, rebuilt when the power set changes: scanning all powers per target is quadratic
+   private Set<ContentId> abilityIds = Set.of();
+   private Set<ContentId> modeIds = Set.of();
+   private int indexedPowers = -1;
+
+   private void indexPowers() {
+      // powers are only ever removed during validation, so a size change means the index is stale
+      if (this.indexedPowers == this.b.powers.size()) {
+         return;
+      }
+      Set<ContentId> abilities = new HashSet<>();
+      Set<ContentId> modes = new HashSet<>();
+      for (PowerDef p : this.b.powers.values()) {
+         for (AbilityDef a : p.abilities()) {
+            abilities.add(a.id());
+         }
+         for (ModeStageDef m : p.modes()) {
+            modes.add(m.id());
+         }
+      }
+      this.abilityIds = abilities;
+      this.modeIds = modes;
+      this.indexedPowers = this.b.powers.size();
+   }
+
    private boolean targetExists(UnlockTarget t) {
       return switch (t.type()) {
          case POWER -> this.b.powers.containsKey(t.id());
-         case ABILITY -> this.b.powers.values().stream().anyMatch(p -> p.ability(t.id()).isPresent());
-         case MODE -> this.b.powers.values().stream().anyMatch(p -> p.mode(t.id()).isPresent());
+         case ABILITY -> {
+            this.indexPowers();
+            yield this.abilityIds.contains(t.id());
+         }
+         case MODE -> {
+            this.indexPowers();
+            yield this.modeIds.contains(t.id());
+         }
          case FIGHTING_STYLE -> this.b.styles.containsKey(t.id());
          case WEAPON -> this.b.weapons.containsKey(t.id());
          default -> false;
