@@ -78,7 +78,17 @@ public final class Looks {
    public static Looks.Look armor(String itemId) {
       init();
       String ref = armor.get(itemId);
-      return ref == null ? null : look(ref);
+      if (ref == null) {
+         // Packs that forget their looks/index.json entry still get their armour look by file name.
+         Identifier id = Identifier.tryParse(itemId);
+         if (id == null) {
+            return null;
+         }
+
+         ref = id.getNamespace() + ":armor/" + id.getPath();
+      }
+
+      return look(ref);
    }
 
    private static Looks.Look look(String ref) {
