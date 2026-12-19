@@ -1,0 +1,31 @@
+{
+  "modes": {},
+  "armor": {
+    "codegeass:zero_mask": "armor/zero_mask",
+    "codegeass:zero_cape": "armor/zero_cape",
+    "codegeass:zero_trousers": "armor/zero_trousers",
+    "codegeass:zero_boots": "armor/zero_boots",
+    "codegeass:round_circlet": "armor/round_circlet",
+    "codegeass:round_coat": "armor/round_coat",
+    "codegeass:round_breeches": "armor/round_breeches",
+    "codegeass:round_boots": "armor/round_boots",
+    "codegeass:black_knights_visor": "armor/black_knights_visor",
+    "codegeass:black_knights_jacket": "armor/black_knights_jacket",
+    "codegeass:black_knights_trousers": "armor/black_knights_trousers",
+    "codegeass:black_knights_boots": "armor/black_knights_boots",
+    "codegeass:devicer_helmet": "armor/devicer_helmet",
+    "codegeass:devicer_plugsuit": "armor/devicer_plugsuit",
+    "codegeass:devicer_leggings": "armor/devicer_leggings",
+    "codegeass:devicer_boots": "armor/devicer_boots",
+    "codegeass:britannian_helmet": "armor/britannian_helmet",
+    "codegeass:britannian_vest": "armor/britannian_vest",
+    "codegeass:britannian_trousers": "armor/britannian_trousers",
+    "codegeass:britannian_boots": "armor/britannian_boots",
+    "codegeass:emperor_crown": "armor/emperor_crown",
+    "codegeass:emperor_robe": "armor/emperor_robe",
+    "codegeass:emperor_leggings": "armor/emperor_leggings",
+    "codegeass:emperor_boots": "armor/emperor_boots",
+    "codegeass:witch_straitjacket": "armor/witch_straitjacket",
+    "codegeass:witch_boots": "armor/witch_boots"
+  }
+}
