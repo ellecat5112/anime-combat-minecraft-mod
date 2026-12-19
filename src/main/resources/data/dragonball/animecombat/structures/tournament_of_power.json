@@ -1,0 +1,10 @@
+{
+  "name": "Tournament of Power Stage",
+  "structure": "dragonball:tournament_of_power",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

@@ -145,6 +145,106 @@
     {
       "structure": "onepiece:onigashima",
       "weight": 1
+    },
+    {
+      "structure": "dragonball:kame_house",
+      "weight": 1
+    },
+    {
+      "structure": "dragonball:capsule_corp",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:kami_lookout",
+      "weight": 1
+    },
+    {
+      "structure": "dragonball:world_tournament",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:red_ribbon_hq",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:namek_village",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:frieza_spaceship",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:cell_games_arena",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:pilaf_castle",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:muscle_tower",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:baba_palace",
+      "weight": 1
+    },
+    {
+      "structure": "dragonball:goku_house",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:king_kai_planet",
+      "weight": 1
+    },
+    {
+      "structure": "dragonball:saiyan_pod_crater",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:gero_lab",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:babidi_spaceship",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:majin_buu_house",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:m2_fortress",
+      "weight": 1
+    },
+    {
+      "structure": "dragonball:beerus_planet",
+      "weight": 1
+    },
+    {
+      "structure": "dragonball:tournament_of_power",
+      "weight": 1
+    },
+    {
+      "structure": "dragonball:zeno_palace",
+      "weight": 1
+    },
+    {
+      "structure": "dragonball:planet_vampa",
+      "weight": 2
+    },
+    {
+      "structure": "dragonball:time_nest",
+      "weight": 1
+    },
+    {
+      "structure": "dragonball:demon_palace",
+      "weight": 1
+    },
+    {
+      "structure": "dragonball:demon_volcano",
+      "weight": 2
     }
   ]
 }

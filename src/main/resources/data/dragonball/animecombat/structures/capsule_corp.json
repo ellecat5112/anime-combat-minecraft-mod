@@ -1,0 +1,10 @@
+{
+  "name": "Capsule Corporation",
+  "structure": "dragonball:capsule_corp",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

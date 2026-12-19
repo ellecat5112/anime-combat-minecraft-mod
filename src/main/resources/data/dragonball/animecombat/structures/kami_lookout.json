@@ -1,0 +1,10 @@
+{
+  "name": "Korin Tower and Kami's Lookout",
+  "structure": "dragonball:kami_lookout",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Pilaf's Castle",
+  "structure": "dragonball:pilaf_castle",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}
