@@ -57,6 +57,21 @@
           "type": "minecraft:item",
           "name": "minecraft:cake",
           "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:batarang",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 4
+              }
+            }
+          ]
         }
       ]
     }

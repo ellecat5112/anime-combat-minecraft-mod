@@ -47,6 +47,21 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:trident_of_neptune",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:aquaman_crown",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:atlantean_key",
+          "weight": 4
         }
       ]
     }

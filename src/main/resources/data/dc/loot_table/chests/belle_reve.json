@@ -52,6 +52,11 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:venom",
+          "weight": 2
         }
       ]
     }

@@ -42,6 +42,11 @@
           "type": "minecraft:item",
           "name": "minecraft:iron_sword",
           "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:venom",
+          "weight": 3
         }
       ]
     }

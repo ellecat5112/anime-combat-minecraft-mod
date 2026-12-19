@@ -37,6 +37,21 @@
           "type": "minecraft:item",
           "name": "minecraft:shield",
           "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:amazon_shield",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:amazon_helm",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:sword_of_athena",
+          "weight": 1
         }
       ]
     }

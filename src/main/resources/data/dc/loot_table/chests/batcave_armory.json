@@ -37,6 +37,31 @@
           "type": "minecraft:item",
           "name": "minecraft:shield",
           "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:batarang",
+          "weight": 12,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 3,
+                "max": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:bo_staff",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:batcomputer",
+          "weight": 1
         }
       ]
     }

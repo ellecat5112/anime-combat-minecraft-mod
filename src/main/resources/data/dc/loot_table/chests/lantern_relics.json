@@ -52,6 +52,71 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:yellow_lantern_ring",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:red_lantern_ring",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:orange_lantern_ring",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:blue_lantern_ring",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:indigo_lantern_ring",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:violet_lantern_ring",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:star_sapphire",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:black_lantern_ring",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:white_lantern_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:ultraviolet_lantern_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:gold_lantern_ring",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:yellow_lantern_power_battery",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:red_lantern_power_battery",
+          "weight": 2
         }
       ]
     }

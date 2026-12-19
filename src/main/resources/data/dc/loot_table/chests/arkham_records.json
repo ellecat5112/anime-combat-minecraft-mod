@@ -42,6 +42,11 @@
           "type": "minecraft:item",
           "name": "minecraft:writable_book",
           "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:scarecrows_fear_toxin",
+          "weight": 3
         }
       ]
     }

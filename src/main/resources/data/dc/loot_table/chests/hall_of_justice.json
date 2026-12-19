@@ -42,6 +42,26 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:justice_league_signal_device",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:batarang",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 4
+              }
+            }
+          ]
         }
       ]
     }

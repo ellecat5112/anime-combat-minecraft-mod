@@ -42,6 +42,16 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:phantom_zone_projector",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:sunstone",
+          "weight": 4
         }
       ]
     }
