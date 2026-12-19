@@ -10,6 +10,16 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "dragonball:frieza_force_armor_scouter",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragonball:culture_fluid",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:golden_apple",
           "weight": 4
         },

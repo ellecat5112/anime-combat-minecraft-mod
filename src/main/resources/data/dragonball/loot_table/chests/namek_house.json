@@ -10,6 +10,26 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "dragonball:ajisa",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragonball:namekian_dragon_ball_4",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:water_bucket",
           "weight": 8
         },

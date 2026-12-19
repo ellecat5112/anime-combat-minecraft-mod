@@ -10,6 +10,16 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "dragonball:destroyer_garb_top",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragonball:super_dragon_ball_1",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:enchanted_golden_apple",
           "weight": 1
         },

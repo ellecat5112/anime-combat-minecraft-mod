@@ -10,6 +10,16 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "dragonball:dr_geros_confidential_disc",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragonball:energy_suction_device",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:redstone_block",
           "weight": 8,
           "functions": [

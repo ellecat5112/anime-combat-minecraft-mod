@@ -10,6 +10,31 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "dragonball:demon_realm_dragon_ball_1",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragonball:demon_realm_crystal",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragonball:demon_clothes_top",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:gold_ingot",
           "weight": 12,
           "functions": [

@@ -10,6 +10,16 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "dragonball:scroll_of_eternity",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragonball:time_ring",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:book",
           "weight": 12,
           "functions": [

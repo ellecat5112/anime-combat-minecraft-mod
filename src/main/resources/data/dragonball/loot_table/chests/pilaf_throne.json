@@ -10,6 +10,16 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "dragonball:emperor_pilaf_sword",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragonball:dragon_radar",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:gold_ingot",
           "weight": 10,
           "functions": [

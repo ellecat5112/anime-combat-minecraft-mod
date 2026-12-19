@@ -10,6 +10,16 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "dragonball:brolys_ring",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragonball:broly_control_mechanism",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:cooked_porkchop",
           "weight": 12,
           "functions": [

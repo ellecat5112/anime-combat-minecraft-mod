@@ -10,6 +10,26 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "dragonball:demon_realm_crystal",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragonball:dark_dragon_ball_1",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:magma_cream",
           "weight": 10,
           "functions": [
