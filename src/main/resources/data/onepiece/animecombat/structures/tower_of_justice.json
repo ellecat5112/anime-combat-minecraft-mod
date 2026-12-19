@@ -1,0 +1,10 @@
+{
+  "name": "Tower of Justice, Enies Lobby",
+  "structure": "onepiece:tower_of_justice",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

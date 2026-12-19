@@ -1,0 +1,10 @@
+{
+  "name": "Thousand Sunny",
+  "structure": "onepiece:thousand_sunny",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

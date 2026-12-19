@@ -1,0 +1,10 @@
+{
+  "name": "Alubarna Palace",
+  "structure": "onepiece:alubarna_palace",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}
