@@ -135,6 +135,10 @@ public final class CombatEngine {
       return this.modes.advance(slot, session, now, sink);
    }
 
+   public ModeService.Change transform(CharacterSlot slot, CombatSession session, long now, RewardSink sink) {
+      return this.modes.advance(slot, session, now, sink, true);
+   }
+
    public Optional<ModeService.Ended> exitMode(CombatSession session, long now) {
       return this.modes.end(session, now, ModeService.EndReason.MANUAL);
    }

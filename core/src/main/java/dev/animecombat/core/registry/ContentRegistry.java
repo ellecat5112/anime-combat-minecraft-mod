@@ -13,6 +13,7 @@ import dev.animecombat.core.content.ModeStageDef;
 import dev.animecombat.core.content.PowerDef;
 import dev.animecombat.core.content.QuestDef;
 import dev.animecombat.core.content.QuestlineDef;
+import dev.animecombat.core.content.RaceDef;
 import dev.animecombat.core.content.Reward;
 import dev.animecombat.core.content.StructureDef;
 import dev.animecombat.core.content.UnlockTarget;
@@ -52,6 +53,8 @@ public final class ContentRegistry {
    private final Map<ContentId, StructureDef> structures;
    private final Map<ContentId, CraftDef> crafts;
    private final Map<ContentId, BuffDef> buffs;
+   private final Map<ContentId, RaceDef> races;
+   private final Map<ContentId, List<ContentId>> transformationsByQuest;
    private final Map<UnlockTarget, List<CatalystDef>> catalystsByTarget;
    private final Map<UnlockTarget, List<ContentRegistry.RewardSource>> rewardSourcesByTarget;
    private final Map<ContentId, QuestlineDef> questlineByQuest;
@@ -70,6 +73,25 @@ public final class ContentRegistry {
       this.structures = freeze(b.structures);
       this.crafts = freeze(b.crafts);
       this.buffs = freeze(b.buffs);
+      this.races = freeze(b.races);
+      Map<ContentId, List<ContentId>> tq = new HashMap<>();
+      java.util.Set<ContentId> lines = new java.util.HashSet<>();
+      this.races.values().forEach(r -> lines.addAll(r.transformations()));
+
+      for (ContentId line : lines) {
+         PowerDef p = b.powers.get(line);
+         if (p != null) {
+            for (ModeStageDef m : p.modes()) {
+               m.unlockPath().stages().forEach(st -> {
+                  if (st.milestone().kind() == MilestoneKind.QUEST) {
+                     tq.computeIfAbsent(st.milestone().id(), k -> new ArrayList<>()).add(line);
+                  }
+               });
+            }
+         }
+      }
+
+      this.transformationsByQuest = freezeLists(tq);
       Map<ContentId, AbilityDef> ab = new LinkedHashMap<>();
       Map<ContentId, ModeStageDef> md = new LinkedHashMap<>();
       this.powers.values().forEach(p -> {
@@ -232,6 +254,35 @@ public final class ContentRegistry {
       return this.buffs.values();
    }
 
+   public Optional<RaceDef> race(ContentId id) {
+      return Optional.ofNullable(this.races.get(id));
+   }
+
+   public Collection<RaceDef> races() {
+      return this.races.values();
+   }
+
+   /** The transformation lines (race-gated powers) whose mode stages this quest unlocks; empty for ordinary quests. */
+   public List<ContentId> transformationsUnlockedBy(ContentId quest) {
+      return this.transformationsByQuest.getOrDefault(quest, List.of());
+   }
+
+   /** Whether a slot of this race may take the quest: quests that unlock a race's transformation need that race. */
+   public boolean questAllowedForRace(ContentId quest, ContentId race) {
+      List<ContentId> lines = this.transformationsUnlockedBy(quest);
+      if (lines.isEmpty()) {
+         return true;
+      } else {
+         RaceDef r = race == null ? null : this.races.get(race);
+         return r != null && lines.stream().anyMatch(r::allows);
+      }
+   }
+
+   /** The races that can enter a transformation line. */
+   public List<RaceDef> racesWith(ContentId transformation) {
+      return this.races.values().stream().filter(r -> r.allows(transformation)).toList();
+   }
+
    public Optional<QuestlineDef> questlineOf(ContentId quest) {
       return Optional.ofNullable(this.questlineByQuest.get(quest));
    }
@@ -319,7 +370,8 @@ public final class ContentRegistry {
          + this.bosses.size()
          + this.structures.size()
          + this.crafts.size()
-         + this.buffs.size();
+         + this.buffs.size()
+         + this.races.size();
    }
 
    private static <V> Map<ContentId, V> freeze(Map<ContentId, V> m) {
@@ -358,6 +410,7 @@ public final class ContentRegistry {
       final Map<ContentId, StructureDef> structures = new LinkedHashMap<>();
       final Map<ContentId, CraftDef> crafts = new LinkedHashMap<>();
       final Map<ContentId, BuffDef> buffs = new LinkedHashMap<>();
+      final Map<ContentId, RaceDef> races = new LinkedHashMap<>();
       final List<ValidationIssue> issues = new ArrayList<>();
 
       private Builder() {
@@ -417,6 +470,10 @@ public final class ContentRegistry {
 
       public ContentRegistry.Builder buff(BuffDef def) {
          return this.put(this.buffs, ContentType.BUFF, def.id(), def);
+      }
+
+      public ContentRegistry.Builder race(RaceDef def) {
+         return this.put(this.races, ContentType.RACE, def.id(), def);
       }
 
       public ContentRegistry.Builder issue(ValidationIssue issue) {

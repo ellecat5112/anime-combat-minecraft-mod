@@ -18,7 +18,8 @@ public enum ContentType {
    BUFF("buff", "buffs", false),
    STAT("stat", "stats", false),
    RESOURCE("resource", "resources", false),
-   BALANCE("balance", "balance", false);
+   BALANCE("balance", "balance", false),
+   RACE("race", "races", false);
 
    private final String serialName;
    private final String directory;

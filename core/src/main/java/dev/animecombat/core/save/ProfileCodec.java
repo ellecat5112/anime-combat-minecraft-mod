@@ -68,6 +68,8 @@ public final class ProfileCodec {
       s.loadout().abilityBar().forEach(a -> bar.add((JsonElement)(a == null ? JsonNull.INSTANCE : new JsonPrimitive(a.toString()))));
       loadout.add("ability_bar", bar);
       o.add("loadout", loadout);
+      s.race().ifPresent(r -> o.addProperty("race", r.toString()));
+      s.transformation().ifPresent(t -> o.addProperty("transformation", t.toString()));
       JsonArray buffs = new JsonArray();
 
       for (ActiveBuff b : s.buffs()) {
@@ -130,6 +132,8 @@ public final class ProfileCodec {
          }
       }
 
+      optId(o, "race").ifPresent(s::setRace);
+      optId(o, "transformation").ifPresent(s::setTransformation);
       JsonObject loadout = Json.optObj(o, "loadout");
       optId(loadout, "power").ifPresent(s::equipPower);
       optId(loadout, "fighting_style").ifPresent(s::equipStyle);

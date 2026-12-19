@@ -20,6 +20,7 @@ public final class ModNetworking {
       c2s.register(Payloads.LoadoutAction.TYPE, Payloads.LoadoutAction.CODEC);
       c2s.register(Payloads.AllocateStat.TYPE, Payloads.AllocateStat.CODEC);
       c2s.register(Payloads.QuestAction.TYPE, Payloads.QuestAction.CODEC);
+      c2s.register(Payloads.RaceAction.TYPE, Payloads.RaceAction.CODEC);
       PayloadTypeRegistry<RegistryFriendlyByteBuf> s2c = PayloadTypeRegistry.clientboundPlay();
       s2c.registerLarge(Payloads.ContentSync.TYPE, Payloads.ContentSync.CODEC, 12582912);
       s2c.registerLarge(Payloads.ProfileSync.TYPE, Payloads.ProfileSync.CODEC, 12582912);
@@ -52,5 +53,6 @@ public final class ModNetworking {
          Payloads.AllocateStat.TYPE, (p, ctx) -> CombatServer.get().actions().allocateStat(ctx.player(), p.stat(), p.points())
       );
       ServerPlayNetworking.registerGlobalReceiver(Payloads.QuestAction.TYPE, (p, ctx) -> CombatServer.get().actions().questAction(ctx.player(), p));
+      ServerPlayNetworking.registerGlobalReceiver(Payloads.RaceAction.TYPE, (p, ctx) -> CombatServer.get().actions().raceAction(ctx.player(), p));
    }
 }

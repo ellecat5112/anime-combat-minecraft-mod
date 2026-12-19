@@ -58,6 +58,7 @@ public final class StatCalculator {
          this.registry.buff(active.buffId()).map(BuffDef::modifiers).ifPresent(list -> list.forEach(m -> mods.add(m.scaled(active.stacks()))));
       }
 
+      slot.race().flatMap(this.registry::race).ifPresent(r -> mods.addAll(r.modifiers()));
       if (includeStyle) {
          slot.loadout()
             .style()

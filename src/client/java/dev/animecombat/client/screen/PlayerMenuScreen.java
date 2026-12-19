@@ -249,7 +249,10 @@ public final class PlayerMenuScreen extends Screen {
    }
 
    private boolean filtered() {
-      return this.tab == PlayerMenuScreen.Tab.POWERS || this.tab == PlayerMenuScreen.Tab.QUESTS || this.tab == PlayerMenuScreen.Tab.WEAPONS;
+      return this.tab == PlayerMenuScreen.Tab.POWERS
+         || this.tab == PlayerMenuScreen.Tab.QUESTS
+         || this.tab == PlayerMenuScreen.Tab.WEAPONS
+         || this.tab == PlayerMenuScreen.Tab.RACES;
    }
 
    private static List<String> filters(PlayerMenuScreen.Tab t) {
@@ -258,6 +261,7 @@ public final class PlayerMenuScreen extends Screen {
          default -> List.of();
          case QUESTS -> List.of("active", "available", "questlines", "completed", "loop");
          case WEAPONS -> List.of("all", "unlocked", "locked");
+         case RACES -> List.of("all", "transforming");
       };
    }
 
@@ -370,6 +374,10 @@ public final class PlayerMenuScreen extends Screen {
          case "jjk" -> "Jujutsu Kaisen";
          case "fma" -> "Fullmetal Alchemist";
          case "naruto" -> "Naruto";
+         case "dragonball" -> "Dragon Ball";
+         case "onepiece" -> "One Piece";
+         case "sds" -> "Seven Deadly Sins";
+         case "codegeass" -> "Code Geass";
          case "animecombat" -> "Core";
          default -> Character.toUpperCase(namespace.charAt(0)) + namespace.substring(1);
       };
@@ -417,6 +425,9 @@ public final class PlayerMenuScreen extends Screen {
                break;
             case WEAPONS:
                this.weaponsTab(slot.get());
+               break;
+            case RACES:
+               this.racesTab(slot.get());
          }
       } else {
          this.rows.add(new PlayerMenuScreen.Row(List.of(Component.translatable("animecombat.menu.waiting").withStyle(ChatFormatting.GRAY)), List.of()));
@@ -630,6 +641,198 @@ public final class PlayerMenuScreen extends Screen {
             }
          }
       }
+   }
+
+   // ------------------------------------------------------------------ races
+   private void racesTab(CharacterSlot slot) {
+      ContentRegistry reg = reg();
+      StatBlock eff = engine().stats().effective(slot);
+      dev.animecombat.core.content.RaceDef mine = slot.race().flatMap(reg::race).orElse(null);
+      if (reg.races().isEmpty()) {
+         this.rows.add(new PlayerMenuScreen.Row(List.of(Component.translatable("animecombat.menu.race.none_loaded").withStyle(ChatFormatting.GRAY)), List.of()));
+         return;
+      }
+
+      if (mine == null) {
+         this.rows.add(new PlayerMenuScreen.Row(List.of(Component.translatable("animecombat.menu.race.pick").withStyle(ChatFormatting.YELLOW)), List.of()));
+      } else if (!searching()) {
+         this.header("animecombat.menu.race.yours");
+         this.raceEntry(slot, mine, true);
+         this.header("animecombat.menu.race.transformations");
+         this.rows
+            .add(
+               new PlayerMenuScreen.Row(
+                  List.of(
+                     Component.translatable(
+                           "animecombat.menu.race.transform_hint",
+                           new Object[]{dev.animecombat.client.KeyBindings.transform.getTranslatedKeyMessage(), dev.animecombat.client.KeyBindings.modeExit.getTranslatedKeyMessage()}
+                        )
+                        .withStyle(ChatFormatting.GRAY)
+                  ),
+                  List.of()
+               )
+            );
+         if (mine.transformations().isEmpty()) {
+            this.rows.add(new PlayerMenuScreen.Row(List.of(indent(Component.translatable("animecombat.menu.race.no_forms").withStyle(ChatFormatting.DARK_GRAY))), List.of()));
+         }
+
+         for (ContentId lineId : mine.transformations()) {
+            reg.power(lineId).ifPresent(line -> this.transformationEntry(slot, line, eff));
+         }
+      }
+
+      boolean onlyForms = "transforming".equals(this.filter());
+      this.header("animecombat.menu.race.all");
+      Map<String, List<dev.animecombat.core.content.RaceDef>> groups = grouped(
+         reg.races()
+            .stream()
+            .filter(r -> !r.hidden())
+            .filter(r -> !onlyForms || !r.transformations().isEmpty())
+            .filter(r -> matches(plain(r.display().name()), r.group(), String.join(" ", r.traits())))
+            .sorted(Comparator.comparing((dev.animecombat.core.content.RaceDef r) -> plain(r.display().name())))
+            .toList(),
+         r -> r.group().isEmpty() ? packName(r.id().namespace()) : r.group()
+      );
+      groups.forEach((group, list) -> {
+         boolean hasMine = mine != null && list.contains(mine);
+         if (this.group("race:" + group, Component.literal(group), list.size(), hasMine || groups.size() <= 2)) {
+            for (dev.animecombat.core.content.RaceDef r : list) {
+               this.raceEntry(slot, r, false);
+            }
+         }
+      });
+   }
+
+   private void raceEntry(CharacterSlot slot, dev.animecombat.core.content.RaceDef r, boolean yours) {
+      ContentRegistry reg = reg();
+      boolean chosen = slot.race().map(r.id()::equals).orElse(false);
+      String key = "race:" + r.id();
+      boolean open = yours || EXPANDED.contains(key);
+      List<Component> lines = new ArrayList<>();
+      MutableComponent title = Texts.text(r.display().name()).withStyle(ChatFormatting.BOLD).withColor(r.color());
+      if (chosen) {
+         title.append(Component.literal(" ").append(Component.translatable("animecombat.menu.race.chosen")).withStyle(ChatFormatting.GREEN));
+      }
+
+      lines.add(title);
+      lines.add(
+         indent(
+            Component.translatable("animecombat.menu.race.summary", new Object[]{r.transformations().size(), r.powers().size(), r.traits().size()})
+               .withStyle(ChatFormatting.GRAY)
+         )
+      );
+      List<PlayerMenuScreen.Btn> buttons = new ArrayList<>();
+      if (!yours) {
+         buttons.add(this.detailsButton(key));
+      }
+
+      if (!chosen) {
+         Runnable choose = () -> send(new Payloads.RaceAction(Payloads.RaceOp.CHOOSE, r.id().toString()));
+         buttons.add(
+            slot.race().isPresent()
+               ? this.confirmButton("race:" + r.id(), Component.translatable("animecombat.menu.race.choose"), choose, true)
+               : new PlayerMenuScreen.Btn(Component.translatable("animecombat.menu.race.choose"), choose, true)
+         );
+      }
+
+      this.rows.add(new PlayerMenuScreen.Row(lines, buttons));
+      if (open) {
+         List<Component> detail = new ArrayList<>();
+         this.description(r.display()).ifPresent(d -> wrap(d.getString(), 100).forEach(l -> detail.add(indent(Component.literal(l).withStyle(ChatFormatting.ITALIC, ChatFormatting.GRAY)))));
+         if (!r.modifiers().isEmpty()) {
+            detail.add(indent(Component.translatable("animecombat.menu.race.bonuses").append(this.modifiers(r.modifiers())).withStyle(ChatFormatting.DARK_AQUA)));
+         }
+
+         for (String t : r.traits()) {
+            wrap("• " + t, 100).forEach(l -> detail.add(indent(Component.literal(l).withStyle(ChatFormatting.AQUA))));
+         }
+
+         if (!r.powers().isEmpty()) {
+            MutableComponent pw = Component.translatable("animecombat.menu.race.powers");
+            for (int i = 0; i < r.powers().size(); i++) {
+               pw.append(i == 0 ? " " : ", ").append(Texts.name(reg, ContentType.POWER, r.powers().get(i)));
+            }
+
+            detail.add(indent(pw.withStyle(ChatFormatting.LIGHT_PURPLE)));
+         }
+
+         if (!r.transformations().isEmpty() && !yours) {
+            StringBuilder sb = new StringBuilder();
+            for (ContentId t : r.transformations()) {
+               reg.power(t).ifPresent(p -> {
+                  StringBuilder chain = new StringBuilder();
+                  p.modes().forEach(m -> chain.append(chain.isEmpty() ? "" : " > ").append(plain(m.display().name())));
+                  sb.append(sb.isEmpty() ? "" : " | ").append(plain(p.display().name())).append(p.modes().size() > 1 ? ": " + chain : "");
+               });
+            }
+
+            wrap(Component.translatable("animecombat.menu.race.forms").getString() + " " + sb, 100)
+               .forEach(l -> detail.add(indent(Component.literal(l).withStyle(ChatFormatting.GOLD))));
+         }
+
+         if (!detail.isEmpty()) {
+            this.rows.add(new PlayerMenuScreen.Row(detail, List.of()));
+         }
+      }
+   }
+
+   private void transformationEntry(CharacterSlot slot, PowerDef line, StatBlock eff) {
+      boolean selected = slot.transformation().map(line.id()::equals).orElse(false);
+      long unlocked = line.modes().stream().filter(m -> slot.isUnlocked(m.target())).count();
+      String key = "form:" + line.id();
+      boolean open = EXPANDED.contains(key) || selected;
+      List<Component> lines = new ArrayList<>();
+      MutableComponent title = Component.literal("◆ ").append(Texts.text(line.display().name())).withStyle(ChatFormatting.BOLD);
+      if (selected) {
+         title.append(Component.literal(" ").append(Component.translatable("animecombat.menu.race.selected")).withStyle(ChatFormatting.GREEN));
+      }
+
+      lines.add(title);
+      lines.add(indent(Component.translatable("animecombat.menu.race.form_summary", new Object[]{unlocked, line.modes().size()}).withStyle(ChatFormatting.GRAY)));
+      List<PlayerMenuScreen.Btn> buttons = new ArrayList<>();
+      if (!selected) {
+         buttons.add(this.detailsButton(key));
+      }
+
+      buttons.add(
+         selected
+            ? new PlayerMenuScreen.Btn(Component.translatable("animecombat.menu.race.deselect"), () -> send(new Payloads.RaceAction(Payloads.RaceOp.SELECT_FORM, "")), true)
+            : new PlayerMenuScreen.Btn(
+               Component.translatable("animecombat.menu.race.select"), () -> send(new Payloads.RaceAction(Payloads.RaceOp.SELECT_FORM, line.id().toString())), true
+            )
+      );
+      this.rows.add(new PlayerMenuScreen.Row(lines, buttons));
+      if (open) {
+         this.description(line.display()).ifPresent(d -> {
+            List<Component> dl = new ArrayList<>();
+            wrap(d.getString(), 100).forEach(l -> dl.add(indent(Component.literal(l).withStyle(ChatFormatting.ITALIC, ChatFormatting.GRAY))));
+            this.rows.add(new PlayerMenuScreen.Row(dl, List.of()));
+         });
+
+         for (ModeStageDef m : line.modes()) {
+            this.rows.add(new PlayerMenuScreen.Row(this.modeLines(slot, line, m, eff), List.of()));
+         }
+      }
+   }
+
+   private static List<String> wrap(String text, int width) {
+      List<String> out = new ArrayList<>();
+      StringBuilder cur = new StringBuilder();
+
+      for (String word : text.split(" ")) {
+         if (cur.length() + word.length() + 1 > width && !cur.isEmpty()) {
+            out.add(cur.toString());
+            cur.setLength(0);
+         }
+
+         cur.append(cur.isEmpty() ? "" : " ").append(word);
+      }
+
+      if (!cur.isEmpty()) {
+         out.add(cur.toString());
+      }
+
+      return out;
    }
 
    private void stylesSection(CharacterSlot slot) {
@@ -860,7 +1063,9 @@ public final class PlayerMenuScreen extends Screen {
                boolean keep = switch (f) {
                   case "active" -> st == Status.ACTIVE || st == Status.READY;
                   case "completed" -> st == Status.COMPLETED || p != null && p.completions() > 0;
-                  default -> (st == null || st == Status.COMPLETED && q.repeatable()) && engine().quests().acceptBlockers(slot, q.id()).isEmpty();
+                  default -> (st == null || st == Status.COMPLETED && q.repeatable())
+                     && engine().quests().acceptBlockers(slot, q.id()).isEmpty()
+                     && reg().questAllowedForRace(q.id(), slot.race().orElse(null));
                };
                QuestlineDef line = lineOf.get(q.id());
                if (keep && matches(plain(q.display().name()), line == null ? null : plain(line.display().name()))) {
@@ -1431,7 +1636,8 @@ public final class PlayerMenuScreen extends Screen {
       POWERS("powers"),
       STATS("stats"),
       QUESTS("quests"),
-      WEAPONS("weapons");
+      WEAPONS("weapons"),
+      RACES("races");
 
       final String key;
 

@@ -30,6 +30,8 @@ public final class CharacterSlot {
    private final Map<ContentId, Double> resources = new TreeMap<>();
    private final MilestoneLog milestones = new MilestoneLog();
    private final Loadout loadout = new Loadout();
+   private ContentId race;
+   private ContentId transformation;
 
    public CharacterSlot(UUID slotId, String name, long createdAt) {
       this.slotId = Objects.requireNonNull(slotId);
@@ -57,6 +59,24 @@ public final class CharacterSlot {
 
    public void setName(String name) {
       this.name = Objects.requireNonNull(name);
+   }
+
+   /** The slot's race, or empty before the player picks one in the Races tab. */
+   public java.util.Optional<ContentId> race() {
+      return java.util.Optional.ofNullable(this.race);
+   }
+
+   public void setRace(ContentId race) {
+      this.race = race;
+   }
+
+   /** The transformation line the Transform key enters (one of the race's lines). */
+   public java.util.Optional<ContentId> transformation() {
+      return java.util.Optional.ofNullable(this.transformation);
+   }
+
+   public void setTransformation(ContentId transformation) {
+      this.transformation = transformation;
    }
 
    public Map<ContentId, Integer> baseStats() {
@@ -154,6 +174,8 @@ public final class CharacterSlot {
       this.resources.clear();
       this.milestones.clear();
       this.loadout.clear();
+      this.race = null;
+      this.transformation = null;
    }
 
    public CharacterSlot copy() {
@@ -166,6 +188,8 @@ public final class CharacterSlot {
       c.resources.putAll(this.resources);
       c.milestones.copyFrom(this.milestones);
       c.loadout.copyFrom(this.loadout);
+      c.race = this.race;
+      c.transformation = this.transformation;
       return c;
    }
 }
