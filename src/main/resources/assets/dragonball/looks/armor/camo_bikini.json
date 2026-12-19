@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/camo_bikini_3d",
+      "texture": "dragonball:textures/look/armor/camo_bikini_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

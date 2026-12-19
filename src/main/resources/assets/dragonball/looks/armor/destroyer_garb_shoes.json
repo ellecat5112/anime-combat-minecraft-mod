@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/destroyer_garb_shoes_3d",
+      "texture": "dragonball:textures/look/armor/destroyer_garb_shoes_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

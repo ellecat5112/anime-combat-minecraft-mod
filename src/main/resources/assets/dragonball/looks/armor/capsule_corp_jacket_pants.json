@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/capsule_corp_jacket_pants_3d",
+      "texture": "dragonball:textures/look/armor/capsule_corp_jacket_pants_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

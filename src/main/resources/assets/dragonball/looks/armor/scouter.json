@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/scouter_3d",
+      "texture": "dragonball:textures/look/armor/scouter_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

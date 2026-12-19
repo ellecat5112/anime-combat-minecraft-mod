@@ -1,0 +1,1 @@
+{"layers":[{"kind":"rig","rig":"dragonball:rigs/mode/destroyer_3","texture":"dragonball:textures/look/mode/destroyer_3_rig.png","render":"cutout"},{"kind":"skin","texture":"dragonball:textures/look/mode/destroyer_3_aura.png","inflate":0.55,"render":"emissive","pulse":0.2}]}

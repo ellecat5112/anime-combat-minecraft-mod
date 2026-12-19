@@ -1,0 +1,1 @@
+{"name":"Animal","description":"There are large variety of animals seen throughout the Dragon Ball series.","group":"Dragon Ball","color":"#406060","icon":"minecraft:blaze_powder","modifiers":[{"stat":"hp","add":5}],"effects":[],"traits":["Homeworld: Various Planets.","Big and tough."],"powers":[],"transformations":[],"tags":["dragonball"],"hidden":false}

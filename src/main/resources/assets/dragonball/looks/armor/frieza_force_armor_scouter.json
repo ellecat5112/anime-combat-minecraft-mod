@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/frieza_force_armor_scouter_3d",
+      "texture": "dragonball:textures/look/armor/frieza_force_armor_scouter_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

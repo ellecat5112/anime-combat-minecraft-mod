@@ -1,0 +1,1 @@
+{"name":"Devil","description":"Devils are a Demon race from Hell.","group":"Dragon Ball","color":"#E0E0C0","icon":"minecraft:blaze_powder","modifiers":[{"stat":"spirit","add":4}],"effects":["minecraft:night_vision:0"],"traits":["Homeworld: Hell.","A creature of the dark."],"powers":[],"transformations":[],"tags":["dragonball"],"hidden":false}

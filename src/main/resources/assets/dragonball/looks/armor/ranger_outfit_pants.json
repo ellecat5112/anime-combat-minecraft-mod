@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/ranger_outfit_pants_3d",
+      "texture": "dragonball:textures/look/armor/ranger_outfit_pants_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

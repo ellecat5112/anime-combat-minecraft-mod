@@ -1,0 +1,1 @@
+{"name":"Shirt","description":"The Shirts are the people who inhabited Planet Shikk.","group":"Dragon Ball","color":"#60C040","icon":"minecraft:blaze_powder","modifiers":[{"stat":"stamina","add":3},{"stat":"hp","add":2}],"effects":[],"traits":["Homeworld: Shikk."],"powers":[],"transformations":[],"tags":["dragonball"],"hidden":false}

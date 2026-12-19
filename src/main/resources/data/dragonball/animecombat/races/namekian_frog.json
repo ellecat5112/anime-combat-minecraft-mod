@@ -1,0 +1,1 @@
+{"name":"Namekian Frog","description":"Namekian Frogs are a species of frogs found on planet Namek.","group":"Dragon Ball","color":"#E06060","icon":"minecraft:blaze_powder","modifiers":[{"stat":"spirit","add":2},{"stat":"defense","add":3}],"effects":[],"traits":["Homeworld: Namek."],"powers":[],"transformations":[],"tags":["dragonball"],"hidden":false}

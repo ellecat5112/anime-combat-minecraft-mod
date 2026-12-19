@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/bunny_costume_3d",
+      "texture": "dragonball:textures/look/armor/bunny_costume_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

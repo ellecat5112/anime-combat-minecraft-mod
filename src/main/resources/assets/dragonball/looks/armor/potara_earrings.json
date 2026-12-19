@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/potara_earrings_3d",
+      "texture": "dragonball:textures/look/armor/potara_earrings_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

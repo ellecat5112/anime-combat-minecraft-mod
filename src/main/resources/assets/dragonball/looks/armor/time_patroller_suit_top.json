@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/time_patroller_suit_top_3d",
+      "texture": "dragonball:textures/look/armor/time_patroller_suit_top_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

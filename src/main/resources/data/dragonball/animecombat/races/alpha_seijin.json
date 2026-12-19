@@ -1,0 +1,1 @@
+{"name":"Alpha-seijin","description":"The Alpha-seijins are green, reptilian creatures that live on Planet Alpha.","group":"Dragon Ball","color":"#60C0C0","icon":"minecraft:blaze_powder","modifiers":[{"stat":"hp","add":3},{"stat":"defense","add":2}],"effects":[],"traits":["Homeworld: Planet Alpha."],"powers":[],"transformations":[],"tags":["dragonball"],"hidden":false}

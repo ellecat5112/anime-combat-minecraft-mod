@@ -1,0 +1,1 @@
+{"name":"Gigath","description":"Gigath is a race of beings mentioned by Neva.","group":"Dragon Ball","color":"#60E060","icon":"minecraft:blaze_powder","modifiers":[{"stat":"hp","add":3},{"stat":"defense","add":2}],"effects":[],"traits":["Homeworld: Giga."],"powers":[],"transformations":[],"tags":["dragonball"],"hidden":false}

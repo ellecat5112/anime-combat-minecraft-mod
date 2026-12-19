@@ -1,0 +1,1 @@
+{"name":"Snackian","description":"Snackians are a humanoid lion-like race from Planet Snack.","group":"Dragon Ball","color":"#E040C0","icon":"minecraft:blaze_powder","modifiers":[{"stat":"hp","add":3},{"stat":"defense","add":2}],"effects":[],"traits":["Homeworld: Planet Snack."],"powers":[],"transformations":[],"tags":["dragonball"],"hidden":false}

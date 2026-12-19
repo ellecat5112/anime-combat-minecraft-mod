@@ -57,6 +57,7 @@ final class PackItems {
             props.stacksTo(1).rarity(rarity).fireResistant(), o.get("power").getAsString()
          );
          case "cola" -> new dev.animecombat.mecha.EnergyFillerItem(props.stacksTo(16).rarity(rarity));
+         case "senzu", "dragon_ball" -> dev.animecombat.dragonball.DragonBall.create(kind, o, props);
          default -> throw new IllegalStateException("unknown item kind " + kind + " for " + ns + ":" + o.get("id").getAsString());
       });
    }

@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/buu_gi_pants_3d",
+      "texture": "dragonball:textures/look/armor/buu_gi_pants_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

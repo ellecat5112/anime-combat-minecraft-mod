@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/bio_suit_3d",
+      "texture": "dragonball:textures/look/armor/bio_suit_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

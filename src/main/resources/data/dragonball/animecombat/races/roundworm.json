@@ -1,0 +1,1 @@
+{"name":"Roundworm","description":"Roundworms are a race of worm creatures that live inside Buu.","group":"Dragon Ball","color":"#40C0C0","icon":"minecraft:blaze_powder","modifiers":[{"stat":"spirit","add":2},{"stat":"defense","add":3}],"effects":[],"traits":["Homeworld: Inside Buu."],"powers":[],"transformations":[],"tags":["dragonball"],"hidden":false}

@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/piccolo_turban_3d",
+      "texture": "dragonball:textures/look/armor/piccolo_turban_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

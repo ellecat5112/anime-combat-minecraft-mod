@@ -1,0 +1,1 @@
+{"name":"Martian","description":"Martians are a squid-looking race that populates Mars that appear in Go! Go!","group":"Dragon Ball","color":"#E06040","icon":"minecraft:blaze_powder","modifiers":[{"stat":"hp","add":3},{"stat":"defense","add":2}],"effects":[],"traits":["Homeworld: Mars."],"powers":[],"transformations":[],"tags":["dragonball"],"hidden":false}

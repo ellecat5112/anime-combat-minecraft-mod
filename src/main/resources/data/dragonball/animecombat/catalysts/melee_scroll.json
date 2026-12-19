@@ -1,0 +1,1 @@
+{"name":"Technique Scroll: Melee","hint":"Holds all of Melee. Found in the Dragon Ball: Technique Scrolls creative tab.","icon":"minecraft:paper","requirements":{"stamina":15},"unlocks":{"powers":["dragonball:melee"],"abilities":["dragonball:melee/ki_blast","dragonball:melee/rush"],"modes":[]}}
