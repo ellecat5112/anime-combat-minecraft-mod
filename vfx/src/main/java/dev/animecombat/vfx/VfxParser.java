@@ -29,7 +29,7 @@ public final class VfxParser {
       if (parts.isEmpty()) {
          throw new DataFormatException("VFX has no parts");
       } else {
-         return new VfxDef(id, parts, Json.optBool(o, "loop", false));
+         return new VfxDef(id, parts, Json.optBool(o, "loop", false), Json.optStr(o, "pose", ""));
       }
    }
 
@@ -120,8 +120,101 @@ public final class VfxParser {
                Json.optInt(o, "hitstop", 0),
                Json.optDouble(o, "radius", 16.0)
             );
+            case "beam" -> new VfxPart.Beam(
+               delay,
+               anchor,
+               vec(o, "offset"),
+               Json.optDouble(o, "length", 16.0),
+               Json.optDouble(o, "width", 0.6),
+               positive(o, "duration", 14),
+               color(o),
+               color(o, "core_color"),
+               Json.optDouble(o, "spiral", 1.0)
+            );
+            case "lightning" -> new VfxPart.Lightning(
+               delay,
+               anchor,
+               vec(o, "offset"),
+               Json.optDouble(o, "length", 12.0),
+               Json.optInt(o, "branches", 3),
+               positive(o, "duration", 6),
+               color(o),
+               Json.optDouble(o, "jitter", 0.6),
+               Json.optBool(o, "from_sky", false)
+            );
+            case "dome" -> new VfxPart.Dome(
+               delay,
+               anchor,
+               vec(o, "offset"),
+               Json.optDouble(o, "radius", 12.0),
+               positive(o, "duration", 80),
+               positive(o, "expand", 16),
+               color(o),
+               color(o, "secondary_color"),
+               positive(o, "segments", 24)
+            );
+            case "vortex" -> new VfxPart.Vortex(
+               delay,
+               anchor,
+               vec(o, "offset"),
+               Json.optDouble(o, "radius", 2.0),
+               Json.optDouble(o, "height", 2.5),
+               positive(o, "duration", 20),
+               color(o),
+               positive(o, "arms", 3),
+               Json.optDouble(o, "spin", 1.0),
+               Json.optBool(o, "inward", true)
+            );
+            case "pillar" -> new VfxPart.Pillar(
+               delay,
+               anchor,
+               vec(o, "offset"),
+               Json.optDouble(o, "radius", 1.2),
+               Json.optDouble(o, "height", 14.0),
+               positive(o, "duration", 24),
+               color(o),
+               color(o, "core_color")
+            );
+            case "shockwave" -> new VfxPart.Shockwave(
+               delay,
+               anchor,
+               vec(o, "offset"),
+               Json.optDouble(o, "radius", 6.0),
+               positive(o, "duration", 12),
+               color(o),
+               Json.optInt(o, "debris", 24),
+               Json.optInt(o, "cracks", 8)
+            );
+            case "orbit" -> new VfxPart.Orbit(
+               delay,
+               anchor,
+               vec(o, "offset"),
+               Json.optDouble(o, "radius", 1.4),
+               positive(o, "count", 6),
+               positive(o, "duration", 40),
+               color(o),
+               Json.optDouble(o, "speed", 1.0),
+               Json.optDouble(o, "height", 1.0)
+            );
+            case "screen" -> new VfxPart.Screen(
+               delay,
+               anchor,
+               screenEffect(Json.optStr(o, "effect", "flash")),
+               positive(o, "duration", 6),
+               color(o),
+               Json.optDouble(o, "intensity", 1.0),
+               Json.optDouble(o, "radius", 24.0)
+            );
             default -> throw new DataFormatException("Unknown VFX part type '" + type + "'");
          });
+      }
+   }
+
+   private static VfxPart.Screen.Effect screenEffect(String s) {
+      try {
+         return VfxPart.Screen.Effect.valueOf(s.toUpperCase(Locale.ROOT));
+      } catch (IllegalArgumentException var2) {
+         throw new DataFormatException("Unknown screen effect '" + s + "'");
       }
    }
 

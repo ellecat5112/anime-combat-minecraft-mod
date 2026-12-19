@@ -1,5 +1,6 @@
 package dev.animecombat;
 
+import dev.animecombat.fx.FxParticles;
 import dev.animecombat.item.ModItems;
 import dev.animecombat.jjk.ArmorSets;
 import dev.animecombat.jjk.JjkContent;
@@ -21,6 +22,7 @@ public final class AnimeCombat implements ModInitializer {
    public static final Logger LOGGER = LoggerFactory.getLogger("animecombat");
 
    public void onInitialize() {
+      FxParticles.init();
       ModItems.init();
       NinjaTools.init();
       JjkContent.init();

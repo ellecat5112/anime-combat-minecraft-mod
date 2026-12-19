@@ -1,83 +1,158 @@
 {
+  "handcrafted": true,
+  "pose": "thrust",
   "parts": [
     {
       "type": "sound",
       "anchor": "source",
       "sound": "minecraft:entity.evoker.cast_spell",
       "volume": 1.0,
-      "pitch": 0.9,
-      "pitch_variance": 0.1
+      "pitch": 0.7
     },
     {
-      "type": "ring",
+      "type": "screen",
       "anchor": "source",
+      "effect": "vignette",
+      "duration": 30,
+      "intensity": 0.7,
+      "radius": 0,
+      "color": "#08001A"
+    },
+    {
+      "type": "vortex",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.6,
+        0
+      ],
+      "radius": 0.9,
+      "height": 0.4,
+      "duration": 14,
+      "color": "#2E7BFF",
+      "arms": 3,
+      "spin": 2.4,
+      "inward": true
+    },
+    {
+      "type": "orbit",
+      "anchor": "source",
+      "offset": [
+        0,
+        0.6,
+        0
+      ],
+      "radius": 1.0,
+      "count": 2,
+      "duration": 14,
+      "color": "#FF2A3A",
+      "speed": 3.2,
+      "height": 1.0
+    },
+    {
+      "type": "sound",
+      "anchor": "source",
+      "delay": 12,
+      "sound": "minecraft:entity.warden.sonic_boom",
+      "volume": 1.0,
+      "pitch": 0.8
+    },
+    {
+      "type": "screen",
+      "anchor": "source",
+      "delay": 12,
+      "effect": "impact",
+      "duration": 4,
+      "intensity": 1.0,
+      "radius": 14
+    },
+    {
+      "type": "beam",
+      "anchor": "source",
+      "delay": 13,
       "offset": [
         0,
         1.4,
         0
       ],
-      "start_radius": 0.2,
-      "end_radius": 2.24,
-      "duration": 5,
-      "segments": 16,
-      "color": "#9AD7FF",
-      "tilt": 90
+      "length": 40,
+      "width": 1.5,
+      "duration": 20,
+      "color": "#9A3CFF",
+      "core_color": "#F0E0FF",
+      "spiral": 1.4
     },
     {
       "type": "projectile",
       "anchor": "source",
+      "delay": 13,
       "offset": [
         0,
         1.4,
         0
       ],
       "speed": 4.0,
-      "lifetime": 13,
-      "head_particle": "minecraft:glow",
-      "trail_particle": "minecraft:glow",
-      "trail_density": 6,
-      "size": 0.8,
-      "color": "#1E6BFF"
-    },
-    {
-      "type": "projectile",
-      "anchor": "source",
-      "offset": [
-        0,
-        1.4,
-        0
-      ],
-      "delay": 1,
-      "speed": 4.0,
-      "lifetime": 13,
+      "lifetime": 11,
       "head_particle": "minecraft:end_rod",
-      "trail_particle": "minecraft:end_rod",
+      "trail_particle": "minecraft:portal",
       "trail_density": 4,
-      "size": 1.28,
-      "color": "#9AD7FF"
+      "size": 1.6,
+      "color": "#C080FF"
+    },
+    {
+      "type": "shockwave",
+      "anchor": "source",
+      "delay": 13,
+      "radius": 6,
+      "duration": 10,
+      "color": "#B070FF",
+      "debris": 30,
+      "cracks": 8
+    },
+    {
+      "type": "screen",
+      "anchor": "source",
+      "delay": 14,
+      "effect": "speedlines",
+      "duration": 14,
+      "intensity": 0.9,
+      "radius": 0,
+      "color": "#E8D8FF"
+    },
+    {
+      "type": "screen",
+      "anchor": "source",
+      "delay": 13,
+      "effect": "flash",
+      "duration": 8,
+      "color": "#D8B0FF",
+      "intensity": 0.6,
+      "radius": 24
     },
     {
       "type": "burst",
       "anchor": "target",
-      "delay": 2,
+      "delay": 15,
       "offset": [
         0,
         1,
         0
       ],
       "particle": "minecraft:end_rod",
-      "count": 25,
-      "spread": 0.5,
-      "speed": 0.3,
-      "color": "#061A4A"
+      "count": 40,
+      "spread": 1.0,
+      "speed": 0.5,
+      "color": "#B070FF"
     },
     {
       "type": "camera",
       "anchor": "source",
-      "shake": 0.2,
-      "shake_ticks": 4,
-      "fov_punch": 0.02,
-      "radius": 0
+      "delay": 13,
+      "shake": 1.0,
+      "shake_ticks": 16,
+      "fov_punch": 0.25,
+      "hitstop": 2,
+      "radius": 24
     }
   ]
 }

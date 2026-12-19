@@ -25,4 +25,6 @@ os.remove(sp)
 print('armor sets:', len(a['sets']))
 P
 rm -rf "$OUT"
+# give the regenerated effects their set pieces (domes, pillars, beams, impact frames...)
+python3 "$ROOT/tools/vfx/enhance.py" codegeass
 echo "Code Geass pack installed."

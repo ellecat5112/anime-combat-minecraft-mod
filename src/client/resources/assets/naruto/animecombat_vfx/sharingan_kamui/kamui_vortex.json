@@ -79,6 +79,20 @@
       "density": 6,
       "follow": false,
       "color": "#FF5A5A"
+    },
+    {
+      "type": "vortex",
+      "anchor": "origin",
+      "radius": 3.6,
+      "height": 3.6,
+      "duration": 12,
+      "color": "#FF4040",
+      "arms": 3,
+      "spin": 1.5,
+      "inward": true,
+      "flair": true
     }
-  ]
+  ],
+  "pose": "cast",
+  "pose_flair": true
 }

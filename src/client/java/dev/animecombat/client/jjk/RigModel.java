@@ -1,6 +1,7 @@
 package dev.animecombat.client.jjk;
 
 import com.google.gson.JsonArray;
+import dev.animecombat.client.anim.ActionPoses;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import java.util.ArrayList;
@@ -121,8 +122,11 @@ public class RigModel extends EntityModel<CharacterRenderState> {
       super.setupAnim(s);
       RigAnim.Frame f = new RigAnim.Frame(s.walkAnimationPos, s.walkAnimationSpeed, s.ageInTicks, s.yRot, s.xRot, s.swingAnimation, s.airborne);
 
+      ActionPoses.Sample pose = ActionPoses.sample(s.entityId, s.ageInTicks);
+
       for (RigModel.Bone b : this.bones) {
          RigAnim.apply(b.part(), b.anim(), b.amp(), b.phase(), f);
+         RigAnim.pose(b.part(), b.anim(), pose);
       }
    }
 

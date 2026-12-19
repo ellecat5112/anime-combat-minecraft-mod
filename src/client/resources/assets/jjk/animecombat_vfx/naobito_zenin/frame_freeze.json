@@ -59,6 +59,25 @@
       "fov_punch": 0.03,
       "hitstop": 2,
       "radius": 10
+    },
+    {
+      "type": "screen",
+      "anchor": "source",
+      "effect": "tint",
+      "duration": 16,
+      "intensity": 0.6,
+      "radius": 10,
+      "color": "#6FD3FF",
+      "flair": true
+    },
+    {
+      "type": "screen",
+      "anchor": "source",
+      "effect": "vignette",
+      "duration": 16,
+      "intensity": 0.6,
+      "radius": 10,
+      "flair": true
     }
   ]
 }

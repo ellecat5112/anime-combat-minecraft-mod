@@ -2,11 +2,14 @@ package dev.animecombat.client;
 
 import com.mojang.brigadier.builder.LiteralArgumentBuilder;
 import dev.animecombat.AnimeCombat;
+import dev.animecombat.client.fx.FxParticle;
 import dev.animecombat.client.hud.CombatHud;
 import dev.animecombat.client.jjk.JjkRenderers;
 import dev.animecombat.client.jjk.SkinFolder;
 import dev.animecombat.client.look.LookLayer;
 import dev.animecombat.client.screen.SkinsScreen;
+import dev.animecombat.client.vfx.ScreenFx;
+import dev.animecombat.client.vfx.VfxCommand;
 import dev.animecombat.client.vfx.VfxDispatcher;
 import dev.animecombat.client.vfx.VfxRegistry;
 import dev.animecombat.naruto.NinjaTools;
@@ -40,6 +43,7 @@ public final class AnimeCombatClient implements ClientModInitializer {
 
    public void onInitializeClient() {
       KeyBindings.register();
+      FxParticle.register();
       EntityRenderers.register(BuiltInClientRegistries.ENTITY_RENDERER, NinjaTools.THROWN_TOOL, ThrownItemRenderer::new);
       JjkRenderers.register();
       SkinFolder.init();
@@ -54,8 +58,10 @@ public final class AnimeCombatClient implements ClientModInitializer {
                })
             )
          );
+      ClientCommandRegistrationCallback.EVENT.register((ClientCommandRegistrationCallback)(dispatcher, ctx) -> VfxCommand.register(dispatcher));
       ClientNetworking.register();
       ResourceLoader.get(PackType.CLIENT_RESOURCES).registerReloadListener(AnimeCombat.id("vfx"), new VfxRegistry());
+      HudElementRegistry.addFirst(AnimeCombat.id("screen_fx"), new ScreenFx());
       HudElementRegistry.attachElementAfter(VanillaHudElements.HOTBAR, AnimeCombat.id("combat_hud"), new CombatHud());
       ClientTickEvents.END_CLIENT_TICK.register((EndTick)client -> {
          KeyBindings.tick(client);

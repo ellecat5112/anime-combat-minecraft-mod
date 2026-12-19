@@ -55,6 +55,20 @@
       "fov_punch": 0.06,
       "radius": 14,
       "hitstop": 3
+    },
+    {
+      "type": "vortex",
+      "anchor": "origin",
+      "radius": 3.0,
+      "height": 3.0,
+      "duration": 12,
+      "color": "#E01020",
+      "arms": 3,
+      "spin": 1.5,
+      "inward": true,
+      "flair": true
     }
-  ]
+  ],
+  "pose": "cast",
+  "pose_flair": true
 }

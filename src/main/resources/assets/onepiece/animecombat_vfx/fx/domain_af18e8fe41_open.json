@@ -1,0 +1,112 @@
+{
+  "pose": "sign",
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "origin",
+      "sound": "minecraft:block.beacon.activate",
+      "volume": 1.0,
+      "pitch": 0.5
+    },
+    {
+      "type": "sound",
+      "anchor": "origin",
+      "delay": 14,
+      "sound": "minecraft:entity.warden.sonic_boom",
+      "volume": 0.9,
+      "pitch": 0.7
+    },
+    {
+      "type": "screen",
+      "anchor": "origin",
+      "effect": "letterbox",
+      "duration": 64,
+      "intensity": 1.0,
+      "radius": 20.0
+    },
+    {
+      "type": "screen",
+      "anchor": "origin",
+      "effect": "vignette",
+      "duration": 64,
+      "intensity": 0.85,
+      "radius": 20.0
+    },
+    {
+      "type": "screen",
+      "anchor": "origin",
+      "effect": "tint",
+      "duration": 40,
+      "intensity": 0.7,
+      "radius": 20.0,
+      "color": "#CC97FD",
+      "delay": 14
+    },
+    {
+      "type": "vortex",
+      "anchor": "source",
+      "offset": [
+        0,
+        0.2,
+        0
+      ],
+      "radius": 2.5,
+      "height": 3.0,
+      "duration": 14,
+      "color": "#CC97FD",
+      "arms": 4,
+      "spin": 2.0,
+      "inward": true
+    },
+    {
+      "type": "dome",
+      "anchor": "origin",
+      "delay": 10,
+      "radius": 10.0,
+      "duration": 50,
+      "expand": 16,
+      "color": "#CC97FD",
+      "secondary_color": "#FFF0B0",
+      "segments": 28
+    },
+    {
+      "type": "screen",
+      "anchor": "origin",
+      "effect": "impact",
+      "duration": 4,
+      "intensity": 1.0,
+      "radius": 15.0,
+      "delay": 14
+    },
+    {
+      "type": "screen",
+      "anchor": "origin",
+      "effect": "flash",
+      "duration": 8,
+      "intensity": 0.7,
+      "radius": 20.0,
+      "color": "#F5EAFF",
+      "delay": 15
+    },
+    {
+      "type": "shockwave",
+      "anchor": "origin",
+      "delay": 14,
+      "radius": 10.0,
+      "duration": 14,
+      "color": "#DBB6FE",
+      "debris": 60,
+      "cracks": 14
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 1.0,
+      "shake_ticks": 24,
+      "fov_punch": 0.22,
+      "radius": 20.0,
+      "hitstop": 3,
+      "delay": 14
+    }
+  ]
+}

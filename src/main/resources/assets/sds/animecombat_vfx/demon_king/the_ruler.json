@@ -54,6 +54,19 @@
       "shake_ticks": 4,
       "fov_punch": 0.02,
       "radius": 14
+    },
+    {
+      "type": "dome",
+      "anchor": "origin",
+      "radius": 14.0,
+      "duration": 44,
+      "expand": 1,
+      "color": "#E01020",
+      "secondary_color": "#FFF0B0",
+      "segments": 24,
+      "flair": true
     }
-  ]
+  ],
+  "pose": "none",
+  "pose_flair": true
 }

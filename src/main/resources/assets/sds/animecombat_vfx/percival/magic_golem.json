@@ -29,6 +29,28 @@
       "shake_ticks": 4,
       "fov_punch": 0.02,
       "radius": 14
+    },
+    {
+      "type": "pillar",
+      "anchor": "source",
+      "radius": 0.7,
+      "height": 6,
+      "duration": 14,
+      "color": "#F0C030",
+      "core_color": "#FFFFFF",
+      "flair": true
+    },
+    {
+      "type": "shockwave",
+      "anchor": "source",
+      "radius": 3.5,
+      "duration": 10,
+      "color": "#F4D36E",
+      "debris": 12,
+      "cracks": 4,
+      "flair": true
     }
-  ]
+  ],
+  "pose": "cast",
+  "pose_flair": true
 }

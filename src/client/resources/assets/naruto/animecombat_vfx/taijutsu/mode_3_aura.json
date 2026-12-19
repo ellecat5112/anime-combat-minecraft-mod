@@ -35,6 +35,17 @@
       "duration": 20,
       "segments": 12,
       "color": "#D6FFB0"
+    },
+    {
+      "type": "orbit",
+      "anchor": "source",
+      "radius": 1.55,
+      "count": 5,
+      "duration": 20,
+      "color": "#5AE36A",
+      "speed": 1.9,
+      "height": 1.0,
+      "flair": true
     }
   ]
 }

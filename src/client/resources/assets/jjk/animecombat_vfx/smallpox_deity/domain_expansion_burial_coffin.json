@@ -102,6 +102,19 @@
       "fov_punch": 0.12,
       "hitstop": 3,
       "radius": 24
+    },
+    {
+      "type": "dome",
+      "anchor": "origin",
+      "radius": 8.0,
+      "duration": 44,
+      "expand": 1,
+      "color": "#D8C89A",
+      "secondary_color": "#6B5A3A",
+      "segments": 24,
+      "flair": true
     }
-  ]
+  ],
+  "pose": "none",
+  "pose_flair": true
 }
