@@ -37,7 +37,7 @@
       "anchor": "origin",
       "effect": "tint",
       "duration": 40,
-      "intensity": 0.7,
+      "intensity": 0.4,
       "radius": 24.0,
       "color": "#FFF0B0",
       "delay": 14

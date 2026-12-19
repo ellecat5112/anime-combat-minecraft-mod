@@ -14,8 +14,9 @@ The original project folder was not available, so this source was rebuilt from t
 | `src/client/resources` | Client-only assets (VFX definitions, rigs, textures, models, `animecombat.client.mixins.json`) |
 | `core/` | Pure-Java framework: registries, slots, stats, gates, unlocks, quests, progression, save data |
 | `combat/` | Pure-Java combat engine |
-| `vfx/` | Pure-Java VFX definitions |
+| `vfx/` | Pure-Java VFX definitions and the shared effect emitter (see `docs/VFX.md`) |
 | `tools/bleach`, `tools/armor3d` | Python generators that produced the Bleach pack (roster, evolving zanpakuto, rigs, armor) and the 3D armor models |
+| `tools/vfx` | `enhance.py` adds domes, pillars, beams, impact frames and the rest to every pack's effects by ability type; `preview/` renders before/after GIFs. See `docs/VFX.md` |
 | `tools/structures` | Generator for the anime landmarks that spawn in the world (templates, worldgen, loot); previews in `docs/structures` |
 | `tools/sds` | Python generator for the Seven Deadly Sins pack (wiki snapshot, hand-modelled sacred treasures, roster, transformations, creatures, armor); `tools/sds/build.sh` regenerates it into `src/main/resources`. Contents are listed in `docs/SDS_CONTENTS.md` |
 | `tools/codegeass` | Python generator for the Code Geass pack (wiki snapshot, 282 hand-built Knightmare Frame and vehicle rigs, Geass roster, 3D weapons and armour); `tools/codegeass/build.sh` regenerates it into `src/main/resources`. See `tools/codegeass/README.md` |

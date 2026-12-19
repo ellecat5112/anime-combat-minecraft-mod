@@ -283,7 +283,7 @@ def domain_opening(c, c2, info):
         {'type': 'sound', 'anchor': 'origin', 'delay': 14, 'sound': 'minecraft:entity.warden.sonic_boom', 'volume': 0.9, 'pitch': 0.7},
         screen('letterbox', 64, 1.0, r * 2, anchor='origin'),
         screen('vignette', 64, 0.85, r * 2, anchor='origin'),
-        screen('tint', 40, 0.7, r * 2, c, 14, 'origin'),
+        screen('tint', 40, 0.4, r * 2, c, 14, 'origin'),
         {'type': 'vortex', 'anchor': 'source', 'offset': [0, 0.2, 0], 'radius': 2.5, 'height': 3.0, 'duration': 14, 'color': c, 'arms': 4,
          'spin': 2.0, 'inward': True},
         {'type': 'dome', 'anchor': 'origin', 'delay': 10, 'radius': r, 'duration': 50, 'expand': 16, 'color': c, 'secondary_color': c2,

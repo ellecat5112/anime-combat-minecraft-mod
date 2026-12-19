@@ -116,7 +116,7 @@ public final class VfxEmitter {
          for (int k = 0; k < 3; k++) {
             double across = (rnd.nextDouble() - 0.35) * width;
             V3 p = center.add(radial.scale(radius + across)).add(normal.scale((rnd.nextDouble() - 0.5) * thick * 0.6));
-            sink.spawn(VfxEmitter.Kind.GLOW, null, p, tangent.scale(0.04), color, VfxColor.shade(color, 0.35), (float)(0.32 + 0.38 * taper), 7 + rnd.nextInt(4), 0.0F);
+            glow(sink, p, tangent.scale(0.04), color, VfxColor.shade(color, 0.35), (float)(0.32 + 0.38 * taper), 7 + rnd.nextInt(4), 0.0F);
          }
 
          // white-hot cutting edge on the outside of the arc
@@ -124,12 +124,12 @@ public final class VfxEmitter {
          sink.spawn(VfxEmitter.Kind.CORE, null, edge, tangent.scale(0.02), VfxColor.hot(color, 0.75), color, (float)(0.16 + 0.22 * taper), 4 + rnd.nextInt(2), 0.0F);
          if (s.glowColor() != 0 || rnd.nextDouble() < 0.5) {
             V3 halo = center.add(radial.scale(radius + width * 0.9));
-            sink.spawn(VfxEmitter.Kind.GLOW, null, halo, tangent.scale(0.06), glow, glow, (float)(0.55 + 0.45 * taper), 6, 0.0F);
+            glow(sink, halo, tangent.scale(0.06), glow, glow, (float)(0.55 + 0.45 * taper), 6, 0.0F);
          }
 
          if (s.edgeColor() != 0) {
             V3 inner = center.add(radial.scale(radius - width * 0.3));
-            sink.spawn(VfxEmitter.Kind.GLOW, null, inner, V3.ZERO, s.edgeColor(), s.edgeColor(), (float)(0.22 + 0.2 * taper), 6, 0.0F);
+            glow(sink, inner, V3.ZERO, s.edgeColor(), s.edgeColor(), (float)(0.22 + 0.2 * taper), 6, 0.0F);
          }
 
          if (s.color() == 0 && i % 2 == 0) {
@@ -178,7 +178,7 @@ public final class VfxEmitter {
          if (smoky) {
             sink.spawn(VfxEmitter.Kind.SMOKE, null, p, v.add(0.0, 0.02, 0.0), VfxColor.dust(color, 0.2), VfxColor.dust(color, 0.6), (float)(0.7 - 0.3 * t), 14 + rnd.nextInt(6), 0.0F);
          } else {
-            sink.spawn(VfxEmitter.Kind.GLOW, null, p, v, color, VfxColor.shade(color, 0.4), (float)(0.55 - 0.3 * t), 5 + rnd.nextInt(3), 0.0F);
+            glow(sink, p, v, color, VfxColor.shade(color, 0.4), (float)(0.55 - 0.3 * t), 5 + rnd.nextInt(3), 0.0F);
             if (i % 2 == 0) {
                sink.spawn(VfxEmitter.Kind.CORE, null, p, v, VfxColor.hot(color, 0.7), color, (float)(0.22 - 0.1 * t), 3, 0.0F);
             }
@@ -189,7 +189,7 @@ public final class VfxEmitter {
          }
 
          if (rnd.nextDouble() < 0.12) {
-            sink.spawn(VfxEmitter.Kind.GLOW, null, p, new V3(0.0, 0.06 + rnd.nextDouble() * 0.06, 0.0), color, VfxColor.hot(color, 0.3), 0.18F, 10 + rnd.nextInt(6), -0.002F);
+            glow(sink, p, new V3(0.0, 0.06 + rnd.nextDouble() * 0.06, 0.0), color, VfxColor.hot(color, 0.3), 0.18F, 10 + rnd.nextInt(6), -0.002F);
          }
       }
 
@@ -229,7 +229,7 @@ public final class VfxEmitter {
       double pulse = 1.0 + 0.18 * Math.sin(age * 1.7);
       // head: white-hot core inside a pulsing halo
       sink.spawn(VfxEmitter.Kind.CORE, null, pos, V3.ZERO, VfxColor.hot(color, 0.85), color, (float)(size * 0.9 * pulse), 2, 0.0F);
-      sink.spawn(VfxEmitter.Kind.GLOW, null, pos, V3.ZERO, color, color, (float)(size * 2.0 * pulse), 2, 0.0F);
+      glow(sink, pos, V3.ZERO, color, color, (float)(size * 2.0 * pulse), 2, 0.0F);
       sink.spawn(VfxEmitter.Kind.VANILLA, p.headParticle(), pos, V3.ZERO, 0, 0, 1.0F, 0, 0.0F);
       // two-strand helix trail streaming behind the head
       V3 side = dir.cross(V3.UP);
@@ -249,7 +249,7 @@ public final class VfxEmitter {
             double aa = ang + strand * Math.PI;
             V3 off = side.scale(Math.cos(aa) * size * 0.55).add(up.scale(Math.sin(aa) * size * 0.55));
             V3 q = pos.sub(dir.scale(back)).add(off);
-            sink.spawn(VfxEmitter.Kind.GLOW, null, q, V3.ZERO, VfxColor.hot(color, 0.25), VfxColor.shade(color, 0.5), (float)(size * 0.55), 9 + rnd.nextInt(4), 0.0F);
+            glow(sink, q, V3.ZERO, VfxColor.hot(color, 0.25), VfxColor.shade(color, 0.5), (float)(size * 0.55), 9 + rnd.nextInt(4), 0.0F);
          }
       }
 
@@ -277,7 +277,7 @@ public final class VfxEmitter {
 
       for (int i = 0; i < n; i++) {
          V3 v = randomUnit(rnd).scale(0.12 + rnd.nextDouble() * 0.2 * Math.max(1.0, size));
-         sink.spawn(VfxEmitter.Kind.GLOW, null, at, v, color, VfxColor.shade(color, 0.5), (float)(size * 0.9), 8 + rnd.nextInt(5), 0.0F);
+         glow(sink, at, v, color, VfxColor.shade(color, 0.5), (float)(size * 0.9), 8 + rnd.nextInt(5), 0.0F);
          sink.spawn(VfxEmitter.Kind.SPARK, null, at, v.scale(2.2).sub(dir.scale(0.1)), VfxColor.hot(color, 0.6), color, 0.08F, 10 + rnd.nextInt(8), 0.04F);
       }
 
@@ -286,7 +286,7 @@ public final class VfxEmitter {
       for (int i = 0; i < ring; i++) {
          double a = TAU * i / ring;
          V3 out = new V3(Math.cos(a), 0.0, Math.sin(a));
-         sink.spawn(VfxEmitter.Kind.GLOW, null, at, out.scale(0.28 * Math.max(1.0, size)), VfxColor.hot(color, 0.3), color, (float)(size * 0.6), 6, 0.0F);
+         glow(sink, at, out.scale(0.28 * Math.max(1.0, size)), VfxColor.hot(color, 0.3), color, (float)(size * 0.6), 6, 0.0F);
       }
    }
 
@@ -309,7 +309,7 @@ public final class VfxEmitter {
          if (smoky) {
             sink.spawn(VfxEmitter.Kind.SMOKE, null, p, v.scale(0.6), VfxColor.dust(color, 0.2), VfxColor.dust(color, 0.7), 0.55F, 18 + rnd.nextInt(8), 0.0F);
          } else {
-            sink.spawn(VfxEmitter.Kind.GLOW, null, p, v, color, VfxColor.hot(color, 0.45), (float)(0.3 + rnd.nextDouble() * 0.3), 12 + rnd.nextInt(8), -0.002F);
+            glow(sink, p, v, color, VfxColor.hot(color, 0.45), (float)(0.3 + rnd.nextDouble() * 0.3), 12 + rnd.nextInt(8), -0.002F);
          }
 
          if (a.color() == 0 && i % 2 == 0) {
@@ -331,7 +331,7 @@ public final class VfxEmitter {
          for (int i = 0; i < ring; i++) {
             double ang = TAU * i / ring + age * 0.2;
             V3 out = new V3(Math.cos(ang), 0.0, Math.sin(ang));
-            sink.spawn(VfxEmitter.Kind.GLOW, null, base.add(out.scale(radius * 0.9)).add(0.0, 0.06, 0.0), out.scale(0.03), color, VfxColor.shade(color, 0.3), 0.26F, 8, 0.0F);
+            glow(sink, base.add(out.scale(radius * 0.9)).add(0.0, 0.06, 0.0), out.scale(0.03), color, VfxColor.shade(color, 0.3), 0.26F, 8, 0.0F);
          }
       }
 
@@ -351,7 +351,7 @@ public final class VfxEmitter {
          if (b.color() == 0) {
             sink.spawn(VfxEmitter.Kind.VANILLA, b.particle(), at.add(o), v, 0, 0, 1.0F, 0, 0.0F);
          } else {
-            sink.spawn(VfxEmitter.Kind.GLOW, null, at.add(o), v.scale(1.2), color, VfxColor.shade(color, 0.45), (float)(0.3 + rnd.nextDouble() * 0.3), 8 + rnd.nextInt(6), 0.0F);
+            glow(sink, at.add(o), v.scale(1.2), color, VfxColor.shade(color, 0.45), (float)(0.3 + rnd.nextDouble() * 0.3), 8 + rnd.nextInt(6), 0.0F);
          }
       }
 
@@ -361,12 +361,12 @@ public final class VfxEmitter {
          // flash, a sphere of glow that blows outward, and a spray of sparks
          double big = Math.min(3.0, 0.6 + spread * 1.4 + b.count() / 60.0);
          sink.spawn(VfxEmitter.Kind.CORE, null, at, V3.ZERO, VfxEmitter.whiteish(color), color, (float)(big * 1.4), 3, 0.0F);
-         sink.spawn(VfxEmitter.Kind.GLOW, null, at, V3.ZERO, color, VfxColor.shade(color, 0.5), (float)(big * 2.2), 5, 0.0F);
+         glow(sink, at, V3.ZERO, color, VfxColor.shade(color, 0.5), (float)(big * 2.2), 5, 0.0F);
          int glow = count(Math.max(4, b.count() / 2), f.density());
 
          for (int i = 0; i < glow; i++) {
             V3 v = randomUnit(rnd).scale(Math.max(0.12, speed * 1.5) * (0.6 + rnd.nextDouble() * 0.6));
-            sink.spawn(VfxEmitter.Kind.GLOW, null, at.add(randomUnit(rnd).scale(spread * 0.3)), v, VfxColor.hot(color, 0.2), VfxColor.shade(color, 0.6), (float)(0.35 + rnd.nextDouble() * 0.35), 9 + rnd.nextInt(6), 0.0F);
+            glow(sink, at.add(randomUnit(rnd).scale(spread * 0.3)), v, VfxColor.hot(color, 0.2), VfxColor.shade(color, 0.6), (float)(0.35 + rnd.nextDouble() * 0.35), 9 + rnd.nextInt(6), 0.0F);
          }
 
          int sparks = count(Math.max(4, b.count() / 2), f.density());
@@ -404,7 +404,7 @@ public final class VfxEmitter {
       for (double d = 0.0; d <= reach; d += step) {
          V3 p = start.add(dir.scale(d));
          V3 j = side.scale((rnd.nextDouble() - 0.5) * width * 0.4).add(up.scale((rnd.nextDouble() - 0.5) * width * 0.4));
-         sink.spawn(VfxEmitter.Kind.GLOW, null, p.add(j), dir.scale(0.05), color, VfxColor.shade(color, 0.3), (float)(width * 1.9), 3, 0.0F);
+         glow(sink, p.add(j), dir.scale(0.05), color, VfxColor.shade(color, 0.3), (float)(width * 1.9), 3, 0.0F);
          sink.spawn(VfxEmitter.Kind.CORE, null, p, V3.ZERO, core, color, (float)(width * 0.8), 2, 0.0F);
       }
 
@@ -416,7 +416,7 @@ public final class VfxEmitter {
             for (int strand = 0; strand < 2; strand++) {
                double ang = d * 0.9 * b.spiral() + age * 0.8 + strand * Math.PI;
                V3 off = side.scale(Math.cos(ang) * width * 1.3).add(up.scale(Math.sin(ang) * width * 1.3));
-               sink.spawn(VfxEmitter.Kind.GLOW, null, start.add(dir.scale(d)).add(off), off.scale(0.05), VfxColor.hot(color, 0.35), color, (float)(width * 0.5), 6, 0.0F);
+               glow(sink, start.add(dir.scale(d)).add(off), off.scale(0.05), VfxColor.hot(color, 0.35), color, (float)(width * 0.5), 6, 0.0F);
             }
          }
       }
@@ -428,15 +428,15 @@ public final class VfxEmitter {
          for (int i = 0; i < pts; i++) {
             double ang = TAU * i / pts;
             V3 out = side.scale(Math.cos(ang)).add(up.scale(Math.sin(ang)));
-            sink.spawn(VfxEmitter.Kind.GLOW, null, start.add(dir.scale(d)).add(out.scale(width * 1.6)), out.scale(0.06), color, VfxColor.shade(color, 0.4), (float)(width * 0.45), 4, 0.0F);
+            glow(sink, start.add(dir.scale(d)).add(out.scale(width * 1.6)), out.scale(0.06), color, VfxColor.shade(color, 0.4), (float)(width * 0.45), 4, 0.0F);
          }
       }
 
       // muzzle flare and the blast where the beam lands
-      sink.spawn(VfxEmitter.Kind.CORE, null, start, V3.ZERO, VfxEmitter.whiteish(color), color, (float)(width * 3.0), 2, 0.0F);
+      sink.spawn(VfxEmitter.Kind.CORE, null, start, V3.ZERO, VfxEmitter.whiteish(color), color, (float)(width * 2.0), 2, 0.0F);
       if (reach >= b.length() * f.scale() * 0.99) {
          V3 end = start.add(dir.scale(reach));
-         sink.spawn(VfxEmitter.Kind.GLOW, null, end, V3.ZERO, color, color, (float)(width * 4.5), 3, 0.0F);
+         glow(sink, end, V3.ZERO, color, color, (float)(width * 4.5), 3, 0.0F);
          int n = count(6, f.density());
 
          for (int i = 0; i < n; i++) {
@@ -505,7 +505,7 @@ public final class VfxEmitter {
             V3 p = a.add(b.sub(a).scale((double)k / n));
             sink.spawn(VfxEmitter.Kind.CORE, null, p, V3.ZERO, VfxColor.WHITE, color, (float)(0.2 * weight), 2, 0.0F);
             if (k % 2 == 0) {
-               sink.spawn(VfxEmitter.Kind.GLOW, null, p, V3.ZERO, color, VfxColor.shade(color, 0.3), (float)(0.65 * weight), 3, 0.0F);
+               glow(sink, p, V3.ZERO, color, VfxColor.shade(color, 0.3), (float)(0.65 * weight), 3, 0.0F);
             }
          }
       }
@@ -566,7 +566,7 @@ public final class VfxEmitter {
          V3 n = new V3(Math.cos(theta) * Math.cos(phi), Math.sin(phi), Math.sin(theta) * Math.cos(phi));
          V3 p = new V3(center.x(), floor, center.z()).add(n.scale(radius));
          int c = rnd.nextDouble() < 0.25 ? second : color;
-         sink.spawn(VfxEmitter.Kind.GLOW, null, p, V3.ZERO, c, VfxColor.shade(c, 0.5), (float)(0.55 * Math.max(0.4, fadeOut)), opening ? 6 : 12, 0.0F);
+         glow(sink, p, V3.ZERO, c, VfxColor.shade(c, 0.5), (float)(0.55 * Math.max(0.4, fadeOut)), opening ? 6 : 12, 0.0F);
       }
 
       if (opening) {
@@ -600,8 +600,8 @@ public final class VfxEmitter {
 
          for (int i = 0; i < pts; i++) {
             double a = TAU * i / pts;
-            sink.spawn(VfxEmitter.Kind.GLOW, null, new V3(center.x() + Math.cos(a) * sigil * 0.95, floor + 0.08, center.z() + Math.sin(a) * sigil * 0.95), V3.ZERO, second, second, 0.35F, 8, 0.0F);
-            sink.spawn(VfxEmitter.Kind.GLOW, null, new V3(center.x() + Math.cos(-a) * sigil * 0.55, floor + 0.08, center.z() + Math.sin(-a) * sigil * 0.55), V3.ZERO, color, color, 0.3F, 8, 0.0F);
+            glow(sink, new V3(center.x() + Math.cos(a) * sigil * 0.95, floor + 0.08, center.z() + Math.sin(a) * sigil * 0.95), V3.ZERO, second, second, 0.35F, 8, 0.0F);
+            glow(sink, new V3(center.x() + Math.cos(-a) * sigil * 0.55, floor + 0.08, center.z() + Math.sin(-a) * sigil * 0.55), V3.ZERO, color, color, 0.3F, 8, 0.0F);
          }
 
          for (int k = 0; k < 5; k++) {
@@ -612,7 +612,7 @@ public final class VfxEmitter {
             int n = count(10, f.density());
 
             for (int i = 0; i <= n; i++) {
-               sink.spawn(VfxEmitter.Kind.GLOW, null, p0.add(p1.sub(p0).scale((double)i / n)), V3.ZERO, VfxColor.hot(second, 0.3), second, 0.28F, 8, 0.0F);
+               glow(sink, p0.add(p1.sub(p0).scale((double)i / n)), V3.ZERO, VfxColor.hot(second, 0.3), second, 0.28F, 8, 0.0F);
             }
          }
       }
@@ -624,7 +624,7 @@ public final class VfxEmitter {
          double a = rnd.nextDouble() * TAU;
          double r = Math.sqrt(rnd.nextDouble()) * radius * 0.9;
          V3 p = new V3(center.x() + Math.cos(a) * r, floor + rnd.nextDouble() * radius * 0.3, center.z() + Math.sin(a) * r);
-         sink.spawn(VfxEmitter.Kind.GLOW, null, p, new V3(0.0, 0.04 + rnd.nextDouble() * 0.04, 0.0), second, color, 0.22F, 30, -0.001F);
+         glow(sink, p, new V3(0.0, 0.04 + rnd.nextDouble() * 0.04, 0.0), second, color, 0.22F, 30, -0.001F);
       }
 
       return age + 1 < d.durationTicks();
@@ -649,14 +649,14 @@ public final class VfxEmitter {
             V3 tangent = new V3(-out.z(), 0.0, out.x()).scale(v.spin() >= 0.0 ? 1.0 : -1.0);
             V3 p = center.add(out.scale(spiralR)).add(0.0, height * (v.inward() ? u * 0.4 : u) - height * 0.2, 0.0);
             V3 vel = tangent.scale(0.12 * Math.abs(v.spin())).add(out.scale(v.inward() ? -0.05 : 0.05));
-            sink.spawn(VfxEmitter.Kind.GLOW, null, p, vel, VfxColor.lerp(color, VfxColor.hot(color, 0.6), u), VfxColor.shade(color, 0.4), (float)(0.32 * fade + 0.08), 5, 0.0F);
+            glow(sink, p, vel, VfxColor.lerp(color, VfxColor.hot(color, 0.6), u), VfxColor.shade(color, 0.4), (float)(0.32 * fade + 0.08), 5, 0.0F);
          }
       }
 
       // the dense, white-hot ball at the eye of the vortex
       double pulse = 1.0 + 0.2 * Math.sin(age * 1.3);
       sink.spawn(VfxEmitter.Kind.CORE, null, center.add(0.0, height * 0.1, 0.0), V3.ZERO, VfxColor.hot(color, 0.85), color, (float)(radius * 0.55 * pulse * grow * fade + 0.1), 2, 0.0F);
-      sink.spawn(VfxEmitter.Kind.GLOW, null, center.add(0.0, height * 0.1, 0.0), V3.ZERO, color, color, (float)(radius * 1.2 * pulse * grow * fade + 0.2), 2, 0.0F);
+      glow(sink, center.add(0.0, height * 0.1, 0.0), V3.ZERO, color, color, (float)(radius * 1.2 * pulse * grow * fade + 0.2), 2, 0.0F);
       // debris and sparks sucked into the eye
       if (v.inward() && rnd.nextDouble() < 0.8) {
          V3 from = center.add(randomUnit(rnd).scale(radius * 2.2));
@@ -685,7 +685,7 @@ public final class VfxEmitter {
          V3 out = new V3(Math.cos(a), 0.0, Math.sin(a));
          // the column narrows toward the top
          double r = radius * (1.0 - 0.35 * y / Math.max(1.0, height)) * (0.75 + rnd.nextDouble() * 0.35);
-         sink.spawn(VfxEmitter.Kind.GLOW, null, base.add(out.scale(r)).add(0.0, y, 0.0), new V3(0.0, 0.5 + rnd.nextDouble() * 0.4, 0.0), color, VfxColor.shade(color, 0.3), (float)(0.5 + rnd.nextDouble() * 0.4), 5, 0.0F);
+         glow(sink, base.add(out.scale(r)).add(0.0, y, 0.0), new V3(0.0, 0.5 + rnd.nextDouble() * 0.4, 0.0), color, VfxColor.shade(color, 0.3), (float)(0.5 + rnd.nextDouble() * 0.4), 5, 0.0F);
          if (i % 2 == 0) {
             sink.spawn(VfxEmitter.Kind.CORE, null, base.add(out.scale(r * 0.3)).add(0.0, y, 0.0), new V3(0.0, 0.7, 0.0), core, color, (float)(0.45 * fade + 0.1), 4, 0.0F);
          }
@@ -697,7 +697,7 @@ public final class VfxEmitter {
       for (int i = 0; i < skirt; i++) {
          double a = TAU * i / skirt + age * 0.5;
          V3 out = new V3(Math.cos(a), 0.0, Math.sin(a));
-         sink.spawn(VfxEmitter.Kind.GLOW, null, base.add(out.scale(radius * 1.3)).add(0.0, 0.1, 0.0), out.scale(0.15).add(0.0, 0.05, 0.0), color, VfxColor.shade(color, 0.5), 0.45F, 7, 0.0F);
+         glow(sink, base.add(out.scale(radius * 1.3)).add(0.0, 0.1, 0.0), out.scale(0.15).add(0.0, 0.05, 0.0), color, VfxColor.shade(color, 0.5), 0.45F, 7, 0.0F);
          if (age < 8 && i % 2 == 0) {
             sink.spawn(VfxEmitter.Kind.SMOKE, null, base.add(out.scale(radius * 1.5)).add(0.0, 0.2, 0.0), out.scale(0.2), VfxColor.dust(color, 0.7), 0xFF383838, 1.2F, 22, 0.0F);
          }
@@ -744,7 +744,7 @@ public final class VfxEmitter {
             for (double d = 0.0; d < len; d += 0.35) {
                heading = heading.add((rnd.nextDouble() - 0.5) * 0.35, 0.0, (rnd.nextDouble() - 0.5) * 0.35).normalize();
                p = p.add(heading.scale(0.35));
-               sink.spawn(VfxEmitter.Kind.GLOW, null, p, V3.ZERO, VfxColor.hot(color, 0.3), VfxColor.shade(color, 0.7), (float)(0.24 * (1.0 - d / len) + 0.08), 22 + rnd.nextInt(10), 0.0F);
+               glow(sink, p, V3.ZERO, VfxColor.hot(color, 0.3), VfxColor.shade(color, 0.7), (float)(0.24 * (1.0 - d / len) + 0.08), 22 + rnd.nextInt(10), 0.0F);
             }
          }
 
@@ -760,7 +760,7 @@ public final class VfxEmitter {
          // a wall of dust riding the wave front, with a thin bright line at its foot
          sink.spawn(VfxEmitter.Kind.SMOKE, null, p.add(0.0, 0.1, 0.0), out.scale(speed * 0.4).add(0.0, 0.03 + rnd.nextDouble() * 0.04, 0.0), VfxColor.dust(color, 0.75), 0xFF505050, (float)(0.9 * (1.1 - t)), 16 + rnd.nextInt(8), 0.0F);
          if (i % 2 == 0) {
-            sink.spawn(VfxEmitter.Kind.GLOW, null, p, out.scale(speed * 0.3), color, VfxColor.shade(color, 0.5), (float)(0.4 * (1.15 - t)), 4, 0.0F);
+            glow(sink, p, out.scale(speed * 0.3), color, VfxColor.shade(color, 0.5), (float)(0.4 * (1.15 - t)), 4, 0.0F);
          }
       }
 
@@ -786,13 +786,29 @@ public final class VfxEmitter {
          double y = o.height() + 0.35 * Math.sin(age * 0.11 + i * 1.7);
          V3 p = center.add(Math.cos(a) * radius, y, Math.sin(a) * radius);
          sink.spawn(VfxEmitter.Kind.CORE, null, p, V3.ZERO, VfxColor.hot(color, 0.7), color, (float)(0.22 * fade + 0.02), 2, 0.0F);
-         sink.spawn(VfxEmitter.Kind.GLOW, null, p, V3.ZERO, color, VfxColor.shade(color, 0.6), (float)(0.38 * fade + 0.02), 8, 0.0F);
+         glow(sink, p, V3.ZERO, color, VfxColor.shade(color, 0.6), (float)(0.38 * fade + 0.02), 8, 0.0F);
       }
 
       return age + 1 < o.durationTicks();
    }
 
    // ---------------------------------------------------------------- helpers
+
+   /**
+    * A glow particle, or for very dark colours (black flash, dark energy, cursed energy) a dense, lingering
+    * smoke of that colour instead: light can't be black, but a swirl of darkness can.
+    */
+   static void glow(VfxEmitter.Sink sink, V3 pos, V3 vel, int color, int fade, float size, int life, float gravity) {
+      if (luma(color) < 60) {
+         sink.spawn(VfxEmitter.Kind.SMOKE, null, pos, vel, color, VfxColor.lerp(color, fade, 0.5), size * 1.5F, life * 2 + 4, gravity);
+      } else {
+         sink.spawn(VfxEmitter.Kind.GLOW, null, pos, vel, color, fade, size, life, gravity);
+      }
+   }
+
+   static int luma(int color) {
+      return ((color >> 16 & 0xFF) * 3 + (color >> 8 & 0xFF) * 6 + (color & 0xFF)) / 10;
+   }
 
    static int count(int base, double density) {
       return Math.max(1, (int)Math.round(base * density));
