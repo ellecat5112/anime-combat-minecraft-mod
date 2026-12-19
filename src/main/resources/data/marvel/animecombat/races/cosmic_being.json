@@ -1,0 +1,1 @@
+{"name":"Cosmic Being","description":"An abstract entity of the cosmos.","group":"Marvel","color":"#7A2AC8","icon":"minecraft:nether_star","modifiers":[{"stat":"animecombat:spirit","add":10},{"stat":"animecombat:hp","add":10}],"effects":[],"traits":["Beyond mortal scale."],"powers":["marvel:race_cosmic_being"],"transformations":[],"tags":["marvel"],"hidden":true}

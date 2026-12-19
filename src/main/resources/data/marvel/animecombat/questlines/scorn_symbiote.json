@@ -1,0 +1,1 @@
+{"name":"Path of Scorn","description":"Every stage of Scorn: Bonded > Symbiote > Klyntar Avatar.","steps":["marvel:scorn_symbiote/trial","marvel:scorn_symbiote/awaken","marvel:scorn_symbiote/final"],"rewards":[{"type":"stat_points","amount":12}]}

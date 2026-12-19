@@ -1,0 +1,1 @@
+{"name":"Path of Zealot","description":"Every stage of Zealot: Recruit > Veteran > Mastery.","steps":["marvel:zealot/trial","marvel:zealot/awaken","marvel:zealot/final"],"rewards":[{"type":"stat_points","amount":12}]}

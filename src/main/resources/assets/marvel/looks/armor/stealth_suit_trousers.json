@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "marvel:rigs/armor/stealth_suit_trousers_3d",
+      "texture": "marvel:textures/look/armor/stealth_suit_trousers_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"kree_warship","model":{"type":"minecraft:model","model":"marvel:item/mech/kree_warship"}}],"fallback":{"type":"minecraft:model","model":"marvel:item/mech/kree_warship"}}}

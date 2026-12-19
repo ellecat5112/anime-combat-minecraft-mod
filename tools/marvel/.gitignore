@@ -1,0 +1,5 @@
+wiki/pages.json
+wiki/pages.partial.json
+wiki/cats.json
+__pycache__/
+*/__pycache__/

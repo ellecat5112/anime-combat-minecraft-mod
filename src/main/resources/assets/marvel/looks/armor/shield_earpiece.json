@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "marvel:rigs/armor/shield_earpiece_3d",
+      "texture": "marvel:textures/look/armor/shield_earpiece_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

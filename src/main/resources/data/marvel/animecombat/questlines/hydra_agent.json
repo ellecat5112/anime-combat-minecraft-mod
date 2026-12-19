@@ -1,0 +1,1 @@
+{"name":"Path of Hydra Agent","description":"Every stage of Hydra Agent: Recruit > Veteran.","steps":["marvel:hydra_agent/trial","marvel:hydra_agent/awaken"],"rewards":[{"type":"stat_points","amount":12}]}

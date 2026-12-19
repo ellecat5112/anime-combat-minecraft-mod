@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "marvel:rigs/armor/thanos_leggings_3d",
+      "texture": "marvel:textures/look/armor/thanos_leggings_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

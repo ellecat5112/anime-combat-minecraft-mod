@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "marvel:rigs/armor/widow_hair_3d",
+      "texture": "marvel:textures/look/armor/widow_hair_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

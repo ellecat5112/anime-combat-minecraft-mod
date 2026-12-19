@@ -1,0 +1,1 @@
+{"name":"Path of S.H.I.E.L.D. Agent","description":"Every stage of S.H.I.E.L.D. Agent: Recruit > Veteran.","steps":["marvel:shield_agent/trial","marvel:shield_agent/awaken"],"rewards":[{"type":"stat_points","amount":12}]}

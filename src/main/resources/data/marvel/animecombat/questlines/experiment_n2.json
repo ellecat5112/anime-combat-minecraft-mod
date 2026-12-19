@@ -1,0 +1,1 @@
+{"name":"Path of Experiment N2","description":"Every stage of Experiment N2: Latent > Manifested.","steps":["marvel:experiment_n2/trial","marvel:experiment_n2/awaken"],"rewards":[{"type":"stat_points","amount":12}]}

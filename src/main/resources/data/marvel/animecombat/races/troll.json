@@ -1,0 +1,1 @@
+{"name":"Troll","description":"The hulking trolls of Jotunheim.","group":"Marvel","color":"#5A6A3A","icon":"minecraft:moss_block","modifiers":[{"stat":"animecombat:hp","add":6}],"effects":["minecraft:strength:0"],"traits":["Thick hide."],"powers":["marvel:race_troll"],"transformations":[],"tags":["marvel"],"hidden":false}
