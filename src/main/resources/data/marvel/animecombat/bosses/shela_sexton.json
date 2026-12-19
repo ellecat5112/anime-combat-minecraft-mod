@@ -1,0 +1,1 @@
+{"name":"Escapade","description":"Physical Switching: Shela can switch locations or trade possessions and abilities with anyone within seven feet.","entity":"marvel:shela_sexton","min_damage_share":0.15,"rewards":[{"type":"stat_points","amount":10}]}

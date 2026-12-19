@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"claws","model":{"type":"minecraft:model","model":"marvel:item/weapon/adamantium_claws_claws"}}],"fallback":{"type":"minecraft:model","model":"marvel:item/weapon/adamantium_claws_claws"}}}

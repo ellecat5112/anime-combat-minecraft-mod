@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "marvel:rigs/armor/moon_knight_hood_3d",
+      "texture": "marvel:textures/look/armor/moon_knight_hood_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

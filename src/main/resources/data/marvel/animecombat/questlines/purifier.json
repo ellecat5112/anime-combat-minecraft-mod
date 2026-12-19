@@ -1,0 +1,1 @@
+{"name":"Path of Purifier","description":"Every stage of Purifier: Recruit > Veteran.","steps":["marvel:purifier/trial","marvel:purifier/awaken"],"rewards":[{"type":"stat_points","amount":12}]}

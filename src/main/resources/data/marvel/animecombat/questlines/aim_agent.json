@@ -1,0 +1,1 @@
+{"name":"Path of A.I.M. Agent","description":"Every stage of A.I.M. Agent: Recruit > Veteran.","steps":["marvel:aim_agent/trial","marvel:aim_agent/awaken"],"rewards":[{"type":"stat_points","amount":12}]}

@@ -1,0 +1,1 @@
+{"name":"Path of Healer","description":"Every stage of Healer: Latent > Manifested.","steps":["marvel:healer_morlock/trial","marvel:healer_morlock/awaken"],"rewards":[{"type":"stat_points","amount":12}]}

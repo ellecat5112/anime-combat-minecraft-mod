@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "marvel:rigs/armor/cloak_of_levitation_3d",
+      "texture": "marvel:textures/look/armor/cloak_of_levitation_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

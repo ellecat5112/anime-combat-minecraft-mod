@@ -1,0 +1,1 @@
+{"name":"Synthezoid","description":"An android in a synthetic human body (Vision).","group":"Marvel","color":"#C01A22","icon":"minecraft:redstone_lamp","modifiers":[{"stat":"animecombat:spirit","add":3},{"stat":"animecombat:hp","add":3}],"effects":[],"traits":["Density control."],"powers":["marvel:race_synthezoid"],"transformations":[],"tags":["marvel"],"hidden":true}

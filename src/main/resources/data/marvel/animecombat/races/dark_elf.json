@@ -1,0 +1,1 @@
+{"name":"Dark Elf of Svartalfheim","description":"Malekith's people, masters of shadow magic.","group":"Marvel","color":"#2A2A30","icon":"minecraft:ink_sac","modifiers":[{"stat":"animecombat:spirit","add":3}],"effects":["minecraft:night_vision:0"],"traits":["Shadow magic."],"powers":["marvel:race_dark_elf"],"transformations":[],"tags":["marvel"],"hidden":false}

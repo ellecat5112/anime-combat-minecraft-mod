@@ -1,0 +1,637 @@
+{
+ "_comment": "Marvel: weapon stages (unlocked by abilities for players, by health for mobs) and transformations (a mob becomes its next form at mob_health).",
+ "weapons": {
+  "marvel:mjolnir": {
+   "stages": [
+    {
+     "id": "hammer",
+     "name": "Mjolnir",
+     "damage": 14,
+     "speed": -2.8,
+     "reach": 0.0,
+     "mob_health": 1.0,
+     "rarity": "epic"
+    },
+    {
+     "id": "god_of_thunder",
+     "name": "Mjolnir (God of Thunder)",
+     "damage": 19,
+     "speed": -2.6,
+     "reach": 0.5,
+     "mob_health": 0.5,
+     "shout": "Whosoever holds this hammer, if they be worthy...",
+     "rarity": "epic",
+     "ability": "marvel:thor_mv/god_blast"
+    }
+   ]
+  },
+  "marvel:stormbreaker": {
+   "stages": [
+    {
+     "id": "axe",
+     "name": "Stormbreaker",
+     "damage": 16,
+     "speed": -3.0,
+     "reach": 0.0,
+     "mob_health": 1.0,
+     "rarity": "epic"
+    },
+    {
+     "id": "bifrost",
+     "name": "Stormbreaker (Bifrost)",
+     "damage": 21,
+     "speed": -2.8,
+     "reach": 0.5,
+     "mob_health": 0.4,
+     "shout": "Bring me Thanos!",
+     "rarity": "epic",
+     "ability": "marvel:beta_ray_bill/korbinite_strength"
+    }
+   ]
+  },
+  "marvel:jarnbjorn": {
+   "stages": [
+    {
+     "id": "axe",
+     "name": "Jarnbjorn",
+     "damage": 15,
+     "speed": -3.0,
+     "reach": 0.0,
+     "mob_health": 1.0,
+     "rarity": "epic"
+    }
+   ]
+  },
+  "marvel:gungnir": {
+   "stages": [
+    {
+     "id": "spear",
+     "name": "Gungnir",
+     "damage": 16,
+     "speed": -2.8,
+     "reach": 1.5,
+     "mob_health": 1.0,
+     "rarity": "epic"
+    },
+    {
+     "id": "odinforce",
+     "name": "Gungnir (Odinforce)",
+     "damage": 22,
+     "speed": -2.6,
+     "reach": 1.5,
+     "mob_health": 0.4,
+     "shout": "I am Odin! All-Father!",
+     "rarity": "epic",
+     "ability": "marvel:odin_mv/odinsleep"
+    }
+   ]
+  },
+  "marvel:hofund": {
+   "stages": [
+    {
+     "id": "sword",
+     "name": "Hofund",
+     "damage": 14,
+     "speed": -2.6,
+     "reach": 0.5,
+     "mob_health": 1.0,
+     "rarity": "epic"
+    }
+   ]
+  },
+  "marvel:dragonfang": {
+   "stages": [
+    {
+     "id": "sword",
+     "name": "Dragonfang",
+     "damage": 13,
+     "speed": -2.4,
+     "reach": 0.0,
+     "mob_health": 1.0,
+     "rarity": "epic"
+    }
+   ]
+  },
+  "marvel:hela_necroswords": {
+   "stages": [
+    {
+     "id": "sword",
+     "name": "Necroswords of Hela",
+     "damage": 14,
+     "speed": -2.2,
+     "reach": 0.0,
+     "mob_health": 1.0,
+     "rarity": "epic"
+    }
+   ]
+  },
+  "marvel:captain_americas_shield": {
+   "stages": [
+    {
+     "id": "wwii",
+     "name": "Captain America's Shield (WWII)",
+     "damage": 9,
+     "speed": -2.4,
+     "reach": 0.0,
+     "mob_health": 1.0,
+     "rarity": "rare"
+    },
+    {
+     "id": "vibranium",
+     "name": "Captain America's Shield",
+     "damage": 13,
+     "speed": -2.2,
+     "reach": 0,
+     "mob_health": 0.5,
+     "shout": "Avengers... assemble.",
+     "rarity": "epic",
+     "ability": "marvel:captain_america/shield_ricochet"
+    }
+   ]
+  },
+  "marvel:stark_gauntlet": {
+   "stages": [
+    {
+     "id": "classic",
+     "name": "Iron Man Gauntlet",
+     "damage": 10,
+     "speed": -2.0,
+     "reach": 0.0,
+     "mob_health": 1.0,
+     "rarity": "rare"
+    },
+    {
+     "id": "nano",
+     "name": "Bleeding Edge Gauntlet",
+     "damage": 15,
+     "speed": -1.8,
+     "reach": 0,
+     "mob_health": 0.4,
+     "shout": "Nanotech. Pretty cool, huh?",
+     "rarity": "epic",
+     "ability": "marvel:iron_man/unibeam"
+    }
+   ]
+  },
+  "marvel:hawkeyes_bow": {
+   "stages": [
+    {
+     "id": "bow",
+     "name": "Hawkeye's Bow",
+     "damage": 7,
+     "speed": -2.4,
+     "reach": 0.0,
+     "mob_health": 1.0,
+     "rarity": "rare"
+    },
+    {
+     "id": "trick",
+     "name": "Hawkeye's Bow (Trick Arrows)",
+     "damage": 11,
+     "speed": -2.2,
+     "reach": 0,
+     "mob_health": 0.5,
+     "shout": "I never miss.",
+     "rarity": "epic",
+     "ability": "marvel:hawkeye/arrow_volley"
+    }
+   ]
+  },
+  "marvel:widows_bite": {
+   "stages": [
+    {
+     "id": "batons",
+     "name": "Widow's Bite",
+     "damage": 9,
+     "speed": -1.8,
+     "reach": 0.0,
+     "mob_health": 1.0,
+     "rarity": "rare"
+    }
+   ]
+  },
+  "marvel:black_panther_claws": {
+   "stages": [
+    {
+     "id": "claws",
+     "name": "Vibranium Claws",
+     "damage": 11,
+     "speed": -1.6,
+     "reach": 0.0,
+     "mob_health": 1.0,
+     "rarity": "rare"
+    },
+    {
+     "id": "kinetic",
+     "name": "Vibranium Claws (Kinetic Charge)",
+     "damage": 16,
+     "speed": -1.6,
+     "reach": 0,
+     "mob_health": 0.4,
+     "shout": "Wakanda forever!",
+     "rarity": "epic",
+     "ability": "marvel:black_panther/kinetic_absorption"
+    }
+   ]
+  },
+  "marvel:adamantium_claws": {
+   "stages": [
+    {
+     "id": "claws",
+     "name": "Adamantium Claws",
+     "damage": 13,
+     "speed": -1.6,
+     "reach": 0.0,
+     "mob_health": 1.0,
+     "rarity": "epic"
+    }
+   ]
+  },
+  "marvel:deadpool_katanas": {
+   "stages": [
+    {
+     "id": "katana",
+     "name": "Deadpool's Katanas",
+     "damage": 11,
+     "speed": -2.0,
+     "reach": 0.0,
+     "mob_health": 1.0,
+     "rarity": "rare"
+    }
+   ]
+  },
+  "marvel:penance_chain": {
+   "stages": [
+    {
+     "id": "chain",
+     "name": "Hellfire Chain",
+     "damage": 12,
+     "speed": -2.4,
+     "reach": 3.0,
+     "mob_health": 1.0,
+     "rarity": "epic"
+    }
+   ]
+  },
+  "marvel:billy_club": {
+   "stages": [
+    {
+     "id": "club",
+     "name": "Billy Club",
+     "damage": 8,
+     "speed": -2.0,
+     "reach": 1.0,
+     "mob_health": 1.0,
+     "rarity": "rare"
+    }
+   ]
+  },
+  "marvel:punisher_rifle": {
+   "stages": [
+    {
+     "id": "rifle",
+     "name": "Punisher's Assault Rifle",
+     "damage": 8,
+     "speed": -2.6,
+     "reach": 0.0,
+     "mob_health": 1.0,
+     "rarity": "rare"
+    }
+   ]
+  },
+  "marvel:blade_sword": {
+   "stages": [
+    {
+     "id": "sword",
+     "name": "Blade's Sword",
+     "damage": 12,
+     "speed": -2.2,
+     "reach": 0.0,
+     "mob_health": 1.0,
+     "rarity": "rare"
+    }
+   ]
+  },
+  "marvel:elektras_sai": {
+   "stages": [
+    {
+     "id": "sai",
+     "name": "Elektra's Sai",
+     "damage": 9,
+     "speed": -1.6,
+     "reach": 0.0,
+     "mob_health": 1.0,
+     "rarity": "rare"
+    }
+   ]
+  },
+  "marvel:crescent_darts": {
+   "stages": [
+    {
+     "id": "darts",
+     "name": "Crescent Darts",
+     "damage": 7,
+     "speed": -1.6,
+     "reach": 0.0,
+     "mob_health": 1.0,
+     "rarity": "rare"
+    }
+   ]
+  },
+  "marvel:gambit_bo_staff": {
+   "stages": [
+    {
+     "id": "staff",
+     "name": "Gambit's Bo Staff",
+     "damage": 9,
+     "speed": -2.2,
+     "reach": 1.0,
+     "mob_health": 1.0,
+     "rarity": "rare"
+    }
+   ]
+  },
+  "marvel:infinity_gauntlet": {
+   "stages": [
+    {
+     "id": "empty",
+     "name": "Infinity Gauntlet (Empty)",
+     "damage": 12,
+     "speed": -2.4,
+     "reach": 0.0,
+     "mob_health": 1.0,
+     "rarity": "epic"
+    },
+    {
+     "id": "complete",
+     "name": "Infinity Gauntlet",
+     "damage": 24,
+     "speed": -2.2,
+     "reach": 0,
+     "mob_health": 0.4,
+     "shout": "I am... inevitable.",
+     "rarity": "epic",
+     "ability": "marvel:thanos/power_stone_blast"
+    }
+   ]
+  },
+  "marvel:lokis_scepter": {
+   "stages": [
+    {
+     "id": "scepter",
+     "name": "Loki's Scepter",
+     "damage": 12,
+     "speed": -2.4,
+     "reach": 1.0,
+     "mob_health": 1.0,
+     "rarity": "epic"
+    }
+   ]
+  },
+  "marvel:all_black_necrosword": {
+   "stages": [
+    {
+     "id": "sword",
+     "name": "All-Black the Necrosword",
+     "damage": 20,
+     "speed": -2.4,
+     "reach": 0.5,
+     "mob_health": 1.0,
+     "rarity": "epic"
+    }
+   ]
+  },
+  "marvel:element_guns": {
+   "stages": [
+    {
+     "id": "guns",
+     "name": "Element Guns",
+     "damage": 8,
+     "speed": -2.0,
+     "reach": 0.0,
+     "mob_health": 1.0,
+     "rarity": "rare"
+    }
+   ]
+  },
+  "marvel:godslayer": {
+   "stages": [
+    {
+     "id": "sword",
+     "name": "Godslayer",
+     "damage": 13,
+     "speed": -2.0,
+     "reach": 0.0,
+     "mob_health": 1.0,
+     "rarity": "epic"
+    }
+   ]
+  },
+  "marvel:drax_knives": {
+   "stages": [
+    {
+     "id": "knives",
+     "name": "Drax's Knives",
+     "damage": 9,
+     "speed": -1.6,
+     "reach": 0.0,
+     "mob_health": 1.0,
+     "rarity": "rare"
+    }
+   ]
+  },
+  "marvel:universal_weapon": {
+   "stages": [
+    {
+     "id": "hammer",
+     "name": "Universal Weapon",
+     "damage": 16,
+     "speed": -3.0,
+     "reach": 1.0,
+     "mob_health": 1.0,
+     "rarity": "epic"
+    }
+   ]
+  },
+  "marvel:namors_trident": {
+   "stages": [
+    {
+     "id": "trident",
+     "name": "Namor's Trident",
+     "damage": 13,
+     "speed": -2.6,
+     "reach": 1.5,
+     "mob_health": 1.0,
+     "rarity": "epic"
+    }
+   ]
+  },
+  "marvel:kravens_spear": {
+   "stages": [
+    {
+     "id": "spear",
+     "name": "Kraven's Spear",
+     "damage": 11,
+     "speed": -2.6,
+     "reach": 1.5,
+     "mob_health": 1.0,
+     "rarity": "rare"
+    }
+   ]
+  }
+ },
+ "forms": {
+  "marvel:iron_man": {
+   "into": "marvel:iron_man_extremis",
+   "mob_health": 0.6,
+   "shout": "Extremis online!"
+  },
+  "marvel:iron_man_extremis": {
+   "into": "marvel:iron_man_bleeding_edge",
+   "mob_health": 0.3,
+   "shout": "Nanites, all of them, now!"
+  },
+  "marvel:thor_mv": {
+   "into": "marvel:thor_god_of_thunder",
+   "mob_health": 0.5,
+   "shout": "Bring me Thanos!"
+  },
+  "marvel:thor_god_of_thunder": {
+   "into": "marvel:thor_king_thor",
+   "mob_health": 0.2,
+   "shout": "I am the All-Father now."
+  },
+  "marvel:bruce_banner": {
+   "into": "marvel:hulk",
+   "mob_health": 0.7,
+   "shout": "HULK SMASH!"
+  },
+  "marvel:hulk": {
+   "into": "marvel:grey_hulk",
+   "mob_health": 0.45,
+   "shout": "Mr. Fixit takes care of business."
+  },
+  "marvel:grey_hulk": {
+   "into": "marvel:world_war_hulk",
+   "mob_health": 0.2,
+   "shout": "HULK IS STRONGEST THERE IS!"
+  },
+  "marvel:ant_man": {
+   "into": "marvel:giant_man",
+   "mob_health": 0.4,
+   "shout": "Going big!"
+  },
+  "marvel:hank_pym": {
+   "into": "marvel:goliath_mv",
+   "mob_health": 0.35,
+   "shout": "Goliath!"
+  },
+  "marvel:vision": {
+   "into": "marvel:white_vision",
+   "mob_health": 0.3,
+   "shout": "I am... Vision."
+  },
+  "marvel:scarlet_witch": {
+   "into": "marvel:scarlet_witch_unleashed",
+   "mob_health": 0.3,
+   "shout": "I want my children!"
+  },
+  "marvel:captain_marvel": {
+   "into": "marvel:captain_marvel_binary",
+   "mob_health": 0.35,
+   "shout": "Higher. Further. Faster!"
+  },
+  "marvel:spider_man": {
+   "into": "marvel:spider_man_iron_spider",
+   "mob_health": 0.6,
+   "shout": "Instant kill mode? No thanks."
+  },
+  "marvel:spider_man_iron_spider": {
+   "into": "marvel:spider_man_symbiote",
+   "mob_health": 0.3,
+   "shout": "This suit... it makes me stronger."
+  },
+  "marvel:venom": {
+   "into": "marvel:venom_king_in_black",
+   "mob_health": 0.25,
+   "shout": "WE ARE VENOM!"
+  },
+  "marvel:wolverine": {
+   "into": "marvel:wolverine_berserker",
+   "mob_health": 0.3,
+   "shout": "RRRAAAGH!"
+  },
+  "marvel:jean_grey": {
+   "into": "marvel:phoenix",
+   "mob_health": 0.5,
+   "shout": "I am fire! And life incarnate!"
+  },
+  "marvel:phoenix": {
+   "into": "marvel:dark_phoenix",
+   "mob_health": 0.2,
+   "shout": "I am Phoenix... and I hunger!"
+  },
+  "marvel:iceman": {
+   "into": "marvel:iceman_omega",
+   "mob_health": 0.3,
+   "shout": "Ice to see you."
+  },
+  "marvel:emma_frost": {
+   "into": "marvel:emma_frost_diamond",
+   "mob_health": 0.4,
+   "shout": "Darling, I'm a diamond."
+  },
+  "marvel:human_torch": {
+   "into": "marvel:human_torch_flame_on",
+   "mob_health": 0.6,
+   "shout": "Flame on!"
+  },
+  "marvel:doctor_doom": {
+   "into": "marvel:god_emperor_doom",
+   "mob_health": 0.25,
+   "shout": "DOOM IS GOD!"
+  },
+  "marvel:thanos": {
+   "into": "marvel:thanos_infinity",
+   "mob_health": 0.4,
+   "shout": "I am... inevitable."
+  },
+  "marvel:groot": {
+   "into": "marvel:groot_giant",
+   "mob_health": 0.3,
+   "shout": "I AM GROOT!"
+  },
+  "marvel:sentry": {
+   "into": "marvel:the_void",
+   "mob_health": 0.25,
+   "shout": "You should not have come..."
+  }
+ },
+ "min_stage": {
+  "marvel:iron_man_extremis": 1,
+  "marvel:iron_man_bleeding_edge": 2,
+  "marvel:thor_god_of_thunder": 1,
+  "marvel:thor_king_thor": 2,
+  "marvel:hulk": 1,
+  "marvel:grey_hulk": 1,
+  "marvel:world_war_hulk": 2,
+  "marvel:giant_man": 1,
+  "marvel:goliath_mv": 2,
+  "marvel:white_vision": 2,
+  "marvel:scarlet_witch_unleashed": 2,
+  "marvel:captain_marvel_binary": 2,
+  "marvel:spider_man_iron_spider": 1,
+  "marvel:spider_man_symbiote": 2,
+  "marvel:venom_king_in_black": 2,
+  "marvel:wolverine_berserker": 2,
+  "marvel:phoenix": 1,
+  "marvel:dark_phoenix": 2,
+  "marvel:iceman_omega": 2,
+  "marvel:emma_frost_diamond": 1,
+  "marvel:human_torch_flame_on": 1,
+  "marvel:god_emperor_doom": 2,
+  "marvel:thanos_infinity": 2,
+  "marvel:groot_giant": 2,
+  "marvel:the_void": 2
+ }
+}

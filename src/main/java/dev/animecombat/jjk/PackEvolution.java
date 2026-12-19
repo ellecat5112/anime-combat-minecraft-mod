@@ -77,7 +77,7 @@ public final class PackEvolution implements ModInitializer {
     record Form(Identifier into, double mobHealth, String shout) {}
 
     /** Packs whose /animecombat/&lt;ns&gt;_evolution.json is read. */
-    public static final List<String> PACKS = List.of("bleach", "sds", "onepiece");
+    public static final List<String> PACKS = List.of("bleach", "sds", "onepiece", "marvel");
     private static final Map<Identifier, List<Stage>> WEAPONS = new HashMap<>();
     private static final Map<Identifier, Form> FORMS = new HashMap<>();
     private static final Map<Identifier, Integer> MIN_STAGE = new HashMap<>();

@@ -1,0 +1,1 @@
+{"name":"Path of Frost Giant","description":"Every stage of Frost Giant: Recruit > Veteran.","steps":["marvel:frost_giant/trial","marvel:frost_giant/awaken"],"rewards":[{"type":"stat_points","amount":12}]}

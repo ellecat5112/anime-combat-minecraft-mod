@@ -1,0 +1,3 @@
+# Summons Solarus (ally).
+summon marvel:mallory_gibbs ~ ~ ~ {Tags:["marvel_ally","marvel_summoned"],PersistenceRequired:1b}
+tellraw @s {text:"Solarus joins you, ready to spar.",color:"gold"}

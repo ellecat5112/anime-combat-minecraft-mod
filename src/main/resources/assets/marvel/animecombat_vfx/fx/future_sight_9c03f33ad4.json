@@ -1,0 +1,1 @@
+{"parts":[{"type":"sound","anchor":"source","sound":"minecraft:block.amethyst_block.chime","volume":1.0,"pitch":0.8,"pitch_variance":0.05},{"type":"ring","anchor":"source","offset":[0,1.6,0],"start_radius":0.3,"end_radius":6.0,"duration":14,"segments":40,"color":"#2A2A30"}]}

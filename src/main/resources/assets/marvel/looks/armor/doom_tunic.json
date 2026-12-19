@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "marvel:rigs/armor/doom_tunic_3d",
+      "texture": "marvel:textures/look/armor/doom_tunic_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

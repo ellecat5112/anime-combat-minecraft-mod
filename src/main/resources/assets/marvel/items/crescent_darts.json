@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"darts","model":{"type":"minecraft:model","model":"marvel:item/weapon/crescent_darts_darts"}}],"fallback":{"type":"minecraft:model","model":"marvel:item/weapon/crescent_darts_darts"}}}

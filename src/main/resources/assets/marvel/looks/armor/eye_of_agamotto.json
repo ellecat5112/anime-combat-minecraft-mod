@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "marvel:rigs/armor/eye_of_agamotto_3d",
+      "texture": "marvel:textures/look/armor/eye_of_agamotto_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

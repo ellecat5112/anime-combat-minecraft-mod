@@ -1,0 +1,3 @@
+# Summons Hrimhari (ally).
+summon marvel:hrimhari ~ ~ ~ {Tags:["marvel_ally","marvel_summoned"],PersistenceRequired:1b}
+tellraw @s {text:"Hrimhari joins you, ready to spar.",color:"gold"}

@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "marvel:rigs/armor/daredevil_suit_3d",
+      "texture": "marvel:textures/look/armor/daredevil_suit_3d.png",
+      "render": "cutout"
+    }
+  ]
+}
