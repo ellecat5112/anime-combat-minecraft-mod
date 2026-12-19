@@ -10,6 +10,16 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "dragonball:buu_gi_top",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragonball:fancy_chocolates_help_yourself",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:cake",
           "weight": 8
         },

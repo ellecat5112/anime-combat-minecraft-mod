@@ -10,6 +10,31 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "marvel:hofund",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:jarnbjorn",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:gungnir",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:stormbreaker",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:thor_helmet",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:gold_block",
           "weight": 4,
           "functions": [

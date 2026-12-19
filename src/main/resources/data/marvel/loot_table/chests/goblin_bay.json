@@ -10,6 +10,11 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "marvel:goblin_glider_key",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:tnt",
           "weight": 6,
           "functions": [

@@ -10,6 +10,16 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "marvel:quinjet_key",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:shield_earpiece",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:iron_ingot",
           "weight": 12,
           "functions": [

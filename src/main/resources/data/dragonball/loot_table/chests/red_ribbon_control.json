@@ -10,6 +10,11 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "dragonball:dr_geros_confidential_disc",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:redstone",
           "weight": 12,
           "functions": [

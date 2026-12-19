@@ -10,6 +10,11 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "marvel:x_men_suit",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:glow_berries",
           "weight": 12,
           "functions": [

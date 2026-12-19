@@ -32,6 +32,26 @@
           "type": "minecraft:item",
           "name": "minecraft:enchanted_golden_apple",
           "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:lasso_of_truth",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:bracelets_of_submission",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:sword_of_athena",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:wonder_woman_tiara",
+          "weight": 2
         }
       ]
     }

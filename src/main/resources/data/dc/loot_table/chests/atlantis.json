@@ -52,6 +52,11 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:atlantean_key",
+          "weight": 4
         }
       ]
     }

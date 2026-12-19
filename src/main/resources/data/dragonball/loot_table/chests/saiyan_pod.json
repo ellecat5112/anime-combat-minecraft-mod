@@ -10,6 +10,16 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "dragonball:saiyan_battle_armor_scouter",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragonball:scouter",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:iron_ingot",
           "weight": 10,
           "functions": [

@@ -57,6 +57,16 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:deathstroke_sword",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:bo_staff",
+          "weight": 3
         }
       ]
     }

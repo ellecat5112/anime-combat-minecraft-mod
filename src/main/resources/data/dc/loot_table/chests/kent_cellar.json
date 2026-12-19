@@ -52,6 +52,16 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:kryptonite_shard",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:sunstone",
+          "weight": 3
         }
       ]
     }

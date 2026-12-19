@@ -57,6 +57,51 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:sunstone",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:kryptonite",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:blue_kryptonite",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:gold_kryptonite",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:red_kryptonite",
+          "weight": 2
         }
       ]
     }

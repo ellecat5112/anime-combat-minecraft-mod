@@ -10,6 +10,16 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "marvel:x_men_suit",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:cyclops_visor",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:book",
           "weight": 12,
           "functions": [

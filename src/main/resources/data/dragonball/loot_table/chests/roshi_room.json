@@ -10,6 +10,16 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "dragonball:dirty_magazine",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragonball:earth_dragon_ball_4",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:book",
           "weight": 10,
           "functions": [

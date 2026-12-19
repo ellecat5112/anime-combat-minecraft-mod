@@ -10,6 +10,21 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "marvel:mind_stone",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:phoenix_force_ember",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:x_jet_key",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:amethyst_shard",
           "weight": 10,
           "functions": [

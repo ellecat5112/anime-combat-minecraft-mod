@@ -57,6 +57,46 @@
           "type": "minecraft:item",
           "name": "minecraft:netherite_scrap",
           "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:kryptonite",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:kryptonite_shard",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:kryptonite_spear",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:red_kryptonite",
+          "weight": 2
         }
       ]
     }

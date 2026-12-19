@@ -10,6 +10,16 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "dragonball:chi_chis_helmet",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragonball:electric_rice_cooker",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:cooked_beef",
           "weight": 14,
           "functions": [

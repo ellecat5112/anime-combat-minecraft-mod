@@ -10,6 +10,21 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "dragonball:scouter",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragonball:frieza_force_armor_chestplate",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragonball:royal_saiyan_armor_chestplate",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:amethyst_shard",
           "weight": 10,
           "functions": [

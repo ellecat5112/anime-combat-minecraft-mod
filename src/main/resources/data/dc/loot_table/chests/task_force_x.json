@@ -57,6 +57,26 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:deathstroke_sword",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:canary_cry_bomb",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
         }
       ]
     }

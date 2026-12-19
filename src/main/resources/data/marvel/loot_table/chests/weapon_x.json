@@ -10,6 +10,21 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "marvel:weapon_x_adamantium",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:adamantium_claws",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:wolverine_cowl",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:iron_block",
           "weight": 4,
           "functions": [

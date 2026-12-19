@@ -10,6 +10,16 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "dragonball:namekian_dragon_ball_1",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragonball:namekian_book_of_legends",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:experience_bottle",
           "weight": 12,
           "functions": [

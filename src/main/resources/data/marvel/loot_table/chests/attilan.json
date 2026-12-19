@@ -10,6 +10,11 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "marvel:nega_bands",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:prismarine_crystals",
           "weight": 10,
           "functions": [

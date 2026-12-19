@@ -10,6 +10,21 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "dragonball:four_star_dragon_ball_hat",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragonball:power_pole",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dragonball:earth_dragon_ball_4",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:book",
           "weight": 8,
           "functions": [

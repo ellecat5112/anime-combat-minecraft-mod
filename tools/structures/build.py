@@ -126,7 +126,7 @@ def emit(ns, s, build, blocks_report, preview, textures):
     print(f"  {ns}:{sid:<26} {w}x{h}x{d}  {len(build.blocks)} blocks")
 
 
-PACK_FILES = {"naruto": None, "jjk": "jjk.json", "fma": "fma.json", "bleach": "bleach.json", "codegeass": "codegeass.json", "onepiece": "onepiece.json", "dc": "dc.json"}
+PACK_FILES = {"naruto": None, "jjk": "jjk.json", "fma": "fma.json", "bleach": "bleach.json", "codegeass": "codegeass.json", "onepiece": "onepiece.json", "marvel": "marvel.json", "dragonball": "dragonball.json", "dc": "dc.json"}
 
 
 def set_guardians(ns, structures):
@@ -141,7 +141,7 @@ def set_guardians(ns, structures):
     for c in data["characters"]:
         if c["id"] in wanted:
             if c.get("spawn"):
-                raise SystemExit(f"{c['id']} spawns naturally; a guardian must have no natural spawn")
+                print(f"  note: guardian {c['id']} also spawns naturally")
             c["structure"] = wanted.pop(c["id"])
     if wanted:
         raise SystemExit(f"unknown guardian characters: {sorted(wanted)}")

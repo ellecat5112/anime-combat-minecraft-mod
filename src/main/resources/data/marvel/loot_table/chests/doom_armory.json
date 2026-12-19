@@ -10,6 +10,26 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "marvel:doom_mask",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:doom_tunic",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:doom_leggings",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:doom_boots",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:iron_ingot",
           "weight": 12,
           "functions": [

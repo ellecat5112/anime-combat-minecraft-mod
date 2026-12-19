@@ -10,6 +10,21 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "marvel:eye_of_agamotto",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:cloak_of_levitation",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "marvel:crimson_gem_of_cyttorak",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:ender_eye",
           "weight": 6,
           "functions": [

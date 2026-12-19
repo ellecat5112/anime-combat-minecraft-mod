@@ -52,6 +52,21 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:green_lantern_ring",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:green_lantern_power_battery",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:book_of_oa",
+          "weight": 2
         }
       ]
     }

@@ -14181,7 +14181,7 @@
    "ability_scale": 0.55
   },
   {
-   "id": "lucifer",
+   "id": "lucifer_mv",
    "name": "Lucifer",
    "faction": "hostile",
    "model": "humanoid",
@@ -14194,9 +14194,9 @@
    "armor": 12.0,
    "speed": 0.36,
    "follow": 40,
-   "power": "marvel:lucifer",
-   "primary": "#E8C020",
-   "secondary": "#F0F0F0",
+   "power": "marvel:lucifer_mv",
+   "primary": "#1A3A9A",
+   "secondary": "#E87A10",
    "ability_scale": 0.55,
    "boss": true
   },
@@ -25942,7 +25942,7 @@
    }
   },
   {
-   "id": "krang",
+   "id": "krang_mv",
    "name": "Warlord Krang",
    "faction": "ally",
    "model": "humanoid",
@@ -25955,9 +25955,9 @@
    "armor": 8.0,
    "speed": 0.36,
    "follow": 40,
-   "power": "marvel:krang",
+   "power": "marvel:krang_mv",
    "primary": "#8A1A1A",
-   "secondary": "#E8C020",
+   "secondary": "#5A2A8A",
    "ability_scale": 0.55
   },
   {
@@ -28657,7 +28657,7 @@
    }
   },
   {
-   "id": "godzilla",
+   "id": "godzilla_mv",
    "name": "Godzilla",
    "faction": "ally",
    "model": "humanoid",
@@ -28670,9 +28670,9 @@
    "armor": 6.0,
    "speed": 0.3,
    "follow": 40,
-   "power": "marvel:godzilla",
-   "primary": "#8A1A1A",
-   "secondary": "#3A6A2A",
+   "power": "marvel:godzilla_mv",
+   "primary": "#E8C020",
+   "secondary": "#5A2A8A",
    "ability_scale": 0.55
   },
   {
@@ -33398,7 +33398,7 @@
    }
   },
   {
-   "id": "fen",
+   "id": "fen_mv",
    "name": "Fen",
    "faction": "ally",
    "model": "humanoid",
@@ -33411,9 +33411,9 @@
    "armor": 8.0,
    "speed": 0.36,
    "follow": 40,
-   "power": "marvel:fen",
-   "primary": "#1A3A9A",
-   "secondary": "#F0F0F0",
+   "power": "marvel:fen_mv",
+   "primary": "#E87A10",
+   "secondary": "#C01A22",
    "ability_scale": 0.55,
    "slim": true
   },
@@ -47271,7 +47271,7 @@
    "ability_scale": 0.55
   },
   {
-   "id": "cell",
+   "id": "cell_mv",
    "name": "Cell",
    "faction": "hostile",
    "model": "humanoid",
@@ -47284,8 +47284,8 @@
    "armor": 8.0,
    "speed": 0.3,
    "follow": 40,
-   "power": "marvel:cell",
-   "primary": "#C01A22",
+   "power": "marvel:cell_mv",
+   "primary": "#3A6A2A",
    "secondary": "#F0F0F0",
    "ability_scale": 0.55
   },
@@ -61972,7 +61972,7 @@
    }
   },
   {
-   "id": "mr_lao",
+   "id": "mr_lao_mv",
    "name": "Mr. Lao",
    "faction": "ally",
    "model": "humanoid",
@@ -61985,9 +61985,9 @@
    "armor": 6.0,
    "speed": 0.3,
    "follow": 40,
-   "power": "marvel:mr_lao",
-   "primary": "#8A1A1A",
-   "secondary": "#1A3A9A",
+   "power": "marvel:mr_lao_mv",
+   "primary": "#E87A10",
+   "secondary": "#E8E8EC",
    "ability_scale": 0.55
   },
   {
@@ -64908,7 +64908,7 @@
    "ability_scale": 0.55
   },
   {
-   "id": "kane",
+   "id": "kane_mv",
    "name": "Kāne",
    "faction": "ally",
    "model": "humanoid",
@@ -64921,8 +64921,8 @@
    "armor": 10.0,
    "speed": 0.3,
    "follow": 40,
-   "power": "marvel:kane",
-   "primary": "#E8C020",
+   "power": "marvel:kane_mv",
+   "primary": "#1A1A20",
    "secondary": "#F0F0F0",
    "ability_scale": 0.55
   },
@@ -67377,7 +67377,7 @@
    }
   },
   {
-   "id": "plague",
+   "id": "plague_mv",
    "name": "Pestilence",
    "faction": "ally",
    "model": "humanoid",
@@ -67390,11 +67390,15 @@
    "armor": 6.0,
    "speed": 0.3,
    "follow": 40,
-   "power": "marvel:plague",
-   "primary": "#C83A8A",
-   "secondary": "#3AB8D8",
+   "power": "marvel:plague_mv",
+   "primary": "#3AB8D8",
+   "secondary": "#F0F0F0",
    "ability_scale": 0.55,
-   "slim": true
+   "slim": true,
+   "spawn": {
+    "where": "plains",
+    "weight": 1
+   }
   },
   {
    "id": "venkat_katragadda",
@@ -72215,7 +72219,7 @@
    "ability_scale": 0.55
   },
   {
-   "id": "igor",
+   "id": "igor_mv",
    "name": "Igor",
    "faction": "ally",
    "model": "humanoid",
@@ -72228,14 +72232,10 @@
    "armor": 5.0,
    "speed": 0.3,
    "follow": 40,
-   "power": "marvel:igor",
-   "primary": "#C01A22",
-   "secondary": "#F0F0F0",
-   "ability_scale": 0.55,
-   "spawn": {
-    "where": "plains",
-    "weight": 1
-   }
+   "power": "marvel:igor_mv",
+   "primary": "#7A7E86",
+   "secondary": "#E8E8EC",
+   "ability_scale": 0.55
   },
   {
    "id": "flint_marko_earth_26496",

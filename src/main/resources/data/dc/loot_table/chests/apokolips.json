@@ -67,6 +67,26 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:mother_box",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:boom_tube_activator",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:apokoliptian_tesseract",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dc:anti_life_equation",
+          "weight": 1
         }
       ]
     }
