@@ -1,0 +1,3 @@
+# Summons Spider-Man 2099 (ally).
+summon marvel:spider_man_2099 ~ ~ ~ {Tags:["marvel_ally","marvel_summoned"],PersistenceRequired:1b}
+tellraw @s {text:"Spider-Man 2099 joins you, ready to spar.",color:"gold"}

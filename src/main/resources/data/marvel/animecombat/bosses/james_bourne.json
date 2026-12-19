@@ -1,0 +1,1 @@
+{"name":"Solo","description":"Teleportation: Solo is able to teleport himself and a certain amount of mass that is in contact with him, such as his weapons.","entity":"marvel:james_bourne","min_damage_share":0.15,"rewards":[{"type":"stat_points","amount":10}]}

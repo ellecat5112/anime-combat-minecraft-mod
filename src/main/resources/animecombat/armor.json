@@ -7275,6 +7275,3096 @@
           "label": "onepiece.armor_set.pirate_empress"
         }
       ]
+    },
+    {
+      "id": "spider_suit",
+      "ns": "marvel",
+      "name": "Spider-Man Suit",
+      "bonus": [
+        {
+          "effect": "minecraft:jump_boost",
+          "amplifier": 2
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:night_vision",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "spider_man_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "spider_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.spider_suit"
+        },
+        {
+          "id": "spider_man_torso",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "spider_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.spider_suit"
+        },
+        {
+          "id": "spider_man_leggings",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "spider_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.spider_suit"
+        },
+        {
+          "id": "spider_man_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "spider_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.spider_suit"
+        }
+      ]
+    },
+    {
+      "id": "symbiote_suit",
+      "ns": "marvel",
+      "name": "Black Symbiote Suit",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:jump_boost",
+          "amplifier": 2
+        },
+        {
+          "effect": "minecraft:regeneration",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "symbiote_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "symbiote_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.symbiote_suit"
+        },
+        {
+          "id": "symbiote_torso",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "symbiote_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.symbiote_suit"
+        },
+        {
+          "id": "symbiote_leggings",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "symbiote_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.symbiote_suit"
+        },
+        {
+          "id": "symbiote_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "symbiote_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.symbiote_suit"
+        }
+      ]
+    },
+    {
+      "id": "iron_spider",
+      "ns": "marvel",
+      "name": "Iron Spider Armour",
+      "bonus": [
+        {
+          "effect": "minecraft:jump_boost",
+          "amplifier": 2
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "iron_spider_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "iron_spider",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.iron_spider"
+        },
+        {
+          "id": "iron_spider_torso",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "iron_spider",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.iron_spider"
+        },
+        {
+          "id": "iron_spider_leggings",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "iron_spider",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.iron_spider"
+        },
+        {
+          "id": "iron_spider_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "iron_spider",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.iron_spider"
+        }
+      ]
+    },
+    {
+      "id": "iron_man_mk3",
+      "ns": "marvel",
+      "name": "Iron Man Armour (Mark III)",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 2
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:fire_resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "iron_man_helmet",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "iron_man_mk3",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              4,
+              9,
+              7,
+              4
+            ]
+          },
+          "label": "marvel.armor_set.iron_man_mk3"
+        },
+        {
+          "id": "iron_man_chest",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "iron_man_mk3",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              4,
+              9,
+              7,
+              4
+            ]
+          },
+          "label": "marvel.armor_set.iron_man_mk3"
+        },
+        {
+          "id": "iron_man_legs",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "iron_man_mk3",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              4,
+              9,
+              7,
+              4
+            ]
+          },
+          "label": "marvel.armor_set.iron_man_mk3"
+        },
+        {
+          "id": "iron_man_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "iron_man_mk3",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              4,
+              9,
+              7,
+              4
+            ]
+          },
+          "label": "marvel.armor_set.iron_man_mk3"
+        }
+      ]
+    },
+    {
+      "id": "iron_man_mk85",
+      "ns": "marvel",
+      "name": "Iron Man Armour (Mark 85)",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 2
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 2
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "mark_85_helmet",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "iron_man_mk85",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              5,
+              10,
+              8,
+              5
+            ]
+          },
+          "label": "marvel.armor_set.iron_man_mk85"
+        },
+        {
+          "id": "mark_85_chest",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "iron_man_mk85",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              5,
+              10,
+              8,
+              5
+            ]
+          },
+          "label": "marvel.armor_set.iron_man_mk85"
+        },
+        {
+          "id": "mark_85_legs",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "iron_man_mk85",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              5,
+              10,
+              8,
+              5
+            ]
+          },
+          "label": "marvel.armor_set.iron_man_mk85"
+        },
+        {
+          "id": "mark_85_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "iron_man_mk85",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              5,
+              10,
+              8,
+              5
+            ]
+          },
+          "label": "marvel.armor_set.iron_man_mk85"
+        }
+      ]
+    },
+    {
+      "id": "war_machine",
+      "ns": "marvel",
+      "name": "War Machine Armour",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 3
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "war_machine_helmet",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "war_machine",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              5,
+              10,
+              8,
+              4
+            ]
+          },
+          "label": "marvel.armor_set.war_machine"
+        },
+        {
+          "id": "war_machine_chest",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "war_machine",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              5,
+              10,
+              8,
+              4
+            ]
+          },
+          "label": "marvel.armor_set.war_machine"
+        },
+        {
+          "id": "war_machine_legs",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "war_machine",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              5,
+              10,
+              8,
+              4
+            ]
+          },
+          "label": "marvel.armor_set.war_machine"
+        },
+        {
+          "id": "war_machine_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "war_machine",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              5,
+              10,
+              8,
+              4
+            ]
+          },
+          "label": "marvel.armor_set.war_machine"
+        }
+      ]
+    },
+    {
+      "id": "captain_america_suit",
+      "ns": "marvel",
+      "name": "Captain America Uniform",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "captain_america_cowl",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "captain_america_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.captain_america_suit"
+        },
+        {
+          "id": "captain_america_tunic",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "captain_america_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.captain_america_suit"
+        },
+        {
+          "id": "captain_america_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "captain_america_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.captain_america_suit"
+        },
+        {
+          "id": "captain_america_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "captain_america_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.captain_america_suit"
+        }
+      ]
+    },
+    {
+      "id": "stealth_suit",
+      "ns": "marvel",
+      "name": "Captain America Stealth Suit",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "stealth_suit_helmet",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "stealth_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.stealth_suit"
+        },
+        {
+          "id": "stealth_suit_tunic",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "stealth_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.stealth_suit"
+        },
+        {
+          "id": "stealth_suit_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "stealth_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.stealth_suit"
+        },
+        {
+          "id": "stealth_suit_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "stealth_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.stealth_suit"
+        }
+      ]
+    },
+    {
+      "id": "thor_armor",
+      "ns": "marvel",
+      "name": "Armour of Thor",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 2
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "thor_helmet",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "thor_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              4,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.thor_armor"
+        },
+        {
+          "id": "thor_cuirass",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "thor_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              4,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.thor_armor"
+        },
+        {
+          "id": "thor_leggings",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "thor_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              4,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.thor_armor"
+        },
+        {
+          "id": "thor_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "thor_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              4,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.thor_armor"
+        }
+      ]
+    },
+    {
+      "id": "panther_habit",
+      "ns": "marvel",
+      "name": "Black Panther Habit",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 2
+        },
+        {
+          "effect": "minecraft:jump_boost",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:night_vision",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "panther_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "panther_habit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              4,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.panther_habit"
+        },
+        {
+          "id": "panther_habit",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "panther_habit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              4,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.panther_habit"
+        },
+        {
+          "id": "panther_leggings",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "panther_habit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              4,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.panther_habit"
+        },
+        {
+          "id": "panther_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "panther_habit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              4,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.panther_habit"
+        }
+      ]
+    },
+    {
+      "id": "wolverine_suit",
+      "ns": "marvel",
+      "name": "Wolverine Suit",
+      "bonus": [
+        {
+          "effect": "minecraft:regeneration",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "wolverine_cowl",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "wolverine_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.wolverine_suit"
+        },
+        {
+          "id": "wolverine_tunic",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "wolverine_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.wolverine_suit"
+        },
+        {
+          "id": "wolverine_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "wolverine_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.wolverine_suit"
+        },
+        {
+          "id": "wolverine_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "wolverine_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.wolverine_suit"
+        }
+      ]
+    },
+    {
+      "id": "deadpool_suit",
+      "ns": "marvel",
+      "name": "Deadpool Suit",
+      "bonus": [
+        {
+          "effect": "minecraft:regeneration",
+          "amplifier": 2
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "deadpool_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "deadpool_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.deadpool_suit"
+        },
+        {
+          "id": "deadpool_suit_top",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "deadpool_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.deadpool_suit"
+        },
+        {
+          "id": "deadpool_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "deadpool_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.deadpool_suit"
+        },
+        {
+          "id": "deadpool_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "deadpool_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.deadpool_suit"
+        }
+      ]
+    },
+    {
+      "id": "sorcerer_supreme",
+      "ns": "marvel",
+      "name": "Sorcerer Supreme's Vestments",
+      "bonus": [
+        {
+          "effect": "minecraft:slow_falling",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:regeneration",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "eye_of_agamotto",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "sorcerer_supreme",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.sorcerer_supreme"
+        },
+        {
+          "id": "cloak_of_levitation",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "sorcerer_supreme",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.sorcerer_supreme"
+        },
+        {
+          "id": "sorcerer_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "sorcerer_supreme",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.sorcerer_supreme"
+        },
+        {
+          "id": "sorcerer_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "sorcerer_supreme",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.sorcerer_supreme"
+        }
+      ]
+    },
+    {
+      "id": "doom_armor",
+      "ns": "marvel",
+      "name": "Doctor Doom's Armour",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 2
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:fire_resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "doom_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "doom_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              5,
+              9,
+              7,
+              4
+            ]
+          },
+          "label": "marvel.armor_set.doom_armor"
+        },
+        {
+          "id": "doom_tunic",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "doom_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              5,
+              9,
+              7,
+              4
+            ]
+          },
+          "label": "marvel.armor_set.doom_armor"
+        },
+        {
+          "id": "doom_leggings",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "doom_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              5,
+              9,
+              7,
+              4
+            ]
+          },
+          "label": "marvel.armor_set.doom_armor"
+        },
+        {
+          "id": "doom_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "doom_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              5,
+              9,
+              7,
+              4
+            ]
+          },
+          "label": "marvel.armor_set.doom_armor"
+        }
+      ]
+    },
+    {
+      "id": "loki_garb",
+      "ns": "marvel",
+      "name": "Loki's Asgardian Garb",
+      "bonus": [
+        {
+          "effect": "minecraft:invisibility",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "loki_helmet",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "loki_garb",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.loki_garb"
+        },
+        {
+          "id": "loki_coat",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "loki_garb",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.loki_garb"
+        },
+        {
+          "id": "loki_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "loki_garb",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.loki_garb"
+        },
+        {
+          "id": "loki_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "loki_garb",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.loki_garb"
+        }
+      ]
+    },
+    {
+      "id": "magneto_armor",
+      "ns": "marvel",
+      "name": "Magneto's Armour",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 2
+        },
+        {
+          "effect": "minecraft:slow_falling",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "magneto_helmet",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "magneto_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              4,
+              7,
+              6,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.magneto_armor"
+        },
+        {
+          "id": "magneto_tunic",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "magneto_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              4,
+              7,
+              6,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.magneto_armor"
+        },
+        {
+          "id": "magneto_leggings",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "magneto_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              4,
+              7,
+              6,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.magneto_armor"
+        },
+        {
+          "id": "magneto_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "magneto_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              4,
+              7,
+              6,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.magneto_armor"
+        }
+      ]
+    },
+    {
+      "id": "ghost_rider",
+      "ns": "marvel",
+      "name": "Ghost Rider's Leathers",
+      "bonus": [
+        {
+          "effect": "minecraft:fire_resistance",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "flaming_skull",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "ghost_rider",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.ghost_rider"
+        },
+        {
+          "id": "ghost_rider_jacket",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "ghost_rider",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.ghost_rider"
+        },
+        {
+          "id": "ghost_rider_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "ghost_rider",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.ghost_rider"
+        },
+        {
+          "id": "ghost_rider_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "ghost_rider",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.ghost_rider"
+        }
+      ]
+    },
+    {
+      "id": "star_lord",
+      "ns": "marvel",
+      "name": "Star-Lord's Gear",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:slow_falling",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:water_breathing",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "star_lord_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "star_lord",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.star_lord"
+        },
+        {
+          "id": "star_lord_coat",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "star_lord",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.star_lord"
+        },
+        {
+          "id": "star_lord_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "star_lord",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.star_lord"
+        },
+        {
+          "id": "star_lord_rocket_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "star_lord",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.star_lord"
+        }
+      ]
+    },
+    {
+      "id": "daredevil",
+      "ns": "marvel",
+      "name": "Daredevil Suit",
+      "bonus": [
+        {
+          "effect": "minecraft:night_vision",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:jump_boost",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "daredevil_cowl",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "daredevil",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.daredevil"
+        },
+        {
+          "id": "daredevil_suit",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "daredevil",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.daredevil"
+        },
+        {
+          "id": "daredevil_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "daredevil",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.daredevil"
+        },
+        {
+          "id": "daredevil_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "daredevil",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.daredevil"
+        }
+      ]
+    },
+    {
+      "id": "moon_knight",
+      "ns": "marvel",
+      "name": "Moon Knight Suit",
+      "bonus": [
+        {
+          "effect": "minecraft:night_vision",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:slow_falling",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "moon_knight_hood",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "moon_knight",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.moon_knight"
+        },
+        {
+          "id": "moon_knight_suit",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "moon_knight",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.moon_knight"
+        },
+        {
+          "id": "moon_knight_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "moon_knight",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.moon_knight"
+        },
+        {
+          "id": "moon_knight_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "moon_knight",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.moon_knight"
+        }
+      ]
+    },
+    {
+      "id": "captain_marvel",
+      "ns": "marvel",
+      "name": "Captain Marvel Suit",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:slow_falling",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "captain_marvel_mohawk",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "captain_marvel",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              6,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.captain_marvel"
+        },
+        {
+          "id": "captain_marvel_suit",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "captain_marvel",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              6,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.captain_marvel"
+        },
+        {
+          "id": "captain_marvel_leggings",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "captain_marvel",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              6,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.captain_marvel"
+        },
+        {
+          "id": "captain_marvel_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "captain_marvel",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              6,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.captain_marvel"
+        }
+      ]
+    },
+    {
+      "id": "x_men_uniform",
+      "ns": "marvel",
+      "name": "X-Men Field Uniform",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "cyclops_visor",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "x_men_uniform",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.x_men_uniform"
+        },
+        {
+          "id": "x_men_suit",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "x_men_uniform",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.x_men_uniform"
+        },
+        {
+          "id": "x_men_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "x_men_uniform",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.x_men_uniform"
+        },
+        {
+          "id": "x_men_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "x_men_uniform",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.x_men_uniform"
+        }
+      ]
+    },
+    {
+      "id": "fantastic_four",
+      "ns": "marvel",
+      "name": "Fantastic Four Uniform",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:fire_resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "fantastic_four_collar",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "fantastic_four",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.fantastic_four"
+        },
+        {
+          "id": "fantastic_four_suit",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "fantastic_four",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.fantastic_four"
+        },
+        {
+          "id": "fantastic_four_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "fantastic_four",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.fantastic_four"
+        },
+        {
+          "id": "fantastic_four_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "fantastic_four",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.fantastic_four"
+        }
+      ]
+    },
+    {
+      "id": "black_widow",
+      "ns": "marvel",
+      "name": "Black Widow's Suit",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:invisibility",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "widow_hair",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "black_widow",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.black_widow"
+        },
+        {
+          "id": "widow_suit",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "black_widow",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.black_widow"
+        },
+        {
+          "id": "widow_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "black_widow",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.black_widow"
+        },
+        {
+          "id": "widow_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "black_widow",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.black_widow"
+        }
+      ]
+    },
+    {
+      "id": "hawkeye",
+      "ns": "marvel",
+      "name": "Hawkeye's Gear",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:luck",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "hawkeye_quiver",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "hawkeye",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.hawkeye"
+        },
+        {
+          "id": "hawkeye_vest",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "hawkeye",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.hawkeye"
+        },
+        {
+          "id": "hawkeye_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "hawkeye",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.hawkeye"
+        },
+        {
+          "id": "hawkeye_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "hawkeye",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.hawkeye"
+        }
+      ]
+    },
+    {
+      "id": "punisher",
+      "ns": "marvel",
+      "name": "Punisher's Tactical Vest",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "punisher_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "punisher",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              3,
+              7,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.punisher"
+        },
+        {
+          "id": "punisher_vest",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "punisher",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              3,
+              7,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.punisher"
+        },
+        {
+          "id": "punisher_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "punisher",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              3,
+              7,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.punisher"
+        },
+        {
+          "id": "punisher_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "punisher",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              3,
+              7,
+              5,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.punisher"
+        }
+      ]
+    },
+    {
+      "id": "thanos_armor",
+      "ns": "marvel",
+      "name": "Thanos' Armour",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 2
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 2
+        }
+      ],
+      "pieces": [
+        {
+          "id": "thanos_helmet",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "thanos_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              5,
+              10,
+              8,
+              5
+            ]
+          },
+          "label": "marvel.armor_set.thanos_armor"
+        },
+        {
+          "id": "thanos_cuirass",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "thanos_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              5,
+              10,
+              8,
+              5
+            ]
+          },
+          "label": "marvel.armor_set.thanos_armor"
+        },
+        {
+          "id": "thanos_leggings",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "thanos_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              5,
+              10,
+              8,
+              5
+            ]
+          },
+          "label": "marvel.armor_set.thanos_armor"
+        },
+        {
+          "id": "thanos_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "thanos_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              5,
+              10,
+              8,
+              5
+            ]
+          },
+          "label": "marvel.armor_set.thanos_armor"
+        }
+      ]
+    },
+    {
+      "id": "venom",
+      "ns": "marvel",
+      "name": "Venom Symbiote",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 2
+        },
+        {
+          "effect": "minecraft:regeneration",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:jump_boost",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "venom_head",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "venom",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.venom"
+        },
+        {
+          "id": "venom_body",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "venom",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.venom"
+        },
+        {
+          "id": "venom_legs",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "venom",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.venom"
+        },
+        {
+          "id": "venom_feet",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "venom",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "marvel.armor_set.venom"
+        }
+      ]
+    },
+    {
+      "id": "shield_tactical",
+      "ns": "marvel",
+      "name": "S.H.I.E.L.D. Tactical Gear",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "shield_earpiece",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "shield_tactical",
+          "rarity": "uncommon",
+          "tier": {
+            "durability": 18,
+            "toughness": 0.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.shield_tactical"
+        },
+        {
+          "id": "shield_tactical_vest",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "shield_tactical",
+          "rarity": "uncommon",
+          "tier": {
+            "durability": 18,
+            "toughness": 0.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.shield_tactical"
+        },
+        {
+          "id": "shield_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "shield_tactical",
+          "rarity": "uncommon",
+          "tier": {
+            "durability": 18,
+            "toughness": 0.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.shield_tactical"
+        },
+        {
+          "id": "shield_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "shield_tactical",
+          "rarity": "uncommon",
+          "tier": {
+            "durability": 18,
+            "toughness": 0.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.shield_tactical"
+        }
+      ]
+    },
+    {
+      "id": "hydra_uniform",
+      "ns": "marvel",
+      "name": "Hydra Uniform",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "hydra_helmet",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "hydra_uniform",
+          "rarity": "uncommon",
+          "tier": {
+            "durability": 18,
+            "toughness": 0.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.hydra_uniform"
+        },
+        {
+          "id": "hydra_tunic",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "hydra_uniform",
+          "rarity": "uncommon",
+          "tier": {
+            "durability": 18,
+            "toughness": 0.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.hydra_uniform"
+        },
+        {
+          "id": "hydra_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "hydra_uniform",
+          "rarity": "uncommon",
+          "tier": {
+            "durability": 18,
+            "toughness": 0.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.hydra_uniform"
+        },
+        {
+          "id": "hydra_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "hydra_uniform",
+          "rarity": "uncommon",
+          "tier": {
+            "durability": 18,
+            "toughness": 0.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "marvel.armor_set.hydra_uniform"
+        }
+      ]
     }
   ]
 }

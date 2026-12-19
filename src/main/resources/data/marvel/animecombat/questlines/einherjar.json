@@ -1,0 +1,1 @@
+{"name":"Path of Einherjar Warrior","description":"Every stage of Einherjar Warrior: Recruit > Veteran.","steps":["marvel:einherjar/trial","marvel:einherjar/awaken"],"rewards":[{"type":"stat_points","amount":12}]}

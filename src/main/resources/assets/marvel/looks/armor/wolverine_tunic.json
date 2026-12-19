@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "marvel:rigs/armor/wolverine_tunic_3d",
+      "texture": "marvel:textures/look/armor/wolverine_tunic_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

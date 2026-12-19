@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "marvel:rigs/armor/flaming_skull_3d",
+      "texture": "marvel:textures/look/armor/flaming_skull_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

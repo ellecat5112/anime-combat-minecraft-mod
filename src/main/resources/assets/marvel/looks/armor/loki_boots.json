@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "marvel:rigs/armor/loki_boots_3d",
+      "texture": "marvel:textures/look/armor/loki_boots_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

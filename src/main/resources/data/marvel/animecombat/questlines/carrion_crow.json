@@ -1,0 +1,1 @@
+{"name":"Path of Carrion Crow","description":"Every stage of Carrion Crow: Rookie > Veteran.","steps":["marvel:carrion_crow/trial","marvel:carrion_crow/awaken"],"rewards":[{"type":"stat_points","amount":12}]}

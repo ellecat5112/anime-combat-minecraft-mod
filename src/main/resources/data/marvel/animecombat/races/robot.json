@@ -1,0 +1,1 @@
+{"name":"Robot","description":"A machine (Sentinels, Ultron, Doombots).","group":"Marvel","color":"#8A8E96","icon":"minecraft:iron_ingot","modifiers":[{"stat":"animecombat:hp","add":5}],"effects":[],"traits":["Machine body."],"powers":["marvel:race_robot"],"transformations":[],"tags":["marvel"],"hidden":true}

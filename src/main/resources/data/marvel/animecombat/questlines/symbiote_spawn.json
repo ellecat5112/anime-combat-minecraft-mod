@@ -1,0 +1,1 @@
+{"name":"Path of Symbiote Spawn","description":"Every stage of Symbiote Spawn: Recruit > Veteran.","steps":["marvel:symbiote_spawn/trial","marvel:symbiote_spawn/awaken"],"rewards":[{"type":"stat_points","amount":12}]}

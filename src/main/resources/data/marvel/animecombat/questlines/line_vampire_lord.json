@@ -1,0 +1,1 @@
+{"name":"Vampire Lord","description":"Fledgling > Vampire Lord.","steps":["marvel:line_vampire_lord/fledgling","marvel:line_vampire_lord/vampire_lord"],"rewards":[{"type":"stat_points","amount":15}]}

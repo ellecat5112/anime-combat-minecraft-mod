@@ -1,0 +1,1 @@
+{"name":"Carnage","description":"Symbiote Biology: The symbiote covers its host in red and black biomass and grants them superhuman strength, reflexes, and agility.","entity":"marvel:carnage_symbiote","min_damage_share":0.15,"rewards":[{"type":"stat_points","amount":10}]}

@@ -1,0 +1,3 @@
+# Summons Death (MCU) (ally).
+summon marvel:death_earth_199999 ~ ~ ~ {Tags:["marvel_ally","marvel_summoned"],PersistenceRequired:1b}
+tellraw @s {text:"Death (MCU) joins you, ready to spar.",color:"gold"}

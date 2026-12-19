@@ -1,0 +1,1 @@
+{"name":"Path of Skrull Soldier","description":"Every stage of Skrull Soldier: Recruit > Veteran.","steps":["marvel:skrull_soldier/trial","marvel:skrull_soldier/awaken"],"rewards":[{"type":"stat_points","amount":12}]}
