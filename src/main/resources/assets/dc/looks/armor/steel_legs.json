@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dc:rigs/armor/steel_legs_3d",
+      "texture": "dc:textures/look/armor/steel_legs_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

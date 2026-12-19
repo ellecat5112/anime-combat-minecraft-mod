@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dc:rigs/armor/warsuit_chest_3d",
+      "texture": "dc:textures/look/armor/warsuit_chest_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"dagger","model":{"type":"minecraft:model","model":"dc:item/weapon/cicadas_daggers_dagger"}}],"fallback":{"type":"minecraft:model","model":"dc:item/weapon/cicadas_daggers_dagger"}}}

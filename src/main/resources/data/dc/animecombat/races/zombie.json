@@ -1,0 +1,1 @@
+{"name":"Zombie","description":"Zombie: Undead, Ravenous, Horde.","group":"DC: Earth Peoples","color":"#8A8E96","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":3},{"stat":"animecombat:spirit","add":1}],"effects":[],"traits":["Stages: Undead > Ravenous > Horde."],"powers":["dc:race_zombie"],"transformations":[],"tags":["dc"],"hidden":false}

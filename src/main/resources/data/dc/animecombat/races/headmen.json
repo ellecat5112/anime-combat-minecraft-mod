@@ -1,0 +1,1 @@
+{"name":"Headmen","description":"The Headmen are the rulers of the world Garon, located in the Vega System.","group":"DC: Alien Races","color":"#E890B0","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":1},{"stat":"animecombat:spirit","add":0}],"effects":[],"traits":["Home: Garon."],"powers":[],"transformations":[],"tags":["dc"],"hidden":false}

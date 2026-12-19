@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dc:rigs/armor/inmate_shoes_3d",
+      "texture": "dc:textures/look/armor/inmate_shoes_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

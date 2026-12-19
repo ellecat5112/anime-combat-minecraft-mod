@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dc:rigs/armor/freeze_dome_3d",
+      "texture": "dc:textures/look/armor/freeze_dome_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

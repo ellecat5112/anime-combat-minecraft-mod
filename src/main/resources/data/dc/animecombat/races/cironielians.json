@@ -1,0 +1,1 @@
+{"name":"Cironielians","description":"The Cironielians of the DC Multiverse.","group":"DC: Earth Peoples","color":"#F2F2F4","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":2},{"stat":"animecombat:spirit","add":1}],"effects":[],"traits":["Powers: Transformation."],"powers":["dc:race_cironielians"],"transformations":[],"tags":["dc"],"hidden":false}

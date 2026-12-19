@@ -1,0 +1,1 @@
+{"name":"Path of Aquaman (Orin, Flashpoint Paradox)","description":"Every stage of Aquaman (Orin, Flashpoint Paradox): King of the Seven Seas > Trident of Neptune > Ocean Master.","steps":["dc:orin_flashpoint_paradox/trial","dc:orin_flashpoint_paradox/awaken","dc:orin_flashpoint_paradox/final"],"rewards":[{"type":"stat_points","amount":12}]}

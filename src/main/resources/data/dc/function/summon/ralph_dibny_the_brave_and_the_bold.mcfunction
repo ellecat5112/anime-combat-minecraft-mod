@@ -1,0 +1,3 @@
+# Summons Elongated Man (Ralph Dibny, Batman: The Brave and the Bold) (ally).
+summon dc:ralph_dibny_the_brave_and_the_bold ~ ~ ~ {Tags:["dc_ally","dc_summoned"],PersistenceRequired:1b}
+tellraw @s {text:"Elongated Man (Ralph Dibny, Batman: The Brave and the Bold) joins you, ready to spar.",color:"gold"}

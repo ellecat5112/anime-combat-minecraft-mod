@@ -1,0 +1,3 @@
+# Summons Ocean Master (Orm Marius, Scooby-Doo Team-Up) (hostile).
+summon dc:orm_marius_scooby_doo_team_up ~ ~ ~ {Tags:["dc_summoned","dc_summoned"],PersistenceRequired:1b}
+tellraw @s {text:"Ocean Master (Orm Marius, Scooby-Doo Team-Up) appears.",color:"dark_red"}

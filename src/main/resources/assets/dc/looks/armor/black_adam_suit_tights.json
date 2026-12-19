@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dc:rigs/armor/black_adam_suit_tights_3d",
+      "texture": "dc:textures/look/armor/black_adam_suit_tights_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

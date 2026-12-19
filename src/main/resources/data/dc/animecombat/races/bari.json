@@ -1,0 +1,1 @@
+{"name":"Bari","description":"The Bari are the survivors of an alien race.","group":"DC: Earth Peoples","color":"#2E8A4A","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":1},{"stat":"animecombat:spirit","add":0}],"effects":[],"traits":["The Bari are the survivors of an alien race."],"powers":[],"transformations":[],"tags":["dc"],"hidden":false}

@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dc:rigs/armor/red_lantern_tights_3d",
+      "texture": "dc:textures/look/armor/red_lantern_tights_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

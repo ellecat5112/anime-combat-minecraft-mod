@@ -1,0 +1,1 @@
+{"name":"Okaarans","description":"The Okaarans are the natives to the Vegan world of Okaara.","group":"DC: Alien Races","color":"#E8D040","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":1},{"stat":"animecombat:spirit","add":0}],"effects":[],"traits":["Home: Okaara."],"powers":[],"transformations":[],"tags":["dc"],"hidden":false}

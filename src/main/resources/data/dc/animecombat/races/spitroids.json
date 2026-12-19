@@ -1,0 +1,1 @@
+{"name":"Spitroids","description":"The Spitroids were the inhabitants of the planet Slagg.","group":"DC: Alien Races","color":"#E8D040","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":1},{"stat":"animecombat:spirit","add":0}],"effects":[],"traits":["Home: Slagg."],"powers":[],"transformations":[],"tags":["dc"],"hidden":false}

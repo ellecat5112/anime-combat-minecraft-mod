@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"whip","model":{"type":"minecraft:model","model":"dc:item/weapon/star_city_whip_whip"}}],"fallback":{"type":"minecraft:model","model":"dc:item/weapon/star_city_whip_whip"}}}

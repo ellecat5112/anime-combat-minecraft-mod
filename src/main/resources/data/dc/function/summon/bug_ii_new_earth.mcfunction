@@ -1,0 +1,3 @@
+# Summons Bug (New Earth) (hostile).
+summon dc:bug_ii_new_earth ~ ~ ~ {Tags:["animecombat_boss","dc_summoned"],PersistenceRequired:1b}
+tellraw @s {text:"Bug (New Earth) appears.",color:"dark_red"}

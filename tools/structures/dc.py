@@ -544,7 +544,7 @@ STRUCTURES = [
     dict(id="hall_of_justice", name="Hall of Justice", build=hall_of_justice, biomes=CITY),
     dict(id="watchtower", name="Justice League Watchtower", build=watchtower, sink=-30, adaptation="none", weight=1,
          biomes=["minecraft:plains", "minecraft:ocean", "minecraft:desert"]),
-    dict(id="themyscira", name="Themyscira", build=themyscira, sink=9, adaptation="none", weight=1, guardian="ares",
+    dict(id="themyscira", name="Themyscira", build=themyscira, sink=9, adaptation="none", weight=1, guardian="ares_dc",
          biomes=["minecraft:warm_ocean", "minecraft:lukewarm_ocean", "minecraft:ocean"]),
     dict(id="atlantis", name="Atlantis", build=atlantis, sink=-1, adaptation="none", weight=1, guardian="black_manta",
          biomes=["minecraft:deep_ocean", "minecraft:deep_lukewarm_ocean", "minecraft:deep_cold_ocean"]),
