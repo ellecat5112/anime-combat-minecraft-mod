@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"liberal_hind","model":{"type":"minecraft:model","model":"onepiece:item/mech/liberal_hind"}}],"fallback":{"type":"minecraft:model","model":"onepiece:item/mech/liberal_hind"}}}

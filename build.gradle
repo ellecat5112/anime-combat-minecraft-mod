@@ -61,3 +61,8 @@ java {
 tasks.withType(JavaCompile).configureEach {
 	it.options.release = 25
 }
+
+// the packs ship tens of thousands of resource files: past 65535 zip entries the jar needs zip64
+tasks.withType(Zip).configureEach {
+	zip64 = true
+}

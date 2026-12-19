@@ -1,0 +1,3 @@
+# Summons Wakasa (ally).
+summon onepiece:wakasa ~ ~ ~ {Tags:["onepiece_ally","onepiece_summoned"],PersistenceRequired:1b}
+tellraw @s {text:"Wakasa joins you, ready to spar.",color:"gold"}

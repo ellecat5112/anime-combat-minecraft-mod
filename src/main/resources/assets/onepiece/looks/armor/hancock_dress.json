@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "onepiece:rigs/armor/hancock_dress_3d",
+      "texture": "onepiece:textures/look/armor/hancock_dress_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

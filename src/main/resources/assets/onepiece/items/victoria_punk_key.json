@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"victoria_punk","model":{"type":"minecraft:model","model":"onepiece:item/mech/victoria_punk"}}],"fallback":{"type":"minecraft:model","model":"onepiece:item/mech/victoria_punk"}}}

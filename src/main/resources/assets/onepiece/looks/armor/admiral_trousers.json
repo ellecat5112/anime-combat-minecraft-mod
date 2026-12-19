@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "onepiece:rigs/armor/admiral_trousers_3d",
+      "texture": "onepiece:textures/look/armor/admiral_trousers_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

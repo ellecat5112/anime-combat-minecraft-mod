@@ -1,0 +1,1 @@
+{"name":"Path of Snitcher","description":"Every stage of Snitcher: Fruit > Mastery > Awakening.","steps":["onepiece:snitcher/trial","onepiece:snitcher/awaken","onepiece:snitcher/final"],"rewards":[{"type":"stat_points","amount":12}]}

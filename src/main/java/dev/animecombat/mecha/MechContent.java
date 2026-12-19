@@ -36,7 +36,7 @@ import net.minecraft.world.item.Item.Properties;
  */
 public final class MechContent {
    /** Packs that ship mechs. A pack only needs its <ns>_mechs.json to join. */
-   public static final List<String> PACKS = List.of("codegeass");
+   public static final List<String> PACKS = List.of("codegeass", "onepiece");
    private static final Map<String, MechDef> DEFS = new LinkedHashMap<>();
    private static final Map<EntityType<?>, MechDef> BY_TYPE = new LinkedHashMap<>();
    private static final Map<String, EntityType<MechEntity>> TYPES = new LinkedHashMap<>();
@@ -150,7 +150,8 @@ public final class MechContent {
          .add(Attributes.STEP_HEIGHT, def.step())
          .add(Attributes.SAFE_FALL_DISTANCE, 64.0)
          .add(Attributes.CAMERA_DISTANCE, def.camera())
-         .add(Attributes.FOLLOW_RANGE, 16.0);
+         .add(Attributes.FOLLOW_RANGE, 16.0)
+         .add(Attributes.WATER_MOVEMENT_EFFICIENCY, def.naval() ? 1.0 : 0.0);
    }
 
    public static MechDef def(EntityType<?> type) {

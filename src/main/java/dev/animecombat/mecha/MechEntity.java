@@ -22,6 +22,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
+import net.minecraft.tags.FluidTags;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
@@ -321,6 +322,9 @@ public class MechEntity extends Mob implements OwnableEntity {
       if (this.energy() <= 0.0F) {
          s *= 0.35;
       }
+      if (this.def.naval() && !this.flying && !this.isInWater()) {
+         s *= 0.2;      // a hull on dry land barely moves
+      }
       return (float)s;
    }
 
@@ -337,9 +341,42 @@ public class MechEntity extends Mob implements OwnableEntity {
    @Override
    public void tick() {
       super.tick();
+      if (this.def.naval() && !this.flying && (this.isLocalInstanceAuthoritative() || this.level() instanceof ServerLevel && this.getControllingPassenger() == null)) {
+         this.floatOnWater();
+      }
       if (this.level() instanceof ServerLevel level) {
          this.serverTick(level);
       }
+   }
+
+   /**
+    * Ships, boats and submarines ride the surface: buoyancy lifts the hull until it sits at its draft.
+    * A piloted submarine dives with Sprint and surfaces with Jump, and hangs still in between.
+    */
+   private void floatOnWater() {
+      double depth = this.getFluidHeight(FluidTags.WATER);
+      if (depth <= 0.0) {
+         return;
+      }
+      Vec3 v = this.getDeltaMovement();
+      boolean sub = "submarine".equals(this.def.kind());
+      if (sub && this.getControllingPassenger() instanceof Player p && (DESCEND.test(p) || depth > this.def.height() * 0.6)) {
+         double vy = ASCEND.test(p) ? 0.12 : (DESCEND.test(p) ? -0.1 : v.y * 0.5);
+         this.setDeltaMovement(v.x, vy, v.z);
+         return;
+      }
+      double draft = Math.min(1.2, Math.max(0.3, this.def.height() * 0.25));
+      if (depth > draft) {
+         this.setDeltaMovement(v.x, Math.min(0.3, Math.max(v.y, 0.0) * 0.7 + 0.06 * (depth - draft) + 0.04), v.z);
+      } else {
+         this.setDeltaMovement(v.x, v.y * 0.5, v.z);
+      }
+      this.resetFallDistance();
+   }
+
+   @Override
+   public boolean canBreatheUnderwater() {
+      return true;
    }
 
    private void serverTick(ServerLevel level) {

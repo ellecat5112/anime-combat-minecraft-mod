@@ -1,0 +1,3 @@
+# Summons Black Maria (Hybrid Point) (hostile).
+summon onepiece:black_maria_hybrid ~ ~ ~ {Tags:["onepiece_summoned","onepiece_summoned"],PersistenceRequired:1b}
+tellraw @s {text:"Black Maria (Hybrid Point) transforms before you.",color:"dark_red"}
