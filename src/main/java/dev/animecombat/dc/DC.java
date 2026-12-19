@@ -64,7 +64,7 @@ public final class DC implements ModInitializer {
          }
          return CombatServer.get().players().get(p).slot().race().map(r -> RACES.contains(r.toString())).orElse(false);
       }
-      return e.getType().is(KRYPTONIANS);
+      return e.typeHolder().is(KRYPTONIANS);
    }
 
    private static void tick(MinecraftServer server) {
