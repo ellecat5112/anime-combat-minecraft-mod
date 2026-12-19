@@ -1,0 +1,10 @@
+{
+  "name": "Belle Reve Penitentiary",
+  "structure": "dc:belle_reve",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

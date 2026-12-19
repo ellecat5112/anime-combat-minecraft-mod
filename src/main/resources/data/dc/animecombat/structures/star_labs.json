@@ -1,0 +1,10 @@
+{
+  "name": "S.T.A.R. Labs",
+  "structure": "dc:star_labs",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

@@ -582,11 +582,12 @@ def saiyan_pod_crater():
 
 def gero_lab():
     """Dr. Gero's lab inside a mountain of the Northern Mountains: steel doors, android pods, a basement supercomputer."""
+    G = 10   # deep enough for the basement
     b = Build("gero_lab")
     W, D = 35, 33
     c = W // 2
     rock = "minecraft:stone"
-    foundation(b, 0, 0, W - 1, D - 1, top="minecraft:stone", under="minecraft:stone")
+    foundation(b, 0, 0, W - 1, D - 1, top="minecraft:stone", under="minecraft:stone", depth=G)
     for x in range(W):
         for z in range(D):
             h = int(18 - 0.04 * ((x - c) ** 2 + (z - 12) ** 2) * 1.6)
@@ -951,7 +952,7 @@ STRUCTURES = [
          biomes=["minecraft:plains", "minecraft:meadow", "minecraft:flower_forest"]),
     dict(id="saiyan_pod_crater", name="Saiyan Pod Crater", build=saiyan_pod_crater, sink=G + 6, guardian="nappa",
          biomes=["minecraft:plains", "minecraft:savanna", "minecraft:desert"]),
-    dict(id="gero_lab", name="Dr. Gero's Lab", build=gero_lab, guardian="dr_gero",
+    dict(id="gero_lab", name="Dr. Gero's Lab", build=gero_lab, sink=10, guardian="dr_gero",
          biomes=["minecraft:taiga", "minecraft:snowy_taiga", "minecraft:stony_shore"]),
     dict(id="babidi_spaceship", name="Babidi's Spaceship", build=babidi_spaceship, sink=G + 18, guardian="dabura",
          biomes=["minecraft:forest", "minecraft:dark_forest", "minecraft:jungle"]),

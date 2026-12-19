@@ -1,0 +1,10 @@
+{
+  "name": "Themyscira",
+  "structure": "dc:themyscira",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

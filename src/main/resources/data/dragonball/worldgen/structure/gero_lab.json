@@ -6,7 +6,7 @@
   "size": 1,
   "spawn_overrides": {},
   "start_height": {
-    "absolute": -3
+    "absolute": -10
   },
   "start_pool": "dragonball:gero_lab/start",
   "step": "surface_structures",

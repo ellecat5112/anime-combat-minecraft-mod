@@ -1,0 +1,10 @@
+{
+  "name": "Blackgate Penitentiary",
+  "structure": "dc:blackgate",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

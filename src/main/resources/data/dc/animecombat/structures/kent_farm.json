@@ -1,0 +1,10 @@
+{
+  "name": "Kent Farm, Smallville",
+  "structure": "dc:kent_farm",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

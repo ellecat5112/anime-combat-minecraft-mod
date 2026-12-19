@@ -111,10 +111,11 @@ def baxter_building():
 
 
 def xavier_institute():
+    G = 13   # deep enough for the basement
     b = Build("xavier_institute")
     W, D = 51, 41
     c = W // 2
-    foundation(b, 0, 0, W - 1, D - 1, top="minecraft:grass_block", under="minecraft:dirt")
+    foundation(b, 0, 0, W - 1, D - 1, top="minecraft:grass_block", under="minecraft:dirt", depth=G)
     stone, roof = "minecraft:stone_bricks", "deepslate_tile"
     # the mansion: central block, two wings
     for (x1, x2, z1, z2, h) in ((c - 8, c + 8, 6, 20, 14), (4, c - 9, 8, 18, 10), (c + 9, W - 5, 8, 18, 10)):
@@ -536,7 +537,7 @@ STRUCTURES = [
     dict(id="avengers_mansion", name="Avengers Mansion", build=avengers_mansion, biomes=CITY),
     dict(id="avengers_tower", name="Avengers Tower", build=avengers_tower, biomes=CITY),
     dict(id="baxter_building", name="Baxter Building", build=baxter_building, biomes=CITY),
-    dict(id="xavier_institute", name="Xavier's School for Gifted Youngsters", build=xavier_institute,
+    dict(id="xavier_institute", name="Xavier's School for Gifted Youngsters", build=xavier_institute, sink=13,
          biomes=["minecraft:forest", "minecraft:plains", "minecraft:birch_forest"]),
     dict(id="sanctum_sanctorum", name="Sanctum Sanctorum", build=sanctum_sanctorum, biomes=CITY),
     dict(id="kamar_taj", name="Kamar-Taj", build=kamar_taj, biomes=["minecraft:taiga", "minecraft:snowy_taiga",

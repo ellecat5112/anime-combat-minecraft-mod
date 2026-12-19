@@ -6,7 +6,7 @@
   "size": 1,
   "spawn_overrides": {},
   "start_height": {
-    "absolute": -3
+    "absolute": -13
   },
   "start_pool": "marvel:xavier_institute/start",
   "step": "surface_structures",

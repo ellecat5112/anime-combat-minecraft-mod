@@ -1,0 +1,10 @@
+{
+  "name": "Justice League Watchtower",
+  "structure": "dc:watchtower",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

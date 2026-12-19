@@ -1,0 +1,10 @@
+{
+  "name": "Ace Chemicals",
+  "structure": "dc:ace_chemicals",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

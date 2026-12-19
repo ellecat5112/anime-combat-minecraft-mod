@@ -317,6 +317,74 @@
     {
       "structure": "marvel:krakoa",
       "weight": 1
+    },
+    {
+      "structure": "dc:wayne_manor",
+      "weight": 2
+    },
+    {
+      "structure": "dc:arkham_asylum",
+      "weight": 2
+    },
+    {
+      "structure": "dc:blackgate",
+      "weight": 1
+    },
+    {
+      "structure": "dc:ace_chemicals",
+      "weight": 2
+    },
+    {
+      "structure": "dc:fortress_of_solitude",
+      "weight": 1
+    },
+    {
+      "structure": "dc:daily_planet",
+      "weight": 2
+    },
+    {
+      "structure": "dc:lexcorp_tower",
+      "weight": 2
+    },
+    {
+      "structure": "dc:kent_farm",
+      "weight": 2
+    },
+    {
+      "structure": "dc:hall_of_justice",
+      "weight": 2
+    },
+    {
+      "structure": "dc:watchtower",
+      "weight": 1
+    },
+    {
+      "structure": "dc:themyscira",
+      "weight": 1
+    },
+    {
+      "structure": "dc:atlantis",
+      "weight": 1
+    },
+    {
+      "structure": "dc:titans_tower",
+      "weight": 1
+    },
+    {
+      "structure": "dc:oa",
+      "weight": 1
+    },
+    {
+      "structure": "dc:apokolips_fire_pit",
+      "weight": 1
+    },
+    {
+      "structure": "dc:star_labs",
+      "weight": 2
+    },
+    {
+      "structure": "dc:belle_reve",
+      "weight": 2
     }
   ]
 }

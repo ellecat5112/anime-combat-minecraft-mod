@@ -1,0 +1,10 @@
+{
+  "name": "Arkham Asylum",
+  "structure": "dc:arkham_asylum",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}
