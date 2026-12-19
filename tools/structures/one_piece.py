@@ -291,8 +291,8 @@ def marineford():
         b.fill(x, G + 6, z, x, G + 12, z, "minecraft:iron_bars")
         b.fill(x + 1, G + 10, z, x + 3, G + 12, z, "minecraft:white_wool")
         b.set(x + 2, G + 11, z, "minecraft:blue_wool")
-    b.spawner(c - 8, G, 12, f"{NS}:marine", count=2, max_nearby=4)
-    b.spawner(c + 8, G, 12, f"{NS}:marine", count=2, max_nearby=4)
+    b.spawner(c - 8, G, 12, f"{NS}:marine_soldier", count=2, max_nearby=4)
+    b.spawner(c + 8, G, 12, f"{NS}:marine_soldier", count=2, max_nearby=4)
     return b
 
 
@@ -398,7 +398,7 @@ def alubarna_palace():
     # rooftop garden where Luffy fought Crocodile
     b.fill(x1 + 1, Y + 10, z1 + 1, x2 - 1, Y + 10, z2 - 1, "minecraft:grass_block")
     b.cylinder(c, 17, Y + 10, Y + 13, 6, smooth)
-    b.spawner(x1 + 4, Y, z2 + 3, f"{NS}:baroque_agent", count=2, max_nearby=4)
+    b.spawner(x1 + 4, Y, z2 + 3, f"{NS}:baroque_works_billions", count=2, max_nearby=4)
     return b
 
 
@@ -444,7 +444,7 @@ def tower_of_justice():
     b.fill(c + 1, G + 44, 6, c + 4, G + 47, 6, "minecraft:blue_wool")
     b.chest(tx2 - 1, G + 30, tz1 + 1, "west", f"{NS}:chests/cp9_vault")
     b.spawner(c - 4, G, 5, f"{NS}:cp_agent", count=1, max_nearby=3)
-    b.spawner(c + 4, G, 30, f"{NS}:marine", count=2, max_nearby=4)
+    b.spawner(c + 4, G, 30, f"{NS}:marine_soldier", count=2, max_nearby=4)
     return b
 
 
@@ -496,7 +496,7 @@ def shandora():
     # the wall carved in Poneglyph script
     b.fill(18, G - 1, 6, 26, G + 3, 6, "minecraft:chiseled_stone_bricks")
     b.chest(22, G, 7, "south", f"{NS}:chests/shandora_ruins")
-    b.spawner(10, G, 22, f"{NS}:skypiea_priest", count=1, max_nearby=3)
+    b.spawner(10, G, 22, f"{NS}:god_army_soldier", count=1, max_nearby=3)
     return b
 
 
@@ -558,8 +558,8 @@ def onigashima():
         b.set(x, G, z, "minecraft:lantern[hanging=false]")
     b.chest(c - 4, G, sz - 9, "south", f"{NS}:chests/onigashima_hoard")
     b.chest(c + 4, G, sz - 9, "south", f"{NS}:chests/onigashima_hoard")
-    b.spawner(c - 7, G, sz, f"{NS}:beast_pirate", count=2, max_nearby=4)
-    b.spawner(c + 7, G, sz, f"{NS}:beast_pirate", count=2, max_nearby=4)
+    b.spawner(c - 7, G, sz, f"{NS}:beasts_pirates_gifter", count=2, max_nearby=4)
+    b.spawner(c + 7, G, sz, f"{NS}:beasts_pirates_gifter", count=2, max_nearby=4)
     return b
 
 
