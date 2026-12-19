@@ -10365,6 +10365,2489 @@
           "label": "marvel.armor_set.hydra_uniform"
         }
       ]
+    },
+    {
+      "id": "turtle_school_gi",
+      "ns": "dragonball",
+      "name": "Goku's Turtle School Gi",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:jump_boost",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "turtle_school_gi_top",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "turtle_school_gi",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.turtle_school_gi"
+        },
+        {
+          "id": "turtle_school_gi_pants",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "turtle_school_gi",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.turtle_school_gi"
+        },
+        {
+          "id": "turtle_school_gi_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "turtle_school_gi",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.turtle_school_gi"
+        }
+      ]
+    },
+    {
+      "id": "whis_symbol_gi",
+      "ns": "dragonball",
+      "name": "Whis Symbol Gi",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "whis_symbol_gi_top",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "whis_symbol_gi",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.whis_symbol_gi"
+        },
+        {
+          "id": "whis_symbol_gi_pants",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "whis_symbol_gi",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.whis_symbol_gi"
+        },
+        {
+          "id": "whis_symbol_gi_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "whis_symbol_gi",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.whis_symbol_gi"
+        }
+      ]
+    },
+    {
+      "id": "crane_school_uniform",
+      "ns": "dragonball",
+      "name": "Crane School Uniform",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "crane_school_uniform_top",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "crane_school_uniform",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.crane_school_uniform"
+        },
+        {
+          "id": "crane_school_uniform_pants",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "crane_school_uniform",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.crane_school_uniform"
+        },
+        {
+          "id": "crane_school_uniform_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "crane_school_uniform",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.crane_school_uniform"
+        }
+      ]
+    },
+    {
+      "id": "demon_clothes",
+      "ns": "dragonball",
+      "name": "Piccolo's Demon Clothes",
+      "bonus": [
+        {
+          "effect": "minecraft:regeneration",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "demon_clothes_top",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "demon_clothes",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.demon_clothes"
+        },
+        {
+          "id": "demon_clothes_pants",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "demon_clothes",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.demon_clothes"
+        },
+        {
+          "id": "demon_clothes_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "demon_clothes",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.demon_clothes"
+        }
+      ]
+    },
+    {
+      "id": "buu_gi",
+      "ns": "dragonball",
+      "name": "Buu-gi",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:jump_boost",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "buu_gi_top",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "buu_gi",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.buu_gi"
+        },
+        {
+          "id": "buu_gi_pants",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "buu_gi",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.buu_gi"
+        },
+        {
+          "id": "buu_gi_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "buu_gi",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.buu_gi"
+        }
+      ]
+    },
+    {
+      "id": "saiyan_battle_armor",
+      "ns": "dragonball",
+      "name": "Saiyan Battle Armor",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "saiyan_battle_armor_scouter",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "saiyan_battle_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.saiyan_battle_armor"
+        },
+        {
+          "id": "saiyan_battle_armor_chestplate",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "saiyan_battle_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.saiyan_battle_armor"
+        },
+        {
+          "id": "saiyan_battle_armor_leggings",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "saiyan_battle_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.saiyan_battle_armor"
+        },
+        {
+          "id": "saiyan_battle_armor_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "saiyan_battle_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.saiyan_battle_armor"
+        }
+      ]
+    },
+    {
+      "id": "frieza_force_armor",
+      "ns": "dragonball",
+      "name": "Frieza Force Battle Armor",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "frieza_force_armor_scouter",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "frieza_force_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.frieza_force_armor"
+        },
+        {
+          "id": "frieza_force_armor_chestplate",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "frieza_force_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.frieza_force_armor"
+        },
+        {
+          "id": "frieza_force_armor_leggings",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "frieza_force_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.frieza_force_armor"
+        },
+        {
+          "id": "frieza_force_armor_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "frieza_force_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.frieza_force_armor"
+        }
+      ]
+    },
+    {
+      "id": "royal_saiyan_armor",
+      "ns": "dragonball",
+      "name": "Vegeta's Royal Armor",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "royal_saiyan_armor_scouter",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "royal_saiyan_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.royal_saiyan_armor"
+        },
+        {
+          "id": "royal_saiyan_armor_chestplate",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "royal_saiyan_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.royal_saiyan_armor"
+        },
+        {
+          "id": "royal_saiyan_armor_leggings",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "royal_saiyan_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.royal_saiyan_armor"
+        },
+        {
+          "id": "royal_saiyan_armor_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "royal_saiyan_armor",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.royal_saiyan_armor"
+        }
+      ]
+    },
+    {
+      "id": "weighted_clothing",
+      "ns": "dragonball",
+      "name": "Piccolo's Weighted Turban and Cape",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:slowness",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "piccolo_turban",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "weighted_clothing",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.weighted_clothing"
+        },
+        {
+          "id": "piccolo_cape",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "weighted_clothing",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.weighted_clothing"
+        }
+      ]
+    },
+    {
+      "id": "great_saiyaman_suit",
+      "ns": "dragonball",
+      "name": "Great Saiyaman Suit",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:jump_boost",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "great_saiyaman_helmet",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "great_saiyaman_suit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.great_saiyaman_suit"
+        },
+        {
+          "id": "great_saiyaman_suit_top",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "great_saiyaman_suit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.great_saiyaman_suit"
+        },
+        {
+          "id": "great_saiyaman_pants",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "great_saiyaman_suit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.great_saiyaman_suit"
+        },
+        {
+          "id": "great_saiyaman_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "great_saiyaman_suit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.great_saiyaman_suit"
+        }
+      ]
+    },
+    {
+      "id": "pride_trooper_uniform",
+      "ns": "dragonball",
+      "name": "Pride Trooper Uniform",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "pride_trooper_uniform_top",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "pride_trooper_uniform",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.pride_trooper_uniform"
+        },
+        {
+          "id": "pride_trooper_uniform_pants",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "pride_trooper_uniform",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.pride_trooper_uniform"
+        },
+        {
+          "id": "pride_trooper_uniform_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "pride_trooper_uniform",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.pride_trooper_uniform"
+        }
+      ]
+    },
+    {
+      "id": "time_patroller_suit",
+      "ns": "dragonball",
+      "name": "Time Patroller Suit",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "time_patroller_suit_top",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "time_patroller_suit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.time_patroller_suit"
+        },
+        {
+          "id": "time_patroller_suit_pants",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "time_patroller_suit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.time_patroller_suit"
+        },
+        {
+          "id": "time_patroller_suit_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "time_patroller_suit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.time_patroller_suit"
+        }
+      ]
+    },
+    {
+      "id": "ranger_outfit",
+      "ns": "dragonball",
+      "name": "Android 17's Ranger Outfit",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:regeneration",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "ranger_outfit_top",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "ranger_outfit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.ranger_outfit"
+        },
+        {
+          "id": "ranger_outfit_pants",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "ranger_outfit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.ranger_outfit"
+        },
+        {
+          "id": "ranger_outfit_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "ranger_outfit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.ranger_outfit"
+        }
+      ]
+    },
+    {
+      "id": "capsule_corp_jacket",
+      "ns": "dragonball",
+      "name": "Capsule Corp Jacket",
+      "bonus": [
+        {
+          "effect": "minecraft:haste",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "capsule_corp_jacket_top",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "capsule_corp_jacket",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.capsule_corp_jacket"
+        },
+        {
+          "id": "capsule_corp_jacket_pants",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "capsule_corp_jacket",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.capsule_corp_jacket"
+        },
+        {
+          "id": "capsule_corp_jacket_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "capsule_corp_jacket",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.capsule_corp_jacket"
+        }
+      ]
+    },
+    {
+      "id": "angel_robe",
+      "ns": "dragonball",
+      "name": "Angel Robe",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 2
+        },
+        {
+          "effect": "minecraft:slow_falling",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "angel_robe_collar",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "angel_robe",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.angel_robe"
+        },
+        {
+          "id": "angel_robe_top",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "angel_robe",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.angel_robe"
+        },
+        {
+          "id": "angel_robe_skirt",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "angel_robe",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.angel_robe"
+        },
+        {
+          "id": "angel_robe_shoes",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "angel_robe",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.angel_robe"
+        }
+      ]
+    },
+    {
+      "id": "destroyer_garb",
+      "ns": "dragonball",
+      "name": "God of Destruction's Garb",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 2
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "destroyer_garb_collar",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "destroyer_garb",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.destroyer_garb"
+        },
+        {
+          "id": "destroyer_garb_top",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "destroyer_garb",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.destroyer_garb"
+        },
+        {
+          "id": "destroyer_garb_skirt",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "destroyer_garb",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.destroyer_garb"
+        },
+        {
+          "id": "destroyer_garb_shoes",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "destroyer_garb",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.destroyer_garb"
+        }
+      ]
+    },
+    {
+      "id": "supreme_kai_robe",
+      "ns": "dragonball",
+      "name": "Supreme Kai Robe",
+      "bonus": [
+        {
+          "effect": "minecraft:regeneration",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:slow_falling",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "supreme_kai_robe_collar",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "supreme_kai_robe",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.supreme_kai_robe"
+        },
+        {
+          "id": "supreme_kai_robe_top",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "supreme_kai_robe",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.supreme_kai_robe"
+        },
+        {
+          "id": "supreme_kai_robe_skirt",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "supreme_kai_robe",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.supreme_kai_robe"
+        },
+        {
+          "id": "supreme_kai_robe_shoes",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "supreme_kai_robe",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "dragonball.armor_set.supreme_kai_robe"
+        }
+      ]
+    },
+    {
+      "id": "champion_outfit",
+      "ns": "dragonball",
+      "name": "Mr. Satan's Champion Outfit",
+      "bonus": [
+        {
+          "effect": "minecraft:luck",
+          "amplifier": 2
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "champion_cape",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "champion_outfit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.champion_outfit"
+        },
+        {
+          "id": "champion_pants",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "champion_outfit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "dragonball.armor_set.champion_outfit"
+        }
+      ]
+    },
+    {
+      "id": "potara",
+      "ns": "dragonball",
+      "name": "Potara Earrings",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "potara_earrings",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "potara",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "dragonball.armor_set.potara"
+        }
+      ]
+    },
+    {
+      "id": "time_ring",
+      "ns": "dragonball",
+      "name": "Time Ring",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:haste",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "time_ring",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "time_ring",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "label": "dragonball.armor_set.time_ring"
+        }
+      ]
+    },
+    {
+      "id": "baseball_uniform",
+      "ns": "dragonball",
+      "name": "Baseball Uniform",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "baseball_uniform",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "baseball_uniform",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.baseball_uniform"
+        }
+      ]
+    },
+    {
+      "id": "bio_suit",
+      "ns": "dragonball",
+      "name": "Bio Suit",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "bio_suit",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "bio_suit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.bio_suit"
+        }
+      ]
+    },
+    {
+      "id": "broly_control_mechanism",
+      "ns": "dragonball",
+      "name": "Broly Control Mechanism",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "broly_control_mechanism",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "broly_control_mechanism",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.broly_control_mechanism"
+        }
+      ]
+    },
+    {
+      "id": "brolys_ring",
+      "ns": "dragonball",
+      "name": "Broly's Ring",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "brolys_ring",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "brolys_ring",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.brolys_ring"
+        }
+      ]
+    },
+    {
+      "id": "bunny_costume",
+      "ns": "dragonball",
+      "name": "Bunny Costume",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "bunny_costume",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "bunny_costume",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.bunny_costume"
+        }
+      ]
+    },
+    {
+      "id": "camo_bikini",
+      "ns": "dragonball",
+      "name": "Camo Bikini",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "camo_bikini",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "camo_bikini",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.camo_bikini"
+        }
+      ]
+    },
+    {
+      "id": "cosmic_suit",
+      "ns": "dragonball",
+      "name": "Cosmic Suit",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "cosmic_suit",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "cosmic_suit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.cosmic_suit"
+        }
+      ]
+    },
+    {
+      "id": "four_star_dragon_ball_hat",
+      "ns": "dragonball",
+      "name": "Four-Star Dragon Ball Hat",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "four_star_dragon_ball_hat",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "four_star_dragon_ball_hat",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.four_star_dragon_ball_hat"
+        }
+      ]
+    },
+    {
+      "id": "gi",
+      "ns": "dragonball",
+      "name": "Gi",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "gi",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "gi",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.gi"
+        }
+      ]
+    },
+    {
+      "id": "great_saiyaman_watch",
+      "ns": "dragonball",
+      "name": "Great Saiyaman Watch",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "great_saiyaman_watch",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "great_saiyaman_watch",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.great_saiyaman_watch"
+        }
+      ]
+    },
+    {
+      "id": "hero_switch",
+      "ns": "dragonball",
+      "name": "Hero Switch",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "hero_switch",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "hero_switch",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.hero_switch"
+        }
+      ]
+    },
+    {
+      "id": "ki_sealing_handcuff",
+      "ns": "dragonball",
+      "name": "Ki-Sealing Handcuff",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "ki_sealing_handcuff",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "ki_sealing_handcuff",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.ki_sealing_handcuff"
+        }
+      ]
+    },
+    {
+      "id": "magic_collar",
+      "ns": "dragonball",
+      "name": "Magic Collar",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "magic_collar",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "magic_collar",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.magic_collar"
+        }
+      ]
+    },
+    {
+      "id": "micro_band",
+      "ns": "dragonball",
+      "name": "Micro Band",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "micro_band",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "micro_band",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.micro_band"
+        }
+      ]
+    },
+    {
+      "id": "ninja_suit",
+      "ns": "dragonball",
+      "name": "Ninja Suit",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "ninja_suit",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "ninja_suit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.ninja_suit"
+        }
+      ]
+    },
+    {
+      "id": "panties",
+      "ns": "dragonball",
+      "name": "Panties",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "panties",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "panties",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.panties"
+        }
+      ]
+    },
+    {
+      "id": "pilot_suit",
+      "ns": "dragonball",
+      "name": "Pilot Suit",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "pilot_suit",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "pilot_suit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.pilot_suit"
+        }
+      ]
+    },
+    {
+      "id": "restraint_jacket",
+      "ns": "dragonball",
+      "name": "Restraint Jacket",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "restraint_jacket",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "restraint_jacket",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.restraint_jacket"
+        }
+      ]
+    },
+    {
+      "id": "sacred_crown",
+      "ns": "dragonball",
+      "name": "Sacred Crown",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "sacred_crown",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "sacred_crown",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.sacred_crown"
+        }
+      ]
+    },
+    {
+      "id": "saiyaman_x_watch",
+      "ns": "dragonball",
+      "name": "Saiyaman X Watch",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "saiyaman_x_watch",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "saiyaman_x_watch",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.saiyaman_x_watch"
+        }
+      ]
+    },
+    {
+      "id": "scouter",
+      "ns": "dragonball",
+      "name": "Scouter",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "scouter",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "scouter",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.scouter"
+        }
+      ]
+    },
+    {
+      "id": "sunglasses",
+      "ns": "dragonball",
+      "name": "Sunglasses",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "sunglasses",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "sunglasses",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.sunglasses"
+        }
+      ]
+    },
+    {
+      "id": "turtle_shell",
+      "ns": "dragonball",
+      "name": "Turtle Shell",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "turtle_shell",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "turtle_shell",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.turtle_shell"
+        }
+      ]
+    },
+    {
+      "id": "wedding_dress",
+      "ns": "dragonball",
+      "name": "Wedding Dress",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "wedding_dress",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "wedding_dress",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.wedding_dress"
+        }
+      ]
+    },
+    {
+      "id": "wild_rider_suit",
+      "ns": "dragonball",
+      "name": "Wild Rider Suit",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "wild_rider_suit",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "wild_rider_suit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.wild_rider_suit"
+        }
+      ]
     }
   ]
 }

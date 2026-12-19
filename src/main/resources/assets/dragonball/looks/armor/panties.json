@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/panties_3d",
+      "texture": "dragonball:textures/look/armor/panties_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

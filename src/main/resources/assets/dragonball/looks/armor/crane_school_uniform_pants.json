@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/crane_school_uniform_pants_3d",
+      "texture": "dragonball:textures/look/armor/crane_school_uniform_pants_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

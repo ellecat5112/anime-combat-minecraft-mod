@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/champion_cape_3d",
+      "texture": "dragonball:textures/look/armor/champion_cape_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

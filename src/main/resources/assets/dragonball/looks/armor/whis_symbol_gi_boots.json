@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/whis_symbol_gi_boots_3d",
+      "texture": "dragonball:textures/look/armor/whis_symbol_gi_boots_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

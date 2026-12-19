@@ -1,0 +1,1 @@
+{"layers":[{"kind":"skin","texture":"dragonball:textures/look/mode/heeter_2_skin.png","slim_texture":"dragonball:textures/look/mode/heeter_2_skin_slim.png","inflate":0.01,"render":"cutout"},{"kind":"skin","texture":"dragonball:textures/look/mode/heeter_2_aura.png","inflate":0.55,"render":"emissive","pulse":0.35}]}

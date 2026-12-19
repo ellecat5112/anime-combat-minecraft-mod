@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/supreme_kai_robe_skirt_3d",
+      "texture": "dragonball:textures/look/armor/supreme_kai_robe_skirt_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

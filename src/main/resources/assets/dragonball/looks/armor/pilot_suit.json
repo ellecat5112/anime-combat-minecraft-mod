@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/pilot_suit_3d",
+      "texture": "dragonball:textures/look/armor/pilot_suit_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

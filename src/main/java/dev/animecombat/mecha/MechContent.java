@@ -36,7 +36,7 @@ import net.minecraft.world.item.Item.Properties;
  */
 public final class MechContent {
    /** Packs that ship mechs. A pack only needs its <ns>_mechs.json to join. */
-   public static final List<String> PACKS = List.of("codegeass", "onepiece", "marvel");
+   public static final List<String> PACKS = List.of("codegeass", "onepiece", "marvel", "dragonball");
    private static final Map<String, MechDef> DEFS = new LinkedHashMap<>();
    private static final Map<EntityType<?>, MechDef> BY_TYPE = new LinkedHashMap<>();
    private static final Map<String, EntityType<MechEntity>> TYPES = new LinkedHashMap<>();

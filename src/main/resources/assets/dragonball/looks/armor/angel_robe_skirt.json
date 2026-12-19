@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/angel_robe_skirt_3d",
+      "texture": "dragonball:textures/look/armor/angel_robe_skirt_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

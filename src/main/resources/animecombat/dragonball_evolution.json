@@ -1,0 +1,4820 @@
+{
+ "_comment": "Dragon Ball: mob transformations (a character becomes its next form at mob_health).",
+ "weapons": {},
+ "forms": {
+  "dragonball:abura": {
+   "into": "dragonball:abura_giant_form",
+   "mob_health": 0.47,
+   "shout": "Giant Form!"
+  },
+  "dragonball:aeos": {
+   "into": "dragonball:aeos_time_power_unleashed",
+   "mob_health": 0.47,
+   "shout": "Time Power Unleashed!"
+  },
+  "dragonball:ahms": {
+   "into": "dragonball:ahms_super_saiyan_rose",
+   "mob_health": 0.6,
+   "shout": "Super Saiyan Rosé!"
+  },
+  "dragonball:ahms_super_saiyan_rose": {
+   "into": "dragonball:ahms_potara_fusion",
+   "mob_health": 0.35,
+   "shout": "Potara Fusion!"
+  },
+  "dragonball:amond": {
+   "into": "dragonball:amond_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:android_13": {
+   "into": "dragonball:android_13_villainous_mode",
+   "mob_health": 0.7,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:android_13_villainous_mode": {
+   "into": "dragonball:android_13_dark_ki",
+   "mob_health": 0.55,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:android_13_dark_ki": {
+   "into": "dragonball:android_13_king_of_destruction",
+   "mob_health": 0.4,
+   "shout": "King of Destruction!"
+  },
+  "dragonball:android_13_king_of_destruction": {
+   "into": "dragonball:android_13_transcended",
+   "mob_health": 0.25,
+   "shout": "Transcended!"
+  },
+  "dragonball:android_16": {
+   "into": "dragonball:android_16_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:android_17": {
+   "into": "dragonball:android_17_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:android_18": {
+   "into": "dragonball:android_18_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:android_19": {
+   "into": "dragonball:android_19_dark_ki",
+   "mob_health": 0.47,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:android_21": {
+   "into": "dragonball:android_21_villainous_mode",
+   "mob_health": 0.6,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:android_21_villainous_mode": {
+   "into": "dragonball:android_21_body_manipulation",
+   "mob_health": 0.35,
+   "shout": "Body Manipulation!"
+  },
+  "dragonball:android_21_evil": {
+   "into": "dragonball:android_21_evil_body_manipulation",
+   "mob_health": 0.47,
+   "shout": "Body Manipulation!"
+  },
+  "dragonball:android_21_good": {
+   "into": "dragonball:android_21_good_body_manipulation",
+   "mob_health": 0.47,
+   "shout": "Body Manipulation!"
+  },
+  "dragonball:angila_db": {
+   "into": "dragonball:angila_db_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:annin": {
+   "into": "dragonball:annin_giant_form",
+   "mob_health": 0.47,
+   "shout": "Giant Form!"
+  },
+  "dragonball:appule": {
+   "into": "dragonball:appule_villainous_mode",
+   "mob_health": 0.6,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:appule_villainous_mode": {
+   "into": "dragonball:appule_dark_ki",
+   "mob_health": 0.35,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:aurora": {
+   "into": "dragonball:aurora_demon_god",
+   "mob_health": 0.6,
+   "shout": "Demon God!"
+  },
+  "dragonball:aurora_demon_god": {
+   "into": "dragonball:aurora_ultra_instinct_sign",
+   "mob_health": 0.35,
+   "shout": "Ultra Instinct -Sign-!"
+  },
+  "dragonball:babidi": {
+   "into": "dragonball:babidi_dark_ki",
+   "mob_health": 0.6,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:babidi_dark_ki": {
+   "into": "dragonball:babidi_drawing_out_dormant_power",
+   "mob_health": 0.35,
+   "shout": "Drawing out Dormant Power!"
+  },
+  "dragonball:baby": {
+   "into": "dragonball:baby_super_saiyan",
+   "mob_health": 0.78,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:baby_super_saiyan": {
+   "into": "dragonball:baby_great_ape",
+   "mob_health": 0.7,
+   "shout": "Great Ape!"
+  },
+  "dragonball:baby_great_ape": {
+   "into": "dragonball:baby_tuffleization",
+   "mob_health": 0.62,
+   "shout": "Tuffleization!"
+  },
+  "dragonball:baby_tuffleization": {
+   "into": "dragonball:baby_hi_tension",
+   "mob_health": 0.55,
+   "shout": "Hi-Tension!"
+  },
+  "dragonball:baby_hi_tension": {
+   "into": "dragonball:baby_body_manipulation",
+   "mob_health": 0.47,
+   "shout": "Body Manipulation!"
+  },
+  "dragonball:baby_body_manipulation": {
+   "into": "dragonball:baby_strongest_form_1",
+   "mob_health": 0.4,
+   "shout": "Strongest Form 1!"
+  },
+  "dragonball:baby_strongest_form_1": {
+   "into": "dragonball:baby_golden_great_ape",
+   "mob_health": 0.32,
+   "shout": "Golden Great Ape!"
+  },
+  "dragonball:baby_golden_great_ape": {
+   "into": "dragonball:baby_strongest_form_2",
+   "mob_health": 0.25,
+   "shout": "Strongest Form 2!"
+  },
+  "dragonball:baby_strongest_form_2": {
+   "into": "dragonball:baby_transcended",
+   "mob_health": 0.17,
+   "shout": "Transcended!"
+  },
+  "dragonball:bardock": {
+   "into": "dragonball:bardock_super_saiyan",
+   "mob_health": 0.72,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:bardock_super_saiyan": {
+   "into": "dragonball:bardock_villainous_mode",
+   "mob_health": 0.6,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:bardock_villainous_mode": {
+   "into": "dragonball:bardock_super_saiyan_2",
+   "mob_health": 0.47,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:bardock_super_saiyan_2": {
+   "into": "dragonball:bardock_super_saiyan_3",
+   "mob_health": 0.35,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:bardock_super_saiyan_3": {
+   "into": "dragonball:bardock_super_saiyan_4",
+   "mob_health": 0.22,
+   "shout": "Super Saiyan 4!"
+  },
+  "dragonball:basaku": {
+   "into": "dragonball:basaku_super_saiyan",
+   "mob_health": 0.6,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:basaku_super_saiyan": {
+   "into": "dragonball:basaku_ultra_instinct_sign",
+   "mob_health": 0.35,
+   "shout": "Ultra Instinct -Sign-!"
+  },
+  "dragonball:basil_db": {
+   "into": "dragonball:basil_db_danger_doping",
+   "mob_health": 0.47,
+   "shout": "Danger Doping!"
+  },
+  "dragonball:beat": {
+   "into": "dragonball:beat_super_saiyan",
+   "mob_health": 0.78,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:beat_super_saiyan": {
+   "into": "dragonball:beat_super_saiyan_3",
+   "mob_health": 0.7,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:beat_super_saiyan_3": {
+   "into": "dragonball:beat_saiyan_beyond_god",
+   "mob_health": 0.62,
+   "shout": "Saiyan beyond God!"
+  },
+  "dragonball:beat_saiyan_beyond_god": {
+   "into": "dragonball:beat_super_saiyan_god_super_saiyan_blue",
+   "mob_health": 0.55,
+   "shout": "Super Saiyan God Super Saiyan (Blue)!"
+  },
+  "dragonball:beat_super_saiyan_god_super_saiyan_blue": {
+   "into": "dragonball:beat_golden_frieza",
+   "mob_health": 0.47,
+   "shout": "Golden Frieza!"
+  },
+  "dragonball:beat_golden_frieza": {
+   "into": "dragonball:beat_super_saiyan_4",
+   "mob_health": 0.4,
+   "shout": "Super Saiyan 4!"
+  },
+  "dragonball:beat_super_saiyan_4": {
+   "into": "dragonball:beat_time_power_unleashed",
+   "mob_health": 0.32,
+   "shout": "Time Power Unleashed!"
+  },
+  "dragonball:beat_time_power_unleashed": {
+   "into": "dragonball:beat_ultra_instinct_sign",
+   "mob_health": 0.25,
+   "shout": "Ultra Instinct -Sign-!"
+  },
+  "dragonball:beat_ultra_instinct_sign": {
+   "into": "dragonball:beat_super_full_power_saiyan_4_limit_breaker",
+   "mob_health": 0.17,
+   "shout": "Super Full Power Saiyan 4 Limit Breaker!"
+  },
+  "dragonball:beerus": {
+   "into": "dragonball:beerus_fury",
+   "mob_health": 0.47,
+   "shout": "Fury!"
+  },
+  "dragonball:bergamo": {
+   "into": "dragonball:bergamo_giant_form",
+   "mob_health": 0.6,
+   "shout": "Giant Form!"
+  },
+  "dragonball:bergamo_giant_form": {
+   "into": "dragonball:bergamo_dark_ki",
+   "mob_health": 0.35,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:bido": {
+   "into": "dragonball:bido_dark_ki",
+   "mob_health": 0.47,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:big_gete_star": {
+   "into": "dragonball:big_gete_star_body_manipulation",
+   "mob_health": 0.47,
+   "shout": "Body Manipulation!"
+  },
+  "dragonball:bio_broly": {
+   "into": "dragonball:bio_broly_culture_fluid_absorption_gigantification",
+   "mob_health": 0.7,
+   "shout": "Culture Fluid Absorption Gigantification!"
+  },
+  "dragonball:bio_broly_culture_fluid_absorption_gigantification": {
+   "into": "dragonball:bio_broly_powerhouse",
+   "mob_health": 0.55,
+   "shout": "Powerhouse!"
+  },
+  "dragonball:bio_broly_powerhouse": {
+   "into": "dragonball:bio_broly_body_manipulation",
+   "mob_health": 0.4,
+   "shout": "Body Manipulation!"
+  },
+  "dragonball:bio_broly_body_manipulation": {
+   "into": "dragonball:bio_broly_legendary_super_saiyan",
+   "mob_health": 0.25,
+   "shout": "Legendary Super Saiyan!"
+  },
+  "dragonball:bojack": {
+   "into": "dragonball:bojack_evil_aura",
+   "mob_health": 0.72,
+   "shout": "Evil Aura!"
+  },
+  "dragonball:bojack_evil_aura": {
+   "into": "dragonball:bojack_dark_ki",
+   "mob_health": 0.6,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:bojack_dark_ki": {
+   "into": "dragonball:bojack_full_power_hera_clan",
+   "mob_health": 0.47,
+   "shout": "Full Power (Hera Clan)!"
+  },
+  "dragonball:bojack_full_power_hera_clan": {
+   "into": "dragonball:bojack_king_of_destruction",
+   "mob_health": 0.35,
+   "shout": "King of Destruction!"
+  },
+  "dragonball:bojack_king_of_destruction": {
+   "into": "dragonball:bojack_transcended",
+   "mob_health": 0.22,
+   "shout": "Transcended!"
+  },
+  "dragonball:bon_para": {
+   "into": "dragonball:bon_para_shapeshifting",
+   "mob_health": 0.47,
+   "shout": "Shapeshifting!"
+  },
+  "dragonball:broly": {
+   "into": "dragonball:broly_super_saiyan",
+   "mob_health": 0.79,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:broly_super_saiyan": {
+   "into": "dragonball:broly_super_saiyan_third_grade",
+   "mob_health": 0.73,
+   "shout": "Super Saiyan Third Grade!"
+  },
+  "dragonball:broly_super_saiyan_third_grade": {
+   "into": "dragonball:broly_powerhouse",
+   "mob_health": 0.68,
+   "shout": "Powerhouse!"
+  },
+  "dragonball:broly_powerhouse": {
+   "into": "dragonball:broly_super_saiyan_2",
+   "mob_health": 0.62,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:broly_super_saiyan_2": {
+   "into": "dragonball:broly_super_saiyan_3",
+   "mob_health": 0.56,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:broly_super_saiyan_3": {
+   "into": "dragonball:broly_supervillain",
+   "mob_health": 0.5,
+   "shout": "Supervillain!"
+  },
+  "dragonball:broly_supervillain": {
+   "into": "dragonball:broly_king_of_destruction",
+   "mob_health": 0.45,
+   "shout": "King of Destruction!"
+  },
+  "dragonball:broly_king_of_destruction": {
+   "into": "dragonball:broly_legendary_super_saiyan_2",
+   "mob_health": 0.39,
+   "shout": "Legendary Super Saiyan 2!"
+  },
+  "dragonball:broly_legendary_super_saiyan_2": {
+   "into": "dragonball:broly_transcended",
+   "mob_health": 0.33,
+   "shout": "Transcended!"
+  },
+  "dragonball:broly_transcended": {
+   "into": "dragonball:broly_ultra_supervillain",
+   "mob_health": 0.27,
+   "shout": "Ultra Supervillain!"
+  },
+  "dragonball:broly_ultra_supervillain": {
+   "into": "dragonball:broly_super_full_power_saiyan_4",
+   "mob_health": 0.22,
+   "shout": "Super Full Power Saiyan 4!"
+  },
+  "dragonball:broly_super_full_power_saiyan_4": {
+   "into": "dragonball:broly_super_full_power_saiyan_4_limit_breaker",
+   "mob_health": 0.16,
+   "shout": "Super Full Power Saiyan 4 Limit Breaker!"
+  },
+  "dragonball:broly_dbs": {
+   "into": "dragonball:broly_dbs_super_saiyan",
+   "mob_health": 0.74,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:broly_dbs_super_saiyan": {
+   "into": "dragonball:broly_dbs_wrathful",
+   "mob_health": 0.64,
+   "shout": "Wrathful!"
+  },
+  "dragonball:broly_dbs_wrathful": {
+   "into": "dragonball:broly_dbs_dark_ki",
+   "mob_health": 0.53,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:broly_dbs_dark_ki": {
+   "into": "dragonball:broly_dbs_powerhouse",
+   "mob_health": 0.42,
+   "shout": "Powerhouse!"
+  },
+  "dragonball:broly_dbs_powerhouse": {
+   "into": "dragonball:broly_dbs_legendary_super_saiyan",
+   "mob_health": 0.31,
+   "shout": "Legendary Super Saiyan!"
+  },
+  "dragonball:broly_dbs_legendary_super_saiyan": {
+   "into": "dragonball:broly_dbs_true_legendary_super_saiyan",
+   "mob_health": 0.21,
+   "shout": "True Legendary Super Saiyan!"
+  },
+  "dragonball:bubbles": {
+   "into": "dragonball:bubbles_shapeshifting",
+   "mob_health": 0.47,
+   "shout": "Shapeshifting!"
+  },
+  "dragonball:bujin": {
+   "into": "dragonball:bujin_dark_ki",
+   "mob_health": 0.47,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:burter": {
+   "into": "dragonball:burter_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:cabba": {
+   "into": "dragonball:cabba_super_saiyan",
+   "mob_health": 0.7,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:cabba_super_saiyan": {
+   "into": "dragonball:cabba_villainous_mode",
+   "mob_health": 0.55,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:cabba_villainous_mode": {
+   "into": "dragonball:cabba_super_saiyan_full_power",
+   "mob_health": 0.4,
+   "shout": "Super Saiyan Full Power!"
+  },
+  "dragonball:cabba_super_saiyan_full_power": {
+   "into": "dragonball:cabba_super_saiyan_2",
+   "mob_health": 0.25,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:cacao": {
+   "into": "dragonball:cacao_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:captain_ginyu": {
+   "into": "dragonball:captain_ginyu_super_saiyan",
+   "mob_health": 0.7,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:captain_ginyu_super_saiyan": {
+   "into": "dragonball:captain_ginyu_giant_form",
+   "mob_health": 0.55,
+   "shout": "Giant Form!"
+  },
+  "dragonball:captain_ginyu_giant_form": {
+   "into": "dragonball:captain_ginyu_villainous_mode",
+   "mob_health": 0.4,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:captain_ginyu_villainous_mode": {
+   "into": "dragonball:captain_ginyu_super_saiyan_rose",
+   "mob_health": 0.25,
+   "shout": "Super Saiyan Rosé!"
+  },
+  "dragonball:catopesra": {
+   "into": "dragonball:catopesra_mode_change",
+   "mob_health": 0.47,
+   "shout": "Mode Change!"
+  },
+  "dragonball:caulifla": {
+   "into": "dragonball:caulifla_super_saiyan",
+   "mob_health": 0.76,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:caulifla_super_saiyan": {
+   "into": "dragonball:caulifla_super_saiyan_full_power",
+   "mob_health": 0.66,
+   "shout": "Super Saiyan Full Power!"
+  },
+  "dragonball:caulifla_super_saiyan_full_power": {
+   "into": "dragonball:caulifla_super_saiyan_third_grade",
+   "mob_health": 0.57,
+   "shout": "Super Saiyan Third Grade!"
+  },
+  "dragonball:caulifla_super_saiyan_third_grade": {
+   "into": "dragonball:caulifla_powerhouse",
+   "mob_health": 0.47,
+   "shout": "Powerhouse!"
+  },
+  "dragonball:caulifla_powerhouse": {
+   "into": "dragonball:caulifla_super_saiyan_2",
+   "mob_health": 0.38,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:caulifla_super_saiyan_2": {
+   "into": "dragonball:caulifla_super_saiyan_2_enraged",
+   "mob_health": 0.29,
+   "shout": "Super Saiyan 2 (Enraged)!"
+  },
+  "dragonball:caulifla_super_saiyan_2_enraged": {
+   "into": "dragonball:caulifla_potara_fusion",
+   "mob_health": 0.19,
+   "shout": "Potara Fusion!"
+  },
+  "dragonball:cell": {
+   "into": "dragonball:cell_imperfect_form",
+   "mob_health": 0.79,
+   "shout": "Imperfect Form!"
+  },
+  "dragonball:cell_imperfect_form": {
+   "into": "dragonball:cell_super_saiyan",
+   "mob_health": 0.73,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:cell_super_saiyan": {
+   "into": "dragonball:cell_villainous_mode",
+   "mob_health": 0.68,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:cell_villainous_mode": {
+   "into": "dragonball:cell_super_saiyan_full_power",
+   "mob_health": 0.62,
+   "shout": "Super Saiyan Full Power!"
+  },
+  "dragonball:cell_super_saiyan_full_power": {
+   "into": "dragonball:cell_super_saiyan_third_grade",
+   "mob_health": 0.56,
+   "shout": "Super Saiyan Third Grade!"
+  },
+  "dragonball:cell_super_saiyan_third_grade": {
+   "into": "dragonball:cell_powered_up_form",
+   "mob_health": 0.5,
+   "shout": "Powered Up Form!"
+  },
+  "dragonball:cell_powered_up_form": {
+   "into": "dragonball:cell_powerhouse",
+   "mob_health": 0.45,
+   "shout": "Powerhouse!"
+  },
+  "dragonball:cell_powerhouse": {
+   "into": "dragonball:cell_super_saiyan_2",
+   "mob_health": 0.39,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:cell_super_saiyan_2": {
+   "into": "dragonball:cell_great_namekian",
+   "mob_health": 0.33,
+   "shout": "Great Namekian!"
+  },
+  "dragonball:cell_great_namekian": {
+   "into": "dragonball:cell_supervillain",
+   "mob_health": 0.27,
+   "shout": "Supervillain!"
+  },
+  "dragonball:cell_supervillain": {
+   "into": "dragonball:cell_dark_evolution",
+   "mob_health": 0.22,
+   "shout": "Dark Evolution!"
+  },
+  "dragonball:cell_dark_evolution": {
+   "into": "dragonball:cell_transcended",
+   "mob_health": 0.16,
+   "shout": "Transcended!"
+  },
+  "dragonball:cell_jr": {
+   "into": "dragonball:cell_jr_villainous_mode",
+   "mob_health": 0.6,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:cell_jr_villainous_mode": {
+   "into": "dragonball:cell_jr_hi_tension",
+   "mob_health": 0.35,
+   "shout": "Hi-Tension!"
+  },
+  "dragonball:chamel": {
+   "into": "dragonball:chamel_demon_god",
+   "mob_health": 0.6,
+   "shout": "Demon God!"
+  },
+  "dragonball:chamel_demon_god": {
+   "into": "dragonball:chamel_ultra_instinct_sign",
+   "mob_health": 0.35,
+   "shout": "Ultra Instinct -Sign-!"
+  },
+  "dragonball:champa": {
+   "into": "dragonball:champa_fury",
+   "mob_health": 0.47,
+   "shout": "Fury!"
+  },
+  "dragonball:chi_chi": {
+   "into": "dragonball:chi_chi_power_pole_pro",
+   "mob_health": 0.47,
+   "shout": "Power Pole Pro!"
+  },
+  "dragonball:chiaotzu": {
+   "into": "dragonball:chiaotzu_unlock_potential",
+   "mob_health": 0.47,
+   "shout": "Unlock Potential!"
+  },
+  "dragonball:chief_moginaian": {
+   "into": "dragonball:chief_moginaian_second_form",
+   "mob_health": 0.47,
+   "shout": "Second Form!"
+  },
+  "dragonball:chilled": {
+   "into": "dragonball:chilled_transcended",
+   "mob_health": 0.47,
+   "shout": "Transcended!"
+  },
+  "dragonball:chronoa": {
+   "into": "dragonball:chronoa_ultra_supervillain",
+   "mob_health": 0.6,
+   "shout": "Ultra Supervillain!"
+  },
+  "dragonball:chronoa_ultra_supervillain": {
+   "into": "dragonball:chronoa_time_power_unleashed",
+   "mob_health": 0.35,
+   "shout": "Time Power Unleashed!"
+  },
+  "dragonball:clone_frieza": {
+   "into": "dragonball:clone_frieza_100_full_power",
+   "mob_health": 0.47,
+   "shout": "100% Full Power!"
+  },
+  "dragonball:combatants": {
+   "into": "dragonball:combatants_dark_ki",
+   "mob_health": 0.47,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:commander_zeeun": {
+   "into": "dragonball:commander_zeeun_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:cooler": {
+   "into": "dragonball:cooler_second_form",
+   "mob_health": 0.74,
+   "shout": "Second Form!"
+  },
+  "dragonball:cooler_second_form": {
+   "into": "dragonball:cooler_villainous_mode",
+   "mob_health": 0.64,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:cooler_villainous_mode": {
+   "into": "dragonball:cooler_rampaging",
+   "mob_health": 0.53,
+   "shout": "Rampaging!"
+  },
+  "dragonball:cooler_rampaging": {
+   "into": "dragonball:cooler_fourth_transformation",
+   "mob_health": 0.42,
+   "shout": "Fourth Transformation!"
+  },
+  "dragonball:cooler_fourth_transformation": {
+   "into": "dragonball:cooler_golden_frieza",
+   "mob_health": 0.31,
+   "shout": "Golden Frieza!"
+  },
+  "dragonball:cooler_golden_frieza": {
+   "into": "dragonball:cooler_golden_cooler",
+   "mob_health": 0.21,
+   "shout": "Golden Cooler!"
+  },
+  "dragonball:coolieza": {
+   "into": "dragonball:coolieza_second_form",
+   "mob_health": 0.6,
+   "shout": "Second Form!"
+  },
+  "dragonball:coolieza_second_form": {
+   "into": "dragonball:coolieza_fourth_transformation",
+   "mob_health": 0.35,
+   "shout": "Fourth Transformation!"
+  },
+  "dragonball:crimson_masked_saiyan": {
+   "into": "dragonball:crimson_masked_saiyan_super_saiyan",
+   "mob_health": 0.74,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:crimson_masked_saiyan_super_saiyan": {
+   "into": "dragonball:crimson_masked_saiyan_saiyan_beyond_god",
+   "mob_health": 0.64,
+   "shout": "Saiyan beyond God!"
+  },
+  "dragonball:crimson_masked_saiyan_saiyan_beyond_god": {
+   "into": "dragonball:crimson_masked_saiyan_super_saiyan_rose",
+   "mob_health": 0.53,
+   "shout": "Super Saiyan Rosé!"
+  },
+  "dragonball:crimson_masked_saiyan_super_saiyan_rose": {
+   "into": "dragonball:crimson_masked_saiyan_super_saiyan_rose_2",
+   "mob_health": 0.42,
+   "shout": "Super Saiyan Rosé 2!"
+  },
+  "dragonball:crimson_masked_saiyan_super_saiyan_rose_2": {
+   "into": "dragonball:crimson_masked_saiyan_super_saiyan_rose_3",
+   "mob_health": 0.31,
+   "shout": "Super Saiyan Rosé 3!"
+  },
+  "dragonball:crimson_masked_saiyan_super_saiyan_rose_3": {
+   "into": "dragonball:crimson_masked_saiyan_super_saiyan_rose_full_power",
+   "mob_health": 0.21,
+   "shout": "Super Saiyan Rosé Full Power!"
+  },
+  "dragonball:cumber": {
+   "into": "dragonball:cumber_super_saiyan",
+   "mob_health": 0.74,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:cumber_super_saiyan": {
+   "into": "dragonball:cumber_evil_aura",
+   "mob_health": 0.64,
+   "shout": "Evil Aura!"
+  },
+  "dragonball:cumber_evil_aura": {
+   "into": "dragonball:cumber_evil_saiyan",
+   "mob_health": 0.53,
+   "shout": "Evil Saiyan!"
+  },
+  "dragonball:cumber_evil_saiyan": {
+   "into": "dragonball:cumber_super_saiyan_3",
+   "mob_health": 0.42,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:cumber_super_saiyan_3": {
+   "into": "dragonball:cumber_golden_great_ape",
+   "mob_health": 0.31,
+   "shout": "Golden Great Ape!"
+  },
+  "dragonball:cumber_golden_great_ape": {
+   "into": "dragonball:cumber_super_saiyan_3_full_power",
+   "mob_health": 0.21,
+   "shout": "Super Saiyan 3 Full Power!"
+  },
+  "dragonball:dabura_db": {
+   "into": "dragonball:dabura_db_unlock_potential",
+   "mob_health": 0.7,
+   "shout": "Unlock Potential!"
+  },
+  "dragonball:dabura_db_unlock_potential": {
+   "into": "dragonball:dabura_db_villainous_mode",
+   "mob_health": 0.55,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:dabura_db_villainous_mode": {
+   "into": "dragonball:dabura_db_dark_magic",
+   "mob_health": 0.4,
+   "shout": "Dark Magic!"
+  },
+  "dragonball:dabura_db_dark_magic": {
+   "into": "dragonball:dabura_db_demonic_will",
+   "mob_health": 0.25,
+   "shout": "Demonic Will!"
+  },
+  "dragonball:daiz": {
+   "into": "dragonball:daiz_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:dark_demon_god_berserker": {
+   "into": "dragonball:dark_demon_god_berserker_demon_god",
+   "mob_health": 0.6,
+   "shout": "Demon God!"
+  },
+  "dragonball:dark_demon_god_berserker_demon_god": {
+   "into": "dragonball:dark_demon_god_berserker_ultra_instinct_sign",
+   "mob_health": 0.35,
+   "shout": "Ultra Instinct -Sign-!"
+  },
+  "dragonball:dark_shenron": {
+   "into": "dragonball:dark_shenron_drawing_out_dormant_power",
+   "mob_health": 0.47,
+   "shout": "Drawing out Dormant Power!"
+  },
+  "dragonball:darkness": {
+   "into": "dragonball:darkness_shapeshifting",
+   "mob_health": 0.47,
+   "shout": "Shapeshifting!"
+  },
+  "dragonball:demigra": {
+   "into": "dragonball:demigra_giant_form",
+   "mob_health": 0.77,
+   "shout": "Giant Form!"
+  },
+  "dragonball:demigra_giant_form": {
+   "into": "dragonball:demigra_dark_magic",
+   "mob_health": 0.68,
+   "shout": "Dark Magic!"
+  },
+  "dragonball:demigra_dark_magic": {
+   "into": "dragonball:demigra_dark_king",
+   "mob_health": 0.6,
+   "shout": "Dark King!"
+  },
+  "dragonball:demigra_dark_king": {
+   "into": "dragonball:demigra_transcended",
+   "mob_health": 0.52,
+   "shout": "Transcended!"
+  },
+  "dragonball:demigra_transcended": {
+   "into": "dragonball:demigra_demon_god",
+   "mob_health": 0.43,
+   "shout": "Demon God!"
+  },
+  "dragonball:demigra_demon_god": {
+   "into": "dragonball:demigra_time_power_unleashed",
+   "mob_health": 0.35,
+   "shout": "Time Power Unleashed!"
+  },
+  "dragonball:demigra_time_power_unleashed": {
+   "into": "dragonball:demigra_xeno_evolution",
+   "mob_health": 0.27,
+   "shout": "Xeno-Evolution!"
+  },
+  "dragonball:demigra_xeno_evolution": {
+   "into": "dragonball:demigra_demon_god_true_form",
+   "mob_health": 0.18,
+   "shout": "Demon God (True Form)!"
+  },
+  "dragonball:demigras_mirage": {
+   "into": "dragonball:demigras_mirage_demon_god",
+   "mob_health": 0.6,
+   "shout": "Demon God!"
+  },
+  "dragonball:demigras_mirage_demon_god": {
+   "into": "dragonball:demigras_mirage_demon_god_true_form",
+   "mob_health": 0.35,
+   "shout": "Demon God (True Form)!"
+  },
+  "dragonball:dende": {
+   "into": "dragonball:dende_unlock_potential",
+   "mob_health": 0.47,
+   "shout": "Unlock Potential!"
+  },
+  "dragonball:dodobon": {
+   "into": "dragonball:dodobon_second_form",
+   "mob_health": 0.47,
+   "shout": "Second Form!"
+  },
+  "dragonball:dodoria": {
+   "into": "dragonball:dodoria_giant_form",
+   "mob_health": 0.66,
+   "shout": "Giant Form!"
+  },
+  "dragonball:dodoria_giant_form": {
+   "into": "dragonball:dodoria_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:dodoria_villainous_mode": {
+   "into": "dragonball:dodoria_dark_ki",
+   "mob_health": 0.29,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:donbe": {
+   "into": "dragonball:donbe_shapeshifting",
+   "mob_health": 0.47,
+   "shout": "Shapeshifting!"
+  },
+  "dragonball:dr_gero": {
+   "into": "dragonball:dr_gero_dark_ki",
+   "mob_health": 0.47,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:dr_mashirito": {
+   "into": "dragonball:dr_mashirito_fusion_dance",
+   "mob_health": 0.47,
+   "shout": "Fusion Dance!"
+  },
+  "dragonball:duplicate_vegeta": {
+   "into": "dragonball:duplicate_vegeta_saiyan_beyond_god",
+   "mob_health": 0.6,
+   "shout": "Saiyan beyond God!"
+  },
+  "dragonball:duplicate_vegeta_saiyan_beyond_god": {
+   "into": "dragonball:duplicate_vegeta_super_saiyan_god_super_saiyan_blue",
+   "mob_health": 0.35,
+   "shout": "Super Saiyan God Super Saiyan (Blue)!"
+  },
+  "dragonball:dyspo": {
+   "into": "dragonball:dyspo_super_maximum_light_speed_mode",
+   "mob_health": 0.47,
+   "shout": "Super Maximum Light Speed Mode!"
+  },
+  "dragonball:ex_prilin": {
+   "into": "dragonball:ex_prilin_super_namekian",
+   "mob_health": 0.47,
+   "shout": "Super Namekian!"
+  },
+  "dragonball:eis_shenron": {
+   "into": "dragonball:eis_shenron_villainous_mode",
+   "mob_health": 0.6,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:eis_shenron_villainous_mode": {
+   "into": "dragonball:eis_shenron_shadow_dragon",
+   "mob_health": 0.35,
+   "shout": "Shadow Dragon!"
+  },
+  "dragonball:erito": {
+   "into": "dragonball:erito_ultra_instinct_sign",
+   "mob_health": 0.47,
+   "shout": "Ultra Instinct -Sign-!"
+  },
+  "dragonball:evil_buu": {
+   "into": "dragonball:evil_buu_dark_ki",
+   "mob_health": 0.47,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:fen": {
+   "into": "dragonball:fen_time_power_unleashed",
+   "mob_health": 0.6,
+   "shout": "Time Power Unleashed!"
+  },
+  "dragonball:fen_time_power_unleashed": {
+   "into": "dragonball:fen_ultra_instinct_sign",
+   "mob_health": 0.35,
+   "shout": "Ultra Instinct -Sign-!"
+  },
+  "dragonball:fin": {
+   "into": "dragonball:fin_super_saiyan_4",
+   "mob_health": 0.66,
+   "shout": "Super Saiyan 4!"
+  },
+  "dragonball:fin_super_saiyan_4": {
+   "into": "dragonball:fin_transcended",
+   "mob_health": 0.47,
+   "shout": "Transcended!"
+  },
+  "dragonball:fin_transcended": {
+   "into": "dragonball:fin_kid_buu_pure_majin",
+   "mob_health": 0.29,
+   "shout": "Kid Buu (Pure Majin)!"
+  },
+  "dragonball:first_narak": {
+   "into": "dragonball:first_narak_great_namekian",
+   "mob_health": 0.6,
+   "shout": "Great Namekian!"
+  },
+  "dragonball:first_narak_great_namekian": {
+   "into": "dragonball:first_narak_super_giant_form",
+   "mob_health": 0.35,
+   "shout": "Super Giant-Form!"
+  },
+  "dragonball:forte": {
+   "into": "dragonball:forte_ultra_instinct_sign",
+   "mob_health": 0.47,
+   "shout": "Ultra Instinct -Sign-!"
+  },
+  "dragonball:frieza": {
+   "into": "dragonball:frieza_second_form",
+   "mob_health": 0.79,
+   "shout": "Second Form!"
+  },
+  "dragonball:frieza_second_form": {
+   "into": "dragonball:frieza_villainous_mode",
+   "mob_health": 0.73,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:frieza_villainous_mode": {
+   "into": "dragonball:frieza_hi_tension",
+   "mob_health": 0.68,
+   "shout": "Hi-Tension!"
+  },
+  "dragonball:frieza_hi_tension": {
+   "into": "dragonball:frieza_fourth_transformation",
+   "mob_health": 0.62,
+   "shout": "Fourth Transformation!"
+  },
+  "dragonball:frieza_fourth_transformation": {
+   "into": "dragonball:frieza_supervillain",
+   "mob_health": 0.56,
+   "shout": "Supervillain!"
+  },
+  "dragonball:frieza_supervillain": {
+   "into": "dragonball:frieza_100_full_power",
+   "mob_health": 0.5,
+   "shout": "100% Full Power!"
+  },
+  "dragonball:frieza_100_full_power": {
+   "into": "dragonball:frieza_pure_progress",
+   "mob_health": 0.45,
+   "shout": "Pure Progress!"
+  },
+  "dragonball:frieza_pure_progress": {
+   "into": "dragonball:frieza_golden_frieza",
+   "mob_health": 0.39,
+   "shout": "Golden Frieza!"
+  },
+  "dragonball:frieza_golden_frieza": {
+   "into": "dragonball:frieza_ultra_supervillain",
+   "mob_health": 0.33,
+   "shout": "Ultra Supervillain!"
+  },
+  "dragonball:frieza_ultra_supervillain": {
+   "into": "dragonball:frieza_true_golden_frieza",
+   "mob_health": 0.27,
+   "shout": "True Golden Frieza!"
+  },
+  "dragonball:frieza_true_golden_frieza": {
+   "into": "dragonball:frieza_xeno_evolution",
+   "mob_health": 0.22,
+   "shout": "Xeno-Evolution!"
+  },
+  "dragonball:frieza_xeno_evolution": {
+   "into": "dragonball:frieza_black_frieza",
+   "mob_health": 0.16,
+   "shout": "Black Frieza!"
+  },
+  "dragonball:frieza_clan_berserker": {
+   "into": "dragonball:frieza_clan_berserker_second_form",
+   "mob_health": 0.66,
+   "shout": "Second Form!"
+  },
+  "dragonball:frieza_clan_berserker_second_form": {
+   "into": "dragonball:frieza_clan_berserker_golden_cooler",
+   "mob_health": 0.47,
+   "shout": "Golden Cooler!"
+  },
+  "dragonball:frieza_clan_berserker_golden_cooler": {
+   "into": "dragonball:frieza_clan_berserker_ultra_instinct_sign",
+   "mob_health": 0.29,
+   "shout": "Ultra Instinct -Sign-!"
+  },
+  "dragonball:frost": {
+   "into": "dragonball:frost_second_form",
+   "mob_health": 0.7,
+   "shout": "Second Form!"
+  },
+  "dragonball:frost_second_form": {
+   "into": "dragonball:frost_villainous_mode",
+   "mob_health": 0.55,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:frost_villainous_mode": {
+   "into": "dragonball:frost_dark_ki",
+   "mob_health": 0.4,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:frost_dark_ki": {
+   "into": "dragonball:frost_100_full_power",
+   "mob_health": 0.25,
+   "shout": "100% Full Power!"
+  },
+  "dragonball:froze": {
+   "into": "dragonball:froze_second_form",
+   "mob_health": 0.66,
+   "shout": "Second Form!"
+  },
+  "dragonball:froze_second_form": {
+   "into": "dragonball:froze_golden_frieza",
+   "mob_health": 0.47,
+   "shout": "Golden Frieza!"
+  },
+  "dragonball:froze_golden_frieza": {
+   "into": "dragonball:froze_ultra_instinct_sign",
+   "mob_health": 0.29,
+   "shout": "Ultra Instinct -Sign-!"
+  },
+  "dragonball:fu": {
+   "into": "dragonball:fu_super_saiyan",
+   "mob_health": 0.76,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:fu_super_saiyan": {
+   "into": "dragonball:fu_evil_aura",
+   "mob_health": 0.66,
+   "shout": "Evil Aura!"
+  },
+  "dragonball:fu_evil_aura": {
+   "into": "dragonball:fu_ultra_supervillain_quelled",
+   "mob_health": 0.57,
+   "shout": "Ultra Supervillain Quelled!"
+  },
+  "dragonball:fu_ultra_supervillain_quelled": {
+   "into": "dragonball:fu_dark_king",
+   "mob_health": 0.47,
+   "shout": "Dark King!"
+  },
+  "dragonball:fu_dark_king": {
+   "into": "dragonball:fu_ultra_supervillain",
+   "mob_health": 0.38,
+   "shout": "Ultra Supervillain!"
+  },
+  "dragonball:fu_ultra_supervillain": {
+   "into": "dragonball:fu_demon_god",
+   "mob_health": 0.29,
+   "shout": "Demon God!"
+  },
+  "dragonball:fu_demon_god": {
+   "into": "dragonball:fu_time_power_unleashed",
+   "mob_health": 0.19,
+   "shout": "Time Power Unleashed!"
+  },
+  "dragonball:fused_zamasu": {
+   "into": "dragonball:fused_zamasu_super_saiyan",
+   "mob_health": 0.76,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:fused_zamasu_super_saiyan": {
+   "into": "dragonball:fused_zamasu_giant_form",
+   "mob_health": 0.66,
+   "shout": "Giant Form!"
+  },
+  "dragonball:fused_zamasu_giant_form": {
+   "into": "dragonball:fused_zamasu_villainous_mode",
+   "mob_health": 0.57,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:fused_zamasu_villainous_mode": {
+   "into": "dragonball:fused_zamasu_powerhouse",
+   "mob_health": 0.47,
+   "shout": "Powerhouse!"
+  },
+  "dragonball:fused_zamasu_powerhouse": {
+   "into": "dragonball:fused_zamasu_mutation",
+   "mob_health": 0.38,
+   "shout": "Mutation!"
+  },
+  "dragonball:fused_zamasu_mutation": {
+   "into": "dragonball:fused_zamasu_super_saiyan_rose",
+   "mob_health": 0.29,
+   "shout": "Super Saiyan Rosé!"
+  },
+  "dragonball:fused_zamasu_super_saiyan_rose": {
+   "into": "dragonball:fused_zamasu_ultimate_potential_unleashed",
+   "mob_health": 0.19,
+   "shout": "Ultimate (Potential Unleashed)!"
+  },
+  "dragonball:future_android_16": {
+   "into": "dragonball:future_android_16_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:future_android_17": {
+   "into": "dragonball:future_android_17_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:future_android_18": {
+   "into": "dragonball:future_android_18_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:future_broly": {
+   "into": "dragonball:future_broly_super_saiyan_a_type",
+   "mob_health": 0.6,
+   "shout": "Super Saiyan A-type!"
+  },
+  "dragonball:future_broly_super_saiyan_a_type": {
+   "into": "dragonball:future_broly_legendary_super_saiyan",
+   "mob_health": 0.35,
+   "shout": "Legendary Super Saiyan!"
+  },
+  "dragonball:future_cell": {
+   "into": "dragonball:future_cell_imperfect_form",
+   "mob_health": 0.66,
+   "shout": "Imperfect Form!"
+  },
+  "dragonball:future_cell_imperfect_form": {
+   "into": "dragonball:future_cell_super_saiyan",
+   "mob_health": 0.47,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:future_cell_super_saiyan": {
+   "into": "dragonball:future_cell_villainous_mode",
+   "mob_health": 0.29,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:future_cooler": {
+   "into": "dragonball:future_cooler_second_form",
+   "mob_health": 0.6,
+   "shout": "Second Form!"
+  },
+  "dragonball:future_cooler_second_form": {
+   "into": "dragonball:future_cooler_fourth_transformation",
+   "mob_health": 0.35,
+   "shout": "Fourth Transformation!"
+  },
+  "dragonball:future_frieza": {
+   "into": "dragonball:future_frieza_100_full_power",
+   "mob_health": 0.47,
+   "shout": "100% Full Power!"
+  },
+  "dragonball:future_gogeta": {
+   "into": "dragonball:future_gogeta_super_saiyan_4",
+   "mob_health": 0.47,
+   "shout": "Super Saiyan 4!"
+  },
+  "dragonball:future_gohan": {
+   "into": "dragonball:future_gohan_super_saiyan",
+   "mob_health": 0.74,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:future_gohan_super_saiyan": {
+   "into": "dragonball:future_gohan_great_ape",
+   "mob_health": 0.64,
+   "shout": "Great Ape!"
+  },
+  "dragonball:future_gohan_great_ape": {
+   "into": "dragonball:future_gohan_super_saiyan_2",
+   "mob_health": 0.53,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:future_gohan_super_saiyan_2": {
+   "into": "dragonball:future_gohan_super_saiyan_3",
+   "mob_health": 0.42,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:future_gohan_super_saiyan_3": {
+   "into": "dragonball:future_gohan_fusion_dance",
+   "mob_health": 0.31,
+   "shout": "Fusion Dance!"
+  },
+  "dragonball:future_gohan_fusion_dance": {
+   "into": "dragonball:future_gohan_ultimate_potential_unleashed",
+   "mob_health": 0.21,
+   "shout": "Ultimate (Potential Unleashed)!"
+  },
+  "dragonball:future_goku": {
+   "into": "dragonball:future_goku_kaio_ken",
+   "mob_health": 0.66,
+   "shout": "Kaio-ken!"
+  },
+  "dragonball:future_goku_kaio_ken": {
+   "into": "dragonball:future_goku_super_saiyan",
+   "mob_health": 0.47,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:future_goku_super_saiyan": {
+   "into": "dragonball:future_goku_fusion_dance",
+   "mob_health": 0.29,
+   "shout": "Fusion Dance!"
+  },
+  "dragonball:future_janemba": {
+   "into": "dragonball:future_janemba_villainous_mode",
+   "mob_health": 0.66,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:future_janemba_villainous_mode": {
+   "into": "dragonball:future_janemba_supervillain",
+   "mob_health": 0.47,
+   "shout": "Supervillain!"
+  },
+  "dragonball:future_janemba_supervillain": {
+   "into": "dragonball:future_janemba_pure_progress",
+   "mob_health": 0.29,
+   "shout": "Pure Progress!"
+  },
+  "dragonball:future_jiren": {
+   "into": "dragonball:future_jiren_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:future_oolong": {
+   "into": "dragonball:future_oolong_shapeshifting",
+   "mob_health": 0.47,
+   "shout": "Shapeshifting!"
+  },
+  "dragonball:future_puar": {
+   "into": "dragonball:future_puar_shapeshifting",
+   "mob_health": 0.47,
+   "shout": "Shapeshifting!"
+  },
+  "dragonball:future_trunks": {
+   "into": "dragonball:future_trunks_super_saiyan",
+   "mob_health": 0.79,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:future_trunks_super_saiyan": {
+   "into": "dragonball:future_trunks_super_saiyan_second_grade",
+   "mob_health": 0.73,
+   "shout": "Super Saiyan Second Grade!"
+  },
+  "dragonball:future_trunks_super_saiyan_second_grade": {
+   "into": "dragonball:future_trunks_super_saiyan_full_power",
+   "mob_health": 0.68,
+   "shout": "Super Saiyan Full Power!"
+  },
+  "dragonball:future_trunks_super_saiyan_full_power": {
+   "into": "dragonball:future_trunks_super_saiyan_third_grade",
+   "mob_health": 0.62,
+   "shout": "Super Saiyan Third Grade!"
+  },
+  "dragonball:future_trunks_super_saiyan_third_grade": {
+   "into": "dragonball:future_trunks_powerhouse",
+   "mob_health": 0.56,
+   "shout": "Powerhouse!"
+  },
+  "dragonball:future_trunks_powerhouse": {
+   "into": "dragonball:future_trunks_super_saiyan_2",
+   "mob_health": 0.5,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:future_trunks_super_saiyan_2": {
+   "into": "dragonball:future_trunks_super_saiyan_partial_manifestation",
+   "mob_health": 0.45,
+   "shout": "Super Saiyan/partial manifestation!"
+  },
+  "dragonball:future_trunks_super_saiyan_partial_manifestation": {
+   "into": "dragonball:future_trunks_fusion_dance",
+   "mob_health": 0.39,
+   "shout": "Fusion Dance!"
+  },
+  "dragonball:future_trunks_fusion_dance": {
+   "into": "dragonball:future_trunks_saiyan_beyond_god",
+   "mob_health": 0.33,
+   "shout": "Saiyan beyond God!"
+  },
+  "dragonball:future_trunks_saiyan_beyond_god": {
+   "into": "dragonball:future_trunks_super_saiyan_god_super_saiyan_blue",
+   "mob_health": 0.27,
+   "shout": "Super Saiyan God Super Saiyan (Blue)!"
+  },
+  "dragonball:future_trunks_super_saiyan_god_super_saiyan_blue": {
+   "into": "dragonball:future_trunks_spirit_bomb_super_saiyan",
+   "mob_health": 0.22,
+   "shout": "Spirit Bomb Super Saiyan!"
+  },
+  "dragonball:future_trunks_spirit_bomb_super_saiyan": {
+   "into": "dragonball:future_trunks_super_saiyan_rage",
+   "mob_health": 0.16,
+   "shout": "Super Saiyan Rage!"
+  },
+  "dragonball:future_vegeta": {
+   "into": "dragonball:future_vegeta_super_saiyan",
+   "mob_health": 0.6,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:future_vegeta_super_saiyan": {
+   "into": "dragonball:future_vegeta_fusion_dance",
+   "mob_health": 0.35,
+   "shout": "Fusion Dance!"
+  },
+  "dragonball:future_warrior": {
+   "into": "dragonball:future_warrior_kaio_ken",
+   "mob_health": 0.77,
+   "shout": "Kaio-ken!"
+  },
+  "dragonball:future_warrior_kaio_ken": {
+   "into": "dragonball:future_warrior_super_saiyan",
+   "mob_health": 0.68,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:future_warrior_super_saiyan": {
+   "into": "dragonball:future_warrior_villainous_mode",
+   "mob_health": 0.6,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:future_warrior_villainous_mode": {
+   "into": "dragonball:future_warrior_super_saiyan_full_power",
+   "mob_health": 0.52,
+   "shout": "Super Saiyan Full Power!"
+  },
+  "dragonball:future_warrior_super_saiyan_full_power": {
+   "into": "dragonball:future_warrior_super_saiyan_2",
+   "mob_health": 0.43,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:future_warrior_super_saiyan_2": {
+   "into": "dragonball:future_warrior_body_manipulation",
+   "mob_health": 0.35,
+   "shout": "Body Manipulation!"
+  },
+  "dragonball:future_warrior_body_manipulation": {
+   "into": "dragonball:future_warrior_ultimate_potential_unleashed",
+   "mob_health": 0.27,
+   "shout": "Ultimate (Potential Unleashed)!"
+  },
+  "dragonball:future_warrior_ultimate_potential_unleashed": {
+   "into": "dragonball:future_warrior_golden_frieza",
+   "mob_health": 0.18,
+   "shout": "Golden Frieza!"
+  },
+  "dragonball:future_warrior_xenoverse_2": {
+   "into": "dragonball:future_warrior_xenoverse_2_kaio_ken",
+   "mob_health": 0.79,
+   "shout": "Kaio-ken!"
+  },
+  "dragonball:future_warrior_xenoverse_2_kaio_ken": {
+   "into": "dragonball:future_warrior_xenoverse_2_unlock_potential",
+   "mob_health": 0.73,
+   "shout": "Unlock Potential!"
+  },
+  "dragonball:future_warrior_xenoverse_2_unlock_potential": {
+   "into": "dragonball:future_warrior_xenoverse_2_super_saiyan_full_power",
+   "mob_health": 0.68,
+   "shout": "Super Saiyan Full Power!"
+  },
+  "dragonball:future_warrior_xenoverse_2_super_saiyan_full_power": {
+   "into": "dragonball:future_warrior_xenoverse_2_ultra_supervillain_quelled",
+   "mob_health": 0.62,
+   "shout": "Ultra Supervillain Quelled!"
+  },
+  "dragonball:future_warrior_xenoverse_2_ultra_supervillain_quelled": {
+   "into": "dragonball:future_warrior_xenoverse_2_power_pole_pro",
+   "mob_health": 0.56,
+   "shout": "Power Pole Pro!"
+  },
+  "dragonball:future_warrior_xenoverse_2_power_pole_pro": {
+   "into": "dragonball:future_warrior_xenoverse_2_body_manipulation",
+   "mob_health": 0.5,
+   "shout": "Body Manipulation!"
+  },
+  "dragonball:future_warrior_xenoverse_2_body_manipulation": {
+   "into": "dragonball:future_warrior_xenoverse_2_formation",
+   "mob_health": 0.45,
+   "shout": "Formation!"
+  },
+  "dragonball:future_warrior_xenoverse_2_formation": {
+   "into": "dragonball:future_warrior_xenoverse_2_saiyan_beyond_god",
+   "mob_health": 0.39,
+   "shout": "Saiyan beyond God!"
+  },
+  "dragonball:future_warrior_xenoverse_2_saiyan_beyond_god": {
+   "into": "dragonball:future_warrior_xenoverse_2_ultimate_potential_unleashed",
+   "mob_health": 0.33,
+   "shout": "Ultimate (Potential Unleashed)!"
+  },
+  "dragonball:future_warrior_xenoverse_2_ultimate_potential_unleashed": {
+   "into": "dragonball:future_warrior_xenoverse_2_spirit_bomb_super_saiyan",
+   "mob_health": 0.27,
+   "shout": "Spirit Bomb Super Saiyan!"
+  },
+  "dragonball:future_warrior_xenoverse_2_spirit_bomb_super_saiyan": {
+   "into": "dragonball:future_warrior_xenoverse_2_super_saiyan_blue_evolved",
+   "mob_health": 0.22,
+   "shout": "Super Saiyan Blue Evolved!"
+  },
+  "dragonball:future_warrior_xenoverse_2_super_saiyan_blue_evolved": {
+   "into": "dragonball:future_warrior_xenoverse_2_perfected_ultra_instinct",
+   "mob_health": 0.16,
+   "shout": "Perfected Ultra Instinct!"
+  },
+  "dragonball:future_warrior_in_black": {
+   "into": "dragonball:future_warrior_in_black_super_saiyan",
+   "mob_health": 0.66,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:future_warrior_in_black_super_saiyan": {
+   "into": "dragonball:future_warrior_in_black_super_saiyan_2",
+   "mob_health": 0.47,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:future_warrior_in_black_super_saiyan_2": {
+   "into": "dragonball:future_warrior_in_black_dark_dragon_ball_enhancement",
+   "mob_health": 0.29,
+   "shout": "Dark Dragon Ball Enhancement!"
+  },
+  "dragonball:future_zamasu": {
+   "into": "dragonball:future_zamasu_villainous_mode",
+   "mob_health": 0.66,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:future_zamasu_villainous_mode": {
+   "into": "dragonball:future_zamasu_super_saiyan_rose",
+   "mob_health": 0.47,
+   "shout": "Super Saiyan Rosé!"
+  },
+  "dragonball:future_zamasu_super_saiyan_rose": {
+   "into": "dragonball:future_zamasu_potara_fusion",
+   "mob_health": 0.29,
+   "shout": "Potara Fusion!"
+  },
+  "dragonball:gamelan": {
+   "into": "dragonball:gamelan_super_namekian",
+   "mob_health": 0.47,
+   "shout": "Super Namekian!"
+  },
+  "dragonball:ganos": {
+   "into": "dragonball:ganos_second_form",
+   "mob_health": 0.6,
+   "shout": "Second Form!"
+  },
+  "dragonball:ganos_second_form": {
+   "into": "dragonball:ganos_pure_progress",
+   "mob_health": 0.35,
+   "shout": "Pure Progress!"
+  },
+  "dragonball:garlic_jr": {
+   "into": "dragonball:garlic_jr_giant_form_serpent_demon_clan",
+   "mob_health": 0.6,
+   "shout": "Giant Form (Serpent Demon Clan)!"
+  },
+  "dragonball:garlic_jr_giant_form_serpent_demon_clan": {
+   "into": "dragonball:garlic_jr_king_of_destruction",
+   "mob_health": 0.35,
+   "shout": "King of Destruction!"
+  },
+  "dragonball:gas": {
+   "into": "dragonball:gas_unlock_potential",
+   "mob_health": 0.7,
+   "shout": "Unlock Potential!"
+  },
+  "dragonball:gas_unlock_potential": {
+   "into": "dragonball:gas_pure_progress",
+   "mob_health": 0.55,
+   "shout": "Pure Progress!"
+  },
+  "dragonball:gas_pure_progress": {
+   "into": "dragonball:gas_awakened_form",
+   "mob_health": 0.4,
+   "shout": "Awakened Form!"
+  },
+  "dragonball:gas_awakened_form": {
+   "into": "dragonball:gas_inner_nature_unleashed",
+   "mob_health": 0.25,
+   "shout": "Inner Nature Unleashed!"
+  },
+  "dragonball:general_rilldo": {
+   "into": "dragonball:general_rilldo_dark_ki",
+   "mob_health": 0.47,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:genome": {
+   "into": "dragonball:genome_ultra_instinct_sign",
+   "mob_health": 0.47,
+   "shout": "Ultra Instinct -Sign-!"
+  },
+  "dragonball:gibachi": {
+   "into": "dragonball:gibachi_dragomin",
+   "mob_health": 0.47,
+   "shout": "Dragomin!"
+  },
+  "dragonball:giblet": {
+   "into": "dragonball:giblet_dark_ki",
+   "mob_health": 0.7,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:giblet_dark_ki": {
+   "into": "dragonball:giblet_fusion_dance",
+   "mob_health": 0.55,
+   "shout": "Fusion Dance!"
+  },
+  "dragonball:giblet_fusion_dance": {
+   "into": "dragonball:giblet_super_saiyan_god",
+   "mob_health": 0.4,
+   "shout": "Super Saiyan God!"
+  },
+  "dragonball:giblet_super_saiyan_god": {
+   "into": "dragonball:giblet_super_saiyan_god_dark_ki_unleashed",
+   "mob_health": 0.25,
+   "shout": "Super Saiyan God (Dark Ki: Unleashed)!"
+  },
+  "dragonball:ginger_db": {
+   "into": "dragonball:ginger_db_giant_form_serpent_demon_clan",
+   "mob_health": 0.47,
+   "shout": "Giant Form (Serpent Demon Clan)!"
+  },
+  "dragonball:god_fusion_goku": {
+   "into": "dragonball:god_fusion_goku_super_saiyan_god_super_saiyan_blue",
+   "mob_health": 0.47,
+   "shout": "Super Saiyan God Super Saiyan (Blue)!"
+  },
+  "dragonball:gogeta": {
+   "into": "dragonball:gogeta_super_saiyan",
+   "mob_health": 0.79,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:gogeta_super_saiyan": {
+   "into": "dragonball:gogeta_super_saiyan_full_power",
+   "mob_health": 0.72,
+   "shout": "Super Saiyan Full Power!"
+  },
+  "dragonball:gogeta_super_saiyan_full_power": {
+   "into": "dragonball:gogeta_super_saiyan_2",
+   "mob_health": 0.66,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:gogeta_super_saiyan_2": {
+   "into": "dragonball:gogeta_super_saiyan_3",
+   "mob_health": 0.6,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:gogeta_super_saiyan_3": {
+   "into": "dragonball:gogeta_super_saiyan_partial_manifestation",
+   "mob_health": 0.54,
+   "shout": "Super Saiyan/partial manifestation!"
+  },
+  "dragonball:gogeta_super_saiyan_partial_manifestation": {
+   "into": "dragonball:gogeta_golden_great_ape",
+   "mob_health": 0.47,
+   "shout": "Golden Great Ape!"
+  },
+  "dragonball:gogeta_golden_great_ape": {
+   "into": "dragonball:gogeta_saiyan_beyond_god",
+   "mob_health": 0.41,
+   "shout": "Saiyan beyond God!"
+  },
+  "dragonball:gogeta_saiyan_beyond_god": {
+   "into": "dragonball:gogeta_super_saiyan_god_super_saiyan_blue",
+   "mob_health": 0.35,
+   "shout": "Super Saiyan God Super Saiyan (Blue)!"
+  },
+  "dragonball:gogeta_super_saiyan_god_super_saiyan_blue": {
+   "into": "dragonball:gogeta_super_saiyan_4",
+   "mob_health": 0.29,
+   "shout": "Super Saiyan 4!"
+  },
+  "dragonball:gogeta_super_saiyan_4": {
+   "into": "dragonball:gogeta_perfected_super_saiyan_blue",
+   "mob_health": 0.22,
+   "shout": "Perfected Super Saiyan Blue!"
+  },
+  "dragonball:gogeta_perfected_super_saiyan_blue": {
+   "into": "dragonball:gogeta_super_saiyan_blue_evolved",
+   "mob_health": 0.16,
+   "shout": "Super Saiyan Blue Evolved!"
+  },
+  "dragonball:gohan": {
+   "into": "dragonball:gohan_super_saiyan",
+   "mob_health": 0.79,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:gohan_super_saiyan": {
+   "into": "dragonball:gohan_unlock_potential",
+   "mob_health": 0.73,
+   "shout": "Unlock Potential!"
+  },
+  "dragonball:gohan_unlock_potential": {
+   "into": "dragonball:gohan_villainous_mode",
+   "mob_health": 0.68,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:gohan_villainous_mode": {
+   "into": "dragonball:gohan_great_ape",
+   "mob_health": 0.62,
+   "shout": "Great Ape!"
+  },
+  "dragonball:gohan_great_ape": {
+   "into": "dragonball:gohan_super_saiyan_full_power",
+   "mob_health": 0.56,
+   "shout": "Super Saiyan Full Power!"
+  },
+  "dragonball:gohan_super_saiyan_full_power": {
+   "into": "dragonball:gohan_super_saiyan_2",
+   "mob_health": 0.5,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:gohan_super_saiyan_2": {
+   "into": "dragonball:gohan_super_saiyan_3",
+   "mob_health": 0.45,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:gohan_super_saiyan_3": {
+   "into": "dragonball:gohan_super_saiyan_partial_manifestation",
+   "mob_health": 0.39,
+   "shout": "Super Saiyan/partial manifestation!"
+  },
+  "dragonball:gohan_super_saiyan_partial_manifestation": {
+   "into": "dragonball:gohan_golden_great_ape",
+   "mob_health": 0.33,
+   "shout": "Golden Great Ape!"
+  },
+  "dragonball:gohan_golden_great_ape": {
+   "into": "dragonball:gohan_ultimate_potential_unleashed",
+   "mob_health": 0.27,
+   "shout": "Ultimate (Potential Unleashed)!"
+  },
+  "dragonball:gohan_ultimate_potential_unleashed": {
+   "into": "dragonball:gohan_super_saiyan_4",
+   "mob_health": 0.22,
+   "shout": "Super Saiyan 4!"
+  },
+  "dragonball:gohan_super_saiyan_4": {
+   "into": "dragonball:gohan_beast",
+   "mob_health": 0.16,
+   "shout": "Beast!"
+  },
+  "dragonball:goku": {
+   "into": "dragonball:goku_pseudo_super_saiyan",
+   "mob_health": 0.79,
+   "shout": "Pseudo Super Saiyan!"
+  },
+  "dragonball:goku_pseudo_super_saiyan": {
+   "into": "dragonball:goku_giant_form",
+   "mob_health": 0.73,
+   "shout": "Giant Form!"
+  },
+  "dragonball:goku_giant_form": {
+   "into": "dragonball:goku_unlock_potential",
+   "mob_health": 0.68,
+   "shout": "Unlock Potential!"
+  },
+  "dragonball:goku_unlock_potential": {
+   "into": "dragonball:goku_power_abduction",
+   "mob_health": 0.62,
+   "shout": "Power Abduction!"
+  },
+  "dragonball:goku_power_abduction": {
+   "into": "dragonball:goku_power_pole_pro",
+   "mob_health": 0.56,
+   "shout": "Power Pole Pro!"
+  },
+  "dragonball:goku_power_pole_pro": {
+   "into": "dragonball:goku_fusion_dance",
+   "mob_health": 0.5,
+   "shout": "Fusion Dance!"
+  },
+  "dragonball:goku_fusion_dance": {
+   "into": "dragonball:goku_golden_great_ape",
+   "mob_health": 0.45,
+   "shout": "Golden Great Ape!"
+  },
+  "dragonball:goku_golden_great_ape": {
+   "into": "dragonball:goku_super_saiyan_god_super_saiyan_blue",
+   "mob_health": 0.39,
+   "shout": "Super Saiyan God Super Saiyan (Blue)!"
+  },
+  "dragonball:goku_super_saiyan_god_super_saiyan_blue": {
+   "into": "dragonball:goku_gokus_change",
+   "mob_health": 0.33,
+   "shout": "Goku's Change!"
+  },
+  "dragonball:goku_gokus_change": {
+   "into": "dragonball:goku_super_saiyan_blue_kaio_ken",
+   "mob_health": 0.27,
+   "shout": "Super Saiyan Blue Kaio-ken!"
+  },
+  "dragonball:goku_super_saiyan_blue_kaio_ken": {
+   "into": "dragonball:goku_ultra_instinct_sign",
+   "mob_health": 0.22,
+   "shout": "Ultra Instinct -Sign-!"
+  },
+  "dragonball:goku_ultra_instinct_sign": {
+   "into": "dragonball:goku_true_ultra_instinct",
+   "mob_health": 0.16,
+   "shout": "True Ultra Instinct!"
+  },
+  "dragonball:goku_black": {
+   "into": "dragonball:goku_black_super_saiyan",
+   "mob_health": 0.76,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:goku_black_super_saiyan": {
+   "into": "dragonball:goku_black_villainous_mode",
+   "mob_health": 0.66,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:goku_black_villainous_mode": {
+   "into": "dragonball:goku_black_saiyan_beyond_god",
+   "mob_health": 0.57,
+   "shout": "Saiyan beyond God!"
+  },
+  "dragonball:goku_black_saiyan_beyond_god": {
+   "into": "dragonball:goku_black_super_saiyan_rose",
+   "mob_health": 0.47,
+   "shout": "Super Saiyan Rosé!"
+  },
+  "dragonball:goku_black_super_saiyan_rose": {
+   "into": "dragonball:goku_black_ultimate_potential_unleashed",
+   "mob_health": 0.38,
+   "shout": "Ultimate (Potential Unleashed)!"
+  },
+  "dragonball:goku_black_ultimate_potential_unleashed": {
+   "into": "dragonball:goku_black_potara_fusion",
+   "mob_health": 0.29,
+   "shout": "Potara Fusion!"
+  },
+  "dragonball:goku_black_potara_fusion": {
+   "into": "dragonball:goku_black_ultra_supervillain",
+   "mob_health": 0.19,
+   "shout": "Ultra Supervillain!"
+  },
+  "dragonball:goku_jr": {
+   "into": "dragonball:goku_jr_super_saiyan",
+   "mob_health": 0.6,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:goku_jr_super_saiyan": {
+   "into": "dragonball:goku_jr_super_saiyan_partial_manifestation",
+   "mob_health": 0.35,
+   "shout": "Super Saiyan/partial manifestation!"
+  },
+  "dragonball:gomah": {
+   "into": "dragonball:gomah_giant_form",
+   "mob_health": 0.6,
+   "shout": "Giant Form!"
+  },
+  "dragonball:gomah_giant_form": {
+   "into": "dragonball:gomah_super_giant_form",
+   "mob_health": 0.35,
+   "shout": "Super Giant-Form!"
+  },
+  "dragonball:goten": {
+   "into": "dragonball:goten_super_saiyan",
+   "mob_health": 0.7,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:goten_super_saiyan": {
+   "into": "dragonball:goten_villainous_mode",
+   "mob_health": 0.55,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:goten_villainous_mode": {
+   "into": "dragonball:goten_super_saiyan_full_power",
+   "mob_health": 0.4,
+   "shout": "Super Saiyan Full Power!"
+  },
+  "dragonball:goten_super_saiyan_full_power": {
+   "into": "dragonball:goten_fusion_dance",
+   "mob_health": 0.25,
+   "shout": "Fusion Dance!"
+  },
+  "dragonball:gotenks": {
+   "into": "dragonball:gotenks_super_saiyan",
+   "mob_health": 0.76,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:gotenks_super_saiyan": {
+   "into": "dragonball:gotenks_villainous_mode",
+   "mob_health": 0.66,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:gotenks_villainous_mode": {
+   "into": "dragonball:gotenks_super_saiyan_full_power",
+   "mob_health": 0.57,
+   "shout": "Super Saiyan Full Power!"
+  },
+  "dragonball:gotenks_super_saiyan_full_power": {
+   "into": "dragonball:gotenks_hi_tension",
+   "mob_health": 0.47,
+   "shout": "Hi-Tension!"
+  },
+  "dragonball:gotenks_hi_tension": {
+   "into": "dragonball:gotenks_super_saiyan_2",
+   "mob_health": 0.38,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:gotenks_super_saiyan_2": {
+   "into": "dragonball:gotenks_super_saiyan_3",
+   "mob_health": 0.29,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:gotenks_super_saiyan_3": {
+   "into": "dragonball:gotenks_super_saiyan_partial_manifestation",
+   "mob_health": 0.19,
+   "shout": "Super Saiyan/partial manifestation!"
+  },
+  "dragonball:grand_elder_guru": {
+   "into": "dragonball:grand_elder_guru_drawing_out_dormant_power",
+   "mob_health": 0.47,
+   "shout": "Drawing out Dormant Power!"
+  },
+  "dragonball:granolah": {
+   "into": "dragonball:granolah_unlock_potential",
+   "mob_health": 0.6,
+   "shout": "Unlock Potential!"
+  },
+  "dragonball:granolah_unlock_potential": {
+   "into": "dragonball:granolah_pure_progress",
+   "mob_health": 0.35,
+   "shout": "Pure Progress!"
+  },
+  "dragonball:gravy": {
+   "into": "dragonball:gravy_transcended",
+   "mob_health": 0.6,
+   "shout": "Transcended!"
+  },
+  "dragonball:gravy_transcended": {
+   "into": "dragonball:gravy_demon_god",
+   "mob_health": 0.35,
+   "shout": "Demon God!"
+  },
+  "dragonball:guldo": {
+   "into": "dragonball:guldo_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:hatchiyack": {
+   "into": "dragonball:hatchiyack_giant_form",
+   "mob_health": 0.7,
+   "shout": "Giant Form!"
+  },
+  "dragonball:hatchiyack_giant_form": {
+   "into": "dragonball:hatchiyack_king_of_destruction",
+   "mob_health": 0.55,
+   "shout": "King of Destruction!"
+  },
+  "dragonball:hatchiyack_king_of_destruction": {
+   "into": "dragonball:hatchiyack_strongest_form_2",
+   "mob_health": 0.4,
+   "shout": "Strongest Form 2!"
+  },
+  "dragonball:hatchiyack_strongest_form_2": {
+   "into": "dragonball:hatchiyack_transcended",
+   "mob_health": 0.25,
+   "shout": "Transcended!"
+  },
+  "dragonball:haze_shenron": {
+   "into": "dragonball:haze_shenron_shadow_dragon",
+   "mob_health": 0.47,
+   "shout": "Shadow Dragon!"
+  },
+  "dragonball:hearts": {
+   "into": "dragonball:hearts_ultimate_form_universe_seed",
+   "mob_health": 0.47,
+   "shout": "Ultimate Form (Universe Seed)!"
+  },
+  "dragonball:hell_fighter_17": {
+   "into": "dragonball:hell_fighter_17_villainous_mode",
+   "mob_health": 0.6,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:hell_fighter_17_villainous_mode": {
+   "into": "dragonball:hell_fighter_17_hi_tension",
+   "mob_health": 0.35,
+   "shout": "Hi-Tension!"
+  },
+  "dragonball:hirudegarn": {
+   "into": "dragonball:hirudegarn_king_of_destruction",
+   "mob_health": 0.6,
+   "shout": "King of Destruction!"
+  },
+  "dragonball:hirudegarn_king_of_destruction": {
+   "into": "dragonball:hirudegarn_transcended",
+   "mob_health": 0.35,
+   "shout": "Transcended!"
+  },
+  "dragonball:hit": {
+   "into": "dragonball:hit_villainous_mode",
+   "mob_health": 0.6,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:hit_villainous_mode": {
+   "into": "dragonball:hit_pure_progress",
+   "mob_health": 0.35,
+   "shout": "Pure Progress!"
+  },
+  "dragonball:infinite_zamasu": {
+   "into": "dragonball:infinite_zamasu_super_saiyan_rose",
+   "mob_health": 0.47,
+   "shout": "Super Saiyan Rosé!"
+  },
+  "dragonball:innocent_buu": {
+   "into": "dragonball:innocent_buu_villainous_mode",
+   "mob_health": 0.6,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:innocent_buu_villainous_mode": {
+   "into": "dragonball:innocent_buu_transcended",
+   "mob_health": 0.35,
+   "shout": "Transcended!"
+  },
+  "dragonball:janemba": {
+   "into": "dragonball:janemba_villainous_mode",
+   "mob_health": 0.77,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:janemba_villainous_mode": {
+   "into": "dragonball:janemba_super_saiyan_2",
+   "mob_health": 0.68,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:janemba_super_saiyan_2": {
+   "into": "dragonball:janemba_supervillain",
+   "mob_health": 0.6,
+   "shout": "Supervillain!"
+  },
+  "dragonball:janemba_supervillain": {
+   "into": "dragonball:janemba_shapeshifting",
+   "mob_health": 0.52,
+   "shout": "Shapeshifting!"
+  },
+  "dragonball:janemba_shapeshifting": {
+   "into": "dragonball:janemba_king_of_destruction",
+   "mob_health": 0.43,
+   "shout": "King of Destruction!"
+  },
+  "dragonball:janemba_king_of_destruction": {
+   "into": "dragonball:janemba_legendary_super_saiyan",
+   "mob_health": 0.35,
+   "shout": "Legendary Super Saiyan!"
+  },
+  "dragonball:janemba_legendary_super_saiyan": {
+   "into": "dragonball:janemba_strongest_form_2",
+   "mob_health": 0.27,
+   "shout": "Strongest Form 2!"
+  },
+  "dragonball:janemba_strongest_form_2": {
+   "into": "dragonball:janemba_transcended",
+   "mob_health": 0.18,
+   "shout": "Transcended!"
+  },
+  "dragonball:janembas_majin_vegeta": {
+   "into": "dragonball:janembas_majin_vegeta_super_saiyan_2",
+   "mob_health": 0.47,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:jeice": {
+   "into": "dragonball:jeice_villainous_mode",
+   "mob_health": 0.6,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:jeice_villainous_mode": {
+   "into": "dragonball:jeice_dark_ki",
+   "mob_health": 0.35,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:jiren": {
+   "into": "dragonball:jiren_villainous_mode",
+   "mob_health": 0.7,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:jiren_villainous_mode": {
+   "into": "dragonball:jiren_pure_progress",
+   "mob_health": 0.55,
+   "shout": "Pure Progress!"
+  },
+  "dragonball:jiren_pure_progress": {
+   "into": "dragonball:jiren_ultra_supervillain",
+   "mob_health": 0.4,
+   "shout": "Ultra Supervillain!"
+  },
+  "dragonball:jiren_ultra_supervillain": {
+   "into": "dragonball:jiren_super_full_power",
+   "mob_health": 0.25,
+   "shout": "Super Full Power!"
+  },
+  "dragonball:july": {
+   "into": "dragonball:july_shapeshifting",
+   "mob_health": 0.47,
+   "shout": "Shapeshifting!"
+  },
+  "dragonball:kagyu": {
+   "into": "dragonball:kagyu_red_eyed_namekian_form",
+   "mob_health": 0.6,
+   "shout": "Red-eyed Namekian form!"
+  },
+  "dragonball:kagyu_red_eyed_namekian_form": {
+   "into": "dragonball:kagyu_ultra_instinct_sign",
+   "mob_health": 0.35,
+   "shout": "Ultra Instinct -Sign-!"
+  },
+  "dragonball:kakunsa": {
+   "into": "dragonball:kakunsa_formation",
+   "mob_health": 0.47,
+   "shout": "Formation!"
+  },
+  "dragonball:kale": {
+   "into": "dragonball:kale_super_saiyan",
+   "mob_health": 0.78,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:kale_super_saiyan": {
+   "into": "dragonball:kale_dark_ki",
+   "mob_health": 0.71,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:kale_dark_ki": {
+   "into": "dragonball:kale_powerhouse",
+   "mob_health": 0.65,
+   "shout": "Powerhouse!"
+  },
+  "dragonball:kale_powerhouse": {
+   "into": "dragonball:kale_rampaging",
+   "mob_health": 0.58,
+   "shout": "Rampaging!"
+  },
+  "dragonball:kale_rampaging": {
+   "into": "dragonball:kale_super_saiyan_2",
+   "mob_health": 0.51,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:kale_super_saiyan_2": {
+   "into": "dragonball:kale_super_saiyan_c_type",
+   "mob_health": 0.44,
+   "shout": "Super Saiyan C-type!"
+  },
+  "dragonball:kale_super_saiyan_c_type": {
+   "into": "dragonball:kale_legendary_super_saiyan",
+   "mob_health": 0.37,
+   "shout": "Legendary Super Saiyan!"
+  },
+  "dragonball:kale_legendary_super_saiyan": {
+   "into": "dragonball:kale_legendary_super_saiyan_2",
+   "mob_health": 0.3,
+   "shout": "Legendary Super Saiyan 2!"
+  },
+  "dragonball:kale_legendary_super_saiyan_2": {
+   "into": "dragonball:kale_potara_fusion",
+   "mob_health": 0.24,
+   "shout": "Potara Fusion!"
+  },
+  "dragonball:kale_potara_fusion": {
+   "into": "dragonball:kale_true_legendary_super_saiyan",
+   "mob_health": 0.17,
+   "shout": "True Legendary Super Saiyan!"
+  },
+  "dragonball:kallohan": {
+   "into": "dragonball:kallohan_super_namekian",
+   "mob_health": 0.47,
+   "shout": "Super Namekian!"
+  },
+  "dragonball:kami": {
+   "into": "dragonball:kami_super_namekian",
+   "mob_health": 0.47,
+   "shout": "Super Namekian!"
+  },
+  "dragonball:kamin": {
+   "into": "dragonball:kamin_tuffleization",
+   "mob_health": 0.47,
+   "shout": "Tuffleization!"
+  },
+  "dragonball:kamioren": {
+   "into": "dragonball:kamioren_ultimate_form_universe_seed",
+   "mob_health": 0.47,
+   "shout": "Ultimate Form (Universe Seed)!"
+  },
+  "dragonball:karoly": {
+   "into": "dragonball:karoly_super_saiyan",
+   "mob_health": 0.6,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:karoly_super_saiyan": {
+   "into": "dragonball:karoly_legendary_super_saiyan",
+   "mob_health": 0.35,
+   "shout": "Legendary Super Saiyan!"
+  },
+  "dragonball:karoly_black": {
+   "into": "dragonball:karoly_black_super_saiyan",
+   "mob_health": 0.66,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:karoly_black_super_saiyan": {
+   "into": "dragonball:karoly_black_legendary_super_saiyan",
+   "mob_health": 0.47,
+   "shout": "Legendary Super Saiyan!"
+  },
+  "dragonball:karoly_black_legendary_super_saiyan": {
+   "into": "dragonball:karoly_black_super_saiyan_rose",
+   "mob_health": 0.29,
+   "shout": "Super Saiyan Rosé!"
+  },
+  "dragonball:kefla": {
+   "into": "dragonball:kefla_super_saiyan",
+   "mob_health": 0.74,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:kefla_super_saiyan": {
+   "into": "dragonball:kefla_villainous_mode",
+   "mob_health": 0.64,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:kefla_villainous_mode": {
+   "into": "dragonball:kefla_super_saiyan_2",
+   "mob_health": 0.53,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:kefla_super_saiyan_2": {
+   "into": "dragonball:kefla_legendary_super_saiyan",
+   "mob_health": 0.42,
+   "shout": "Legendary Super Saiyan!"
+  },
+  "dragonball:kefla_legendary_super_saiyan": {
+   "into": "dragonball:kefla_legendary_super_saiyan_2",
+   "mob_health": 0.31,
+   "shout": "Legendary Super Saiyan 2!"
+  },
+  "dragonball:kefla_legendary_super_saiyan_2": {
+   "into": "dragonball:kefla_true_legendary_super_saiyan",
+   "mob_health": 0.21,
+   "shout": "True Legendary Super Saiyan!"
+  },
+  "dragonball:kibicollo_kai": {
+   "into": "dragonball:kibicollo_kai_super_namekian",
+   "mob_health": 0.47,
+   "shout": "Super Namekian!"
+  },
+  "dragonball:kibito": {
+   "into": "dragonball:kibito_potara_fusion",
+   "mob_health": 0.47,
+   "shout": "Potara Fusion!"
+  },
+  "dragonball:kid_buu": {
+   "into": "dragonball:kid_buu_giant_form",
+   "mob_health": 0.72,
+   "shout": "Giant Form!"
+  },
+  "dragonball:kid_buu_giant_form": {
+   "into": "dragonball:kid_buu_villainous_mode",
+   "mob_health": 0.6,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:kid_buu_villainous_mode": {
+   "into": "dragonball:kid_buu_dark_ki",
+   "mob_health": 0.47,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:kid_buu_dark_ki": {
+   "into": "dragonball:kid_buu_hi_tension",
+   "mob_health": 0.35,
+   "shout": "Hi-Tension!"
+  },
+  "dragonball:kid_buu_hi_tension": {
+   "into": "dragonball:kid_buu_supervillain",
+   "mob_health": 0.22,
+   "shout": "Supervillain!"
+  },
+  "dragonball:king_cold": {
+   "into": "dragonball:king_cold_fourth_transformation",
+   "mob_health": 0.47,
+   "shout": "Fourth Transformation!"
+  },
+  "dragonball:king_furry": {
+   "into": "dragonball:king_furry_animorphaline",
+   "mob_health": 0.47,
+   "shout": "Animorphaline!"
+  },
+  "dragonball:king_piccolo": {
+   "into": "dragonball:king_piccolo_unlock_potential",
+   "mob_health": 0.66,
+   "shout": "Unlock Potential!"
+  },
+  "dragonball:king_piccolo_unlock_potential": {
+   "into": "dragonball:king_piccolo_great_namekian",
+   "mob_health": 0.47,
+   "shout": "Great Namekian!"
+  },
+  "dragonball:king_piccolo_great_namekian": {
+   "into": "dragonball:king_piccolo_super_namekian",
+   "mob_health": 0.29,
+   "shout": "Super Namekian!"
+  },
+  "dragonball:kogu": {
+   "into": "dragonball:kogu_dark_ki",
+   "mob_health": 0.6,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:kogu_dark_ki": {
+   "into": "dragonball:kogu_full_power_hera_clan",
+   "mob_health": 0.35,
+   "shout": "Full Power (Hera Clan)!"
+  },
+  "dragonball:krillin": {
+   "into": "dragonball:krillin_kaio_ken",
+   "mob_health": 0.72,
+   "shout": "Kaio-ken!"
+  },
+  "dragonball:krillin_kaio_ken": {
+   "into": "dragonball:krillin_unlock_potential",
+   "mob_health": 0.6,
+   "shout": "Unlock Potential!"
+  },
+  "dragonball:krillin_unlock_potential": {
+   "into": "dragonball:krillin_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:krillin_villainous_mode": {
+   "into": "dragonball:krillin_selflessness_state",
+   "mob_health": 0.35,
+   "shout": "Selflessness State!"
+  },
+  "dragonball:krillin_selflessness_state": {
+   "into": "dragonball:krillin_fusion_dance",
+   "mob_health": 0.22,
+   "shout": "Fusion Dance!"
+  },
+  "dragonball:kuriza": {
+   "into": "dragonball:kuriza_second_form",
+   "mob_health": 0.47,
+   "shout": "Second Form!"
+  },
+  "dragonball:lakasei": {
+   "into": "dragonball:lakasei_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:lord_piccolo_dragonball_evolution": {
+   "into": "dragonball:lord_piccolo_dragonball_evolution_super_namekian",
+   "mob_health": 0.47,
+   "shout": "Super Namekian!"
+  },
+  "dragonball:lord_slug": {
+   "into": "dragonball:lord_slug_villainous_mode",
+   "mob_health": 0.74,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:lord_slug_villainous_mode": {
+   "into": "dragonball:lord_slug_dark_ki",
+   "mob_health": 0.64,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:lord_slug_dark_ki": {
+   "into": "dragonball:lord_slug_hi_tension",
+   "mob_health": 0.53,
+   "shout": "Hi-Tension!"
+  },
+  "dragonball:lord_slug_hi_tension": {
+   "into": "dragonball:lord_slug_great_namekian",
+   "mob_health": 0.42,
+   "shout": "Great Namekian!"
+  },
+  "dragonball:lord_slug_great_namekian": {
+   "into": "dragonball:lord_slug_super_namekian",
+   "mob_health": 0.31,
+   "shout": "Super Namekian!"
+  },
+  "dragonball:lord_slug_super_namekian": {
+   "into": "dragonball:lord_slug_transcended",
+   "mob_health": 0.21,
+   "shout": "Transcended!"
+  },
+  "dragonball:lord_yao": {
+   "into": "dragonball:lord_yao_shapeshifting",
+   "mob_health": 0.47,
+   "shout": "Shapeshifting!"
+  },
+  "dragonball:mai_dragonball_evolution": {
+   "into": "dragonball:mai_dragonball_evolution_shapeshifting",
+   "mob_health": 0.47,
+   "shout": "Shapeshifting!"
+  },
+  "dragonball:maji_kayo": {
+   "into": "dragonball:maji_kayo_giant_form",
+   "mob_health": 0.6,
+   "shout": "Giant Form!"
+  },
+  "dragonball:maji_kayo_giant_form": {
+   "into": "dragonball:maji_kayo_body_manipulation",
+   "mob_health": 0.35,
+   "shout": "Body Manipulation!"
+  },
+  "dragonball:majin_duu": {
+   "into": "dragonball:majin_duu_body_manipulation",
+   "mob_health": 0.47,
+   "shout": "Body Manipulation!"
+  },
+  "dragonball:majin_ozotto": {
+   "into": "dragonball:majin_ozotto_super_saiyan",
+   "mob_health": 0.74,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:majin_ozotto_super_saiyan": {
+   "into": "dragonball:majin_ozotto_super_saiyan_2",
+   "mob_health": 0.64,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:majin_ozotto_super_saiyan_2": {
+   "into": "dragonball:majin_ozotto_evil_saiyan",
+   "mob_health": 0.53,
+   "shout": "Evil Saiyan!"
+  },
+  "dragonball:majin_ozotto_evil_saiyan": {
+   "into": "dragonball:majin_ozotto_full_power_hera_clan",
+   "mob_health": 0.42,
+   "shout": "Full Power (Hera Clan)!"
+  },
+  "dragonball:majin_ozotto_full_power_hera_clan": {
+   "into": "dragonball:majin_ozotto_shapeshifting",
+   "mob_health": 0.31,
+   "shout": "Shapeshifting!"
+  },
+  "dragonball:majin_ozotto_shapeshifting": {
+   "into": "dragonball:majin_ozotto_strongest_form_2",
+   "mob_health": 0.21,
+   "shout": "Strongest Form 2!"
+  },
+  "dragonball:mamba": {
+   "into": "dragonball:mamba_shapeshifting",
+   "mob_health": 0.47,
+   "shout": "Shapeshifting!"
+  },
+  "dragonball:master_roshi": {
+   "into": "dragonball:master_roshi_max_power",
+   "mob_health": 0.47,
+   "shout": "Max Power!"
+  },
+  "dragonball:mecha_goku": {
+   "into": "dragonball:mecha_goku_metal_super_saiyan",
+   "mob_health": 0.47,
+   "shout": "Metal Super Saiyan!"
+  },
+  "dragonball:mechikabura": {
+   "into": "dragonball:mechikabura_dark_king",
+   "mob_health": 0.66,
+   "shout": "Dark King!"
+  },
+  "dragonball:mechikabura_dark_king": {
+   "into": "dragonball:mechikabura_demon_god",
+   "mob_health": 0.47,
+   "shout": "Demon God!"
+  },
+  "dragonball:mechikabura_demon_god": {
+   "into": "dragonball:mechikabura_time_power_unleashed",
+   "mob_health": 0.29,
+   "shout": "Time Power Unleashed!"
+  },
+  "dragonball:medamatcha": {
+   "into": "dragonball:medamatcha_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:meta_cooler": {
+   "into": "dragonball:meta_cooler_rampaging",
+   "mob_health": 0.72,
+   "shout": "Rampaging!"
+  },
+  "dragonball:meta_cooler_rampaging": {
+   "into": "dragonball:meta_cooler_fourth_transformation",
+   "mob_health": 0.6,
+   "shout": "Fourth Transformation!"
+  },
+  "dragonball:meta_cooler_fourth_transformation": {
+   "into": "dragonball:meta_cooler_supervillain",
+   "mob_health": 0.47,
+   "shout": "Supervillain!"
+  },
+  "dragonball:meta_cooler_supervillain": {
+   "into": "dragonball:meta_cooler_golden_frieza",
+   "mob_health": 0.35,
+   "shout": "Golden Frieza!"
+  },
+  "dragonball:meta_cooler_golden_frieza": {
+   "into": "dragonball:meta_cooler_transcended",
+   "mob_health": 0.22,
+   "shout": "Transcended!"
+  },
+  "dragonball:meta_cooler_core": {
+   "into": "dragonball:meta_cooler_core_body_manipulation",
+   "mob_health": 0.47,
+   "shout": "Body Manipulation!"
+  },
+  "dragonball:mira": {
+   "into": "dragonball:mira_super_saiyan",
+   "mob_health": 0.7,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:mira_super_saiyan": {
+   "into": "dragonball:mira_rampaging",
+   "mob_health": 0.55,
+   "shout": "Rampaging!"
+  },
+  "dragonball:mira_rampaging": {
+   "into": "dragonball:mira_supervillain",
+   "mob_health": 0.4,
+   "shout": "Supervillain!"
+  },
+  "dragonball:mira_supervillain": {
+   "into": "dragonball:mira_xeno_evolution",
+   "mob_health": 0.25,
+   "shout": "Xeno-Evolution!"
+  },
+  "dragonball:monna": {
+   "into": "dragonball:monna_giant_ball",
+   "mob_health": 0.47,
+   "shout": "Giant Ball!"
+  },
+  "dragonball:moro": {
+   "into": "dragonball:moro_body_manipulation",
+   "mob_health": 0.6,
+   "shout": "Body Manipulation!"
+  },
+  "dragonball:moro_body_manipulation": {
+   "into": "dragonball:moro_perfected_ultra_instinct",
+   "mob_health": 0.35,
+   "shout": "Perfected Ultra Instinct!"
+  },
+  "dragonball:mr_satan": {
+   "into": "dragonball:mr_satan_villainous_mode",
+   "mob_health": 0.66,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:mr_satan_villainous_mode": {
+   "into": "dragonball:mr_satan_hi_tension",
+   "mob_health": 0.47,
+   "shout": "Hi-Tension!"
+  },
+  "dragonball:mr_satan_hi_tension": {
+   "into": "dragonball:mr_satan_potara_fusion",
+   "mob_health": 0.29,
+   "shout": "Potara Fusion!"
+  },
+  "dragonball:nail": {
+   "into": "dragonball:nail_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:namekian_in_black": {
+   "into": "dragonball:namekian_in_black_dark_dragon_ball_enhancement",
+   "mob_health": 0.47,
+   "shout": "Dark Dragon Ball Enhancement!"
+  },
+  "dragonball:nameless_namekian": {
+   "into": "dragonball:nameless_namekian_unlock_potential",
+   "mob_health": 0.6,
+   "shout": "Unlock Potential!"
+  },
+  "dragonball:nameless_namekian_unlock_potential": {
+   "into": "dragonball:nameless_namekian_super_namekian",
+   "mob_health": 0.35,
+   "shout": "Super Namekian!"
+  },
+  "dragonball:nappa": {
+   "into": "dragonball:nappa_super_saiyan",
+   "mob_health": 0.66,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:nappa_super_saiyan": {
+   "into": "dragonball:nappa_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:nappa_villainous_mode": {
+   "into": "dragonball:nappa_super_saiyan_3",
+   "mob_health": 0.29,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:naturon_shenron": {
+   "into": "dragonball:naturon_shenron_shadow_dragon",
+   "mob_health": 0.47,
+   "shout": "Shadow Dragon!"
+  },
+  "dragonball:neko_majin_z": {
+   "into": "dragonball:neko_majin_z_second_form",
+   "mob_health": 0.47,
+   "shout": "Second Form!"
+  },
+  "dragonball:neva": {
+   "into": "dragonball:neva_red_eyed_namekian_form",
+   "mob_health": 0.6,
+   "shout": "Red-eyed Namekian form!"
+  },
+  "dragonball:neva_red_eyed_namekian_form": {
+   "into": "dragonball:neva_drawing_out_dormant_power",
+   "mob_health": 0.35,
+   "shout": "Drawing out Dormant Power!"
+  },
+  "dragonball:new_cell": {
+   "into": "dragonball:new_cell_imperfect_form",
+   "mob_health": 0.6,
+   "shout": "Imperfect Form!"
+  },
+  "dragonball:new_cell_imperfect_form": {
+   "into": "dragonball:new_cell_super_saiyan_2",
+   "mob_health": 0.35,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:nicky": {
+   "into": "dragonball:nicky_giant_form_serpent_demon_clan",
+   "mob_health": 0.47,
+   "shout": "Giant Form (Serpent Demon Clan)!"
+  },
+  "dragonball:nico": {
+   "into": "dragonball:nico_ultra_instinct_sign",
+   "mob_health": 0.47,
+   "shout": "Ultra Instinct -Sign-!"
+  },
+  "dragonball:nim": {
+   "into": "dragonball:nim_ultra_instinct_sign",
+   "mob_health": 0.47,
+   "shout": "Ultra Instinct -Sign-!"
+  },
+  "dragonball:note": {
+   "into": "dragonball:note_super_saiyan",
+   "mob_health": 0.72,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:note_super_saiyan": {
+   "into": "dragonball:note_super_saiyan_3",
+   "mob_health": 0.6,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:note_super_saiyan_3": {
+   "into": "dragonball:note_super_saiyan_4",
+   "mob_health": 0.47,
+   "shout": "Super Saiyan 4!"
+  },
+  "dragonball:note_super_saiyan_4": {
+   "into": "dragonball:note_ultra_instinct_sign",
+   "mob_health": 0.35,
+   "shout": "Ultra Instinct -Sign-!"
+  },
+  "dragonball:note_ultra_instinct_sign": {
+   "into": "dragonball:note_super_full_power_saiyan_4_limit_breaker",
+   "mob_health": 0.22,
+   "shout": "Super Full Power Saiyan 4 Limit Breaker!"
+  },
+  "dragonball:nuova_shenron": {
+   "into": "dragonball:nuova_shenron_villainous_mode",
+   "mob_health": 0.6,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:nuova_shenron_villainous_mode": {
+   "into": "dragonball:nuova_shenron_shadow_dragon",
+   "mob_health": 0.35,
+   "shout": "Shadow Dragon!"
+  },
+  "dragonball:oceanus_shenron": {
+   "into": "dragonball:oceanus_shenron_shadow_dragon",
+   "mob_health": 0.6,
+   "shout": "Shadow Dragon!"
+  },
+  "dragonball:oceanus_shenron_shadow_dragon": {
+   "into": "dragonball:oceanus_shenron_shapeshifting",
+   "mob_health": 0.35,
+   "shout": "Shapeshifting!"
+  },
+  "dragonball:old_kai": {
+   "into": "dragonball:old_kai_drawing_out_dormant_power",
+   "mob_health": 0.47,
+   "shout": "Drawing out Dormant Power!"
+  },
+  "dragonball:old_witch": {
+   "into": "dragonball:old_witch_drawing_out_dormant_power",
+   "mob_health": 0.6,
+   "shout": "Drawing out Dormant Power!"
+  },
+  "dragonball:old_witch_drawing_out_dormant_power": {
+   "into": "dragonball:old_witch_potara_fusion",
+   "mob_health": 0.35,
+   "shout": "Potara Fusion!"
+  },
+  "dragonball:onio": {
+   "into": "dragonball:onio_super_saiyan",
+   "mob_health": 0.47,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:oolong": {
+   "into": "dragonball:oolong_shapeshifting",
+   "mob_health": 0.47,
+   "shout": "Shapeshifting!"
+  },
+  "dragonball:oren": {
+   "into": "dragonball:oren_tuffleization",
+   "mob_health": 0.6,
+   "shout": "Tuffleization!"
+  },
+  "dragonball:oren_tuffleization": {
+   "into": "dragonball:oren_strongest_form_1",
+   "mob_health": 0.35,
+   "shout": "Strongest Form 1!"
+  },
+  "dragonball:orlen": {
+   "into": "dragonball:orlen_dark_ki",
+   "mob_health": 0.47,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:pan": {
+   "into": "dragonball:pan_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:paragus_dbs": {
+   "into": "dragonball:paragus_dbs_dark_ki",
+   "mob_health": 0.47,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:piano": {
+   "into": "dragonball:piano_shapeshifting",
+   "mob_health": 0.47,
+   "shout": "Shapeshifting!"
+  },
+  "dragonball:piccolo": {
+   "into": "dragonball:piccolo_unlock_potential",
+   "mob_health": 0.78,
+   "shout": "Unlock Potential!"
+  },
+  "dragonball:piccolo_unlock_potential": {
+   "into": "dragonball:piccolo_villainous_mode",
+   "mob_health": 0.71,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:piccolo_villainous_mode": {
+   "into": "dragonball:piccolo_giant_form_serpent_demon_clan",
+   "mob_health": 0.65,
+   "shout": "Giant Form (Serpent Demon Clan)!"
+  },
+  "dragonball:piccolo_giant_form_serpent_demon_clan": {
+   "into": "dragonball:piccolo_great_namekian",
+   "mob_health": 0.58,
+   "shout": "Great Namekian!"
+  },
+  "dragonball:piccolo_great_namekian": {
+   "into": "dragonball:piccolo_super_namekian",
+   "mob_health": 0.51,
+   "shout": "Super Namekian!"
+  },
+  "dragonball:piccolo_super_namekian": {
+   "into": "dragonball:piccolo_drawing_out_dormant_power",
+   "mob_health": 0.44,
+   "shout": "Drawing out Dormant Power!"
+  },
+  "dragonball:piccolo_drawing_out_dormant_power": {
+   "into": "dragonball:piccolo_fusion_dance",
+   "mob_health": 0.37,
+   "shout": "Fusion Dance!"
+  },
+  "dragonball:piccolo_fusion_dance": {
+   "into": "dragonball:piccolo_ultimate_potential_unleashed",
+   "mob_health": 0.3,
+   "shout": "Ultimate (Potential Unleashed)!"
+  },
+  "dragonball:piccolo_ultimate_potential_unleashed": {
+   "into": "dragonball:piccolo_super_giant_form",
+   "mob_health": 0.24,
+   "shout": "Super Giant-Form!"
+  },
+  "dragonball:piccolo_super_giant_form": {
+   "into": "dragonball:piccolo_orange_piccolo",
+   "mob_health": 0.17,
+   "shout": "Orange Piccolo!"
+  },
+  "dragonball:picohan": {
+   "into": "dragonball:picohan_super_namekian",
+   "mob_health": 0.47,
+   "shout": "Super Namekian!"
+  },
+  "dragonball:pikkon": {
+   "into": "dragonball:pikkon_hi_tension",
+   "mob_health": 0.47,
+   "shout": "Hi-Tension!"
+  },
+  "dragonball:pilina": {
+   "into": "dragonball:pilina_super_namekian",
+   "mob_health": 0.47,
+   "shout": "Super Namekian!"
+  },
+  "dragonball:pingyao": {
+   "into": "dragonball:pingyao_shapeshifting",
+   "mob_health": 0.47,
+   "shout": "Shapeshifting!"
+  },
+  "dragonball:pinich": {
+   "into": "dragonball:pinich_super_saiyan",
+   "mob_health": 0.6,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:pinich_super_saiyan": {
+   "into": "dragonball:pinich_five_way_fusion",
+   "mob_health": 0.35,
+   "shout": "Five-Way Fusion!"
+  },
+  "dragonball:planet_namek_savior": {
+   "into": "dragonball:planet_namek_savior_super_namekian",
+   "mob_health": 0.47,
+   "shout": "Super Namekian!"
+  },
+  "dragonball:player_character_xenoverse_3": {
+   "into": "dragonball:player_character_xenoverse_3_kaio_ken",
+   "mob_health": 0.72,
+   "shout": "Kaio-ken!"
+  },
+  "dragonball:player_character_xenoverse_3_kaio_ken": {
+   "into": "dragonball:player_character_xenoverse_3_second_form",
+   "mob_health": 0.6,
+   "shout": "Second Form!"
+  },
+  "dragonball:player_character_xenoverse_3_second_form": {
+   "into": "dragonball:player_character_xenoverse_3_super_saiyan_3",
+   "mob_health": 0.47,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:player_character_xenoverse_3_super_saiyan_3": {
+   "into": "dragonball:player_character_xenoverse_3_super_kaio_ken",
+   "mob_health": 0.35,
+   "shout": "Super Kaio-ken!"
+  },
+  "dragonball:player_character_xenoverse_3_super_kaio_ken": {
+   "into": "dragonball:player_character_xenoverse_3_ultimate_potential_unleashed",
+   "mob_health": 0.22,
+   "shout": "Ultimate (Potential Unleashed)!"
+  },
+  "dragonball:porunga": {
+   "into": "dragonball:porunga_drawing_out_dormant_power",
+   "mob_health": 0.47,
+   "shout": "Drawing out Dormant Power!"
+  },
+  "dragonball:prilin": {
+   "into": "dragonball:prilin_super_namekian",
+   "mob_health": 0.47,
+   "shout": "Super Namekian!"
+  },
+  "dragonball:puar": {
+   "into": "dragonball:puar_shapeshifting",
+   "mob_health": 0.47,
+   "shout": "Shapeshifting!"
+  },
+  "dragonball:pui_pui": {
+   "into": "dragonball:pui_pui_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:putine": {
+   "into": "dragonball:putine_dark_evolution",
+   "mob_health": 0.66,
+   "shout": "Dark Evolution!"
+  },
+  "dragonball:putine_dark_evolution": {
+   "into": "dragonball:putine_transcended",
+   "mob_health": 0.47,
+   "shout": "Transcended!"
+  },
+  "dragonball:putine_transcended": {
+   "into": "dragonball:putine_demon_god",
+   "mob_health": 0.29,
+   "shout": "Demon God!"
+  },
+  "dragonball:pybara": {
+   "into": "dragonball:pybara_giant_form",
+   "mob_health": 0.47,
+   "shout": "Giant Form!"
+  },
+  "dragonball:rabanra": {
+   "into": "dragonball:rabanra_formation",
+   "mob_health": 0.47,
+   "shout": "Formation!"
+  },
+  "dragonball:raditz": {
+   "into": "dragonball:raditz_super_saiyan",
+   "mob_health": 0.7,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:raditz_super_saiyan": {
+   "into": "dragonball:raditz_villainous_mode",
+   "mob_health": 0.55,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:raditz_villainous_mode": {
+   "into": "dragonball:raditz_dark_ki",
+   "mob_health": 0.4,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:raditz_dark_ki": {
+   "into": "dragonball:raditz_super_saiyan_3",
+   "mob_health": 0.25,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:rage_shenron": {
+   "into": "dragonball:rage_shenron_shadow_dragon",
+   "mob_health": 0.47,
+   "shout": "Shadow Dragon!"
+  },
+  "dragonball:rasin": {
+   "into": "dragonball:rasin_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:raspberry": {
+   "into": "dragonball:raspberry_villainous_mode",
+   "mob_health": 0.6,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:raspberry_villainous_mode": {
+   "into": "dragonball:raspberry_dark_ki",
+   "mob_health": 0.35,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:recoome": {
+   "into": "dragonball:recoome_giant_form",
+   "mob_health": 0.6,
+   "shout": "Giant Form!"
+  },
+  "dragonball:recoome_giant_form": {
+   "into": "dragonball:recoome_villainous_mode",
+   "mob_health": 0.35,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:rezok": {
+   "into": "dragonball:rezok_second_form",
+   "mob_health": 0.6,
+   "shout": "Second Form!"
+  },
+  "dragonball:rezok_second_form": {
+   "into": "dragonball:rezok_ultra_instinct_sign",
+   "mob_health": 0.35,
+   "shout": "Ultra Instinct -Sign-!"
+  },
+  "dragonball:ribrianne": {
+   "into": "dragonball:ribrianne_giant_form",
+   "mob_health": 0.7,
+   "shout": "Giant Form!"
+  },
+  "dragonball:ribrianne_giant_form": {
+   "into": "dragonball:ribrianne_villainous_mode",
+   "mob_health": 0.55,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:ribrianne_villainous_mode": {
+   "into": "dragonball:ribrianne_dark_ki",
+   "mob_health": 0.4,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:ribrianne_dark_ki": {
+   "into": "dragonball:ribrianne_formation",
+   "mob_health": 0.25,
+   "shout": "Formation!"
+  },
+  "dragonball:roasie": {
+   "into": "dragonball:roasie_formation",
+   "mob_health": 0.47,
+   "shout": "Formation!"
+  },
+  "dragonball:robelu": {
+   "into": "dragonball:robelu_demon_god",
+   "mob_health": 0.47,
+   "shout": "Demon God!"
+  },
+  "dragonball:saganbo": {
+   "into": "dragonball:saganbo_powerhouse",
+   "mob_health": 0.47,
+   "shout": "Powerhouse!"
+  },
+  "dragonball:salaga": {
+   "into": "dragonball:salaga_kid_buu_pure_majin",
+   "mob_health": 0.47,
+   "shout": "Kid Buu (Pure Majin)!"
+  },
+  "dragonball:salsa": {
+   "into": "dragonball:salsa_dark_magic",
+   "mob_health": 0.74,
+   "shout": "Dark Magic!"
+  },
+  "dragonball:salsa_dark_magic": {
+   "into": "dragonball:salsa_dark_evolution",
+   "mob_health": 0.64,
+   "shout": "Dark Evolution!"
+  },
+  "dragonball:salsa_dark_evolution": {
+   "into": "dragonball:salsa_potara_fusion",
+   "mob_health": 0.53,
+   "shout": "Potara Fusion!"
+  },
+  "dragonball:salsa_potara_fusion": {
+   "into": "dragonball:salsa_transcended",
+   "mob_health": 0.42,
+   "shout": "Transcended!"
+  },
+  "dragonball:salsa_transcended": {
+   "into": "dragonball:salsa_demon_god",
+   "mob_health": 0.31,
+   "shout": "Demon God!"
+  },
+  "dragonball:salsa_demon_god": {
+   "into": "dragonball:salsa_demon_god_true_form",
+   "mob_health": 0.21,
+   "shout": "Demon God (True Form)!"
+  },
+  "dragonball:salza": {
+   "into": "dragonball:salza_dark_ki",
+   "mob_health": 0.47,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:sansho": {
+   "into": "dragonball:sansho_giant_form_serpent_demon_clan",
+   "mob_health": 0.47,
+   "shout": "Giant Form (Serpent Demon Clan)!"
+  },
+  "dragonball:saonel": {
+   "into": "dragonball:saonel_super_namekian",
+   "mob_health": 0.47,
+   "shout": "Super Namekian!"
+  },
+  "dragonball:sealas": {
+   "into": "dragonball:sealas_dark_evolution",
+   "mob_health": 0.47,
+   "shout": "Dark Evolution!"
+  },
+  "dragonball:seeker": {
+   "into": "dragonball:seeker_red_eyed_namekian_form",
+   "mob_health": 0.6,
+   "shout": "Red-eyed Namekian form!"
+  },
+  "dragonball:seeker_red_eyed_namekian_form": {
+   "into": "dragonball:seeker_ultra_instinct_sign",
+   "mob_health": 0.35,
+   "shout": "Ultra Instinct -Sign-!"
+  },
+  "dragonball:seven_three": {
+   "into": "dragonball:seven_three_great_namekian",
+   "mob_health": 0.6,
+   "shout": "Great Namekian!"
+  },
+  "dragonball:seven_three_great_namekian": {
+   "into": "dragonball:seven_three_ultimate_potential_unleashed",
+   "mob_health": 0.35,
+   "shout": "Ultimate (Potential Unleashed)!"
+  },
+  "dragonball:shallet": {
+   "into": "dragonball:shallet_super_saiyan_god",
+   "mob_health": 0.47,
+   "shout": "Super Saiyan God!"
+  },
+  "dragonball:shallot": {
+   "into": "dragonball:shallot_super_saiyan",
+   "mob_health": 0.77,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:shallot_super_saiyan": {
+   "into": "dragonball:shallot_super_saiyan_full_power",
+   "mob_health": 0.68,
+   "shout": "Super Saiyan Full Power!"
+  },
+  "dragonball:shallot_super_saiyan_full_power": {
+   "into": "dragonball:shallot_super_saiyan_2",
+   "mob_health": 0.6,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:shallot_super_saiyan_2": {
+   "into": "dragonball:shallot_super_saiyan_3",
+   "mob_health": 0.52,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:shallot_super_saiyan_3": {
+   "into": "dragonball:shallot_fusion_dance",
+   "mob_health": 0.43,
+   "shout": "Fusion Dance!"
+  },
+  "dragonball:shallot_fusion_dance": {
+   "into": "dragonball:shallot_super_saiyan_god",
+   "mob_health": 0.35,
+   "shout": "Super Saiyan God!"
+  },
+  "dragonball:shallot_super_saiyan_god": {
+   "into": "dragonball:shallot_super_saiyan_god_super_saiyan_blue",
+   "mob_health": 0.27,
+   "shout": "Super Saiyan God Super Saiyan (Blue)!"
+  },
+  "dragonball:shallot_super_saiyan_god_super_saiyan_blue": {
+   "into": "dragonball:shallot_ultimate_potential_unleashed",
+   "mob_health": 0.18,
+   "shout": "Ultimate (Potential Unleashed)!"
+  },
+  "dragonball:shenron": {
+   "into": "dragonball:shenron_drawing_out_dormant_power",
+   "mob_health": 0.6,
+   "shout": "Drawing out Dormant Power!"
+  },
+  "dragonball:shenron_drawing_out_dormant_power": {
+   "into": "dragonball:shenron_ultra_supervillain",
+   "mob_health": 0.35,
+   "shout": "Ultra Supervillain!"
+  },
+  "dragonball:shin_db": {
+   "into": "dragonball:shin_db_potara_fusion",
+   "mob_health": 0.47,
+   "shout": "Potara Fusion!"
+  },
+  "dragonball:shroom": {
+   "into": "dragonball:shroom_potara_fusion",
+   "mob_health": 0.7,
+   "shout": "Potara Fusion!"
+  },
+  "dragonball:shroom_potara_fusion": {
+   "into": "dragonball:shroom_transcended",
+   "mob_health": 0.55,
+   "shout": "Transcended!"
+  },
+  "dragonball:shroom_transcended": {
+   "into": "dragonball:shroom_demon_god",
+   "mob_health": 0.4,
+   "shout": "Demon God!"
+  },
+  "dragonball:shroom_demon_god": {
+   "into": "dragonball:shroom_demon_god_true_form",
+   "mob_health": 0.25,
+   "shout": "Demon God (True Form)!"
+  },
+  "dragonball:shusugoro": {
+   "into": "dragonball:shusugoro_shapeshifting",
+   "mob_health": 0.47,
+   "shout": "Shapeshifting!"
+  },
+  "dragonball:spice": {
+   "into": "dragonball:spice_giant_form_serpent_demon_clan",
+   "mob_health": 0.47,
+   "shout": "Giant Form (Serpent Demon Clan)!"
+  },
+  "dragonball:spopovich": {
+   "into": "dragonball:spopovich_unlock_potential",
+   "mob_health": 0.6,
+   "shout": "Unlock Potential!"
+  },
+  "dragonball:spopovich_unlock_potential": {
+   "into": "dragonball:spopovich_villainous_mode",
+   "mob_health": 0.35,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:sugoro": {
+   "into": "dragonball:sugoro_shapeshifting",
+   "mob_health": 0.47,
+   "shout": "Shapeshifting!"
+  },
+  "dragonball:super_17": {
+   "into": "dragonball:super_17_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:super_buu": {
+   "into": "dragonball:super_buu_giant_form",
+   "mob_health": 0.66,
+   "shout": "Giant Form!"
+  },
+  "dragonball:super_buu_giant_form": {
+   "into": "dragonball:super_buu_dark_ki",
+   "mob_health": 0.47,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:super_buu_dark_ki": {
+   "into": "dragonball:super_buu_hi_tension",
+   "mob_health": 0.29,
+   "shout": "Hi-Tension!"
+  },
+  "dragonball:super_saiyan_god_character": {
+   "into": "dragonball:super_saiyan_god_character_super_saiyan_god",
+   "mob_health": 0.47,
+   "shout": "Super Saiyan God!"
+  },
+  "dragonball:susha": {
+   "into": "dragonball:susha_shapeshifting",
+   "mob_health": 0.47,
+   "shout": "Shapeshifting!"
+  },
+  "dragonball:syn_shenron": {
+   "into": "dragonball:syn_shenron_villainous_mode",
+   "mob_health": 0.72,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:syn_shenron_villainous_mode": {
+   "into": "dragonball:syn_shenron_power_abduction",
+   "mob_health": 0.6,
+   "shout": "Power Abduction!"
+  },
+  "dragonball:syn_shenron_power_abduction": {
+   "into": "dragonball:syn_shenron_shadow_dragon",
+   "mob_health": 0.47,
+   "shout": "Shadow Dragon!"
+  },
+  "dragonball:syn_shenron_shadow_dragon": {
+   "into": "dragonball:syn_shenron_supervillain",
+   "mob_health": 0.35,
+   "shout": "Supervillain!"
+  },
+  "dragonball:syn_shenron_supervillain": {
+   "into": "dragonball:syn_shenron_king_of_destruction",
+   "mob_health": 0.22,
+   "shout": "King of Destruction!"
+  },
+  "dragonball:tamagami_number_one": {
+   "into": "dragonball:tamagami_number_one_fury_tamagami",
+   "mob_health": 0.47,
+   "shout": "Fury (Tamagami)!"
+  },
+  "dragonball:tamagami_number_three": {
+   "into": "dragonball:tamagami_number_three_fury_tamagami",
+   "mob_health": 0.47,
+   "shout": "Fury (Tamagami)!"
+  },
+  "dragonball:tamagami_number_two": {
+   "into": "dragonball:tamagami_number_two_fury_tamagami",
+   "mob_health": 0.47,
+   "shout": "Fury (Tamagami)!"
+  },
+  "dragonball:tapion": {
+   "into": "dragonball:tapion_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:tekka": {
+   "into": "dragonball:tekka_kaio_ken",
+   "mob_health": 0.66,
+   "shout": "Kaio-ken!"
+  },
+  "dragonball:tekka_kaio_ken": {
+   "into": "dragonball:tekka_five_way_fusion",
+   "mob_health": 0.47,
+   "shout": "Five-Way Fusion!"
+  },
+  "dragonball:tekka_five_way_fusion": {
+   "into": "dragonball:tekka_drawing_out_dormant_power",
+   "mob_health": 0.29,
+   "shout": "Drawing out Dormant Power!"
+  },
+  "dragonball:tien_shinhan": {
+   "into": "dragonball:tien_shinhan_unlock_potential",
+   "mob_health": 0.6,
+   "shout": "Unlock Potential!"
+  },
+  "dragonball:tien_shinhan_unlock_potential": {
+   "into": "dragonball:tien_shinhan_fusion_dance",
+   "mob_health": 0.35,
+   "shout": "Fusion Dance!"
+  },
+  "dragonball:tock": {
+   "into": "dragonball:tock_second_form",
+   "mob_health": 0.47,
+   "shout": "Second Form!"
+  },
+  "dragonball:top": {
+   "into": "dragonball:top_villainous_mode",
+   "mob_health": 0.66,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:top_villainous_mode": {
+   "into": "dragonball:top_aura_of_a_god",
+   "mob_health": 0.47,
+   "shout": "Aura of a God!"
+  },
+  "dragonball:top_aura_of_a_god": {
+   "into": "dragonball:top_destroyer_form",
+   "mob_health": 0.29,
+   "shout": "Destroyer Form!"
+  },
+  "dragonball:torga": {
+   "into": "dragonball:torga_shapeshifting",
+   "mob_health": 0.47,
+   "shout": "Shapeshifting!"
+  },
+  "dragonball:toronbo": {
+   "into": "dragonball:toronbo_drawing_out_dormant_power",
+   "mob_health": 0.47,
+   "shout": "Drawing out Dormant Power!"
+  },
+  "dragonball:towa": {
+   "into": "dragonball:towa_evil_aura",
+   "mob_health": 0.74,
+   "shout": "Evil Aura!"
+  },
+  "dragonball:towa_evil_aura": {
+   "into": "dragonball:towa_dark_magic",
+   "mob_health": 0.64,
+   "shout": "Dark Magic!"
+  },
+  "dragonball:towa_dark_magic": {
+   "into": "dragonball:towa_dark_evolution",
+   "mob_health": 0.53,
+   "shout": "Dark Evolution!"
+  },
+  "dragonball:towa_dark_evolution": {
+   "into": "dragonball:towa_dark_towa",
+   "mob_health": 0.42,
+   "shout": "Dark Towa!"
+  },
+  "dragonball:towa_dark_towa": {
+   "into": "dragonball:towa_demon_god",
+   "mob_health": 0.31,
+   "shout": "Demon God!"
+  },
+  "dragonball:towa_demon_god": {
+   "into": "dragonball:towa_xeno_evolution",
+   "mob_health": 0.21,
+   "shout": "Xeno-Evolution!"
+  },
+  "dragonball:trunks": {
+   "into": "dragonball:trunks_super_saiyan",
+   "mob_health": 0.74,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:trunks_super_saiyan": {
+   "into": "dragonball:trunks_villainous_mode",
+   "mob_health": 0.64,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:trunks_villainous_mode": {
+   "into": "dragonball:trunks_super_saiyan_full_power",
+   "mob_health": 0.53,
+   "shout": "Super Saiyan Full Power!"
+  },
+  "dragonball:trunks_super_saiyan_full_power": {
+   "into": "dragonball:trunks_super_saiyan_3",
+   "mob_health": 0.42,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:trunks_super_saiyan_3": {
+   "into": "dragonball:trunks_fusion_dance",
+   "mob_health": 0.31,
+   "shout": "Fusion Dance!"
+  },
+  "dragonball:trunks_fusion_dance": {
+   "into": "dragonball:trunks_strongest_form_1",
+   "mob_health": 0.21,
+   "shout": "Strongest Form 1!"
+  },
+  "dragonball:tsumuri_dragon_ball_heroes": {
+   "into": "dragonball:tsumuri_dragon_ball_heroes_red_eyed_namekian_form",
+   "mob_health": 0.6,
+   "shout": "Red-eyed Namekian form!"
+  },
+  "dragonball:tsumuri_dragon_ball_heroes_red_eyed_namekian_form": {
+   "into": "dragonball:tsumuri_dragon_ball_heroes_ultra_instinct_sign",
+   "mob_health": 0.35,
+   "shout": "Ultra Instinct -Sign-!"
+  },
+  "dragonball:turles": {
+   "into": "dragonball:turles_evil_aura",
+   "mob_health": 0.72,
+   "shout": "Evil Aura!"
+  },
+  "dragonball:turles_evil_aura": {
+   "into": "dragonball:turles_villainous_mode",
+   "mob_health": 0.6,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:turles_villainous_mode": {
+   "into": "dragonball:turles_dark_ki",
+   "mob_health": 0.47,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:turles_dark_ki": {
+   "into": "dragonball:turles_evil_saiyan",
+   "mob_health": 0.35,
+   "shout": "Evil Saiyan!"
+  },
+  "dragonball:turles_evil_saiyan": {
+   "into": "dragonball:turles_king_of_destruction",
+   "mob_health": 0.22,
+   "shout": "King of Destruction!"
+  },
+  "dragonball:ultimate_tenkaichi_hero": {
+   "into": "dragonball:ultimate_tenkaichi_hero_super_saiyan",
+   "mob_health": 0.47,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:ultra_fusion": {
+   "into": "dragonball:ultra_fusion_super_namekian",
+   "mob_health": 0.7,
+   "shout": "Super Namekian!"
+  },
+  "dragonball:ultra_fusion_super_namekian": {
+   "into": "dragonball:ultra_fusion_super_saiyan_3",
+   "mob_health": 0.55,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:ultra_fusion_super_saiyan_3": {
+   "into": "dragonball:ultra_fusion_spirit_bomb_super_saiyan",
+   "mob_health": 0.4,
+   "shout": "Spirit Bomb Super Saiyan!"
+  },
+  "dragonball:ultra_fusion_spirit_bomb_super_saiyan": {
+   "into": "dragonball:ultra_fusion_super_saiyan_4",
+   "mob_health": 0.25,
+   "shout": "Super Saiyan 4!"
+  },
+  "dragonball:ultra_pinich": {
+   "into": "dragonball:ultra_pinich_super_saiyan",
+   "mob_health": 0.6,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:ultra_pinich_super_saiyan": {
+   "into": "dragonball:ultra_pinich_golden_great_ape",
+   "mob_health": 0.35,
+   "shout": "Golden Great Ape!"
+  },
+  "dragonball:uub": {
+   "into": "dragonball:uub_pure_progress",
+   "mob_health": 0.47,
+   "shout": "Pure Progress!"
+  },
+  "dragonball:vegeta": {
+   "into": "dragonball:vegeta_super_saiyan",
+   "mob_health": 0.79,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:vegeta_super_saiyan": {
+   "into": "dragonball:vegeta_super_saiyan_berserk",
+   "mob_health": 0.73,
+   "shout": "Super Saiyan (Berserk)!"
+  },
+  "dragonball:vegeta_super_saiyan_berserk": {
+   "into": "dragonball:vegeta_villainous_mode",
+   "mob_health": 0.68,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:vegeta_villainous_mode": {
+   "into": "dragonball:vegeta_dark_ki",
+   "mob_health": 0.62,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:vegeta_dark_ki": {
+   "into": "dragonball:vegeta_super_saiyan_2",
+   "mob_health": 0.56,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:vegeta_super_saiyan_2": {
+   "into": "dragonball:vegeta_super_saiyan_3",
+   "mob_health": 0.5,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:vegeta_super_saiyan_3": {
+   "into": "dragonball:vegeta_fusion_dance",
+   "mob_health": 0.45,
+   "shout": "Fusion Dance!"
+  },
+  "dragonball:vegeta_fusion_dance": {
+   "into": "dragonball:vegeta_super_saiyan_god_to_blue_switching",
+   "mob_health": 0.39,
+   "shout": "Super Saiyan God-to-Blue switching!"
+  },
+  "dragonball:vegeta_super_saiyan_god_to_blue_switching": {
+   "into": "dragonball:vegeta_super_saiyan_god_super_saiyan_blue",
+   "mob_health": 0.33,
+   "shout": "Super Saiyan God Super Saiyan (Blue)!"
+  },
+  "dragonball:vegeta_super_saiyan_god_super_saiyan_blue": {
+   "into": "dragonball:vegeta_strongest_form_2",
+   "mob_health": 0.27,
+   "shout": "Strongest Form 2!"
+  },
+  "dragonball:vegeta_strongest_form_2": {
+   "into": "dragonball:vegeta_ultra_supervillain",
+   "mob_health": 0.22,
+   "shout": "Ultra Supervillain!"
+  },
+  "dragonball:vegeta_ultra_supervillain": {
+   "into": "dragonball:vegeta_ultra_ego",
+   "mob_health": 0.16,
+   "shout": "Ultra Ego!"
+  },
+  "dragonball:vegeta_jr": {
+   "into": "dragonball:vegeta_jr_super_saiyan",
+   "mob_health": 0.47,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:vegito": {
+   "into": "dragonball:vegito_kaio_ken",
+   "mob_health": 0.78,
+   "shout": "Kaio-ken!"
+  },
+  "dragonball:vegito_kaio_ken": {
+   "into": "dragonball:vegito_super_saiyan",
+   "mob_health": 0.71,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:vegito_super_saiyan": {
+   "into": "dragonball:vegito_super_saiyan_full_power",
+   "mob_health": 0.65,
+   "shout": "Super Saiyan Full Power!"
+  },
+  "dragonball:vegito_super_saiyan_full_power": {
+   "into": "dragonball:vegito_hi_tension",
+   "mob_health": 0.58,
+   "shout": "Hi-Tension!"
+  },
+  "dragonball:vegito_hi_tension": {
+   "into": "dragonball:vegito_super_saiyan_2",
+   "mob_health": 0.51,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:vegito_super_saiyan_2": {
+   "into": "dragonball:vegito_super_saiyan_3",
+   "mob_health": 0.44,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:vegito_super_saiyan_3": {
+   "into": "dragonball:vegito_super_saiyan_god_super_saiyan_barrier",
+   "mob_health": 0.37,
+   "shout": "Super Saiyan God Super Saiyan Barrier!"
+  },
+  "dragonball:vegito_super_saiyan_god_super_saiyan_barrier": {
+   "into": "dragonball:vegito_saiyan_beyond_god",
+   "mob_health": 0.3,
+   "shout": "Saiyan beyond God!"
+  },
+  "dragonball:vegito_saiyan_beyond_god": {
+   "into": "dragonball:vegito_super_saiyan_god_super_saiyan_blue",
+   "mob_health": 0.24,
+   "shout": "Super Saiyan God Super Saiyan (Blue)!"
+  },
+  "dragonball:vegito_super_saiyan_god_super_saiyan_blue": {
+   "into": "dragonball:vegito_super_saiyan_blue_kaio_ken",
+   "mob_health": 0.17,
+   "shout": "Super Saiyan Blue Kaio-ken!"
+  },
+  "dragonball:videl": {
+   "into": "dragonball:videl_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:vidro": {
+   "into": "dragonball:vidro_dark_dragon_ball_enhancement",
+   "mob_health": 0.47,
+   "shout": "Dark Dragon Ball Enhancement!"
+  },
+  "dragonball:vinegar": {
+   "into": "dragonball:vinegar_giant_form_serpent_demon_clan",
+   "mob_health": 0.47,
+   "shout": "Giant Form (Serpent Demon Clan)!"
+  },
+  "dragonball:viola_db": {
+   "into": "dragonball:viola_db_ultra_instinct_sign",
+   "mob_health": 0.47,
+   "shout": "Ultra Instinct -Sign-!"
+  },
+  "dragonball:wairu": {
+   "into": "dragonball:wairu_time_power_unleashed",
+   "mob_health": 0.6,
+   "shout": "Time Power Unleashed!"
+  },
+  "dragonball:wairu_time_power_unleashed": {
+   "into": "dragonball:wairu_ultra_instinct_sign",
+   "mob_health": 0.35,
+   "shout": "Ultra Instinct -Sign-!"
+  },
+  "dragonball:whis": {
+   "into": "dragonball:whis_drawing_out_dormant_power",
+   "mob_health": 0.47,
+   "shout": "Drawing out Dormant Power!"
+  },
+  "dragonball:wings": {
+   "into": "dragonball:wings_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:xeno_bardock": {
+   "into": "dragonball:xeno_bardock_super_saiyan",
+   "mob_health": 0.74,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:xeno_bardock_super_saiyan": {
+   "into": "dragonball:xeno_bardock_super_saiyan_2",
+   "mob_health": 0.64,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:xeno_bardock_super_saiyan_2": {
+   "into": "dragonball:xeno_bardock_super_saiyan_3",
+   "mob_health": 0.53,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:xeno_bardock_super_saiyan_3": {
+   "into": "dragonball:xeno_bardock_dark_dragon_ball_enhancement",
+   "mob_health": 0.42,
+   "shout": "Dark Dragon Ball Enhancement!"
+  },
+  "dragonball:xeno_bardock_dark_dragon_ball_enhancement": {
+   "into": "dragonball:xeno_bardock_super_saiyan_4",
+   "mob_health": 0.31,
+   "shout": "Super Saiyan 4!"
+  },
+  "dragonball:xeno_bardock_super_saiyan_4": {
+   "into": "dragonball:xeno_bardock_xeno_evolution",
+   "mob_health": 0.21,
+   "shout": "Xeno-Evolution!"
+  },
+  "dragonball:xeno_cell": {
+   "into": "dragonball:xeno_cell_dark_evolution",
+   "mob_health": 0.47,
+   "shout": "Dark Evolution!"
+  },
+  "dragonball:xeno_dabura": {
+   "into": "dragonball:xeno_dabura_transcended",
+   "mob_health": 0.6,
+   "shout": "Transcended!"
+  },
+  "dragonball:xeno_dabura_transcended": {
+   "into": "dragonball:xeno_dabura_demon_god",
+   "mob_health": 0.35,
+   "shout": "Demon God!"
+  },
+  "dragonball:xeno_frieza": {
+   "into": "dragonball:xeno_frieza_100_full_power",
+   "mob_health": 0.47,
+   "shout": "100% Full Power!"
+  },
+  "dragonball:xeno_gogeta": {
+   "into": "dragonball:xeno_gogeta_kaio_ken",
+   "mob_health": 0.76,
+   "shout": "Kaio-ken!"
+  },
+  "dragonball:xeno_gogeta_kaio_ken": {
+   "into": "dragonball:xeno_gogeta_super_saiyan",
+   "mob_health": 0.66,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:xeno_gogeta_super_saiyan": {
+   "into": "dragonball:xeno_gogeta_super_saiyan_full_power",
+   "mob_health": 0.57,
+   "shout": "Super Saiyan Full Power!"
+  },
+  "dragonball:xeno_gogeta_super_saiyan_full_power": {
+   "into": "dragonball:xeno_gogeta_super_saiyan_3",
+   "mob_health": 0.47,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:xeno_gogeta_super_saiyan_3": {
+   "into": "dragonball:xeno_gogeta_super_saiyan_4_kaio_ken",
+   "mob_health": 0.38,
+   "shout": "Super Saiyan 4 Kaio-ken!"
+  },
+  "dragonball:xeno_gogeta_super_saiyan_4_kaio_ken": {
+   "into": "dragonball:xeno_gogeta_super_saiyan_4",
+   "mob_health": 0.29,
+   "shout": "Super Saiyan 4!"
+  },
+  "dragonball:xeno_gogeta_super_saiyan_4": {
+   "into": "dragonball:xeno_gogeta_super_full_power_saiyan_4_limit_breaker",
+   "mob_health": 0.19,
+   "shout": "Super Full Power Saiyan 4 Limit Breaker!"
+  },
+  "dragonball:xeno_gohan": {
+   "into": "dragonball:xeno_gohan_super_saiyan",
+   "mob_health": 0.74,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:xeno_gohan_super_saiyan": {
+   "into": "dragonball:xeno_gohan_great_ape",
+   "mob_health": 0.64,
+   "shout": "Great Ape!"
+  },
+  "dragonball:xeno_gohan_great_ape": {
+   "into": "dragonball:xeno_gohan_super_saiyan_full_power",
+   "mob_health": 0.53,
+   "shout": "Super Saiyan Full Power!"
+  },
+  "dragonball:xeno_gohan_super_saiyan_full_power": {
+   "into": "dragonball:xeno_gohan_super_saiyan_3",
+   "mob_health": 0.42,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:xeno_gohan_super_saiyan_3": {
+   "into": "dragonball:xeno_gohan_ultimate_potential_unleashed",
+   "mob_health": 0.31,
+   "shout": "Ultimate (Potential Unleashed)!"
+  },
+  "dragonball:xeno_gohan_ultimate_potential_unleashed": {
+   "into": "dragonball:xeno_gohan_super_saiyan_4",
+   "mob_health": 0.21,
+   "shout": "Super Saiyan 4!"
+  },
+  "dragonball:xeno_gohanks": {
+   "into": "dragonball:xeno_gohanks_super_saiyan_3",
+   "mob_health": 0.47,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:xeno_goku": {
+   "into": "dragonball:xeno_goku_kaio_ken",
+   "mob_health": 0.78,
+   "shout": "Kaio-ken!"
+  },
+  "dragonball:xeno_goku_kaio_ken": {
+   "into": "dragonball:xeno_goku_super_saiyan",
+   "mob_health": 0.7,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:xeno_goku_super_saiyan": {
+   "into": "dragonball:xeno_goku_super_saiyan_full_power",
+   "mob_health": 0.62,
+   "shout": "Super Saiyan Full Power!"
+  },
+  "dragonball:xeno_goku_super_saiyan_full_power": {
+   "into": "dragonball:xeno_goku_super_saiyan_3",
+   "mob_health": 0.55,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:xeno_goku_super_saiyan_3": {
+   "into": "dragonball:xeno_goku_fusion_of_ki",
+   "mob_health": 0.47,
+   "shout": "Fusion of Ki!"
+  },
+  "dragonball:xeno_goku_fusion_of_ki": {
+   "into": "dragonball:xeno_goku_super_saiyan_4",
+   "mob_health": 0.4,
+   "shout": "Super Saiyan 4!"
+  },
+  "dragonball:xeno_goku_super_saiyan_4": {
+   "into": "dragonball:xeno_goku_super_full_power_saiyan_4",
+   "mob_health": 0.32,
+   "shout": "Super Full Power Saiyan 4!"
+  },
+  "dragonball:xeno_goku_super_full_power_saiyan_4": {
+   "into": "dragonball:xeno_goku_xeno_evolution",
+   "mob_health": 0.25,
+   "shout": "Xeno-Evolution!"
+  },
+  "dragonball:xeno_goku_xeno_evolution": {
+   "into": "dragonball:xeno_goku_super_full_power_saiyan_4_limit_breaker",
+   "mob_health": 0.17,
+   "shout": "Super Full Power Saiyan 4 Limit Breaker!"
+  },
+  "dragonball:xeno_goten": {
+   "into": "dragonball:xeno_goten_super_saiyan",
+   "mob_health": 0.66,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:xeno_goten_super_saiyan": {
+   "into": "dragonball:xeno_goten_super_saiyan_full_power",
+   "mob_health": 0.47,
+   "shout": "Super Saiyan Full Power!"
+  },
+  "dragonball:xeno_goten_super_saiyan_full_power": {
+   "into": "dragonball:xeno_goten_ultimate_potential_unleashed",
+   "mob_health": 0.29,
+   "shout": "Ultimate (Potential Unleashed)!"
+  },
+  "dragonball:xeno_gotenks": {
+   "into": "dragonball:xeno_gotenks_super_saiyan",
+   "mob_health": 0.66,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:xeno_gotenks_super_saiyan": {
+   "into": "dragonball:xeno_gotenks_super_saiyan_full_power",
+   "mob_health": 0.47,
+   "shout": "Super Saiyan Full Power!"
+  },
+  "dragonball:xeno_gotenks_super_saiyan_full_power": {
+   "into": "dragonball:xeno_gotenks_super_saiyan_3",
+   "mob_health": 0.29,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:xeno_lord_slug": {
+   "into": "dragonball:xeno_lord_slug_dark_evolution",
+   "mob_health": 0.6,
+   "shout": "Dark Evolution!"
+  },
+  "dragonball:xeno_lord_slug_dark_evolution": {
+   "into": "dragonball:xeno_lord_slug_super_giant_form",
+   "mob_health": 0.35,
+   "shout": "Super Giant-Form!"
+  },
+  "dragonball:xeno_majin_buu": {
+   "into": "dragonball:xeno_majin_buu_demon_god",
+   "mob_health": 0.47,
+   "shout": "Demon God!"
+  },
+  "dragonball:xeno_syn_shenron": {
+   "into": "dragonball:xeno_syn_shenron_power_abduction",
+   "mob_health": 0.66,
+   "shout": "Power Abduction!"
+  },
+  "dragonball:xeno_syn_shenron_power_abduction": {
+   "into": "dragonball:xeno_syn_shenron_shadow_dragon",
+   "mob_health": 0.47,
+   "shout": "Shadow Dragon!"
+  },
+  "dragonball:xeno_syn_shenron_shadow_dragon": {
+   "into": "dragonball:xeno_syn_shenron_transcended",
+   "mob_health": 0.29,
+   "shout": "Transcended!"
+  },
+  "dragonball:xeno_trunks": {
+   "into": "dragonball:xeno_trunks_super_saiyan",
+   "mob_health": 0.77,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:xeno_trunks_super_saiyan": {
+   "into": "dragonball:xeno_trunks_villainous_mode",
+   "mob_health": 0.68,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:xeno_trunks_villainous_mode": {
+   "into": "dragonball:xeno_trunks_super_saiyan_full_power",
+   "mob_health": 0.6,
+   "shout": "Super Saiyan Full Power!"
+  },
+  "dragonball:xeno_trunks_super_saiyan_full_power": {
+   "into": "dragonball:xeno_trunks_super_saiyan_2",
+   "mob_health": 0.52,
+   "shout": "Super Saiyan 2!"
+  },
+  "dragonball:xeno_trunks_super_saiyan_2": {
+   "into": "dragonball:xeno_trunks_super_saiyan_3",
+   "mob_health": 0.43,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:xeno_trunks_super_saiyan_3": {
+   "into": "dragonball:xeno_trunks_super_saiyan_god",
+   "mob_health": 0.35,
+   "shout": "Super Saiyan God!"
+  },
+  "dragonball:xeno_trunks_super_saiyan_god": {
+   "into": "dragonball:xeno_trunks_potara_fusion",
+   "mob_health": 0.27,
+   "shout": "Potara Fusion!"
+  },
+  "dragonball:xeno_trunks_potara_fusion": {
+   "into": "dragonball:xeno_trunks_xeno_evolution",
+   "mob_health": 0.18,
+   "shout": "Xeno-Evolution!"
+  },
+  "dragonball:xeno_turles": {
+   "into": "dragonball:xeno_turles_rampaging",
+   "mob_health": 0.47,
+   "shout": "Rampaging!"
+  },
+  "dragonball:xeno_vegeks": {
+   "into": "dragonball:xeno_vegeks_super_saiyan",
+   "mob_health": 0.7,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:xeno_vegeks_super_saiyan": {
+   "into": "dragonball:xeno_vegeks_super_saiyan_full_power",
+   "mob_health": 0.55,
+   "shout": "Super Saiyan Full Power!"
+  },
+  "dragonball:xeno_vegeks_super_saiyan_full_power": {
+   "into": "dragonball:xeno_vegeks_super_saiyan_3",
+   "mob_health": 0.4,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:xeno_vegeks_super_saiyan_3": {
+   "into": "dragonball:xeno_vegeks_xeno_evolution",
+   "mob_health": 0.25,
+   "shout": "Xeno-Evolution!"
+  },
+  "dragonball:xeno_vegeta": {
+   "into": "dragonball:xeno_vegeta_super_saiyan",
+   "mob_health": 0.76,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:xeno_vegeta_super_saiyan": {
+   "into": "dragonball:xeno_vegeta_super_saiyan_full_power",
+   "mob_health": 0.66,
+   "shout": "Super Saiyan Full Power!"
+  },
+  "dragonball:xeno_vegeta_super_saiyan_full_power": {
+   "into": "dragonball:xeno_vegeta_super_saiyan_3",
+   "mob_health": 0.57,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:xeno_vegeta_super_saiyan_3": {
+   "into": "dragonball:xeno_vegeta_potara_fusion",
+   "mob_health": 0.47,
+   "shout": "Potara Fusion!"
+  },
+  "dragonball:xeno_vegeta_potara_fusion": {
+   "into": "dragonball:xeno_vegeta_super_saiyan_4",
+   "mob_health": 0.38,
+   "shout": "Super Saiyan 4!"
+  },
+  "dragonball:xeno_vegeta_super_saiyan_4": {
+   "into": "dragonball:xeno_vegeta_super_full_power_saiyan_4",
+   "mob_health": 0.29,
+   "shout": "Super Full Power Saiyan 4!"
+  },
+  "dragonball:xeno_vegeta_super_full_power_saiyan_4": {
+   "into": "dragonball:xeno_vegeta_super_full_power_saiyan_4_limit_breaker",
+   "mob_health": 0.19,
+   "shout": "Super Full Power Saiyan 4 Limit Breaker!"
+  },
+  "dragonball:xeno_vegito": {
+   "into": "dragonball:xeno_vegito_kaio_ken",
+   "mob_health": 0.76,
+   "shout": "Kaio-ken!"
+  },
+  "dragonball:xeno_vegito_kaio_ken": {
+   "into": "dragonball:xeno_vegito_super_saiyan",
+   "mob_health": 0.66,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:xeno_vegito_super_saiyan": {
+   "into": "dragonball:xeno_vegito_super_saiyan_full_power",
+   "mob_health": 0.57,
+   "shout": "Super Saiyan Full Power!"
+  },
+  "dragonball:xeno_vegito_super_saiyan_full_power": {
+   "into": "dragonball:xeno_vegito_super_saiyan_3",
+   "mob_health": 0.47,
+   "shout": "Super Saiyan 3!"
+  },
+  "dragonball:xeno_vegito_super_saiyan_3": {
+   "into": "dragonball:xeno_vegito_super_kaio_ken",
+   "mob_health": 0.38,
+   "shout": "Super Kaio-ken!"
+  },
+  "dragonball:xeno_vegito_super_kaio_ken": {
+   "into": "dragonball:xeno_vegito_super_saiyan_4",
+   "mob_health": 0.29,
+   "shout": "Super Saiyan 4!"
+  },
+  "dragonball:xeno_vegito_super_saiyan_4": {
+   "into": "dragonball:xeno_vegito_super_full_power_saiyan_4_limit_breaker",
+   "mob_health": 0.19,
+   "shout": "Super Full Power Saiyan 4 Limit Breaker!"
+  },
+  "dragonball:yamcha": {
+   "into": "dragonball:yamcha_kaio_ken",
+   "mob_health": 0.7,
+   "shout": "Kaio-ken!"
+  },
+  "dragonball:yamcha_kaio_ken": {
+   "into": "dragonball:yamcha_unlock_potential",
+   "mob_health": 0.55,
+   "shout": "Unlock Potential!"
+  },
+  "dragonball:yamcha_unlock_potential": {
+   "into": "dragonball:yamcha_supervillain",
+   "mob_health": 0.4,
+   "shout": "Supervillain!"
+  },
+  "dragonball:yamcha_supervillain": {
+   "into": "dragonball:yamcha_fusion_dance",
+   "mob_health": 0.25,
+   "shout": "Fusion Dance!"
+  },
+  "dragonball:yamoshi": {
+   "into": "dragonball:yamoshi_super_saiyan",
+   "mob_health": 0.7,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:yamoshi_super_saiyan": {
+   "into": "dragonball:yamoshi_golden_great_ape",
+   "mob_health": 0.55,
+   "shout": "Golden Great Ape!"
+  },
+  "dragonball:yamoshi_golden_great_ape": {
+   "into": "dragonball:yamoshi_legendary_super_saiyan",
+   "mob_health": 0.4,
+   "shout": "Legendary Super Saiyan!"
+  },
+  "dragonball:yamoshi_legendary_super_saiyan": {
+   "into": "dragonball:yamoshi_super_saiyan_4",
+   "mob_health": 0.25,
+   "shout": "Super Saiyan 4!"
+  },
+  "dragonball:yamu": {
+   "into": "dragonball:yamu_unlock_potential",
+   "mob_health": 0.6,
+   "shout": "Unlock Potential!"
+  },
+  "dragonball:yamu_unlock_potential": {
+   "into": "dragonball:yamu_villainous_mode",
+   "mob_health": 0.35,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:young_elder_kai": {
+   "into": "dragonball:young_elder_kai_potara_fusion",
+   "mob_health": 0.47,
+   "shout": "Potara Fusion!"
+  },
+  "dragonball:youth_dragon_ball_online": {
+   "into": "dragonball:youth_dragon_ball_online_super_saiyan",
+   "mob_health": 0.7,
+   "shout": "Haaaaaaah!"
+  },
+  "dragonball:youth_dragon_ball_online_super_saiyan": {
+   "into": "dragonball:youth_dragon_ball_online_red_eyed_namekian_form",
+   "mob_health": 0.55,
+   "shout": "Red-eyed Namekian form!"
+  },
+  "dragonball:youth_dragon_ball_online_red_eyed_namekian_form": {
+   "into": "dragonball:youth_dragon_ball_online_hi_tension",
+   "mob_health": 0.4,
+   "shout": "Hi-Tension!"
+  },
+  "dragonball:youth_dragon_ball_online_hi_tension": {
+   "into": "dragonball:youth_dragon_ball_online_great_namekian",
+   "mob_health": 0.25,
+   "shout": "Great Namekian!"
+  },
+  "dragonball:yuzun": {
+   "into": "dragonball:yuzun_second_form",
+   "mob_health": 0.47,
+   "shout": "Second Form!"
+  },
+  "dragonball:zangya": {
+   "into": "dragonball:zangya_dark_ki",
+   "mob_health": 0.47,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:zarbon": {
+   "into": "dragonball:zarbon_second_form",
+   "mob_health": 0.72,
+   "shout": "Second Form!"
+  },
+  "dragonball:zarbon_second_form": {
+   "into": "dragonball:zarbon_giant_form",
+   "mob_health": 0.6,
+   "shout": "Giant Form!"
+  },
+  "dragonball:zarbon_giant_form": {
+   "into": "dragonball:zarbon_villainous_mode",
+   "mob_health": 0.47,
+   "shout": "Villainous Mode!"
+  },
+  "dragonball:zarbon_villainous_mode": {
+   "into": "dragonball:zarbon_dark_ki",
+   "mob_health": 0.35,
+   "shout": "Dark Ki!"
+  },
+  "dragonball:zarbon_dark_ki": {
+   "into": "dragonball:zarbon_hi_tension",
+   "mob_health": 0.22,
+   "shout": "Hi-Tension!"
+  },
+  "dragonball:zarbuto": {
+   "into": "dragonball:zarbuto_formation",
+   "mob_health": 0.47,
+   "shout": "Formation!"
+  },
+  "dragonball:zen": {
+   "into": "dragonball:zen_time_power_unleashed",
+   "mob_health": 0.6,
+   "shout": "Time Power Unleashed!"
+  },
+  "dragonball:zen_time_power_unleashed": {
+   "into": "dragonball:zen_ultra_instinct_sign",
+   "mob_health": 0.35,
+   "shout": "Ultra Instinct -Sign-!"
+  },
+  "dragonball:zirloin": {
+   "into": "dragonball:zirloin_formation",
+   "mob_health": 0.47,
+   "shout": "Formation!"
+  }
+ },
+ "min_stage": {
+  "dragonball:abura_giant_form": 2,
+  "dragonball:aeos_time_power_unleashed": 2,
+  "dragonball:ahms_super_saiyan_rose": 2,
+  "dragonball:ahms_potara_fusion": 2,
+  "dragonball:amond_villainous_mode": 1,
+  "dragonball:android_13_villainous_mode": 2,
+  "dragonball:android_13_dark_ki": 2,
+  "dragonball:android_13_king_of_destruction": 2,
+  "dragonball:android_13_transcended": 2,
+  "dragonball:android_16_villainous_mode": 2,
+  "dragonball:android_17_villainous_mode": 2,
+  "dragonball:android_18_villainous_mode": 2,
+  "dragonball:android_19_dark_ki": 2,
+  "dragonball:android_21_villainous_mode": 2,
+  "dragonball:android_21_body_manipulation": 2,
+  "dragonball:android_21_evil_body_manipulation": 2,
+  "dragonball:android_21_good_body_manipulation": 1,
+  "dragonball:angila_db_villainous_mode": 1,
+  "dragonball:annin_giant_form": 2,
+  "dragonball:appule_villainous_mode": 1,
+  "dragonball:appule_dark_ki": 1,
+  "dragonball:aurora_demon_god": 2,
+  "dragonball:aurora_ultra_instinct_sign": 2,
+  "dragonball:babidi_dark_ki": 2,
+  "dragonball:babidi_drawing_out_dormant_power": 2,
+  "dragonball:baby_super_saiyan": 2,
+  "dragonball:baby_great_ape": 2,
+  "dragonball:baby_tuffleization": 2,
+  "dragonball:baby_hi_tension": 2,
+  "dragonball:baby_body_manipulation": 2,
+  "dragonball:baby_strongest_form_1": 2,
+  "dragonball:baby_golden_great_ape": 2,
+  "dragonball:baby_strongest_form_2": 2,
+  "dragonball:baby_transcended": 2,
+  "dragonball:bardock_super_saiyan": 2,
+  "dragonball:bardock_villainous_mode": 2,
+  "dragonball:bardock_super_saiyan_2": 2,
+  "dragonball:bardock_super_saiyan_3": 2,
+  "dragonball:bardock_super_saiyan_4": 2,
+  "dragonball:basaku_super_saiyan": 2,
+  "dragonball:basaku_ultra_instinct_sign": 2,
+  "dragonball:basil_db_danger_doping": 2,
+  "dragonball:beat_super_saiyan": 2,
+  "dragonball:beat_super_saiyan_3": 2,
+  "dragonball:beat_saiyan_beyond_god": 2,
+  "dragonball:beat_super_saiyan_god_super_saiyan_blue": 2,
+  "dragonball:beat_golden_frieza": 2,
+  "dragonball:beat_super_saiyan_4": 2,
+  "dragonball:beat_time_power_unleashed": 2,
+  "dragonball:beat_ultra_instinct_sign": 2,
+  "dragonball:beat_super_full_power_saiyan_4_limit_breaker": 2,
+  "dragonball:beerus_fury": 2,
+  "dragonball:bergamo_giant_form": 2,
+  "dragonball:bergamo_dark_ki": 2,
+  "dragonball:bido_dark_ki": 1,
+  "dragonball:big_gete_star_body_manipulation": 0,
+  "dragonball:bio_broly_culture_fluid_absorption_gigantification": 1,
+  "dragonball:bio_broly_powerhouse": 1,
+  "dragonball:bio_broly_body_manipulation": 1,
+  "dragonball:bio_broly_legendary_super_saiyan": 1,
+  "dragonball:bojack_evil_aura": 2,
+  "dragonball:bojack_dark_ki": 2,
+  "dragonball:bojack_full_power_hera_clan": 2,
+  "dragonball:bojack_king_of_destruction": 2,
+  "dragonball:bojack_transcended": 2,
+  "dragonball:bon_para_shapeshifting": 0,
+  "dragonball:broly_super_saiyan": 2,
+  "dragonball:broly_super_saiyan_third_grade": 2,
+  "dragonball:broly_powerhouse": 2,
+  "dragonball:broly_super_saiyan_2": 2,
+  "dragonball:broly_super_saiyan_3": 2,
+  "dragonball:broly_supervillain": 2,
+  "dragonball:broly_king_of_destruction": 2,
+  "dragonball:broly_legendary_super_saiyan_2": 2,
+  "dragonball:broly_transcended": 2,
+  "dragonball:broly_ultra_supervillain": 2,
+  "dragonball:broly_super_full_power_saiyan_4": 2,
+  "dragonball:broly_super_full_power_saiyan_4_limit_breaker": 2,
+  "dragonball:broly_dbs_super_saiyan": 1,
+  "dragonball:broly_dbs_wrathful": 1,
+  "dragonball:broly_dbs_dark_ki": 1,
+  "dragonball:broly_dbs_powerhouse": 1,
+  "dragonball:broly_dbs_legendary_super_saiyan": 1,
+  "dragonball:broly_dbs_true_legendary_super_saiyan": 1,
+  "dragonball:bubbles_shapeshifting": 0,
+  "dragonball:bujin_dark_ki": 1,
+  "dragonball:burter_villainous_mode": 2,
+  "dragonball:cabba_super_saiyan": 2,
+  "dragonball:cabba_villainous_mode": 2,
+  "dragonball:cabba_super_saiyan_full_power": 2,
+  "dragonball:cabba_super_saiyan_2": 2,
+  "dragonball:cacao_villainous_mode": 1,
+  "dragonball:captain_ginyu_super_saiyan": 2,
+  "dragonball:captain_ginyu_giant_form": 2,
+  "dragonball:captain_ginyu_villainous_mode": 2,
+  "dragonball:captain_ginyu_super_saiyan_rose": 2,
+  "dragonball:catopesra_mode_change": 2,
+  "dragonball:caulifla_super_saiyan": 2,
+  "dragonball:caulifla_super_saiyan_full_power": 2,
+  "dragonball:caulifla_super_saiyan_third_grade": 2,
+  "dragonball:caulifla_powerhouse": 2,
+  "dragonball:caulifla_super_saiyan_2": 2,
+  "dragonball:caulifla_super_saiyan_2_enraged": 2,
+  "dragonball:caulifla_potara_fusion": 2,
+  "dragonball:cell_imperfect_form": 2,
+  "dragonball:cell_super_saiyan": 2,
+  "dragonball:cell_villainous_mode": 2,
+  "dragonball:cell_super_saiyan_full_power": 2,
+  "dragonball:cell_super_saiyan_third_grade": 2,
+  "dragonball:cell_powered_up_form": 2,
+  "dragonball:cell_powerhouse": 2,
+  "dragonball:cell_super_saiyan_2": 2,
+  "dragonball:cell_great_namekian": 2,
+  "dragonball:cell_supervillain": 2,
+  "dragonball:cell_dark_evolution": 2,
+  "dragonball:cell_transcended": 2,
+  "dragonball:cell_jr_villainous_mode": 2,
+  "dragonball:cell_jr_hi_tension": 2,
+  "dragonball:chamel_demon_god": 2,
+  "dragonball:chamel_ultra_instinct_sign": 2,
+  "dragonball:champa_fury": 2,
+  "dragonball:chi_chi_power_pole_pro": 2,
+  "dragonball:chiaotzu_unlock_potential": 2,
+  "dragonball:chief_moginaian_second_form": 1,
+  "dragonball:chilled_transcended": 2,
+  "dragonball:chronoa_ultra_supervillain": 2,
+  "dragonball:chronoa_time_power_unleashed": 2,
+  "dragonball:clone_frieza_100_full_power": 1,
+  "dragonball:combatants_dark_ki": 1,
+  "dragonball:commander_zeeun_villainous_mode": 1,
+  "dragonball:cooler_second_form": 2,
+  "dragonball:cooler_villainous_mode": 2,
+  "dragonball:cooler_rampaging": 2,
+  "dragonball:cooler_fourth_transformation": 2,
+  "dragonball:cooler_golden_frieza": 2,
+  "dragonball:cooler_golden_cooler": 2,
+  "dragonball:coolieza_second_form": 2,
+  "dragonball:coolieza_fourth_transformation": 2,
+  "dragonball:crimson_masked_saiyan_super_saiyan": 2,
+  "dragonball:crimson_masked_saiyan_saiyan_beyond_god": 2,
+  "dragonball:crimson_masked_saiyan_super_saiyan_rose": 2,
+  "dragonball:crimson_masked_saiyan_super_saiyan_rose_2": 2,
+  "dragonball:crimson_masked_saiyan_super_saiyan_rose_3": 2,
+  "dragonball:crimson_masked_saiyan_super_saiyan_rose_full_power": 2,
+  "dragonball:cumber_super_saiyan": 2,
+  "dragonball:cumber_evil_aura": 2,
+  "dragonball:cumber_evil_saiyan": 2,
+  "dragonball:cumber_super_saiyan_3": 2,
+  "dragonball:cumber_golden_great_ape": 2,
+  "dragonball:cumber_super_saiyan_3_full_power": 2,
+  "dragonball:dabura_db_unlock_potential": 2,
+  "dragonball:dabura_db_villainous_mode": 2,
+  "dragonball:dabura_db_dark_magic": 2,
+  "dragonball:dabura_db_demonic_will": 2,
+  "dragonball:daiz_villainous_mode": 1,
+  "dragonball:dark_demon_god_berserker_demon_god": 2,
+  "dragonball:dark_demon_god_berserker_ultra_instinct_sign": 2,
+  "dragonball:dark_shenron_drawing_out_dormant_power": 2,
+  "dragonball:darkness_shapeshifting": 2,
+  "dragonball:demigra_giant_form": 2,
+  "dragonball:demigra_dark_magic": 2,
+  "dragonball:demigra_dark_king": 2,
+  "dragonball:demigra_transcended": 2,
+  "dragonball:demigra_demon_god": 2,
+  "dragonball:demigra_time_power_unleashed": 2,
+  "dragonball:demigra_xeno_evolution": 2,
+  "dragonball:demigra_demon_god_true_form": 2,
+  "dragonball:demigras_mirage_demon_god": 2,
+  "dragonball:demigras_mirage_demon_god_true_form": 2,
+  "dragonball:dende_unlock_potential": 2,
+  "dragonball:dodobon_second_form": 1,
+  "dragonball:dodoria_giant_form": 1,
+  "dragonball:dodoria_villainous_mode": 1,
+  "dragonball:dodoria_dark_ki": 1,
+  "dragonball:donbe_shapeshifting": 0,
+  "dragonball:dr_gero_dark_ki": 2,
+  "dragonball:dr_mashirito_fusion_dance": 2,
+  "dragonball:duplicate_vegeta_saiyan_beyond_god": 1,
+  "dragonball:duplicate_vegeta_super_saiyan_god_super_saiyan_blue": 1,
+  "dragonball:dyspo_super_maximum_light_speed_mode": 2,
+  "dragonball:ex_prilin_super_namekian": 1,
+  "dragonball:eis_shenron_villainous_mode": 2,
+  "dragonball:eis_shenron_shadow_dragon": 2,
+  "dragonball:erito_ultra_instinct_sign": 2,
+  "dragonball:evil_buu_dark_ki": 1,
+  "dragonball:fen_time_power_unleashed": 2,
+  "dragonball:fen_ultra_instinct_sign": 2,
+  "dragonball:fin_super_saiyan_4": 2,
+  "dragonball:fin_transcended": 2,
+  "dragonball:fin_kid_buu_pure_majin": 2,
+  "dragonball:first_narak_great_namekian": 0,
+  "dragonball:first_narak_super_giant_form": 0,
+  "dragonball:forte_ultra_instinct_sign": 2,
+  "dragonball:frieza_second_form": 2,
+  "dragonball:frieza_villainous_mode": 2,
+  "dragonball:frieza_hi_tension": 2,
+  "dragonball:frieza_fourth_transformation": 2,
+  "dragonball:frieza_supervillain": 2,
+  "dragonball:frieza_100_full_power": 2,
+  "dragonball:frieza_pure_progress": 2,
+  "dragonball:frieza_golden_frieza": 2,
+  "dragonball:frieza_ultra_supervillain": 2,
+  "dragonball:frieza_true_golden_frieza": 2,
+  "dragonball:frieza_xeno_evolution": 2,
+  "dragonball:frieza_black_frieza": 2,
+  "dragonball:frieza_clan_berserker_second_form": 2,
+  "dragonball:frieza_clan_berserker_golden_cooler": 2,
+  "dragonball:frieza_clan_berserker_ultra_instinct_sign": 2,
+  "dragonball:frost_second_form": 2,
+  "dragonball:frost_villainous_mode": 2,
+  "dragonball:frost_dark_ki": 2,
+  "dragonball:frost_100_full_power": 2,
+  "dragonball:froze_second_form": 1,
+  "dragonball:froze_golden_frieza": 1,
+  "dragonball:froze_ultra_instinct_sign": 1,
+  "dragonball:fu_super_saiyan": 2,
+  "dragonball:fu_evil_aura": 2,
+  "dragonball:fu_ultra_supervillain_quelled": 2,
+  "dragonball:fu_dark_king": 2,
+  "dragonball:fu_ultra_supervillain": 2,
+  "dragonball:fu_demon_god": 2,
+  "dragonball:fu_time_power_unleashed": 2,
+  "dragonball:fused_zamasu_super_saiyan": 2,
+  "dragonball:fused_zamasu_giant_form": 2,
+  "dragonball:fused_zamasu_villainous_mode": 2,
+  "dragonball:fused_zamasu_powerhouse": 2,
+  "dragonball:fused_zamasu_mutation": 2,
+  "dragonball:fused_zamasu_super_saiyan_rose": 2,
+  "dragonball:fused_zamasu_ultimate_potential_unleashed": 2,
+  "dragonball:future_android_16_villainous_mode": 2,
+  "dragonball:future_android_17_villainous_mode": 2,
+  "dragonball:future_android_18_villainous_mode": 2,
+  "dragonball:future_broly_super_saiyan_a_type": 1,
+  "dragonball:future_broly_legendary_super_saiyan": 1,
+  "dragonball:future_cell_imperfect_form": 2,
+  "dragonball:future_cell_super_saiyan": 2,
+  "dragonball:future_cell_villainous_mode": 2,
+  "dragonball:future_cooler_second_form": 2,
+  "dragonball:future_cooler_fourth_transformation": 2,
+  "dragonball:future_frieza_100_full_power": 2,
+  "dragonball:future_gogeta_super_saiyan_4": 1,
+  "dragonball:future_gohan_super_saiyan": 2,
+  "dragonball:future_gohan_great_ape": 2,
+  "dragonball:future_gohan_super_saiyan_2": 2,
+  "dragonball:future_gohan_super_saiyan_3": 2,
+  "dragonball:future_gohan_fusion_dance": 2,
+  "dragonball:future_gohan_ultimate_potential_unleashed": 2,
+  "dragonball:future_goku_kaio_ken": 1,
+  "dragonball:future_goku_super_saiyan": 1,
+  "dragonball:future_goku_fusion_dance": 1,
+  "dragonball:future_janemba_villainous_mode": 2,
+  "dragonball:future_janemba_supervillain": 2,
+  "dragonball:future_janemba_pure_progress": 2,
+  "dragonball:future_jiren_villainous_mode": 2,
+  "dragonball:future_oolong_shapeshifting": 0,
+  "dragonball:future_puar_shapeshifting": 0,
+  "dragonball:future_trunks_super_saiyan": 2,
+  "dragonball:future_trunks_super_saiyan_second_grade": 2,
+  "dragonball:future_trunks_super_saiyan_full_power": 2,
+  "dragonball:future_trunks_super_saiyan_third_grade": 2,
+  "dragonball:future_trunks_powerhouse": 2,
+  "dragonball:future_trunks_super_saiyan_2": 2,
+  "dragonball:future_trunks_super_saiyan_partial_manifestation": 2,
+  "dragonball:future_trunks_fusion_dance": 2,
+  "dragonball:future_trunks_saiyan_beyond_god": 2,
+  "dragonball:future_trunks_super_saiyan_god_super_saiyan_blue": 2,
+  "dragonball:future_trunks_spirit_bomb_super_saiyan": 2,
+  "dragonball:future_trunks_super_saiyan_rage": 2,
+  "dragonball:future_vegeta_super_saiyan": 1,
+  "dragonball:future_vegeta_fusion_dance": 1,
+  "dragonball:future_warrior_kaio_ken": 2,
+  "dragonball:future_warrior_super_saiyan": 2,
+  "dragonball:future_warrior_villainous_mode": 2,
+  "dragonball:future_warrior_super_saiyan_full_power": 2,
+  "dragonball:future_warrior_super_saiyan_2": 2,
+  "dragonball:future_warrior_body_manipulation": 2,
+  "dragonball:future_warrior_ultimate_potential_unleashed": 2,
+  "dragonball:future_warrior_golden_frieza": 2,
+  "dragonball:future_warrior_xenoverse_2_kaio_ken": 2,
+  "dragonball:future_warrior_xenoverse_2_unlock_potential": 2,
+  "dragonball:future_warrior_xenoverse_2_super_saiyan_full_power": 2,
+  "dragonball:future_warrior_xenoverse_2_ultra_supervillain_quelled": 2,
+  "dragonball:future_warrior_xenoverse_2_power_pole_pro": 2,
+  "dragonball:future_warrior_xenoverse_2_body_manipulation": 2,
+  "dragonball:future_warrior_xenoverse_2_formation": 2,
+  "dragonball:future_warrior_xenoverse_2_saiyan_beyond_god": 2,
+  "dragonball:future_warrior_xenoverse_2_ultimate_potential_unleashed": 2,
+  "dragonball:future_warrior_xenoverse_2_spirit_bomb_super_saiyan": 2,
+  "dragonball:future_warrior_xenoverse_2_super_saiyan_blue_evolved": 2,
+  "dragonball:future_warrior_xenoverse_2_perfected_ultra_instinct": 2,
+  "dragonball:future_warrior_in_black_super_saiyan": 1,
+  "dragonball:future_warrior_in_black_super_saiyan_2": 1,
+  "dragonball:future_warrior_in_black_dark_dragon_ball_enhancement": 1,
+  "dragonball:future_zamasu_villainous_mode": 2,
+  "dragonball:future_zamasu_super_saiyan_rose": 2,
+  "dragonball:future_zamasu_potara_fusion": 2,
+  "dragonball:gamelan_super_namekian": 1,
+  "dragonball:ganos_second_form": 2,
+  "dragonball:ganos_pure_progress": 2,
+  "dragonball:garlic_jr_giant_form_serpent_demon_clan": 2,
+  "dragonball:garlic_jr_king_of_destruction": 2,
+  "dragonball:gas_unlock_potential": 2,
+  "dragonball:gas_pure_progress": 2,
+  "dragonball:gas_awakened_form": 2,
+  "dragonball:gas_inner_nature_unleashed": 2,
+  "dragonball:general_rilldo_dark_ki": 1,
+  "dragonball:genome_ultra_instinct_sign": 2,
+  "dragonball:gibachi_dragomin": 2,
+  "dragonball:giblet_dark_ki": 1,
+  "dragonball:giblet_fusion_dance": 1,
+  "dragonball:giblet_super_saiyan_god": 1,
+  "dragonball:giblet_super_saiyan_god_dark_ki_unleashed": 1,
+  "dragonball:ginger_db_giant_form_serpent_demon_clan": 1,
+  "dragonball:god_fusion_goku_super_saiyan_god_super_saiyan_blue": 1,
+  "dragonball:gogeta_super_saiyan": 2,
+  "dragonball:gogeta_super_saiyan_full_power": 2,
+  "dragonball:gogeta_super_saiyan_2": 2,
+  "dragonball:gogeta_super_saiyan_3": 2,
+  "dragonball:gogeta_super_saiyan_partial_manifestation": 2,
+  "dragonball:gogeta_golden_great_ape": 2,
+  "dragonball:gogeta_saiyan_beyond_god": 2,
+  "dragonball:gogeta_super_saiyan_god_super_saiyan_blue": 2,
+  "dragonball:gogeta_super_saiyan_4": 2,
+  "dragonball:gogeta_perfected_super_saiyan_blue": 2,
+  "dragonball:gogeta_super_saiyan_blue_evolved": 2,
+  "dragonball:gohan_super_saiyan": 2,
+  "dragonball:gohan_unlock_potential": 2,
+  "dragonball:gohan_villainous_mode": 2,
+  "dragonball:gohan_great_ape": 2,
+  "dragonball:gohan_super_saiyan_full_power": 2,
+  "dragonball:gohan_super_saiyan_2": 2,
+  "dragonball:gohan_super_saiyan_3": 2,
+  "dragonball:gohan_super_saiyan_partial_manifestation": 2,
+  "dragonball:gohan_golden_great_ape": 2,
+  "dragonball:gohan_ultimate_potential_unleashed": 2,
+  "dragonball:gohan_super_saiyan_4": 2,
+  "dragonball:gohan_beast": 2,
+  "dragonball:goku_pseudo_super_saiyan": 2,
+  "dragonball:goku_giant_form": 2,
+  "dragonball:goku_unlock_potential": 2,
+  "dragonball:goku_power_abduction": 2,
+  "dragonball:goku_power_pole_pro": 2,
+  "dragonball:goku_fusion_dance": 2,
+  "dragonball:goku_golden_great_ape": 2,
+  "dragonball:goku_super_saiyan_god_super_saiyan_blue": 2,
+  "dragonball:goku_gokus_change": 2,
+  "dragonball:goku_super_saiyan_blue_kaio_ken": 2,
+  "dragonball:goku_ultra_instinct_sign": 2,
+  "dragonball:goku_true_ultra_instinct": 2,
+  "dragonball:goku_black_super_saiyan": 2,
+  "dragonball:goku_black_villainous_mode": 2,
+  "dragonball:goku_black_saiyan_beyond_god": 2,
+  "dragonball:goku_black_super_saiyan_rose": 2,
+  "dragonball:goku_black_ultimate_potential_unleashed": 2,
+  "dragonball:goku_black_potara_fusion": 2,
+  "dragonball:goku_black_ultra_supervillain": 2,
+  "dragonball:goku_jr_super_saiyan": 1,
+  "dragonball:goku_jr_super_saiyan_partial_manifestation": 1,
+  "dragonball:gomah_giant_form": 2,
+  "dragonball:gomah_super_giant_form": 2,
+  "dragonball:goten_super_saiyan": 2,
+  "dragonball:goten_villainous_mode": 2,
+  "dragonball:goten_super_saiyan_full_power": 2,
+  "dragonball:goten_fusion_dance": 2,
+  "dragonball:gotenks_super_saiyan": 2,
+  "dragonball:gotenks_villainous_mode": 2,
+  "dragonball:gotenks_super_saiyan_full_power": 2,
+  "dragonball:gotenks_hi_tension": 2,
+  "dragonball:gotenks_super_saiyan_2": 2,
+  "dragonball:gotenks_super_saiyan_3": 2,
+  "dragonball:gotenks_super_saiyan_partial_manifestation": 2,
+  "dragonball:grand_elder_guru_drawing_out_dormant_power": 0,
+  "dragonball:granolah_unlock_potential": 2,
+  "dragonball:granolah_pure_progress": 2,
+  "dragonball:gravy_transcended": 2,
+  "dragonball:gravy_demon_god": 2,
+  "dragonball:guldo_villainous_mode": 2,
+  "dragonball:hatchiyack_giant_form": 2,
+  "dragonball:hatchiyack_king_of_destruction": 2,
+  "dragonball:hatchiyack_strongest_form_2": 2,
+  "dragonball:hatchiyack_transcended": 2,
+  "dragonball:haze_shenron_shadow_dragon": 2,
+  "dragonball:hearts_ultimate_form_universe_seed": 2,
+  "dragonball:hell_fighter_17_villainous_mode": 1,
+  "dragonball:hell_fighter_17_hi_tension": 1,
+  "dragonball:hirudegarn_king_of_destruction": 2,
+  "dragonball:hirudegarn_transcended": 2,
+  "dragonball:hit_villainous_mode": 2,
+  "dragonball:hit_pure_progress": 2,
+  "dragonball:infinite_zamasu_super_saiyan_rose": 2,
+  "dragonball:innocent_buu_villainous_mode": 2,
+  "dragonball:innocent_buu_transcended": 2,
+  "dragonball:janemba_villainous_mode": 2,
+  "dragonball:janemba_super_saiyan_2": 2,
+  "dragonball:janemba_supervillain": 2,
+  "dragonball:janemba_shapeshifting": 2,
+  "dragonball:janemba_king_of_destruction": 2,
+  "dragonball:janemba_legendary_super_saiyan": 2,
+  "dragonball:janemba_strongest_form_2": 2,
+  "dragonball:janemba_transcended": 2,
+  "dragonball:janembas_majin_vegeta_super_saiyan_2": 1,
+  "dragonball:jeice_villainous_mode": 2,
+  "dragonball:jeice_dark_ki": 2,
+  "dragonball:jiren_villainous_mode": 2,
+  "dragonball:jiren_pure_progress": 2,
+  "dragonball:jiren_ultra_supervillain": 2,
+  "dragonball:jiren_super_full_power": 2,
+  "dragonball:july_shapeshifting": 2,
+  "dragonball:kagyu_red_eyed_namekian_form": 2,
+  "dragonball:kagyu_ultra_instinct_sign": 2,
+  "dragonball:kakunsa_formation": 2,
+  "dragonball:kale_super_saiyan": 2,
+  "dragonball:kale_dark_ki": 2,
+  "dragonball:kale_powerhouse": 2,
+  "dragonball:kale_rampaging": 2,
+  "dragonball:kale_super_saiyan_2": 2,
+  "dragonball:kale_super_saiyan_c_type": 2,
+  "dragonball:kale_legendary_super_saiyan": 2,
+  "dragonball:kale_legendary_super_saiyan_2": 2,
+  "dragonball:kale_potara_fusion": 2,
+  "dragonball:kale_true_legendary_super_saiyan": 2,
+  "dragonball:kallohan_super_namekian": 1,
+  "dragonball:kami_super_namekian": 2,
+  "dragonball:kamin_tuffleization": 1,
+  "dragonball:kamioren_ultimate_form_universe_seed": 1,
+  "dragonball:karoly_super_saiyan": 2,
+  "dragonball:karoly_legendary_super_saiyan": 2,
+  "dragonball:karoly_black_super_saiyan": 2,
+  "dragonball:karoly_black_legendary_super_saiyan": 2,
+  "dragonball:karoly_black_super_saiyan_rose": 2,
+  "dragonball:kefla_super_saiyan": 2,
+  "dragonball:kefla_villainous_mode": 2,
+  "dragonball:kefla_super_saiyan_2": 2,
+  "dragonball:kefla_legendary_super_saiyan": 2,
+  "dragonball:kefla_legendary_super_saiyan_2": 2,
+  "dragonball:kefla_true_legendary_super_saiyan": 2,
+  "dragonball:kibicollo_kai_super_namekian": 2,
+  "dragonball:kibito_potara_fusion": 2,
+  "dragonball:kid_buu_giant_form": 2,
+  "dragonball:kid_buu_villainous_mode": 2,
+  "dragonball:kid_buu_dark_ki": 2,
+  "dragonball:kid_buu_hi_tension": 2,
+  "dragonball:kid_buu_supervillain": 2,
+  "dragonball:king_cold_fourth_transformation": 2,
+  "dragonball:king_furry_animorphaline": 0,
+  "dragonball:king_piccolo_unlock_potential": 2,
+  "dragonball:king_piccolo_great_namekian": 2,
+  "dragonball:king_piccolo_super_namekian": 2,
+  "dragonball:kogu_dark_ki": 1,
+  "dragonball:kogu_full_power_hera_clan": 1,
+  "dragonball:krillin_kaio_ken": 2,
+  "dragonball:krillin_unlock_potential": 2,
+  "dragonball:krillin_villainous_mode": 2,
+  "dragonball:krillin_selflessness_state": 2,
+  "dragonball:krillin_fusion_dance": 2,
+  "dragonball:kuriza_second_form": 2,
+  "dragonball:lakasei_villainous_mode": 1,
+  "dragonball:lord_piccolo_dragonball_evolution_super_namekian": 2,
+  "dragonball:lord_slug_villainous_mode": 2,
+  "dragonball:lord_slug_dark_ki": 2,
+  "dragonball:lord_slug_hi_tension": 2,
+  "dragonball:lord_slug_great_namekian": 2,
+  "dragonball:lord_slug_super_namekian": 2,
+  "dragonball:lord_slug_transcended": 2,
+  "dragonball:lord_yao_shapeshifting": 0,
+  "dragonball:mai_dragonball_evolution_shapeshifting": 0,
+  "dragonball:maji_kayo_giant_form": 2,
+  "dragonball:maji_kayo_body_manipulation": 2,
+  "dragonball:majin_duu_body_manipulation": 1,
+  "dragonball:majin_ozotto_super_saiyan": 2,
+  "dragonball:majin_ozotto_super_saiyan_2": 2,
+  "dragonball:majin_ozotto_evil_saiyan": 2,
+  "dragonball:majin_ozotto_full_power_hera_clan": 2,
+  "dragonball:majin_ozotto_shapeshifting": 2,
+  "dragonball:majin_ozotto_strongest_form_2": 2,
+  "dragonball:mamba_shapeshifting": 1,
+  "dragonball:master_roshi_max_power": 2,
+  "dragonball:mecha_goku_metal_super_saiyan": 1,
+  "dragonball:mechikabura_dark_king": 2,
+  "dragonball:mechikabura_demon_god": 2,
+  "dragonball:mechikabura_time_power_unleashed": 2,
+  "dragonball:medamatcha_villainous_mode": 1,
+  "dragonball:meta_cooler_rampaging": 2,
+  "dragonball:meta_cooler_fourth_transformation": 2,
+  "dragonball:meta_cooler_supervillain": 2,
+  "dragonball:meta_cooler_golden_frieza": 2,
+  "dragonball:meta_cooler_transcended": 2,
+  "dragonball:meta_cooler_core_body_manipulation": 2,
+  "dragonball:mira_super_saiyan": 2,
+  "dragonball:mira_rampaging": 2,
+  "dragonball:mira_supervillain": 2,
+  "dragonball:mira_xeno_evolution": 2,
+  "dragonball:monna_giant_ball": 2,
+  "dragonball:moro_body_manipulation": 2,
+  "dragonball:moro_perfected_ultra_instinct": 2,
+  "dragonball:mr_satan_villainous_mode": 2,
+  "dragonball:mr_satan_hi_tension": 2,
+  "dragonball:mr_satan_potara_fusion": 2,
+  "dragonball:nail_villainous_mode": 1,
+  "dragonball:namekian_in_black_dark_dragon_ball_enhancement": 1,
+  "dragonball:nameless_namekian_unlock_potential": 1,
+  "dragonball:nameless_namekian_super_namekian": 1,
+  "dragonball:nappa_super_saiyan": 2,
+  "dragonball:nappa_villainous_mode": 2,
+  "dragonball:nappa_super_saiyan_3": 2,
+  "dragonball:naturon_shenron_shadow_dragon": 2,
+  "dragonball:neko_majin_z_second_form": 0,
+  "dragonball:neva_red_eyed_namekian_form": 2,
+  "dragonball:neva_drawing_out_dormant_power": 2,
+  "dragonball:new_cell_imperfect_form": 1,
+  "dragonball:new_cell_super_saiyan_2": 1,
+  "dragonball:nicky_giant_form_serpent_demon_clan": 1,
+  "dragonball:nico_ultra_instinct_sign": 2,
+  "dragonball:nim_ultra_instinct_sign": 2,
+  "dragonball:note_super_saiyan": 2,
+  "dragonball:note_super_saiyan_3": 2,
+  "dragonball:note_super_saiyan_4": 2,
+  "dragonball:note_ultra_instinct_sign": 2,
+  "dragonball:note_super_full_power_saiyan_4_limit_breaker": 2,
+  "dragonball:nuova_shenron_villainous_mode": 2,
+  "dragonball:nuova_shenron_shadow_dragon": 2,
+  "dragonball:oceanus_shenron_shadow_dragon": 2,
+  "dragonball:oceanus_shenron_shapeshifting": 2,
+  "dragonball:old_kai_drawing_out_dormant_power": 2,
+  "dragonball:old_witch_drawing_out_dormant_power": 0,
+  "dragonball:old_witch_potara_fusion": 0,
+  "dragonball:onio_super_saiyan": 1,
+  "dragonball:oolong_shapeshifting": 0,
+  "dragonball:oren_tuffleization": 1,
+  "dragonball:oren_strongest_form_1": 1,
+  "dragonball:orlen_dark_ki": 1,
+  "dragonball:pan_villainous_mode": 2,
+  "dragonball:paragus_dbs_dark_ki": 1,
+  "dragonball:piano_shapeshifting": 1,
+  "dragonball:piccolo_unlock_potential": 2,
+  "dragonball:piccolo_villainous_mode": 2,
+  "dragonball:piccolo_giant_form_serpent_demon_clan": 2,
+  "dragonball:piccolo_great_namekian": 2,
+  "dragonball:piccolo_super_namekian": 2,
+  "dragonball:piccolo_drawing_out_dormant_power": 2,
+  "dragonball:piccolo_fusion_dance": 2,
+  "dragonball:piccolo_ultimate_potential_unleashed": 2,
+  "dragonball:piccolo_super_giant_form": 2,
+  "dragonball:piccolo_orange_piccolo": 2,
+  "dragonball:picohan_super_namekian": 1,
+  "dragonball:pikkon_hi_tension": 1,
+  "dragonball:pilina_super_namekian": 2,
+  "dragonball:pingyao_shapeshifting": 1,
+  "dragonball:pinich_super_saiyan": 1,
+  "dragonball:pinich_five_way_fusion": 1,
+  "dragonball:planet_namek_savior_super_namekian": 0,
+  "dragonball:player_character_xenoverse_3_kaio_ken": 2,
+  "dragonball:player_character_xenoverse_3_second_form": 2,
+  "dragonball:player_character_xenoverse_3_super_saiyan_3": 2,
+  "dragonball:player_character_xenoverse_3_super_kaio_ken": 2,
+  "dragonball:player_character_xenoverse_3_ultimate_potential_unleashed": 2,
+  "dragonball:porunga_drawing_out_dormant_power": 2,
+  "dragonball:prilin_super_namekian": 1,
+  "dragonball:puar_shapeshifting": 0,
+  "dragonball:pui_pui_villainous_mode": 1,
+  "dragonball:putine_dark_evolution": 2,
+  "dragonball:putine_transcended": 2,
+  "dragonball:putine_demon_god": 2,
+  "dragonball:pybara_giant_form": 0,
+  "dragonball:rabanra_formation": 2,
+  "dragonball:raditz_super_saiyan": 2,
+  "dragonball:raditz_villainous_mode": 2,
+  "dragonball:raditz_dark_ki": 2,
+  "dragonball:raditz_super_saiyan_3": 2,
+  "dragonball:rage_shenron_shadow_dragon": 2,
+  "dragonball:rasin_villainous_mode": 1,
+  "dragonball:raspberry_villainous_mode": 1,
+  "dragonball:raspberry_dark_ki": 1,
+  "dragonball:recoome_giant_form": 2,
+  "dragonball:recoome_villainous_mode": 2,
+  "dragonball:rezok_second_form": 2,
+  "dragonball:rezok_ultra_instinct_sign": 2,
+  "dragonball:ribrianne_giant_form": 2,
+  "dragonball:ribrianne_villainous_mode": 2,
+  "dragonball:ribrianne_dark_ki": 2,
+  "dragonball:ribrianne_formation": 2,
+  "dragonball:roasie_formation": 2,
+  "dragonball:robelu_demon_god": 2,
+  "dragonball:saganbo_powerhouse": 1,
+  "dragonball:salaga_kid_buu_pure_majin": 2,
+  "dragonball:salsa_dark_magic": 2,
+  "dragonball:salsa_dark_evolution": 2,
+  "dragonball:salsa_potara_fusion": 2,
+  "dragonball:salsa_transcended": 2,
+  "dragonball:salsa_demon_god": 2,
+  "dragonball:salsa_demon_god_true_form": 2,
+  "dragonball:salza_dark_ki": 1,
+  "dragonball:sansho_giant_form_serpent_demon_clan": 1,
+  "dragonball:saonel_super_namekian": 2,
+  "dragonball:sealas_dark_evolution": 0,
+  "dragonball:seeker_red_eyed_namekian_form": 2,
+  "dragonball:seeker_ultra_instinct_sign": 2,
+  "dragonball:seven_three_great_namekian": 1,
+  "dragonball:seven_three_ultimate_potential_unleashed": 1,
+  "dragonball:shallet_super_saiyan_god": 1,
+  "dragonball:shallot_super_saiyan": 2,
+  "dragonball:shallot_super_saiyan_full_power": 2,
+  "dragonball:shallot_super_saiyan_2": 2,
+  "dragonball:shallot_super_saiyan_3": 2,
+  "dragonball:shallot_fusion_dance": 2,
+  "dragonball:shallot_super_saiyan_god": 2,
+  "dragonball:shallot_super_saiyan_god_super_saiyan_blue": 2,
+  "dragonball:shallot_ultimate_potential_unleashed": 2,
+  "dragonball:shenron_drawing_out_dormant_power": 2,
+  "dragonball:shenron_ultra_supervillain": 2,
+  "dragonball:shin_db_potara_fusion": 2,
+  "dragonball:shroom_potara_fusion": 2,
+  "dragonball:shroom_transcended": 2,
+  "dragonball:shroom_demon_god": 2,
+  "dragonball:shroom_demon_god_true_form": 2,
+  "dragonball:shusugoro_shapeshifting": 0,
+  "dragonball:spice_giant_form_serpent_demon_clan": 1,
+  "dragonball:spopovich_unlock_potential": 1,
+  "dragonball:spopovich_villainous_mode": 1,
+  "dragonball:sugoro_shapeshifting": 0,
+  "dragonball:super_17_villainous_mode": 2,
+  "dragonball:super_buu_giant_form": 2,
+  "dragonball:super_buu_dark_ki": 2,
+  "dragonball:super_buu_hi_tension": 2,
+  "dragonball:super_saiyan_god_character_super_saiyan_god": 1,
+  "dragonball:susha_shapeshifting": 0,
+  "dragonball:syn_shenron_villainous_mode": 2,
+  "dragonball:syn_shenron_power_abduction": 2,
+  "dragonball:syn_shenron_shadow_dragon": 2,
+  "dragonball:syn_shenron_supervillain": 2,
+  "dragonball:syn_shenron_king_of_destruction": 2,
+  "dragonball:tamagami_number_one_fury_tamagami": 1,
+  "dragonball:tamagami_number_three_fury_tamagami": 1,
+  "dragonball:tamagami_number_two_fury_tamagami": 1,
+  "dragonball:tapion_villainous_mode": 2,
+  "dragonball:tekka_kaio_ken": 2,
+  "dragonball:tekka_five_way_fusion": 2,
+  "dragonball:tekka_drawing_out_dormant_power": 2,
+  "dragonball:tien_shinhan_unlock_potential": 2,
+  "dragonball:tien_shinhan_fusion_dance": 2,
+  "dragonball:tock_second_form": 2,
+  "dragonball:top_villainous_mode": 2,
+  "dragonball:top_aura_of_a_god": 2,
+  "dragonball:top_destroyer_form": 2,
+  "dragonball:torga_shapeshifting": 0,
+  "dragonball:toronbo_drawing_out_dormant_power": 2,
+  "dragonball:towa_evil_aura": 2,
+  "dragonball:towa_dark_magic": 2,
+  "dragonball:towa_dark_evolution": 2,
+  "dragonball:towa_dark_towa": 2,
+  "dragonball:towa_demon_god": 2,
+  "dragonball:towa_xeno_evolution": 2,
+  "dragonball:trunks_super_saiyan": 2,
+  "dragonball:trunks_villainous_mode": 2,
+  "dragonball:trunks_super_saiyan_full_power": 2,
+  "dragonball:trunks_super_saiyan_3": 2,
+  "dragonball:trunks_fusion_dance": 2,
+  "dragonball:trunks_strongest_form_1": 2,
+  "dragonball:tsumuri_dragon_ball_heroes_red_eyed_namekian_form": 2,
+  "dragonball:tsumuri_dragon_ball_heroes_ultra_instinct_sign": 2,
+  "dragonball:turles_evil_aura": 2,
+  "dragonball:turles_villainous_mode": 2,
+  "dragonball:turles_dark_ki": 2,
+  "dragonball:turles_evil_saiyan": 2,
+  "dragonball:turles_king_of_destruction": 2,
+  "dragonball:ultimate_tenkaichi_hero_super_saiyan": 1,
+  "dragonball:ultra_fusion_super_namekian": 2,
+  "dragonball:ultra_fusion_super_saiyan_3": 2,
+  "dragonball:ultra_fusion_spirit_bomb_super_saiyan": 2,
+  "dragonball:ultra_fusion_super_saiyan_4": 2,
+  "dragonball:ultra_pinich_super_saiyan": 2,
+  "dragonball:ultra_pinich_golden_great_ape": 2,
+  "dragonball:uub_pure_progress": 2,
+  "dragonball:vegeta_super_saiyan": 2,
+  "dragonball:vegeta_super_saiyan_berserk": 2,
+  "dragonball:vegeta_villainous_mode": 2,
+  "dragonball:vegeta_dark_ki": 2,
+  "dragonball:vegeta_super_saiyan_2": 2,
+  "dragonball:vegeta_super_saiyan_3": 2,
+  "dragonball:vegeta_fusion_dance": 2,
+  "dragonball:vegeta_super_saiyan_god_to_blue_switching": 2,
+  "dragonball:vegeta_super_saiyan_god_super_saiyan_blue": 2,
+  "dragonball:vegeta_strongest_form_2": 2,
+  "dragonball:vegeta_ultra_supervillain": 2,
+  "dragonball:vegeta_ultra_ego": 2,
+  "dragonball:vegeta_jr_super_saiyan": 1,
+  "dragonball:vegito_kaio_ken": 2,
+  "dragonball:vegito_super_saiyan": 2,
+  "dragonball:vegito_super_saiyan_full_power": 2,
+  "dragonball:vegito_hi_tension": 2,
+  "dragonball:vegito_super_saiyan_2": 2,
+  "dragonball:vegito_super_saiyan_3": 2,
+  "dragonball:vegito_super_saiyan_god_super_saiyan_barrier": 2,
+  "dragonball:vegito_saiyan_beyond_god": 2,
+  "dragonball:vegito_super_saiyan_god_super_saiyan_blue": 2,
+  "dragonball:vegito_super_saiyan_blue_kaio_ken": 2,
+  "dragonball:videl_villainous_mode": 2,
+  "dragonball:vidro_dark_dragon_ball_enhancement": 1,
+  "dragonball:vinegar_giant_form_serpent_demon_clan": 1,
+  "dragonball:viola_db_ultra_instinct_sign": 2,
+  "dragonball:wairu_time_power_unleashed": 2,
+  "dragonball:wairu_ultra_instinct_sign": 2,
+  "dragonball:whis_drawing_out_dormant_power": 2,
+  "dragonball:wings_villainous_mode": 1,
+  "dragonball:xeno_bardock_super_saiyan": 2,
+  "dragonball:xeno_bardock_super_saiyan_2": 2,
+  "dragonball:xeno_bardock_super_saiyan_3": 2,
+  "dragonball:xeno_bardock_dark_dragon_ball_enhancement": 2,
+  "dragonball:xeno_bardock_super_saiyan_4": 2,
+  "dragonball:xeno_bardock_xeno_evolution": 2,
+  "dragonball:xeno_cell_dark_evolution": 2,
+  "dragonball:xeno_dabura_transcended": 2,
+  "dragonball:xeno_dabura_demon_god": 2,
+  "dragonball:xeno_frieza_100_full_power": 2,
+  "dragonball:xeno_gogeta_kaio_ken": 1,
+  "dragonball:xeno_gogeta_super_saiyan": 1,
+  "dragonball:xeno_gogeta_super_saiyan_full_power": 1,
+  "dragonball:xeno_gogeta_super_saiyan_3": 1,
+  "dragonball:xeno_gogeta_super_saiyan_4_kaio_ken": 1,
+  "dragonball:xeno_gogeta_super_saiyan_4": 1,
+  "dragonball:xeno_gogeta_super_full_power_saiyan_4_limit_breaker": 1,
+  "dragonball:xeno_gohan_super_saiyan": 1,
+  "dragonball:xeno_gohan_great_ape": 1,
+  "dragonball:xeno_gohan_super_saiyan_full_power": 1,
+  "dragonball:xeno_gohan_super_saiyan_3": 1,
+  "dragonball:xeno_gohan_ultimate_potential_unleashed": 1,
+  "dragonball:xeno_gohan_super_saiyan_4": 1,
+  "dragonball:xeno_gohanks_super_saiyan_3": 1,
+  "dragonball:xeno_goku_kaio_ken": 1,
+  "dragonball:xeno_goku_super_saiyan": 1,
+  "dragonball:xeno_goku_super_saiyan_full_power": 1,
+  "dragonball:xeno_goku_super_saiyan_3": 1,
+  "dragonball:xeno_goku_fusion_of_ki": 1,
+  "dragonball:xeno_goku_super_saiyan_4": 1,
+  "dragonball:xeno_goku_super_full_power_saiyan_4": 1,
+  "dragonball:xeno_goku_xeno_evolution": 1,
+  "dragonball:xeno_goku_super_full_power_saiyan_4_limit_breaker": 1,
+  "dragonball:xeno_goten_super_saiyan": 1,
+  "dragonball:xeno_goten_super_saiyan_full_power": 1,
+  "dragonball:xeno_goten_ultimate_potential_unleashed": 1,
+  "dragonball:xeno_gotenks_super_saiyan": 1,
+  "dragonball:xeno_gotenks_super_saiyan_full_power": 1,
+  "dragonball:xeno_gotenks_super_saiyan_3": 1,
+  "dragonball:xeno_lord_slug_dark_evolution": 2,
+  "dragonball:xeno_lord_slug_super_giant_form": 2,
+  "dragonball:xeno_majin_buu_demon_god": 2,
+  "dragonball:xeno_syn_shenron_power_abduction": 2,
+  "dragonball:xeno_syn_shenron_shadow_dragon": 2,
+  "dragonball:xeno_syn_shenron_transcended": 2,
+  "dragonball:xeno_trunks_super_saiyan": 2,
+  "dragonball:xeno_trunks_villainous_mode": 2,
+  "dragonball:xeno_trunks_super_saiyan_full_power": 2,
+  "dragonball:xeno_trunks_super_saiyan_2": 2,
+  "dragonball:xeno_trunks_super_saiyan_3": 2,
+  "dragonball:xeno_trunks_super_saiyan_god": 2,
+  "dragonball:xeno_trunks_potara_fusion": 2,
+  "dragonball:xeno_trunks_xeno_evolution": 2,
+  "dragonball:xeno_turles_rampaging": 2,
+  "dragonball:xeno_vegeks_super_saiyan": 1,
+  "dragonball:xeno_vegeks_super_saiyan_full_power": 1,
+  "dragonball:xeno_vegeks_super_saiyan_3": 1,
+  "dragonball:xeno_vegeks_xeno_evolution": 1,
+  "dragonball:xeno_vegeta_super_saiyan": 2,
+  "dragonball:xeno_vegeta_super_saiyan_full_power": 2,
+  "dragonball:xeno_vegeta_super_saiyan_3": 2,
+  "dragonball:xeno_vegeta_potara_fusion": 2,
+  "dragonball:xeno_vegeta_super_saiyan_4": 2,
+  "dragonball:xeno_vegeta_super_full_power_saiyan_4": 2,
+  "dragonball:xeno_vegeta_super_full_power_saiyan_4_limit_breaker": 2,
+  "dragonball:xeno_vegito_kaio_ken": 1,
+  "dragonball:xeno_vegito_super_saiyan": 1,
+  "dragonball:xeno_vegito_super_saiyan_full_power": 1,
+  "dragonball:xeno_vegito_super_saiyan_3": 1,
+  "dragonball:xeno_vegito_super_kaio_ken": 1,
+  "dragonball:xeno_vegito_super_saiyan_4": 1,
+  "dragonball:xeno_vegito_super_full_power_saiyan_4_limit_breaker": 1,
+  "dragonball:yamcha_kaio_ken": 2,
+  "dragonball:yamcha_unlock_potential": 2,
+  "dragonball:yamcha_supervillain": 2,
+  "dragonball:yamcha_fusion_dance": 2,
+  "dragonball:yamoshi_super_saiyan": 1,
+  "dragonball:yamoshi_golden_great_ape": 1,
+  "dragonball:yamoshi_legendary_super_saiyan": 1,
+  "dragonball:yamoshi_super_saiyan_4": 1,
+  "dragonball:yamu_unlock_potential": 1,
+  "dragonball:yamu_villainous_mode": 1,
+  "dragonball:young_elder_kai_potara_fusion": 2,
+  "dragonball:youth_dragon_ball_online_super_saiyan": 1,
+  "dragonball:youth_dragon_ball_online_red_eyed_namekian_form": 1,
+  "dragonball:youth_dragon_ball_online_hi_tension": 1,
+  "dragonball:youth_dragon_ball_online_great_namekian": 1,
+  "dragonball:yuzun_second_form": 0,
+  "dragonball:zangya_dark_ki": 1,
+  "dragonball:zarbon_second_form": 2,
+  "dragonball:zarbon_giant_form": 2,
+  "dragonball:zarbon_villainous_mode": 2,
+  "dragonball:zarbon_dark_ki": 2,
+  "dragonball:zarbon_hi_tension": 2,
+  "dragonball:zarbuto_formation": 2,
+  "dragonball:zen_time_power_unleashed": 2,
+  "dragonball:zen_ultra_instinct_sign": 2,
+  "dragonball:zirloin_formation": 2
+ }
+}

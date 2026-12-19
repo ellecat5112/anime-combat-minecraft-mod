@@ -1,0 +1,1 @@
+{"name":"Path of Beat","description":"Every stage of Beat: Hidden Power > Awakened > Ultimate.","steps":["dragonball:beat/trial","dragonball:beat/awaken","dragonball:beat/final"],"rewards":[{"type":"stat_points","amount":12}]}

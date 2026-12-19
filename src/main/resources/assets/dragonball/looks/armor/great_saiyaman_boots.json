@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/great_saiyaman_boots_3d",
+      "texture": "dragonball:textures/look/armor/great_saiyaman_boots_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

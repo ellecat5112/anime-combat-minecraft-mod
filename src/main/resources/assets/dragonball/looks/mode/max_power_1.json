@@ -1,0 +1,1 @@
+{"layers":[{"kind":"skin","texture":"dragonball:textures/look/tint_white.png","inflate":0.02,"render":"translucent","color":"#55F0D8B0"},{"kind":"skin","texture":"dragonball:textures/look/mode/max_power_1_aura.png","inflate":0.55,"render":"emissive","pulse":0.35}]}

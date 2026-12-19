@@ -1,0 +1,3 @@
+# Summons Beat (Super Saiyan 3) (ally).
+summon dragonball:beat_super_saiyan_3 ~ ~ ~ {Tags:["dragonball_ally","dragonball_summoned"],PersistenceRequired:1b}
+tellraw @s {text:"Beat (Super Saiyan 3) transforms before you.",color:"gold"}

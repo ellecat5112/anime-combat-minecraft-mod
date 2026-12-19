@@ -1,0 +1,1 @@
+{"name":"Imeckian","description":"An Imeckian is a person from the Planet Imecka.","group":"Dragon Ball","color":"#E060E0","icon":"minecraft:blaze_powder","modifiers":[{"stat":"hp","add":3},{"stat":"defense","add":2}],"effects":[],"traits":["Homeworld: Imecka."],"powers":[],"transformations":[],"tags":["dragonball"],"hidden":false}

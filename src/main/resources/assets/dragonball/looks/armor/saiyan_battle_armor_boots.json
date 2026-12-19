@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/saiyan_battle_armor_boots_3d",
+      "texture": "dragonball:textures/look/armor/saiyan_battle_armor_boots_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

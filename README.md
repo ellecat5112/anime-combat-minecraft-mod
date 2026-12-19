@@ -1,6 +1,6 @@
 # Anime Combat Framework
 
-A data-driven anime combat framework for Minecraft Java 26.4 (Fabric), with Naruto, Jujutsu Kaisen, Fullmetal Alchemist, Bleach, Seven Deadly Sins, Code Geass, One Piece and Marvel content packs, and a rideable mecha/vehicle framework.
+A data-driven anime combat framework for Minecraft Java 26.4 (Fabric), with Naruto, Jujutsu Kaisen, Fullmetal Alchemist, Bleach, Seven Deadly Sins, Code Geass, One Piece, Marvel and Dragon Ball content packs, playable races with race-specific transformations, and a rideable mecha/vehicle framework.
 
 ## What is in this repository
 
@@ -22,6 +22,7 @@ The original project folder was not available, so this source was rebuilt from t
 | `tools/codegeass` | Python generator for the Code Geass pack (wiki snapshot, 282 hand-built Knightmare Frame and vehicle rigs, Geass roster, 3D weapons and armour); `tools/codegeass/build.sh` regenerates it into `src/main/resources`. See `tools/codegeass/README.md` |
 | `tools/onepiece` | Python generator for the One Piece pack (wiki snapshot of every character, Devil Fruit, ship and weapon across all continuities; hand-built main cast with Haki and transformations, 3D weapons, outfits and sailing ships); `tools/onepiece/build.sh` regenerates it into `src/main/resources`. See `tools/onepiece/README.md` |
 | `tools/marvel` | Python generator for the Marvel pack (Marvel Database snapshot of 107,698 characters across every reality; hand-built main cast of 155 with transformations, 4,000 more powered characters, 3,000 reality variants of the main cast, races with transformation lines, origins, the six Infinity Stones and the Snap, 30 hand-modelled weapons, 30 3D suits, 27 vehicles and battle suits); `tools/marvel/build.sh` regenerates it into `src/main/resources`. See `tools/marvel/README.md` |
+| `tools/dragonball` | Python generator for the Dragon Ball pack (wiki snapshot of every character, race, technique, transformation, weapon, Dragon Ball and vehicle across every continuity; races with transformation lines and their looks, 3D weapons and outfits, Senzu Beans and wish-granting Dragon Balls); `tools/dragonball/build.sh` regenerates it into `src/main/resources`. See `tools/dragonball/README.md` |
 | `docs/RACES.md` | The Races framework: data-driven races (stat bonuses, passive effects, racial powers) that decide which transformation lines a slot can enter; Races tab and Transform key |
 | `INSTALL.txt`, `docs/` | Player install guide and preview images from the playable build |
 
