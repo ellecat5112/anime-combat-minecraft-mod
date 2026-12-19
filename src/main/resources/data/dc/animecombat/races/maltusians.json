@@ -1,0 +1,1 @@
+{"name":"Maltusians","description":"The Maltusians are an ancient humanoid species native to the planet Maltus.","group":"DC: Alien Races","color":"#8A8E96","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":1},{"stat":"animecombat:spirit","add":0}],"effects":[],"traits":["Home: Maltus."],"powers":[],"transformations":[],"tags":["dc"],"hidden":false}

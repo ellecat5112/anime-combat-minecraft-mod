@@ -1,0 +1,1 @@
+{"name":"Fluviaats","description":"The Fluviaats were the dominant species of the undersea kingdoms of Fluvian.","group":"DC: Alien Races","color":"#2E8A4A","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":1},{"stat":"animecombat:spirit","add":0}],"effects":[],"traits":["Home: Fluvian."],"powers":[],"transformations":[],"tags":["dc"],"hidden":false}

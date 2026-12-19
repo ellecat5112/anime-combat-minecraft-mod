@@ -1,0 +1,1 @@
+{"name":"Xudarians","description":"Xudarians are the dominant species of the planet Xudar in Sector 2813.","group":"DC: Alien Races","color":"#F07A1E","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":1},{"stat":"animecombat:spirit","add":0}],"effects":[],"traits":["Home: Xudar."],"powers":[],"transformations":[],"tags":["dc"],"hidden":false}

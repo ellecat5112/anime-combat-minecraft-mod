@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dc:rigs/armor/reverse_flash_suit_boots_3d",
+      "texture": "dc:textures/look/armor/reverse_flash_suit_boots_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dc:rigs/armor/inmate_cap_3d",
+      "texture": "dc:textures/look/armor/inmate_cap_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

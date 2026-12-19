@@ -1,0 +1,1 @@
+{"name":"Path of Aquaman (Orin, Flashpoint Timeline)","description":"Every stage of Aquaman (Orin, Flashpoint Timeline): King of the Seven Seas > Trident of Neptune > Ocean Master.","steps":["dc:orin_flashpoint_timeline/trial","dc:orin_flashpoint_timeline/awaken","dc:orin_flashpoint_timeline/final"],"rewards":[{"type":"stat_points","amount":12}]}

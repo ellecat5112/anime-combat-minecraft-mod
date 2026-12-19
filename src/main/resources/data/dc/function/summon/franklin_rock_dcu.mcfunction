@@ -1,0 +1,3 @@
+# Summons Sgt. Rock (Franklin Rock, DCU) (ally).
+summon dc:franklin_rock_dcu ~ ~ ~ {Tags:["dc_ally","dc_summoned"],PersistenceRequired:1b}
+tellraw @s {text:"Sgt. Rock (Franklin Rock, DCU) joins you, ready to spar.",color:"gold"}

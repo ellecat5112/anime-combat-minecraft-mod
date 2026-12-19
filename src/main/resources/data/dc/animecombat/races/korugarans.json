@@ -1,0 +1,1 @@
+{"name":"Korugarans","description":"Korugarans are a humanoid, red-skinned species native of the planet Korugar.","group":"DC: Alien Races","color":"#C8202C","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":1},{"stat":"animecombat:spirit","add":0}],"effects":[],"traits":["Home: Korugar."],"powers":[],"transformations":[],"tags":["dc"],"hidden":false}

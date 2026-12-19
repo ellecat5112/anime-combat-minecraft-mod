@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dc:rigs/armor/wonder_woman_bustier_3d",
+      "texture": "dc:textures/look/armor/wonder_woman_bustier_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"Savothians","description":"Savothians were a dog-like species native to the planet Savoth.","group":"DC: Alien Races","color":"#8A8E96","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":1},{"stat":"animecombat:spirit","add":0}],"effects":[],"traits":["Home: Savoth."],"powers":[],"transformations":[],"tags":["dc"],"hidden":false}

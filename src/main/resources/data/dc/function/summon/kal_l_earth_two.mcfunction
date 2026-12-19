@@ -1,0 +1,3 @@
+# Summons Superman (Kal-L, Earth-Two) (ally).
+summon dc:kal_l_earth_two ~ ~ ~ {Tags:["dc_ally","dc_summoned"],PersistenceRequired:1b}
+tellraw @s {text:"Superman (Kal-L, Earth-Two) joins you, ready to spar.",color:"gold"}

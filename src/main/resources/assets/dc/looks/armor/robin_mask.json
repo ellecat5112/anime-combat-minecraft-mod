@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dc:rigs/armor/robin_mask_3d",
+      "texture": "dc:textures/look/armor/robin_mask_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"Kirri","description":"The Kirri are a people from Rann's past who are enemies to the Rannians.","group":"DC: Alien Races","color":"#3A6AD0","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":1},{"stat":"animecombat:spirit","add":0}],"effects":[],"traits":["Home: Rann."],"powers":[],"transformations":[],"tags":["dc"],"hidden":false}

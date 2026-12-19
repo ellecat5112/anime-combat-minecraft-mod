@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dc:rigs/armor/golden_eagle_greaves_3d",
+      "texture": "dc:textures/look/armor/golden_eagle_greaves_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

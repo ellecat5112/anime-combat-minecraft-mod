@@ -1,0 +1,1 @@
+{"name":"Giant Jellyfish","description":"The Giant Jellyfish were enemies of Aquaman and Atlantis.","group":"DC: Earth Peoples","color":"#6A3A9A","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":1},{"stat":"animecombat:spirit","add":0}],"effects":[],"traits":["Home: Earth."],"powers":[],"transformations":[],"tags":["dc"],"hidden":false}

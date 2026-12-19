@@ -1,0 +1,3 @@
+# Summons Flash (Blue Lantern) (ally).
+summon dc:barry_allen_dc_legends_blue_lantern ~ ~ ~ {Tags:["animecombat_boss","dc_summoned"],PersistenceRequired:1b}
+tellraw @s {text:"Flash (Blue Lantern) transforms before you.",color:"gold"}

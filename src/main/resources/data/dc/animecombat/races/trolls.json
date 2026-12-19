@@ -1,0 +1,1 @@
+{"name":"Trolls","description":"Trolls are supernatural beings from Asgard.","group":"DC: Earth Peoples","color":"#E890B0","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":1},{"stat":"animecombat:spirit","add":0}],"effects":[],"traits":["Home: Earth."],"powers":[],"transformations":[],"tags":["dc"],"hidden":false}

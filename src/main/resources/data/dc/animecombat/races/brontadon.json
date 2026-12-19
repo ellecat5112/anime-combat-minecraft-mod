@@ -1,0 +1,1 @@
+{"name":"Brontadon","description":"A Brontadon is a large, reptilian beast native to the planet of Thanagar.","group":"DC: Alien Races","color":"#2E8A4A","icon":"minecraft:ender_eye","modifiers":[{"stat":"animecombat:stamina","add":1},{"stat":"animecombat:spirit","add":0}],"effects":[],"traits":["Home: Thanagar."],"powers":[],"transformations":[],"tags":["dc"],"hidden":false}
