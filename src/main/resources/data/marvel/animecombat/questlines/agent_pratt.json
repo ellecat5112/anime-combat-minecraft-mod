@@ -1,0 +1,1 @@
+{"name":"Path of Agent Pratt","description":"Every stage of Agent Pratt: Rookie > Veteran.","steps":["marvel:agent_pratt/trial","marvel:agent_pratt/awaken"],"rewards":[{"type":"stat_points","amount":12}]}

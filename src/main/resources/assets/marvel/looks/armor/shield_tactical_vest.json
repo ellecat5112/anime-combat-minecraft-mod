@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "marvel:rigs/armor/shield_tactical_vest_3d",
+      "texture": "marvel:textures/look/armor/shield_tactical_vest_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

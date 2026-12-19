@@ -59,6 +59,7 @@ for f in os.listdir(os.path.join(RES, 'animecombat')):
             pass
 
 # bosses that guard a landmark from tools/structures/dc.py (keep the two in step); each is the Prime Earth (else New Earth) version
+GUARDIAN_IDS = {'ares': 'ares_dc'}   # Marvel's Ares already has the plain id
 GUARDIANS = {'joker': 'arkham_asylum', 'lex_luthor': 'lexcorp_tower', 'ares': 'themyscira', 'black_manta': 'atlantis', 'deathstroke': 'titans_tower',
              'sinestro': 'oa', 'darkseid': 'apokolips_fire_pit', 'reverse_flash': 'star_labs', 'amanda_waller': 'belle_reve'}
 CANON_UNIS = ('Prime Earth', 'New Earth', 'Earth-One', 'DC Extended Universe')
@@ -127,9 +128,9 @@ for key, struct in GUARDIANS.items():
                               0 if c['alias'] and re.search(SIG_RX[key], c['alias'].lower()) else 1, -c['grade']))
     g = cands[0]
     old = g['id']
-    g['id'] = key
+    g['id'] = GUARDIAN_IDS.get(key, key)
     for fm in g['forms']:
-        fm['id'] = key + fm['id'][len(old):]
+        fm['id'] = g['id'] + fm['id'][len(old):]
     g['boss'] = True
     g['faction'] = 'hostile'
     g['structure'] = f'{NS}:{struct}'
@@ -785,7 +786,7 @@ for c in ALL:
     max_stage = max([a['stage'] for a in c['abilities']] or [0])
     stage_names = stage_names[:max_stage + 1] if len(stage_names) > max_stage else stage_names + ['Mastery'] * (max_stage + 1 - len(stage_names))
     ally = c['faction'] == 'ally'
-    quests = bool(c.get('sig') and (c['universe'] in QUEST_UNIS or c['grade'] >= 8)) or cid in GUARDIANS
+    quests = bool(c.get('sig') and (c['universe'] in QUEST_UNIS or c['grade'] >= 8)) or bool(c.get('structure'))
     n_quests += quests
     if not c['abilities']:
         c['abilities'] = wikigen.graded([A('punch', 'Punch', 'strike', 0), A('haymaker', 'Haymaker', 'dash', 0, distance=6)], c['grade'])
@@ -908,7 +909,6 @@ for s in dc_armor.SETS:
         LANG[f'item.{NS}.{p.id}'] = p.id.replace('_', ' ').title()
         LANG[f'item.{NS}.{p.id}.desc'] = f'The {SLOT_WORD[slot]} of {s["name"]}, modelled in 3D.'
         pieces.append({'id': p.id, 'kind': 'armor', 'slot': slot, 'asset': s['id'], 'rarity': rar, 'tier': tier, 'label': f'{NS}.armor_set.{s["id"]}'})
-    w(f'assets/{NS}/equipment/{s["id"]}.json', {'layers': {}})
     bonus_names = [e.split(':')[1].replace('_', ' ').title() + ('' if a == 0 else ' ' + 'I' * (a + 1)) for e, a in s['bonus']]
     LANG[f'{NS}.armor_set.{s["id"]}'] = f'{s["name"]} — Full set: ' + (', '.join(bonus_names[:-1]) + ' and ' + bonus_names[-1]
                                                                        if len(bonus_names) > 1 else bonus_names[0])

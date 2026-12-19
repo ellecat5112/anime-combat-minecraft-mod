@@ -1,0 +1,1 @@
+{"name":"Path of Chitauri Soldier","description":"Every stage of Chitauri Soldier: Recruit > Veteran.","steps":["marvel:chitauri_soldier/trial","marvel:chitauri_soldier/awaken"],"rewards":[{"type":"stat_points","amount":12}]}

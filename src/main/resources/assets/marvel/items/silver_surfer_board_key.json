@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"silver_surfer_board","model":{"type":"minecraft:model","model":"marvel:item/mech/silver_surfer_board"}}],"fallback":{"type":"minecraft:model","model":"marvel:item/mech/silver_surfer_board"}}}

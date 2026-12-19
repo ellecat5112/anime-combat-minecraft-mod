@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "marvel:rigs/armor/daredevil_cowl_3d",
+      "texture": "marvel:textures/look/armor/daredevil_cowl_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

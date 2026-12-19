@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "marvel:rigs/armor/widow_trousers_3d",
+      "texture": "marvel:textures/look/armor/widow_trousers_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

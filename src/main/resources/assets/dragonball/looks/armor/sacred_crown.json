@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/sacred_crown_3d",
+      "texture": "dragonball:textures/look/armor/sacred_crown_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

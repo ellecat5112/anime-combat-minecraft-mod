@@ -1,0 +1,1 @@
+{"name":"Path of Oscorp Guard","description":"Every stage of Oscorp Guard: Recruit > Veteran.","steps":["marvel:oscorp_guard/trial","marvel:oscorp_guard/awaken"],"rewards":[{"type":"stat_points","amount":12}]}

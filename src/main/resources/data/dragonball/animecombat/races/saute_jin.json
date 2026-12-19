@@ -1,0 +1,1 @@
+{"name":"Saute-jin","description":"The Saute-jin are a race of extraterrestrials from the planet Saute.","group":"Dragon Ball","color":"#C060E0","icon":"minecraft:blaze_powder","modifiers":[{"stat":"hp","add":3},{"stat":"defense","add":2}],"effects":[],"traits":["Homeworld: Saute."],"powers":[],"transformations":[],"tags":["dragonball"],"hidden":false}

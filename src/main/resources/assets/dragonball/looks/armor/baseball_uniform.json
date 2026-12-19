@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/baseball_uniform_3d",
+      "texture": "dragonball:textures/look/armor/baseball_uniform_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

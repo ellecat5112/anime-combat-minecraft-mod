@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "marvel:rigs/armor/captain_marvel_boots_3d",
+      "texture": "marvel:textures/look/armor/captain_marvel_boots_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

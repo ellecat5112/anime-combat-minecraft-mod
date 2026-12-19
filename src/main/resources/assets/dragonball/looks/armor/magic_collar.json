@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/magic_collar_3d",
+      "texture": "dragonball:textures/look/armor/magic_collar_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

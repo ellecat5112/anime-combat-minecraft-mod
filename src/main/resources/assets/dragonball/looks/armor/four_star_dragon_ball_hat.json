@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/four_star_dragon_ball_hat_3d",
+      "texture": "dragonball:textures/look/armor/four_star_dragon_ball_hat_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

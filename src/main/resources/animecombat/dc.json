@@ -44352,7 +44352,7 @@
    ]
   },
   {
-   "id": "ares",
+   "id": "ares_dc",
    "name": "Ares (Prime Earth)",
    "faction": "hostile",
    "model": "humanoid",
@@ -44365,7 +44365,7 @@
    "armor": 11.0,
    "speed": 0.32,
    "follow": 40,
-   "power": "dc:ares",
+   "power": "dc:ares_dc",
    "primary": "#FF4A2A",
    "secondary": "#3A3A40",
    "ability_scale": 0.55,
@@ -631430,7 +631430,7 @@
    "slim": true
   },
   {
-   "id": "santa_claus",
+   "id": "santa_claus_dc",
    "name": "Santa Claus (Ni'klaus of Myra, New Earth)",
    "faction": "ally",
    "model": "humanoid",
@@ -631443,7 +631443,7 @@
    "armor": 9.0,
    "speed": 0.32,
    "follow": 40,
-   "power": "dc:santa_claus",
+   "power": "dc:santa_claus_dc",
    "primary": "#9AE0FF",
    "secondary": "#FFFFFF",
    "ability_scale": 0.55

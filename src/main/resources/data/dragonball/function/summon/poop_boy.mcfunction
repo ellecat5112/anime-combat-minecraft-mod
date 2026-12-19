@@ -1,0 +1,3 @@
+# Summons Poop-Boy (ally).
+summon dragonball:poop_boy ~ ~ ~ {Tags:["dragonball_ally","dragonball_summoned"],PersistenceRequired:1b}
+tellraw @s {text:"Poop-Boy joins you, ready to spar.",color:"gold"}

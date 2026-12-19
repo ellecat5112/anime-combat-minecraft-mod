@@ -1,0 +1,1 @@
+{"name":"Path of Electro","description":"Every stage of Electro: Prototype > Upgrade.","steps":["marvel:electro_robot/trial","marvel:electro_robot/awaken"],"rewards":[{"type":"stat_points","amount":12}]}

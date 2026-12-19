@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/broly_control_mechanism_3d",
+      "texture": "dragonball:textures/look/armor/broly_control_mechanism_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

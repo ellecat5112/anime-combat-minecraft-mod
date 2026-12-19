@@ -78,11 +78,17 @@ public final class Looks {
    public static Looks.Look armor(String itemId) {
       init();
       String ref = armor.get(itemId);
-      if (ref == null && itemId != null && itemId.indexOf(':') > 0) {
-         // packs whose generator writes looks/armor/<item>.json without an index entry (3D armour from tools/armor3d)
-         ref = itemId.substring(0, itemId.indexOf(':')) + ":armor/" + itemId.substring(itemId.indexOf(':') + 1);
+      if (ref == null) {
+         // Packs that forget their looks/index.json entry still get their armour look by file name.
+         Identifier id = Identifier.tryParse(itemId);
+         if (id == null) {
+            return null;
+         }
+
+         ref = id.getNamespace() + ":armor/" + id.getPath();
       }
-      return ref == null ? null : look(ref);
+
+      return look(ref);
    }
 
    private static Looks.Look look(String ref) {

@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/pride_trooper_uniform_pants_3d",
+      "texture": "dragonball:textures/look/armor/pride_trooper_uniform_pants_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"Path of Deathwatch","description":"Every stage of Deathwatch: Rookie > Veteran.","steps":["marvel:deathwatch/trial","marvel:deathwatch/awaken"],"rewards":[{"type":"stat_points","amount":12}]}

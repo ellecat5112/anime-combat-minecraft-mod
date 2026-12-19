@@ -1,0 +1,1 @@
+{"name":"Path of Cell Max","description":"Every stage of Cell Max: Larva > Imperfect > Perfect.","steps":["dragonball:cell_max/trial","dragonball:cell_max/awaken","dragonball:cell_max/final"],"rewards":[{"type":"stat_points","amount":12}]}

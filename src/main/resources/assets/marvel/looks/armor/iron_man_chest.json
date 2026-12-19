@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "marvel:rigs/armor/iron_man_chest_3d",
+      "texture": "marvel:textures/look/armor/iron_man_chest_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

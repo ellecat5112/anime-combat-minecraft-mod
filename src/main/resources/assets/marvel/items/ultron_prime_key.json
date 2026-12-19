@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"ultron_prime","model":{"type":"minecraft:model","model":"marvel:item/mech/ultron_prime"}}],"fallback":{"type":"minecraft:model","model":"marvel:item/mech/ultron_prime"}}}

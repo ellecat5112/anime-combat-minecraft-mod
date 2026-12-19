@@ -1,0 +1,1 @@
+{"name":"Moginaian","description":"Moginaian are a race originating from Planet Mogina.","group":"Dragon Ball","color":"#C0C040","icon":"minecraft:blaze_powder","modifiers":[{"stat":"stamina","add":3},{"stat":"hp","add":2}],"effects":[],"traits":["Homeworld: Mogina."],"powers":[],"transformations":[],"tags":["dragonball"],"hidden":false}

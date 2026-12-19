@@ -1,0 +1,3 @@
+# Summons Majin Ozotto (Super Saiyan 2) (hostile).
+summon dragonball:majin_ozotto_super_saiyan_2 ~ ~ ~ {Tags:["dragonball_summoned","dragonball_summoned"],PersistenceRequired:1b}
+tellraw @s {text:"Majin Ozotto (Super Saiyan 2) transforms before you.",color:"dark_red"}

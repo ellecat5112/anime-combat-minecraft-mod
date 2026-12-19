@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"batons","model":{"type":"minecraft:model","model":"marvel:item/weapon/widows_bite_batons"}}],"fallback":{"type":"minecraft:model","model":"marvel:item/weapon/widows_bite_batons"}}}

@@ -1,0 +1,1 @@
+{"name":"Path of Payback","description":"Every stage of Payback: Bonded > Symbiote > Klyntar Avatar.","steps":["marvel:payback_symbiote/trial","marvel:payback_symbiote/awaken","marvel:payback_symbiote/final"],"rewards":[{"type":"stat_points","amount":12}]}
