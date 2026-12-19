@@ -58,6 +58,18 @@
       "fov_punch": 0.065,
       "hitstop": 1,
       "radius": 12
+    },
+    {
+      "type": "shockwave",
+      "anchor": "source",
+      "radius": 9.0,
+      "duration": 12,
+      "color": "#FF6666",
+      "debris": 39,
+      "cracks": 8,
+      "flair": true
     }
-  ]
+  ],
+  "pose": "slam",
+  "pose_flair": true
 }

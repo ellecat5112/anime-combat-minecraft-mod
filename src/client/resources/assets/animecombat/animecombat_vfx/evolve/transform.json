@@ -1,0 +1,78 @@
+{
+  "parts": [
+    {
+      "type": "sound",
+      "anchor": "source",
+      "sound": "minecraft:entity.wither.spawn",
+      "volume": 0.6,
+      "pitch": 1.1
+    },
+    {
+      "type": "screen",
+      "anchor": "source",
+      "effect": "impact",
+      "duration": 3,
+      "intensity": 0.9,
+      "radius": 16
+    },
+    {
+      "type": "pillar",
+      "anchor": "source",
+      "radius": 1.8,
+      "height": 20,
+      "duration": 26,
+      "color": "#4FE3FF",
+      "core_color": "#FFFFFF"
+    },
+    {
+      "type": "shockwave",
+      "anchor": "source",
+      "radius": 10,
+      "duration": 14,
+      "color": "#9FF0FF",
+      "debris": 48,
+      "cracks": 10
+    },
+    {
+      "type": "burst",
+      "anchor": "source",
+      "offset": [
+        0,
+        1,
+        0
+      ],
+      "particle": "minecraft:soul_fire_flame",
+      "count": 40,
+      "spread": 1.0,
+      "speed": 0.4
+    },
+    {
+      "type": "screen",
+      "delay": 1,
+      "anchor": "source",
+      "effect": "speedlines",
+      "duration": 12,
+      "intensity": 0.8,
+      "radius": 24
+    },
+    {
+      "type": "screen",
+      "anchor": "source",
+      "effect": "flash",
+      "duration": 8,
+      "color": "#E0FAFF",
+      "intensity": 0.7,
+      "radius": 28
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 1.0,
+      "shake_ticks": 20,
+      "fov_punch": 0.2,
+      "hitstop": 2,
+      "radius": 32
+    }
+  ],
+  "pose": "power_up"
+}

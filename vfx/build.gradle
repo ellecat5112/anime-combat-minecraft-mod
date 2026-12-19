@@ -1,3 +1,14 @@
 dependencies {
 	api project(':core')
+	testImplementation platform('org.junit:junit-bom:5.13.4')
+	testImplementation 'org.junit.jupiter:junit-jupiter'
+	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+	testImplementation "com.google.code.gson:gson:${rootProject.gson_version}"
+}
+
+test {
+	useJUnitPlatform()
+	// the test reads every pack's effect files from the mod's resources
+	systemProperty 'animecombat.root', rootProject.projectDir.absolutePath
+	maxHeapSize = '1g'
 }

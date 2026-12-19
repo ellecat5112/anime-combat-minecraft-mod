@@ -84,6 +84,18 @@
       "shake_ticks": 12,
       "hitstop": 3,
       "radius": 12
+    },
+    {
+      "type": "shockwave",
+      "anchor": "source",
+      "radius": 5.0,
+      "duration": 12,
+      "color": "#FF8833",
+      "debris": 27,
+      "cracks": 8,
+      "flair": true
     }
-  ]
+  ],
+  "pose": "slam",
+  "pose_flair": true
 }

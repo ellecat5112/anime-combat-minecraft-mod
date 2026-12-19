@@ -67,6 +67,15 @@
       "shake_ticks": 4,
       "fov_punch": 0.02,
       "radius": 14
+    },
+    {
+      "type": "screen",
+      "anchor": "source",
+      "effect": "speedlines",
+      "duration": 8,
+      "intensity": 0.7,
+      "radius": 0,
+      "flair": true
     }
   ]
 }

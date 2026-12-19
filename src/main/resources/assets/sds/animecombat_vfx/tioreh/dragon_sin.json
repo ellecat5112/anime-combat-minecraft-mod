@@ -54,6 +54,57 @@
       "shake_ticks": 4,
       "fov_punch": 0.02,
       "radius": 14
+    },
+    {
+      "type": "pillar",
+      "anchor": "origin",
+      "radius": 1.8,
+      "height": 12.0,
+      "duration": 16,
+      "color": "#FFF0B0",
+      "core_color": "#FFFFFF",
+      "flair": true
+    },
+    {
+      "type": "shockwave",
+      "anchor": "origin",
+      "radius": 4.0,
+      "duration": 10,
+      "color": "#FFF3C0",
+      "debris": 28,
+      "cracks": 6,
+      "flair": true
+    },
+    {
+      "type": "screen",
+      "anchor": "source",
+      "effect": "impact",
+      "duration": 3,
+      "intensity": 0.9,
+      "radius": 12,
+      "flair": true
+    },
+    {
+      "type": "screen",
+      "anchor": "source",
+      "effect": "flash",
+      "duration": 6,
+      "intensity": 0.5,
+      "radius": 20,
+      "color": "#FFFAE7",
+      "flair": true
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.6,
+      "shake_ticks": 10,
+      "fov_punch": 0.12,
+      "radius": 20,
+      "hitstop": 2,
+      "flair": true
     }
-  ]
+  ],
+  "pose": "cast",
+  "pose_flair": true
 }

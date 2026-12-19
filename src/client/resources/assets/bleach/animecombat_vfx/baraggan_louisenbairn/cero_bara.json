@@ -45,6 +45,42 @@
       "shake_ticks": 4,
       "fov_punch": 0.02,
       "radius": 14
+    },
+    {
+      "type": "beam",
+      "anchor": "source",
+      "offset": [
+        0,
+        1.4,
+        0
+      ],
+      "length": 36.0,
+      "width": 0.36,
+      "duration": 14,
+      "color": "#E8C830",
+      "core_color": "#FFFFFF",
+      "spiral": 1.0,
+      "flair": true
+    },
+    {
+      "type": "screen",
+      "anchor": "source",
+      "effect": "speedlines",
+      "duration": 8,
+      "intensity": 0.6,
+      "radius": 0,
+      "flair": true
+    },
+    {
+      "type": "camera",
+      "anchor": "source",
+      "shake": 0.25,
+      "shake_ticks": 8,
+      "fov_punch": 0.06,
+      "radius": 0,
+      "flair": true
     }
-  ]
+  ],
+  "pose": "thrust",
+  "pose_flair": true
 }

@@ -54,6 +54,18 @@
       "shake_ticks": 4,
       "fov_punch": 0.02,
       "radius": 14
+    },
+    {
+      "type": "shockwave",
+      "anchor": "source",
+      "radius": 5.0,
+      "duration": 12,
+      "color": "#FFD966",
+      "debris": 27,
+      "cracks": 8,
+      "flair": true
     }
-  ]
+  ],
+  "pose": "slam",
+  "pose_flair": true
 }

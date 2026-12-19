@@ -1,6 +1,7 @@
 package dev.animecombat.vfx;
 
-public sealed interface VfxPart permits VfxPart.Slash, VfxPart.Ring, VfxPart.Projectile, VfxPart.Aura, VfxPart.Burst, VfxPart.Sound, VfxPart.Camera {
+public sealed interface VfxPart permits VfxPart.Slash, VfxPart.Ring, VfxPart.Projectile, VfxPart.Aura, VfxPart.Burst, VfxPart.Sound, VfxPart.Camera,
+   VfxPart.Beam, VfxPart.Lightning, VfxPart.Dome, VfxPart.Vortex, VfxPart.Pillar, VfxPart.Shockwave, VfxPart.Orbit, VfxPart.Screen {
    int delayTicks();
 
    VfxPart.Anchor anchor();
@@ -75,5 +76,61 @@ public sealed interface VfxPart permits VfxPart.Slash, VfxPart.Ring, VfxPart.Pro
 
    public record Vec(double x, double y, double z) {
       public static final VfxPart.Vec ZERO = new VfxPart.Vec(0.0, 0.0, 0.0);
+   }
+
+   /** A straight energy beam fired along the cue direction: glowing shell, white-hot core, spiral rings and a blast at the far end. */
+   public record Beam(
+      int delayTicks, VfxPart.Anchor anchor, VfxPart.Vec offset, double length, double width, int durationTicks, int color, int coreColor, double spiral
+   ) implements VfxPart {
+   }
+
+   /** A jagged, branching lightning bolt. With {@code fromSky} it strikes down onto the anchor, otherwise it arcs along the cue direction. */
+   public record Lightning(
+      int delayTicks, VfxPart.Anchor anchor, VfxPart.Vec offset, double length, int branches, int durationTicks, int color, double jitter, boolean fromSky
+   ) implements VfxPart {
+   }
+
+   /** A Domain Expansion style barrier: a sphere that unfolds over {@code expandTicks}, a glyph circle on the floor and a lingering shimmer. */
+   public record Dome(
+      int delayTicks, VfxPart.Anchor anchor, VfxPart.Vec offset, double radius, int durationTicks, int expandTicks, int color, int secondaryColor, int segments
+   ) implements VfxPart {
+   }
+
+   /** A spiralling vortex: arms of light that swirl in ({@code inward}) or out, rising through {@code height}. */
+   public record Vortex(
+      int delayTicks, VfxPart.Anchor anchor, VfxPart.Vec offset, double radius, double height, int durationTicks, int color, int arms, double spin, boolean inward
+   ) implements VfxPart {
+   }
+
+   /** A column of energy erupting skyward, the classic transformation and release shot. */
+   public record Pillar(
+      int delayTicks, VfxPart.Anchor anchor, VfxPart.Vec offset, double radius, double height, int durationTicks, int color, int coreColor
+   ) implements VfxPart {
+   }
+
+   /** A ground-hugging shockwave that tears up the floor: dust wall, flying block debris and radial cracks. */
+   public record Shockwave(
+      int delayTicks, VfxPart.Anchor anchor, VfxPart.Vec offset, double radius, int durationTicks, int color, int debris, int cracks
+   ) implements VfxPart {
+   }
+
+   /** Glowing motes that orbit the anchor. */
+   public record Orbit(
+      int delayTicks, VfxPart.Anchor anchor, VfxPart.Vec offset, double radius, int count, int durationTicks, int color, double speed, double height
+   ) implements VfxPart {
+   }
+
+   /** A full-screen effect for players who are involved or nearby: flash, impact frame, tint, vignette, speed lines or letterbox. */
+   public record Screen(
+      int delayTicks, VfxPart.Anchor anchor, VfxPart.Screen.Effect effect, int durationTicks, int color, double intensity, double radius
+   ) implements VfxPart {
+      public static enum Effect {
+         FLASH,
+         IMPACT,
+         TINT,
+         VIGNETTE,
+         SPEEDLINES,
+         LETTERBOX;
+      }
    }
 }

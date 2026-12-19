@@ -54,6 +54,20 @@
       "shake_ticks": 4,
       "fov_punch": 0.02,
       "radius": 14
+    },
+    {
+      "type": "vortex",
+      "anchor": "origin",
+      "radius": 2.4,
+      "height": 2.4,
+      "duration": 12,
+      "color": "#FFF0B0",
+      "arms": 3,
+      "spin": 1.5,
+      "inward": true,
+      "flair": true
     }
-  ]
+  ],
+  "pose": "cast",
+  "pose_flair": true
 }

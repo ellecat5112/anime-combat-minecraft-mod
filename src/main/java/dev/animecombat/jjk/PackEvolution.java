@@ -8,6 +8,7 @@ import dev.animecombat.core.id.ContentId;
 import dev.animecombat.core.id.ContentType;
 import dev.animecombat.core.slot.CharacterSlot;
 import dev.animecombat.server.CombatServer;
+import dev.animecombat.server.VfxSender;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.minecraft.core.component.DataComponents;
@@ -190,6 +191,7 @@ public final class PackEvolution implements ModInitializer {
                     player.sendSystemMessage(Component.translatable(BuiltInRegistries.ITEM.getKey(stack.getItem()).getNamespace() + ".evolve.player",
                         stages.get(0).name(), st.name()));
                     player.playSound(target == stages.size() - 1 ? SoundEvents.WITHER_SPAWN : SoundEvents.TOTEM_USE, 0.6f, 1.0f);
+                    releaseVfx(player, target == stages.size() - 1);
                 }
             }
         }
@@ -221,6 +223,16 @@ public final class PackEvolution implements ModInitializer {
             }
         }
         mob.playSound(target == stages.size() - 1 ? SoundEvents.WITHER_SPAWN : SoundEvents.TOTEM_USE, 0.8f, 1.0f);
+        releaseVfx(mob, target == stages.size() - 1);
+    }
+
+    private static final ContentId RELEASE_VFX = ContentId.parse("animecombat:evolve/release");
+    private static final ContentId FINAL_RELEASE_VFX = ContentId.parse("animecombat:evolve/final_release");
+    private static final ContentId TRANSFORM_VFX = ContentId.parse("animecombat:evolve/transform");
+
+    /** A weapon release (Shikai, Lostvayne...) gets a burst of light; the final stage (Bankai...) gets the full show. */
+    private static void releaseVfx(LivingEntity who, boolean finalStage) {
+        VfxSender.send(who, finalStage ? FINAL_RELEASE_VFX : RELEASE_VFX, who.position(), who.getLookAngle(), null);
     }
 
     /** Turns a character mob into its next form once its health falls far enough. */
@@ -251,6 +263,7 @@ public final class PackEvolution implements ModInitializer {
                 if (p.distanceToSqr(mob) < 48 * 48) p.sendSystemMessage(line);
             }
         }
+        VfxSender.send(mob, TRANSFORM_VFX, mob.position(), mob.getLookAngle(), null);
         level.sendParticles(ParticleTypes.EXPLOSION_EMITTER, mob.getX(), mob.getY() + 1.0, mob.getZ(), 1, 0, 0, 0, 0);
         level.sendParticles(ParticleTypes.SOUL_FIRE_FLAME, mob.getX(), mob.getY() + 1.0, mob.getZ(), 60, 0.6, 1.0, 0.6, 0.08);
         level.playSound(null, mob.blockPosition(), SoundEvents.WITHER_SPAWN, mob.getSoundSource(), 0.8f, 1.2f);

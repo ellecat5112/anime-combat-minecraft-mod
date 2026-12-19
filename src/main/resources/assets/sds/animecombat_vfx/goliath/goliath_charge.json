@@ -68,6 +68,15 @@
       "fov_punch": 0.06,
       "radius": 14,
       "hitstop": 3
+    },
+    {
+      "type": "screen",
+      "anchor": "source",
+      "effect": "speedlines",
+      "duration": 8,
+      "intensity": 0.7,
+      "radius": 0,
+      "flair": true
     }
   ]
 }

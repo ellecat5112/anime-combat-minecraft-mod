@@ -1,5 +1,7 @@
 package dev.animecombat.server;
 
+import dev.animecombat.core.id.ContentId;
+
 import dev.animecombat.core.content.AbilityDef;
 import dev.animecombat.core.stat.StatBlock;
 import java.util.HashMap;
@@ -146,6 +148,10 @@ public final class Domains {
       }
 
       VfxSender.send(caster, ability.vfx(), center, new Vec3(0.0, 1.0, 0.0), null);
+      if (ability.vfx() != null) {
+         // the one-off opening: barrier unfolding, letterbox, impact frame. Clients without it just skip it.
+         VfxSender.send(caster, ContentId.of(ability.vfx().namespace(), ability.vfx().path() + "_open"), center, caster.getLookAngle(), null);
+      }
    }
 
    private static AbilityDef selfOnly(AbilityDef a) {

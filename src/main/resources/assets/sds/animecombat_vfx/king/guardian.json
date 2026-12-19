@@ -54,6 +54,25 @@
       "shake_ticks": 4,
       "fov_punch": 0.02,
       "radius": 14
+    },
+    {
+      "type": "screen",
+      "anchor": "source",
+      "effect": "tint",
+      "duration": 16,
+      "intensity": 0.6,
+      "radius": 10,
+      "color": "#E8C86A",
+      "flair": true
+    },
+    {
+      "type": "screen",
+      "anchor": "source",
+      "effect": "vignette",
+      "duration": 16,
+      "intensity": 0.6,
+      "radius": 10,
+      "flair": true
     }
   ]
 }

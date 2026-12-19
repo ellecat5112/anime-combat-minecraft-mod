@@ -63,6 +63,28 @@
       "fov_punch": 0.035,
       "hitstop": 1,
       "radius": 12
+    },
+    {
+      "type": "pillar",
+      "anchor": "origin",
+      "radius": 1.8,
+      "height": 12.0,
+      "duration": 16,
+      "color": "#4FE3FF",
+      "core_color": "#FFFFFF",
+      "flair": true
+    },
+    {
+      "type": "shockwave",
+      "anchor": "origin",
+      "radius": 4.0,
+      "duration": 10,
+      "color": "#72E9FF",
+      "debris": 28,
+      "cracks": 6,
+      "flair": true
     }
-  ]
+  ],
+  "pose": "cast",
+  "pose_flair": true
 }

@@ -33,6 +33,25 @@
       "segments": 36,
       "color": "#F2E6C8",
       "tilt": 90
+    },
+    {
+      "type": "screen",
+      "anchor": "source",
+      "effect": "tint",
+      "duration": 16,
+      "intensity": 0.6,
+      "radius": 10,
+      "color": "#FFD34D",
+      "flair": true
+    },
+    {
+      "type": "screen",
+      "anchor": "source",
+      "effect": "vignette",
+      "duration": 16,
+      "intensity": 0.6,
+      "radius": 10,
+      "flair": true
     }
   ]
 }

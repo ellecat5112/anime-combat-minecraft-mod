@@ -23,6 +23,18 @@
       "trail_density": 4,
       "size": 0.78,
       "color": "#1E6BFF"
+    },
+    {
+      "type": "shockwave",
+      "anchor": "source",
+      "radius": 4.1,
+      "duration": 12,
+      "color": "#4B89FF",
+      "debris": 24,
+      "cracks": 8,
+      "flair": true
     }
-  ]
+  ],
+  "pose": "slam",
+  "pose_flair": true
 }

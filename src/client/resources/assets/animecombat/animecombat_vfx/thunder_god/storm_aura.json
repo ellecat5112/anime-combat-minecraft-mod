@@ -20,6 +20,17 @@
       "color": "#9AD9FF",
       "density": 1,
       "follow": true
+    },
+    {
+      "type": "orbit",
+      "anchor": "source",
+      "radius": 1.25,
+      "count": 3,
+      "duration": 10,
+      "color": "#9AD9FF",
+      "speed": 1.3,
+      "height": 1.0,
+      "flair": true
     }
   ]
 }
