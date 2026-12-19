@@ -49,6 +49,9 @@ A transformation line is an ordinary power with `modes` (stage 1, 2, 3...). Each
 `unlock` path, usually a quest. A quest that unlocks a stage of a race's line can only be accepted by slots of a
 race that has that line, and the Quests tab hides it from everyone else, so races do not see each other's paths.
 
+A mode stage can also set `"scale"` (the player's size while in it, e.g. `4.0` for a Great Ape) and `"effects"`
+(`["minecraft:strength:1"]`, kept on the player for as long as the stage lasts). Both work for any power's modes.
+
 Mode looks work as for any mode: `assets/<ns>/looks/index.json` maps `"<power id>#<stage>"` to a look (hair,
 glowing skin layers, rigs). Add your namespace to `Looks.NAMESPACES` if it is new.
 

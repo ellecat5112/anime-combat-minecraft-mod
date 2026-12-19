@@ -7,6 +7,10 @@ import dev.animecombat.core.stat.StatRequirements;
 import dev.animecombat.core.text.Display;
 import java.util.List;
 
+/**
+ * One stage of a power's Mode (a transformation). {@code scale} resizes the player while in it (Great Ape: 4) and
+ * {@code effects} ("effect[:amplifier]") are potion effects kept on the player for as long as the stage lasts.
+ */
 public record ModeStageDef(
    ContentId id,
    ContentId powerId,
@@ -18,7 +22,9 @@ public record ModeStageDef(
    List<StatModifier> modifiers,
    ContentId auraVfx,
    ContentId enterVfx,
-   UnlockPath unlockPath
+   UnlockPath unlockPath,
+   double scale,
+   List<String> effects
 ) implements Lockable {
    public ModeStageDef(
       ContentId id,
@@ -31,9 +37,15 @@ public record ModeStageDef(
       List<StatModifier> modifiers,
       ContentId auraVfx,
       ContentId enterVfx,
-      UnlockPath unlockPath
+      UnlockPath unlockPath,
+      double scale,
+      List<String> effects
    ) {
       modifiers = List.copyOf(modifiers);
+      effects = List.copyOf(effects);
+      if (!(scale > 0.0) || scale > 16.0) {
+         throw new IllegalArgumentException("scale must be in (0, 16]");
+      }
       if (stage < 1) {
          throw new IllegalArgumentException("stage must be >= 1");
       } else if (!(entryCost < 0.0) && !(drainPerSecond < 0.0)) {
@@ -48,6 +60,8 @@ public record ModeStageDef(
          this.auraVfx = auraVfx;
          this.enterVfx = enterVfx;
          this.unlockPath = unlockPath;
+         this.scale = scale;
+         this.effects = effects;
       } else {
          throw new IllegalArgumentException("entry_cost/drain must be >= 0");
       }

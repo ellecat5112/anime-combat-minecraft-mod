@@ -166,7 +166,9 @@ public final class ContentParser {
             modifiers(o, "modifiers"),
             Json.optId(o, "aura_vfx"),
             Json.optId(o, "enter_vfx"),
-            unlockPath(o)
+            unlockPath(o),
+            Json.optDouble(o, "scale", 1.0),
+            Json.strings(o, "effects")
          );
       } catch (IllegalArgumentException var6) {
          throw new DataFormatException("mode '" + sub + "': " + var6.getMessage());

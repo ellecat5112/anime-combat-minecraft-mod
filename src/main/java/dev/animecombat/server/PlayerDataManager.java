@@ -122,7 +122,7 @@ public final class PlayerDataManager {
                data.session.landed();
             }
 
-            Races.tick(player, data.slot(), now);
+            Races.tick(player, data.slot(), data.session, now);
             TickReport report = engine.tick(data.slot(), data.session, now, 1);
             if (!report.feedback().isEmpty()) {
                data.dirty = true;
