@@ -68,6 +68,7 @@ public final class PlayerDataManager {
       this.sendContent(player);
       this.sync(player);
       this.applyHealth(player, this.get(player));
+      Races.joinHint(player, data.slot());
    }
 
    void onLeave(UUID id) {
@@ -121,6 +122,7 @@ public final class PlayerDataManager {
                data.session.landed();
             }
 
+            Races.tick(player, data.slot(), now);
             TickReport report = engine.tick(data.slot(), data.session, now, 1);
             if (!report.feedback().isEmpty()) {
                data.dirty = true;

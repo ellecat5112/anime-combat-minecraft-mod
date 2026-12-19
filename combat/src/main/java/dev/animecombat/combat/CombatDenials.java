@@ -58,6 +58,12 @@ public final class CombatDenials {
       }
    }
 
+   public record NoTransformation() implements Denial {
+      public List<Feedback> feedback() {
+         return List.of(Feedback.warning("animecombat.feedback.transform.none", new Object[0]));
+      }
+   }
+
    public record NoModes(ContentId power) implements Denial {
       public List<Feedback> feedback() {
          return List.of(Feedback.warning("animecombat.feedback.mode.none", new Object[]{this.power}));

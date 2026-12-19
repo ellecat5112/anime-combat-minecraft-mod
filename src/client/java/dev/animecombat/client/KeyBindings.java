@@ -20,6 +20,7 @@ public final class KeyBindings {
    public static KeyMapping guard;
    public static KeyMapping mode;
    public static KeyMapping modeExit;
+   public static KeyMapping transform;
    private static boolean jumpWasDown;
 
    private KeyBindings() {
@@ -39,6 +40,7 @@ public final class KeyBindings {
       guard = key("guard", 5);
       mode = key("mode", 28);
       modeExit = key("mode_exit", 11);
+      transform = key("transform", 13);
    }
 
    private static KeyMapping key(String name, int code) {
@@ -72,6 +74,10 @@ public final class KeyBindings {
 
          while (mode.consumeClick()) {
             ClientNetworking.send(new Payloads.ModeAction(Payloads.ModeOp.ADVANCE));
+         }
+
+         while (transform.consumeClick()) {
+            ClientNetworking.send(new Payloads.ModeAction(Payloads.ModeOp.TRANSFORM));
          }
 
          while (modeExit.consumeClick()) {

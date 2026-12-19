@@ -61,8 +61,32 @@ final class RegistryValidator {
          }
       } while (this.changed);
 
+      this.validateRaces();
       this.warnUnreachable();
       return new ArrayList<>(this.issues);
+   }
+
+   private void validateRaces() {
+      for (dev.animecombat.core.content.RaceDef r : this.b.races.values()) {
+         for (String e : this.modifierErrors(r.modifiers())) {
+            this.issues.add(ValidationIssue.warning(ContentType.RACE, r.id(), e));
+         }
+
+         for (ContentId p : r.powers()) {
+            if (!this.b.powers.containsKey(p)) {
+               this.issues.add(ValidationIssue.warning(ContentType.RACE, r.id(), "Unknown racial power " + p));
+            }
+         }
+
+         for (ContentId p : r.transformations()) {
+            PowerDef def = this.b.powers.get(p);
+            if (def == null) {
+               this.issues.add(ValidationIssue.warning(ContentType.RACE, r.id(), "Unknown transformation " + p));
+            } else if (def.modes().isEmpty()) {
+               this.issues.add(ValidationIssue.warning(ContentType.RACE, r.id(), "Transformation " + p + " has no mode stages"));
+            }
+         }
+      }
    }
 
    private void validateStats() {

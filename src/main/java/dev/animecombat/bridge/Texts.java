@@ -108,6 +108,7 @@ public final class Texts {
          case STRUCTURE -> reg.structure(id).map(x -> x.display());
          case CRAFT -> reg.craft(id).map(x -> x.display());
          case BALANCE -> Optional.empty();
+         case RACE -> reg.race(id).map(x -> x.display());
       };
    }
 

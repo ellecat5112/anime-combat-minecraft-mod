@@ -61,6 +61,7 @@ public final class CombatServer {
 
    static void setContent(RawContent raw, ContentRegistry registry) {
       content = new CombatServer.Content(raw, registry);
+      Races.clearCache();
       ContentAccess.set(registry);
    }
 

@@ -102,6 +102,28 @@ public final class Payloads {
       }
    }
 
+   static byte[] gzip(String text) {
+      try {
+         java.io.ByteArrayOutputStream bytes = new java.io.ByteArrayOutputStream();
+
+         try (java.util.zip.GZIPOutputStream out = new java.util.zip.GZIPOutputStream(bytes)) {
+            out.write(text.getBytes(java.nio.charset.StandardCharsets.UTF_8));
+         }
+
+         return bytes.toByteArray();
+      } catch (java.io.IOException var6) {
+         throw new io.netty.handler.codec.EncoderException(var6);
+      }
+   }
+
+   static String gunzip(byte[] data) {
+      try (java.util.zip.GZIPInputStream in = new java.util.zip.GZIPInputStream(new java.io.ByteArrayInputStream(data))) {
+         return new String(in.readAllBytes(), java.nio.charset.StandardCharsets.UTF_8);
+      } catch (java.io.IOException var6) {
+         throw new io.netty.handler.codec.DecoderException(var6);
+      }
+   }
+
    public static enum ComboKey {
       HEAVY,
       GUARD,
@@ -110,8 +132,9 @@ public final class Payloads {
 
    public record ContentSync(String json) implements CustomPacketPayload {
       public static final Type<Payloads.ContentSync> TYPE = Payloads.typeOf("content_sync");
+      // every pack together is well over writeUtf's 4M-character limit: send it gzipped
       public static final StreamCodec<RegistryFriendlyByteBuf, Payloads.ContentSync> CODEC = StreamCodec.ofMember(
-         (p, b) -> b.writeUtf(p.json, 4194304), b -> new Payloads.ContentSync(b.readUtf(4194304))
+         (p, b) -> b.writeByteArray(Payloads.gzip(p.json)), b -> new Payloads.ContentSync(Payloads.gunzip(b.readByteArray(12000000)))
       );
 
       public Type<? extends CustomPacketPayload> type() {
@@ -166,7 +189,26 @@ public final class Payloads {
 
    public static enum ModeOp {
       ADVANCE,
-      EXIT;
+      EXIT,
+      TRANSFORM;
+   }
+
+   public static enum RaceOp {
+      CHOOSE,
+      SELECT_FORM,
+      CLEAR;
+   }
+
+   public record RaceAction(Payloads.RaceOp op, String id) implements CustomPacketPayload {
+      public static final Type<Payloads.RaceAction> TYPE = Payloads.typeOf("race_action");
+      public static final StreamCodec<RegistryFriendlyByteBuf, Payloads.RaceAction> CODEC = StreamCodec.ofMember((p, b) -> {
+         b.writeVarInt(p.op.ordinal());
+         b.writeUtf(p.id, 256);
+      }, b -> new Payloads.RaceAction(Payloads.readEnum(b, Payloads.RaceOp.values()), b.readUtf(256)));
+
+      public Type<? extends CustomPacketPayload> type() {
+         return TYPE;
+      }
    }
 
    public static enum MoveKind {

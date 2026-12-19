@@ -49,6 +49,20 @@ public final class CombatGate {
       return this.progression.stats().effective(slot, this.modeModifiers(session));
    }
 
+   /** The transformation line the slot's race lets it enter with the Transform key, if one is selected. */
+   public Optional<PowerDef> transformationLine(CharacterSlot slot) {
+      return slot.transformation()
+         .filter(t -> slot.race().flatMap(this.registry::race).map(r -> r.allows(t)).orElse(false))
+         .flatMap(this.registry::power)
+         .filter(p -> !p.modes().isEmpty());
+   }
+
+   /** Whether a mode of this power may stay active: it is the equipped power's, or the race transformation line's. */
+   public boolean modePowerValid(CharacterSlot slot, ContentId power) {
+      return slot.loadout().power().map(power::equals).orElse(false)
+         || this.transformationLine(slot).map(p -> p.id().equals(power)).orElse(false);
+   }
+
    public GateResult checkAbility(CharacterSlot slot, CombatSession session, ContentId abilityId, long now) {
       AbilityDef ability = (AbilityDef)this.registry.ability(abilityId).orElse(null);
       if (ability == null) {
@@ -92,13 +106,29 @@ public final class CombatGate {
       return slot.loadout().power().<PowerDef>flatMap(this.registry::power).flatMap(p -> p.modeStage(session.modeStage(p.id()) + 1));
    }
 
+   public Optional<ModeStageDef> nextModeStage(CharacterSlot slot, CombatSession session, boolean race) {
+      if (!race) {
+         return this.nextModeStage(slot, session);
+      } else {
+         return this.transformationLine(slot).flatMap(p -> p.modeStage(session.modeStage(p.id()) + 1));
+      }
+   }
+
    public GateResult checkModeAdvance(CharacterSlot slot, CombatSession session, long now) {
+      return this.checkModeAdvance(slot, session, now, false);
+   }
+
+   public GateResult checkModeAdvance(CharacterSlot slot, CombatSession session, long now, boolean race) {
       List<Denial> d = new ArrayList<>();
       if (!session.combatMode()) {
          d.add(new CombatDenials.CombatModeOff());
       }
 
-      PowerDef power = slot.loadout().power().<PowerDef>flatMap(this.registry::power).orElse(null);
+      PowerDef power = race ? this.transformationLine(slot).orElse(null) : slot.loadout().power().<PowerDef>flatMap(this.registry::power).orElse(null);
+      if (race && power == null) {
+         d.add(new CombatDenials.NoTransformation());
+         return new GateResult(d);
+      }
       if (power == null) {
          d.add(new CombatDenials.NotEquipped(UnlockTarget.power(ContentId.of("animecombat", "none"))));
          return new GateResult(d);

@@ -27,11 +27,16 @@ public final class ModeService {
    }
 
    public ModeService.Change advance(CharacterSlot slot, CombatSession session, long now, RewardSink sink) {
-      GateResult g = this.gate.checkModeAdvance(slot, session, now);
+      return this.advance(slot, session, now, sink, false);
+   }
+
+   /** Enters the next stage of the equipped power's modes, or (race = true) of the slot's race transformation line. */
+   public ModeService.Change advance(CharacterSlot slot, CombatSession session, long now, RewardSink sink, boolean race) {
+      GateResult g = this.gate.checkModeAdvance(slot, session, now, race);
       if (!g.allowed()) {
          return new ModeService.Change(g, Optional.empty(), g.feedback());
       } else {
-         ModeStageDef next = this.gate.nextModeStage(slot, session).orElseThrow();
+         ModeStageDef next = this.gate.nextModeStage(slot, session, race).orElseThrow();
          StatBlock eff = this.gate.effective(slot, session);
          this.progression.resources().spend(slot, ResourceCosts.of(CoreResources.MODE, next.entryCost()), eff);
          session.markSpent(CoreResources.MODE, now);
@@ -72,7 +77,7 @@ public final class ModeService {
       } else {
          PowerDef power = (PowerDef)this.progression.registry().power(state.power()).orElse(null);
          ModeStageDef stage = power == null ? null : (ModeStageDef)power.modeStage(state.stage()).orElse(null);
-         boolean stillValid = stage != null && slot.loadout().power().<Boolean>map(power.id()::equals).orElse(false) && slot.isUnlocked(stage.target());
+         boolean stillValid = stage != null && this.gate.modePowerValid(slot, power.id()) && slot.isUnlocked(stage.target());
          if (!stillValid) {
             return this.end(session, now, ModeService.EndReason.INVALID);
          } else {

@@ -30,6 +30,7 @@ public final class ContentLoader {
       each(raw, ContentType.BOSS, b, (id, o) -> b.boss(ContentParser.boss(id, o)));
       each(raw, ContentType.STRUCTURE, b, (id, o) -> b.structure(ContentParser.structure(id, o)));
       each(raw, ContentType.CRAFT, b, (id, o) -> b.craft(ContentParser.craft(id, o)));
+      each(raw, ContentType.RACE, b, (id, o) -> b.race(ContentParser.race(id, o)));
       return b.build();
    }
 

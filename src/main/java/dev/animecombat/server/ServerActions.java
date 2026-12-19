@@ -210,18 +210,10 @@ public final class ServerActions {
                return;
             }
 
-            Change c = engine().advanceMode(d.slot(), d.session(), this.now(), new ServerRewardSink(p));
-            if (!c.allowed()) {
-               deny(p, c.gate());
-               return;
-            }
-
-            PlayerDataManager.tell(p, c.feedback());
-            ModeStageDef stage = c.entered().orElseThrow();
-            VfxSender.fromCaster(p, stage.enterVfx(), null);
-            VfxSender.sendAura(p, d.session().mode().orElse(null));
-            this.cs.players().resetHealthCheck(p);
-            this.changed(p);
+            this.entered(p, engine().advanceMode(d.slot(), d.session(), this.now(), new ServerRewardSink(p)));
+            break;
+         case TRANSFORM:
+            this.entered(p, engine().transform(d.slot(), d.session(), this.now(), new ServerRewardSink(p)));
             break;
          case EXIT:
             engine().exitMode(d.session(), this.now()).ifPresent(ended -> {
@@ -231,6 +223,106 @@ public final class ServerActions {
                this.stateChanged(p);
             });
       }
+   }
+
+   private void entered(ServerPlayer p, Change c) {
+      PlayerDataManager.PlayerData d = this.data(p);
+      if (!c.allowed()) {
+         deny(p, c.gate());
+      } else {
+         PlayerDataManager.tell(p, c.feedback());
+         ModeStageDef stage = c.entered().orElseThrow();
+         VfxSender.fromCaster(p, stage.enterVfx(), null);
+         VfxSender.sendAura(p, d.session().mode().orElse(null));
+         this.cs.players().resetHealthCheck(p);
+         this.changed(p);
+      }
+   }
+
+   /** Races tab: pick a race, or pick which of the race's transformation lines the Transform key enters. */
+   public void raceAction(ServerPlayer p, Payloads.RaceAction a) {
+      PlayerDataManager.PlayerData d = this.data(p);
+      CharacterSlot slot = d.slot();
+      var reg = engine().registry();
+      Optional<ContentId> id = ContentId.tryParse(a.id());
+      switch (a.op()) {
+         case CHOOSE: {
+            var race = id.flatMap(reg::race).orElse(null);
+            if (race == null || race.hidden()) {
+               PlayerDataManager.logUnknown("race", a.id());
+               return;
+            }
+
+            if (slot.race().map(race.id()::equals).orElse(false)) {
+               return;
+            }
+
+            this.setRace(p, race.id());
+            p.sendSystemMessage(Component.translatable("animecombat.race.chosen", Races.name(race)).withStyle(net.minecraft.ChatFormatting.GOLD));
+            break;
+         }
+         case SELECT_FORM: {
+            if (a.id().isEmpty()) {
+               slot.setTransformation(null);
+            } else {
+               boolean ok = id.isPresent() && slot.race().flatMap(reg::race).map(r -> r.allows(id.get())).orElse(false);
+               if (!ok) {
+                  PlayerDataManager.logUnknown("transformation", a.id());
+                  return;
+               }
+
+               slot.setTransformation(id.get());
+            }
+
+            this.dropInvalidMode(p);
+            break;
+         }
+         case CLEAR:
+            this.setRace(p, null);
+      }
+
+      this.changed(p);
+   }
+
+   /** Sets (or clears) the active slot's race: swaps the racial powers and drops a transformation the new race cannot use. */
+   public void setRace(ServerPlayer p, ContentId raceId) {
+      PlayerDataManager.PlayerData d = this.data(p);
+      CharacterSlot slot = d.slot();
+      var reg = engine().registry();
+      slot.race().flatMap(reg::race).ifPresent(old -> {
+         for (ContentId pw : old.powers()) {
+            slot.removeUnlock(UnlockTarget.power(pw));
+            if (slot.loadout().power().map(pw::equals).orElse(false)) {
+               slot.equipPower(null);
+            }
+         }
+      });
+      slot.setRace(raceId);
+      slot.setTransformation(null);
+      reg.race(raceId == null ? ContentId.of("animecombat", "none") : raceId).ifPresent(race -> {
+         for (ContentId pw : race.powers()) {
+            if (reg.power(pw).isPresent()) {
+               slot.addUnlock(UnlockTarget.power(pw));
+            }
+         }
+
+         race.transformations().stream().filter(t -> reg.power(t).isPresent()).findFirst().ifPresent(slot::setTransformation);
+      });
+      PlayerDataManager.tell(p, progression().loadout().revalidate(slot));
+      this.dropInvalidMode(p);
+      Races.applyEffects(p, slot);
+      this.cs.players().resetHealthCheck(p);
+   }
+
+   private void dropInvalidMode(ServerPlayer p) {
+      PlayerDataManager.PlayerData d = this.data(p);
+      d.session().mode().ifPresent(m -> {
+         if (!engine().gate().modePowerValid(d.slot(), m.power())) {
+            engine().exitMode(d.session(), this.now());
+            VfxSender.sendAura(p, null);
+            this.cs.players().resetHealthCheck(p);
+         }
+      });
    }
 
    private boolean tryUltimate(ServerPlayer p) {
@@ -355,13 +447,23 @@ public final class ServerActions {
          ServerRewardSink sink = new ServerRewardSink(p);
 
          Outcome o = switch (a.op()) {
-            case ACCEPT -> progression().quests().accept(slot, id.get(), sink);
+            case ACCEPT -> {
+               if (!engine().registry().questAllowedForRace(id.get(), slot.race().orElse(null))) {
+                  p.sendSystemMessage(Component.translatable("animecombat.race.quest_locked", Races.racesFor(engine().registry(), id.get()))
+                     .withStyle(net.minecraft.ChatFormatting.RED));
+                  yield null;
+               }
+
+               yield progression().quests().accept(slot, id.get(), sink);
+            }
             case ABANDON -> progression().quests().abandon(slot, id.get());
             case CLAIM -> progression().quests().claim(slot, id.get(), sink);
          };
-         PlayerDataManager.tell(p, o.feedback());
-         if (o.success()) {
-            this.changed(p);
+         if (o != null) {
+            PlayerDataManager.tell(p, o.feedback());
+            if (o.success()) {
+               this.changed(p);
+            }
          }
       }
    }

@@ -16,6 +16,7 @@ import dev.animecombat.core.content.QuestDef;
 import dev.animecombat.core.content.QuestlineDef;
 import dev.animecombat.core.content.Reward;
 import dev.animecombat.core.content.StructureDef;
+import dev.animecombat.core.content.RaceDef;
 import dev.animecombat.core.content.UnlockPath;
 import dev.animecombat.core.content.UnlockTarget;
 import dev.animecombat.core.content.WeaponDef;
@@ -329,6 +330,32 @@ public final class ContentParser {
       } catch (IllegalArgumentException var3) {
          throw new DataFormatException(var3.getMessage());
       }
+   }
+
+   public static RaceDef race(ContentId id, JsonObject o) {
+      int color = 0xFFFFFF;
+      String c = Json.optStr(o, "color", null);
+      if (c != null) {
+         try {
+            color = (int)Long.parseLong(c.startsWith("#") ? c.substring(1) : c, 16) & 0xFFFFFF;
+         } catch (NumberFormatException var5) {
+            throw new DataFormatException("race color '" + c + "' is not a hex colour");
+         }
+      }
+
+      return new RaceDef(
+         id,
+         display(ContentType.RACE, id, o),
+         Json.optStr(o, "group", ""),
+         modifiers(o, "modifiers"),
+         Json.strings(o, "effects"),
+         Json.strings(o, "traits"),
+         Json.ids(o, "powers"),
+         Json.ids(o, "transformations"),
+         Json.strings(o, "tags"),
+         Json.optBool(o, "hidden", false),
+         color
+      );
    }
 
    public static StructureDef structure(ContentId id, JsonObject o) {
