@@ -634,7 +634,8 @@
      "item": "codegeass:sakuradite",
      "chance": 0.15
     }
-   ]
+   ],
+   "structure": "codegeass:thought_elevator"
   },
   {
    "id": "schneizel",
@@ -697,7 +698,8 @@
      "item": "codegeass:officer_pistol",
      "chance": 0.25
     }
-   ]
+   ],
+   "structure": "codegeass:viceroys_palace"
   },
   {
    "id": "euphemia",
@@ -1196,7 +1198,8 @@
      "item": "codegeass:sakuradite",
      "chance": 0.15
     }
-   ]
+   ],
+   "structure": "codegeass:geass_order"
   },
   {
    "id": "mao",
@@ -1227,7 +1230,8 @@
      "item": "codegeass:officer_pistol",
      "chance": 0.25
     }
-   ]
+   ],
+   "structure": "codegeass:ashford_academy"
   },
   {
    "id": "geass_order_child",

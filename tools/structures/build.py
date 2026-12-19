@@ -32,7 +32,7 @@ from core import validate, write_nbt  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 DATA = os.path.join(ROOT, "src", "main", "resources", "data")
-PACKS = {"naruto": "naruto", "jjk": "jjk", "fma": "fma", "bleach": "bleach", "sds": "sds"}
+PACKS = {"naruto": "naruto", "jjk": "jjk", "fma": "fma", "bleach": "bleach", "sds": "sds", "codegeass": "code_geass"}
 
 
 def dump(path, obj):
@@ -122,7 +122,7 @@ def emit(ns, s, build, blocks_report, preview, textures):
     print(f"  {ns}:{sid:<26} {w}x{h}x{d}  {len(build.blocks)} blocks")
 
 
-PACK_FILES = {"naruto": None, "jjk": "jjk.json", "fma": "fma.json", "bleach": "bleach.json"}
+PACK_FILES = {"naruto": None, "jjk": "jjk.json", "fma": "fma.json", "bleach": "bleach.json", "codegeass": "codegeass.json"}
 
 
 def set_guardians(ns, structures):
@@ -141,9 +141,11 @@ def set_guardians(ns, structures):
             c["structure"] = wanted.pop(c["id"])
     if wanted:
         raise SystemExit(f"unknown guardian characters: {sorted(wanted)}")
+    indent = len(text.split("\n", 2)[1]) - len(text.split("\n", 2)[1].lstrip(" ")) or 2
     with open(path, "w") as f:
-        json.dump(data, f, indent=2, ensure_ascii=False)
-        f.write("\n")
+        json.dump(data, f, indent=indent, ensure_ascii=False)
+        if text.endswith("\n"):
+            f.write("\n")
 
 
 SET = {"spacing": 24, "separation": 8, "salt": 20261218}

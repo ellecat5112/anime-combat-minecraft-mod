@@ -47,6 +47,10 @@ for pack in ('jjk', 'fma', 'bleach', 'sds'):
         OTHER_IDS |= {c['id'] for c in json.load(open(path))['characters']}
 
 
+# bosses that guard a landmark from tools/structures/code_geass.py (keep the two in step)
+GUARDIANS = {'mao': 'ashford_academy', 'cornelia': 'viceroys_palace', 'charles': 'thought_elevator', 'vv': 'geass_order'}
+
+
 def w(path, obj):
     global FILES
     full = os.path.join(OUT, path)
@@ -514,6 +518,8 @@ for c in ALL:
     base['drops'] = drops
     if c['spawn']:
         base['spawn'] = c['spawn']
+    if cid in GUARDIANS:
+        base['structure'] = f'{NS}:{GUARDIANS[cid]}'
     characters.append(base)
     for t in c['tags']:
         if t in TAG_OF:

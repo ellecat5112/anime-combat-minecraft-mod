@@ -1,0 +1,10 @@
+{
+  "name": "Viceroy's Palace",
+  "structure": "codegeass:viceroys_palace",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

@@ -20,7 +20,7 @@ from core import Build
 from parts import foundation, line, ring, tree
 
 G = 3
-NS = "code_geass"   # set to the Code Geass pack's namespace
+NS = "codegeass"
 
 # Geass sigil: a bird with spread wings
 SIGIL = [
@@ -176,6 +176,9 @@ def shinjuku_ghetto():
     b.fill(10, G, 26, 10, G, 28, "minecraft:iron_block")            # assault rifle
     b.set(11, G + 2, 22, "minecraft:campfire[lit=true,signal_fire=false,facing=north]")
     b.chest(12, G + 2, 23, "north", f"{NS}:chests/knightmare_wreck")
+    # Britannian purge squads still sweep the ruins
+    b.spawner(23, G, 12, f"{NS}:britannian_soldier", count=2, max_nearby=4)
+    b.spawner(23, G, 34, f"{NS}:britannian_soldier", count=2, max_nearby=4)
     return b
 
 
@@ -236,6 +239,7 @@ def viceroys_palace():
     b.chest(c + 4, G + 7, c - r + 1, "south", f"{NS}:chests/viceroys_palace")
     # hangar under the podium
     b.chest(8, G, 8, "south", f"{NS}:chests/palace_hangar")
+    b.spawner(W - 9, G, 8, f"{NS}:purist_officer", count=1, max_nearby=3)
     for x in range(10, W - 10, 6):
         b.fill(x, G, 12, x + 2, G + 3, 14, "minecraft:purple_terracotta")
         b.set(x + 1, G + 3, 15, "minecraft:red_stained_glass")
@@ -331,21 +335,24 @@ def geass_order():
         b.fill(W - 4, G, z, W - 4, G + 2, z + 1, "minecraft:bookshelf")
     b.chest(c - 4, G, 3, "south", f"{NS}:chests/geass_order")
     b.chest(c + 4, G, 3, "south", f"{NS}:chests/geass_order")
+    b.spawner(8, G, c, f"{NS}:geass_order_child", count=2, max_nearby=4)
+    b.spawner(W - 9, G, c, f"{NS}:geass_order_child", count=2, max_nearby=4)
     for (x, z) in ((8, 12), (W - 9, 12), (8, D - 12), (W - 9, D - 12)):
         b.set(x, G + 8, z, "minecraft:lantern[hanging=true]")
     return b
 
 
 STRUCTURES = [
-    dict(id="ashford_academy", weight=1, name="Ashford Academy", build=ashford_academy,
+    dict(id="ashford_academy", weight=1, name="Ashford Academy", build=ashford_academy, guardian="mao",
          biomes=["minecraft:plains", "minecraft:sunflower_plains", "minecraft:forest", "minecraft:flower_forest"]),
     dict(id="shinjuku_ghetto", name="Shinjuku Ghetto", build=shinjuku_ghetto,
+         spawn_overrides={"monster": [(f"{NS}:britannian_soldier", 8, 1, 3), (f"{NS}:jlf_soldier", 4, 1, 2)]},
          biomes=["minecraft:plains", "minecraft:savanna", "minecraft:sunflower_plains"]),
-    dict(id="viceroys_palace", weight=1, name="Viceroy's Palace", build=viceroys_palace,
+    dict(id="viceroys_palace", weight=1, name="Viceroy's Palace", build=viceroys_palace, guardian="cornelia",
          biomes=["minecraft:plains", "minecraft:sunflower_plains", "minecraft:savanna"]),
-    dict(id="thought_elevator", name="Thought Elevator, Kamine Island", build=thought_elevator,
-         biomes=["minecraft:beach", "minecraft:stony_shore", "minecraft:windswept_hills", "minecraft:taiga"]),
-    dict(id="geass_order", name="Geass Order", build=geass_order, sink=G + 14,
+    dict(id="thought_elevator", name="Thought Elevator, Kamine Island", build=thought_elevator, guardian="charles",
+         biomes=["minecraft:beach", "minecraft:stony_shore", "minecraft:taiga"]),
+    dict(id="geass_order", name="Geass Order", build=geass_order, sink=G + 14, guardian="vv",
          biomes=["minecraft:desert", "minecraft:badlands"]),
 ]
 
@@ -355,34 +362,42 @@ LOOT = {
         ("minecraft:cookie", 10, 2, 6), ("minecraft:emerald", 6, 1, 3), ("minecraft:experience_bottle", 6, 1, 3),
     ],
     "student_council": [
+        (f"{NS}:sakuradite", 4, 1, 2), 
         ("minecraft:cake", 4), ("minecraft:paper", 10, 2, 6), ("minecraft:name_tag", 3),
         ("minecraft:golden_apple", 3), ("minecraft:emerald", 8, 1, 4),
     ],
     "lelouch_room": [
+        (f"{NS}:zero_mask", 2), (f"{NS}:zero_cape", 2), (f"{NS}:zero_pistol", 3), 
         ("minecraft:book", 10, 1, 3), ("minecraft:ender_pearl", 6, 1, 2), ("minecraft:diamond", 3, 1, 2),
         ("minecraft:experience_bottle", 8, 1, 4), ("minecraft:bread", 10, 2, 5),
     ],
     "shinjuku_ghetto": [
+        (f"{NS}:combat_knife", 4), (f"{NS}:black_knights_rifle", 2), (f"{NS}:energy_filler", 4, 1, 2), 
         ("minecraft:iron_nugget", 12, 3, 9), ("minecraft:bread", 10, 1, 3), ("minecraft:rotten_flesh", 8, 1, 4),
         ("minecraft:copper_ingot", 8, 1, 4), ("minecraft:gunpowder", 6, 1, 3),
     ],
     "knightmare_wreck": [
+        (f"{NS}:sakuradite", 10, 1, 4), (f"{NS}:energy_filler", 10, 1, 3), (f"{NS}:britannian_army_key", 2), 
         ("minecraft:iron_ingot", 14, 2, 6), ("minecraft:redstone", 10, 2, 8), ("minecraft:gunpowder", 8, 2, 5),
         ("minecraft:tnt", 3, 1, 2), ("minecraft:diamond", 2, 1, 1),
     ],
     "viceroys_palace": [
+        (f"{NS}:officer_pistol", 4), (f"{NS}:officer_sabre", 3), (f"{NS}:britannian_helmet", 3), (f"{NS}:sakuradite", 6, 1, 3), 
         ("minecraft:gold_ingot", 14, 2, 8), ("minecraft:diamond", 6, 1, 3), ("minecraft:emerald", 10, 2, 6),
         ("minecraft:golden_apple", 4), ("minecraft:experience_bottle", 8, 2, 6),
     ],
     "palace_hangar": [
+        (f"{NS}:energy_filler", 12, 1, 4), (f"{NS}:sakuradite", 8, 1, 4), (f"{NS}:britannian_rifle", 4), (f"{NS}:britannian_army_key", 3), (f"{NS}:lancelot_key", 1), 
         ("minecraft:iron_ingot", 14, 2, 8), ("minecraft:redstone_block", 6, 1, 2), ("minecraft:gunpowder", 10, 2, 6),
         ("minecraft:firework_rocket", 6, 2, 6),
     ],
     "thought_elevator": [
+        (f"{NS}:sakuradite", 8, 2, 5), (f"{NS}:emperor_crown", 1), 
         ("minecraft:ender_pearl", 10, 1, 3), ("minecraft:amethyst_shard", 10, 2, 6), ("minecraft:ender_eye", 4, 1, 2),
         ("minecraft:diamond", 4, 1, 2), ("minecraft:experience_bottle", 10, 2, 6),
     ],
     "geass_order": [
+        (f"{NS}:rolo_knife", 3), (f"{NS}:witch_straitjacket", 2), (f"{NS}:gefjun_disturber", 2), 
         ("minecraft:book", 10, 1, 4), ("minecraft:redstone", 10, 2, 8), ("minecraft:ender_eye", 4, 1, 2),
         ("minecraft:totem_of_undying", 1), ("minecraft:diamond", 4, 1, 3), ("minecraft:experience_bottle", 10, 2, 6),
     ],
