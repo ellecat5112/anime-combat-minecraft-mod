@@ -1,0 +1,10 @@
+{
+  "name": "S.H.I.E.L.D. Helicarrier",
+  "structure": "marvel:helicarrier",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

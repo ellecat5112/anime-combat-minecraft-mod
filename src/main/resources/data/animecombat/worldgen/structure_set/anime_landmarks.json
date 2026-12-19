@@ -245,6 +245,78 @@
     {
       "structure": "dragonball:demon_volcano",
       "weight": 2
+    },
+    {
+      "structure": "marvel:avengers_mansion",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:avengers_tower",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:baxter_building",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:xavier_institute",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:sanctum_sanctorum",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:kamar_taj",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:wakanda_palace",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:castle_doom",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:bifrost_observatory",
+      "weight": 1
+    },
+    {
+      "structure": "marvel:helicarrier",
+      "weight": 1
+    },
+    {
+      "structure": "marvel:the_raft",
+      "weight": 1
+    },
+    {
+      "structure": "marvel:daily_bugle",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:oscorp_tower",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:savage_land",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:attilan",
+      "weight": 1
+    },
+    {
+      "structure": "marvel:knowhere",
+      "weight": 1
+    },
+    {
+      "structure": "marvel:weapon_x",
+      "weight": 2
+    },
+    {
+      "structure": "marvel:krakoa",
+      "weight": 1
     }
   ]
 }

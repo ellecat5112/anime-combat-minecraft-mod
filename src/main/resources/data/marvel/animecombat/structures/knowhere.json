@@ -1,0 +1,10 @@
+{
+  "name": "Knowhere",
+  "structure": "marvel:knowhere",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Birnin Zana, Wakanda",
+  "structure": "marvel:wakanda_palace",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

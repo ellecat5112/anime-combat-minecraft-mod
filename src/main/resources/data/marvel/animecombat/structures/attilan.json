@@ -1,0 +1,10 @@
+{
+  "name": "Attilan, Blue Area of the Moon",
+  "structure": "marvel:attilan",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

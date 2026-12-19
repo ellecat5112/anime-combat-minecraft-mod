@@ -1,0 +1,10 @@
+{
+  "name": "Avengers Tower",
+  "structure": "marvel:avengers_tower",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

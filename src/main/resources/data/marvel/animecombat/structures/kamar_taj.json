@@ -1,0 +1,10 @@
+{
+  "name": "Kamar-Taj",
+  "structure": "marvel:kamar_taj",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}

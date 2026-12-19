@@ -1,0 +1,10 @@
+{
+  "name": "Castle Doom, Latveria",
+  "structure": "marvel:castle_doom",
+  "rewards": [
+    {
+      "type": "stat_points",
+      "amount": 3
+    }
+  ]
+}
