@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "onepiece:rigs/armor/marine_cap_3d",
+      "texture": "onepiece:textures/look/armor/marine_cap_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "onepiece:rigs/armor/raid_suit_boots_3d",
+      "texture": "onepiece:textures/look/armor/raid_suit_boots_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

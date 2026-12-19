@@ -53,6 +53,10 @@ final class PackItems {
 
             yield new LoreItem(props, o.has("label") ? o.get("label").getAsString() : null);
          }
+         case "devil_fruit" -> new dev.animecombat.onepiece.DevilFruitItem(
+            props.stacksTo(1).rarity(rarity).fireResistant(), o.get("power").getAsString()
+         );
+         case "cola" -> new dev.animecombat.mecha.EnergyFillerItem(props.stacksTo(16).rarity(rarity));
          default -> throw new IllegalStateException("unknown item kind " + kind + " for " + ns + ":" + o.get("id").getAsString());
       });
    }

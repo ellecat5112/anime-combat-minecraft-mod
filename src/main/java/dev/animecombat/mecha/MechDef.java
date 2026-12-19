@@ -56,6 +56,11 @@ public record MechDef(
       return "entity." + this.ns + "." + this.id;
    }
 
+   /** Hulls that float: ships, boats and submarines sail on water (submarines can dive). */
+   public boolean naval() {
+      return this.kind.equals("ship") || this.kind.equals("boat") || this.kind.equals("submarine");
+   }
+
    public boolean walker() {
       return this.kind.equals("knightmare") || this.kind.equals("walker");
    }

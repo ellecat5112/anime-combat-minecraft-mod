@@ -1,0 +1,1 @@
+{"name":"Path of Marine Captain","description":"Every stage of Marine Captain: Recruit > Veteran.","steps":["onepiece:marine_captain/trial","onepiece:marine_captain/awaken"],"rewards":[{"type":"stat_points","amount":12}]}

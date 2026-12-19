@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"randolph_theater","model":{"type":"minecraft:model","model":"onepiece:item/mech/randolph_theater"}}],"fallback":{"type":"minecraft:model","model":"onepiece:item/mech/randolph_theater"}}}

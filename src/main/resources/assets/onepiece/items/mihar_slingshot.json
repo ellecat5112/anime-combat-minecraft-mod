@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"slingshot","model":{"type":"minecraft:model","model":"onepiece:item/weapon/mihar_slingshot_slingshot"}}],"fallback":{"type":"minecraft:model","model":"onepiece:item/weapon/mihar_slingshot_slingshot"}}}
