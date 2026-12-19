@@ -568,6 +568,7 @@ STRUCTURES = [
          biomes=OCEAN),
     dict(id="baratie", name="Baratie", build=baratie, sink=4, adaptation="none", weight=1, biomes=OCEAN),
     dict(id="marineford", name="Marineford", build=marineford, weight=1, guardian="sengoku",
+         spawn_overrides={"monster": [(f"{NS}:marine_soldier", 8, 1, 3), (f"{NS}:marine_captain", 2, 1, 1)]},
          biomes=["minecraft:plains", "minecraft:beach", "minecraft:sunflower_plains"]),
     dict(id="arlong_park", name="Arlong Park", build=arlong_park, guardian="arlong",
          biomes=["minecraft:beach", "minecraft:plains", "minecraft:savanna"]),
@@ -583,14 +584,17 @@ STRUCTURES = [
 
 LOOT = {
     "sunny_galley": [
+        (f"{NS}:cola", 14, 2, 6), 
         ("minecraft:cooked_beef", 14, 2, 6), ("minecraft:cooked_cod", 10, 2, 6), ("minecraft:cake", 3),
-        ("minecraft:cola_placeholder", 0),
+        ("minecraft:bread", 10, 2, 5),
     ],
     "sunny_hold": [
+        (f"{NS}:cola", 10, 2, 6), (f"{NS}:straw_hat_fleet_key", 1), (f"{NS}:luffy_straw_hat", 1), 
         ("minecraft:iron_ingot", 12, 2, 6), ("minecraft:gunpowder", 10, 2, 6), ("minecraft:map", 6),
         ("minecraft:emerald", 8, 1, 4), ("minecraft:gold_ingot", 6, 1, 4),
     ],
     "baratie_kitchen": [
+        (f"{NS}:cola", 6, 1, 3), 
         ("minecraft:cooked_salmon", 14, 2, 6), ("minecraft:pumpkin_pie", 10, 1, 4), ("minecraft:rabbit_stew", 6),
         ("minecraft:cake", 3), ("minecraft:golden_carrot", 6, 1, 4),
     ],
@@ -599,38 +603,47 @@ LOOT = {
         ("minecraft:cod", 10, 2, 6), ("minecraft:emerald", 4, 1, 3),
     ],
     "marine_hq": [
+        (f"{NS}:marine_cap", 4), (f"{NS}:marine_shirt", 4), (f"{NS}:marine_saber", 4), (f"{NS}:marine_rifle", 3), (f"{NS}:seastone_cuffs", 3), (f"{NS}:admiral_coat", 1), 
         ("minecraft:iron_ingot", 14, 2, 8), ("minecraft:gunpowder", 10, 2, 6), ("minecraft:paper", 10, 2, 8),
         ("minecraft:diamond", 3, 1, 2), ("minecraft:experience_bottle", 8, 2, 5),
     ],
     "arlong_weapons": [
+        (f"{NS}:kiribachi", 3), (f"{NS}:wado_ichimonji", 1), (f"{NS}:pirate_cutlass", 6), 
         ("minecraft:iron_sword", 10), ("minecraft:trident", 3), ("minecraft:iron_ingot", 10, 2, 5),
         ("minecraft:prismarine_shard", 10, 2, 6),
     ],
     "nami_map_room": [
+        (f"{NS}:clima_tact", 1), 
         ("minecraft:map", 12, 1, 3), ("minecraft:compass", 6), ("minecraft:paper", 12, 2, 8),
         ("minecraft:gold_ingot", 10, 2, 6), ("minecraft:emerald", 8, 2, 5),
     ],
     "alubarna_treasury": [
+        (f"{NS}:suna_suna_no_mi", 1), (f"{NS}:golden_hook", 2), 
         ("minecraft:gold_ingot", 14, 2, 8), ("minecraft:gold_block", 3), ("minecraft:emerald", 10, 2, 6),
         ("minecraft:diamond", 4, 1, 3), ("minecraft:golden_apple", 4),
     ],
     "enies_courthouse": [
+        (f"{NS}:seastone", 8, 1, 3), (f"{NS}:flintlock", 3), 
         ("minecraft:paper", 12, 2, 6), ("minecraft:book", 10, 1, 3), ("minecraft:iron_ingot", 8, 1, 4),
         ("minecraft:emerald", 6, 1, 3),
     ],
     "cp9_vault": [
+        (f"{NS}:cp0_mask", 3), (f"{NS}:cp0_suit", 3), (f"{NS}:seastone", 8, 1, 4), 
         ("minecraft:diamond", 6, 1, 3), ("minecraft:ender_pearl", 8, 1, 3), ("minecraft:experience_bottle", 10, 2, 6),
         ("minecraft:gold_ingot", 10, 2, 6),
     ],
     "golden_belfry": [
+        (f"{NS}:goro_goro_no_mi", 1), (f"{NS}:nonosama_bo", 2), 
         ("minecraft:gold_block", 6, 1, 2), ("minecraft:gold_ingot", 14, 3, 9), ("minecraft:raw_gold", 10, 2, 6),
         ("minecraft:diamond", 3, 1, 2),
     ],
     "shandora_ruins": [
+        (f"{NS}:kabuto", 2), 
         ("minecraft:gold_nugget", 14, 3, 12), ("minecraft:raw_gold", 8, 1, 4), ("minecraft:cocoa_beans", 8, 2, 6),
         ("minecraft:bone", 8, 1, 4),
     ],
     "onigashima_hoard": [
+        (f"{NS}:uo_uo_no_mi_model_seiryu", 1), (f"{NS}:hassaikai", 2), (f"{NS}:samurai_kabuto", 3), (f"{NS}:seastone", 8, 1, 4), 
         ("minecraft:gold_ingot", 12, 2, 8), ("minecraft:diamond", 5, 1, 3), ("minecraft:netherite_scrap", 2),
         ("minecraft:experience_bottle", 10, 2, 6), ("minecraft:golden_apple", 4),
     ],

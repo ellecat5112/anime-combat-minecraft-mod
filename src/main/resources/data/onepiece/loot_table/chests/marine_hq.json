@@ -10,6 +10,36 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "name": "onepiece:marine_cap",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "onepiece:marine_shirt",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "onepiece:marine_saber",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "onepiece:marine_rifle",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "onepiece:seastone_cuffs",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "onepiece:admiral_coat",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:iron_ingot",
           "weight": 14,
           "functions": [

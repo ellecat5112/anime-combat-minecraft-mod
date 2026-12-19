@@ -10,7 +10,8 @@ Writes into src/main/resources/data/<namespace>/:
   loot_table/chests/*.json                 chest loot
   animecombat/structures/<id>.json         discovery reward entry (same format as the existing ones)
 
---blocks points at blocks.json from the server's data generator
+--blocks points at blocks.json from the server's data generator (registries.json beside it,
+if present, is used to check vanilla loot items)
 (java -DbundlerMainClass=net.minecraft.data.Main -jar server.jar --reports) and
 checks every block state.
 
@@ -42,10 +43,13 @@ def dump(path, obj):
         f.write("\n")
 
 
+VANILLA_ITEMS = None   # filled from registries.json next to --blocks, when present
+
+
 def item_exists(item):
     ns, path = item.split(":")
     if ns == "minecraft":
-        return True
+        return VANILLA_ITEMS is None or item in VANILLA_ITEMS
     for side in ("main", "client"):
         if os.path.exists(os.path.join(ROOT, "src", side, "resources", "assets", ns, "items", path + ".json")):
             return True
@@ -122,7 +126,7 @@ def emit(ns, s, build, blocks_report, preview, textures):
     print(f"  {ns}:{sid:<26} {w}x{h}x{d}  {len(build.blocks)} blocks")
 
 
-PACK_FILES = {"naruto": None, "jjk": "jjk.json", "fma": "fma.json", "bleach": "bleach.json", "codegeass": "codegeass.json"}
+PACK_FILES = {"naruto": None, "jjk": "jjk.json", "fma": "fma.json", "bleach": "bleach.json", "codegeass": "codegeass.json", "onepiece": "onepiece.json"}
 
 
 def set_guardians(ns, structures):
@@ -174,6 +178,11 @@ def main():
     ap.add_argument("--preview")
     a = ap.parse_args()
     report = json.load(open(a.blocks)) if a.blocks else None
+    if a.blocks:
+        reg = os.path.join(os.path.dirname(a.blocks), "registries.json")
+        if os.path.exists(reg):
+            global VANILLA_ITEMS
+            VANILLA_ITEMS = set(json.load(open(reg))["minecraft:item"]["entries"])
     for ns in a.packs or [p for p in PACKS if os.path.exists(os.path.join(HERE, PACKS[p] + ".py"))]:
         mod = importlib.import_module(PACKS[ns])
         print(ns)
