@@ -5757,6 +5757,1524 @@
           "label": "codegeass.armor_set.witch"
         }
       ]
+    },
+    {
+      "id": "straw_hat",
+      "ns": "onepiece",
+      "name": "Luffy's Straw Hat Outfit",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:jump_boost",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:regeneration",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "luffy_straw_hat",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "straw_hat",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              5,
+              4,
+              1
+            ]
+          },
+          "label": "onepiece.armor_set.straw_hat"
+        },
+        {
+          "id": "straw_hat_vest",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "straw_hat",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              5,
+              4,
+              1
+            ]
+          },
+          "label": "onepiece.armor_set.straw_hat"
+        },
+        {
+          "id": "straw_hat_shorts",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "straw_hat",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              5,
+              4,
+              1
+            ]
+          },
+          "label": "onepiece.armor_set.straw_hat"
+        },
+        {
+          "id": "straw_hat_sandals",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "straw_hat",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              5,
+              4,
+              1
+            ]
+          },
+          "label": "onepiece.armor_set.straw_hat"
+        }
+      ]
+    },
+    {
+      "id": "pirate_hunter",
+      "ns": "onepiece",
+      "name": "Zoro's Swordsman Garb",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "zoro_bandana",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "pirate_hunter",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.pirate_hunter"
+        },
+        {
+          "id": "zoro_kimono",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "pirate_hunter",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.pirate_hunter"
+        },
+        {
+          "id": "zoro_hakama",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "pirate_hunter",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.pirate_hunter"
+        },
+        {
+          "id": "zoro_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "pirate_hunter",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.pirate_hunter"
+        }
+      ]
+    },
+    {
+      "id": "black_leg",
+      "ns": "onepiece",
+      "name": "Sanji's Black Suit",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:jump_boost",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "sanji_cigarette_hair",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "black_leg",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              3
+            ]
+          },
+          "label": "onepiece.armor_set.black_leg"
+        },
+        {
+          "id": "sanji_suit",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "black_leg",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              3
+            ]
+          },
+          "label": "onepiece.armor_set.black_leg"
+        },
+        {
+          "id": "sanji_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "black_leg",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              3
+            ]
+          },
+          "label": "onepiece.armor_set.black_leg"
+        },
+        {
+          "id": "sanji_shoes",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "black_leg",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              3
+            ]
+          },
+          "label": "onepiece.armor_set.black_leg"
+        }
+      ]
+    },
+    {
+      "id": "marine_uniform",
+      "ns": "onepiece",
+      "name": "Marine Uniform",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:water_breathing",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "marine_cap",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "marine_uniform",
+          "rarity": "uncommon",
+          "tier": {
+            "durability": 18,
+            "toughness": 0.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.marine_uniform"
+        },
+        {
+          "id": "marine_shirt",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "marine_uniform",
+          "rarity": "uncommon",
+          "tier": {
+            "durability": 18,
+            "toughness": 0.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.marine_uniform"
+        },
+        {
+          "id": "marine_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "marine_uniform",
+          "rarity": "uncommon",
+          "tier": {
+            "durability": 18,
+            "toughness": 0.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.marine_uniform"
+        },
+        {
+          "id": "marine_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "marine_uniform",
+          "rarity": "uncommon",
+          "tier": {
+            "durability": 18,
+            "toughness": 0.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.marine_uniform"
+        }
+      ]
+    },
+    {
+      "id": "admiral",
+      "ns": "onepiece",
+      "name": "Admiral's Justice Coat",
+      "bonus": [
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:health_boost",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "admiral_cap",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "admiral",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "onepiece.armor_set.admiral"
+        },
+        {
+          "id": "admiral_coat",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "admiral",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "onepiece.armor_set.admiral"
+        },
+        {
+          "id": "admiral_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "admiral",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "onepiece.armor_set.admiral"
+        },
+        {
+          "id": "admiral_shoes",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "admiral",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              8,
+              6,
+              3
+            ]
+          },
+          "label": "onepiece.armor_set.admiral"
+        }
+      ]
+    },
+    {
+      "id": "whitebeard",
+      "ns": "onepiece",
+      "name": "Whitebeard's Captain Coat",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 2
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:health_boost",
+          "amplifier": 2
+        }
+      ],
+      "pieces": [
+        {
+          "id": "whitebeard_bandana",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "whitebeard",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              9,
+              7,
+              3
+            ]
+          },
+          "label": "onepiece.armor_set.whitebeard"
+        },
+        {
+          "id": "whitebeard_coat",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "whitebeard",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              9,
+              7,
+              3
+            ]
+          },
+          "label": "onepiece.armor_set.whitebeard"
+        },
+        {
+          "id": "whitebeard_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "whitebeard",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              9,
+              7,
+              3
+            ]
+          },
+          "label": "onepiece.armor_set.whitebeard"
+        },
+        {
+          "id": "whitebeard_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "whitebeard",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              9,
+              7,
+              3
+            ]
+          },
+          "label": "onepiece.armor_set.whitebeard"
+        }
+      ]
+    },
+    {
+      "id": "wano_samurai",
+      "ns": "onepiece",
+      "name": "Wano Samurai Armour",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "samurai_kabuto",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "wano_samurai",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              6,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.wano_samurai"
+        },
+        {
+          "id": "samurai_do",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "wano_samurai",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              6,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.wano_samurai"
+        },
+        {
+          "id": "samurai_haidate",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "wano_samurai",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              6,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.wano_samurai"
+        },
+        {
+          "id": "samurai_suneate",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "wano_samurai",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              6,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.wano_samurai"
+        }
+      ]
+    },
+    {
+      "id": "raid_suit",
+      "ns": "onepiece",
+      "name": "Germa Raid Suit",
+      "bonus": [
+        {
+          "effect": "minecraft:invisibility",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:jump_boost",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "raid_suit_goggles",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "raid_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              6,
+              3
+            ]
+          },
+          "label": "onepiece.armor_set.raid_suit"
+        },
+        {
+          "id": "raid_suit_body",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "raid_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              6,
+              3
+            ]
+          },
+          "label": "onepiece.armor_set.raid_suit"
+        },
+        {
+          "id": "raid_suit_legs",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "raid_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              6,
+              3
+            ]
+          },
+          "label": "onepiece.armor_set.raid_suit"
+        },
+        {
+          "id": "raid_suit_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "raid_suit",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              6,
+              3
+            ]
+          },
+          "label": "onepiece.armor_set.raid_suit"
+        }
+      ]
+    },
+    {
+      "id": "cp0",
+      "ns": "onepiece",
+      "name": "CP0 Agent Suit",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "cp0_mask",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "cp0",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.cp0"
+        },
+        {
+          "id": "cp0_suit",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "cp0",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.cp0"
+        },
+        {
+          "id": "cp0_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "cp0",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.cp0"
+        },
+        {
+          "id": "cp0_shoes",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "cp0",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.cp0"
+        }
+      ]
+    },
+    {
+      "id": "celestial_dragon",
+      "ns": "onepiece",
+      "name": "Celestial Dragon Bubble Suit",
+      "bonus": [
+        {
+          "effect": "minecraft:water_breathing",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "celestial_bubble",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "celestial_dragon",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              1
+            ]
+          },
+          "label": "onepiece.armor_set.celestial_dragon"
+        },
+        {
+          "id": "celestial_robe",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "celestial_dragon",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              1
+            ]
+          },
+          "label": "onepiece.armor_set.celestial_dragon"
+        },
+        {
+          "id": "celestial_shoes",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "celestial_dragon",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              5,
+              4,
+              1
+            ]
+          },
+          "label": "onepiece.armor_set.celestial_dragon"
+        }
+      ]
+    },
+    {
+      "id": "hawk_eyes",
+      "ns": "onepiece",
+      "name": "Mihawk's Swordsman Regalia",
+      "bonus": [
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        },
+        {
+          "effect": "minecraft:night_vision",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "mihawk_hat",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "hawk_eyes",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.hawk_eyes"
+        },
+        {
+          "id": "mihawk_coat",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "hawk_eyes",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.hawk_eyes"
+        },
+        {
+          "id": "mihawk_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "hawk_eyes",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.hawk_eyes"
+        },
+        {
+          "id": "mihawk_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "hawk_eyes",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              3,
+              7,
+              5,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.hawk_eyes"
+        }
+      ]
+    },
+    {
+      "id": "surgeon_of_death",
+      "ns": "onepiece",
+      "name": "Law's Heart Pirates Gear",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:regeneration",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "law_hat",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "surgeon_of_death",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              4,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.surgeon_of_death"
+        },
+        {
+          "id": "law_hoodie",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "surgeon_of_death",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              4,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.surgeon_of_death"
+        },
+        {
+          "id": "law_jeans",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "surgeon_of_death",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              4,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.surgeon_of_death"
+        },
+        {
+          "id": "law_shoes",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "surgeon_of_death",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              4,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.surgeon_of_death"
+        }
+      ]
+    },
+    {
+      "id": "heavenly_yaksha",
+      "ns": "onepiece",
+      "name": "Doflamingo's Feather Coat",
+      "bonus": [
+        {
+          "effect": "minecraft:slow_falling",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 1
+        }
+      ],
+      "pieces": [
+        {
+          "id": "doflamingo_sunglasses",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "heavenly_yaksha",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.heavenly_yaksha"
+        },
+        {
+          "id": "doflamingo_coat",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "heavenly_yaksha",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.heavenly_yaksha"
+        },
+        {
+          "id": "doflamingo_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "heavenly_yaksha",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.heavenly_yaksha"
+        },
+        {
+          "id": "doflamingo_shoes",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "heavenly_yaksha",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.heavenly_yaksha"
+        }
+      ]
+    },
+    {
+      "id": "revolutionary",
+      "ns": "onepiece",
+      "name": "Revolutionary Army Cloak",
+      "bonus": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:resistance",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:night_vision",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "revolutionary_hood",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "revolutionary",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.revolutionary"
+        },
+        {
+          "id": "revolutionary_cloak",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "revolutionary",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.revolutionary"
+        },
+        {
+          "id": "revolutionary_trousers",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "revolutionary",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.revolutionary"
+        },
+        {
+          "id": "revolutionary_boots",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "revolutionary",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              2,
+              6,
+              5,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.revolutionary"
+        }
+      ]
+    },
+    {
+      "id": "pirate_empress",
+      "ns": "onepiece",
+      "name": "Hancock's Kuja Dress",
+      "bonus": [
+        {
+          "effect": "minecraft:regeneration",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0
+        },
+        {
+          "effect": "minecraft:strength",
+          "amplifier": 0
+        }
+      ],
+      "pieces": [
+        {
+          "id": "hancock_earrings",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "pirate_empress",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              4,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.pirate_empress"
+        },
+        {
+          "id": "hancock_dress",
+          "kind": "armor",
+          "slot": "chestplate",
+          "asset": "pirate_empress",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              4,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.pirate_empress"
+        },
+        {
+          "id": "hancock_skirt",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "pirate_empress",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              4,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.pirate_empress"
+        },
+        {
+          "id": "hancock_heels",
+          "kind": "armor",
+          "slot": "boots",
+          "asset": "pirate_empress",
+          "rarity": "epic",
+          "tier": {
+            "durability": 37,
+            "toughness": 3.0,
+            "knockback": 0.1,
+            "enchant": 15,
+            "repair": "netherite",
+            "defense": [
+              2,
+              6,
+              4,
+              2
+            ]
+          },
+          "label": "onepiece.armor_set.pirate_empress"
+        }
+      ]
     }
   ]
 }

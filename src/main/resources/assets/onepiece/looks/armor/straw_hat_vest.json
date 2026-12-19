@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "onepiece:rigs/armor/straw_hat_vest_3d",
+      "texture": "onepiece:textures/look/armor/straw_hat_vest_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "onepiece:rigs/armor/mihawk_boots_3d",
+      "texture": "onepiece:textures/look/armor/mihawk_boots_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

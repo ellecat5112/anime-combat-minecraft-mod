@@ -1,0 +1,1 @@
+{"name":"Path of Cipher Pol Agent","description":"Every stage of Cipher Pol Agent: Recruit > Veteran.","steps":["onepiece:cp_agent/trial","onepiece:cp_agent/awaken"],"rewards":[{"type":"stat_points","amount":12}]}

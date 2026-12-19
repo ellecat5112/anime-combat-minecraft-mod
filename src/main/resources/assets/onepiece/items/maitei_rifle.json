@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"rifle","model":{"type":"minecraft:model","model":"onepiece:item/weapon/maitei_rifle_rifle"}}],"fallback":{"type":"minecraft:model","model":"onepiece:item/weapon/maitei_rifle_rifle"}}}

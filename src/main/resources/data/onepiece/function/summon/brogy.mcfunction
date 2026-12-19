@@ -1,0 +1,3 @@
+# Summons Brogy (ally).
+summon onepiece:brogy ~ ~ ~ {Tags:["onepiece_ally","onepiece_summoned"],PersistenceRequired:1b}
+tellraw @s {text:"Brogy joins you, ready to spar.",color:"gold"}

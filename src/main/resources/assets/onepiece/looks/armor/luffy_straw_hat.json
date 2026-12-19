@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "onepiece:rigs/armor/luffy_straw_hat_3d",
+      "texture": "onepiece:textures/look/armor/luffy_straw_hat_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

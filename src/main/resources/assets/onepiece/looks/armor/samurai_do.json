@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "onepiece:rigs/armor/samurai_do_3d",
+      "texture": "onepiece:textures/look/armor/samurai_do_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

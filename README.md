@@ -1,6 +1,6 @@
 # Anime Combat Framework
 
-A data-driven anime combat framework for Minecraft Java 26.4 (Fabric), with Naruto, Jujutsu Kaisen, Fullmetal Alchemist, Bleach, Seven Deadly Sins and Code Geass content packs, and a rideable mecha/vehicle framework.
+A data-driven anime combat framework for Minecraft Java 26.4 (Fabric), with Naruto, Jujutsu Kaisen, Fullmetal Alchemist, Bleach, Seven Deadly Sins, Code Geass and One Piece content packs, and a rideable mecha/vehicle framework.
 
 ## What is in this repository
 
@@ -19,6 +19,7 @@ The original project folder was not available, so this source was rebuilt from t
 | `tools/structures` | Generator for the anime landmarks that spawn in the world (templates, worldgen, loot); previews in `docs/structures` |
 | `tools/sds` | Python generator for the Seven Deadly Sins pack (wiki snapshot, hand-modelled sacred treasures, roster, transformations, creatures, armor); `tools/sds/build.sh` regenerates it into `src/main/resources`. Contents are listed in `docs/SDS_CONTENTS.md` |
 | `tools/codegeass` | Python generator for the Code Geass pack (wiki snapshot, 282 hand-built Knightmare Frame and vehicle rigs, Geass roster, 3D weapons and armour); `tools/codegeass/build.sh` regenerates it into `src/main/resources`. See `tools/codegeass/README.md` |
+| `tools/onepiece` | Python generator for the One Piece pack (wiki snapshot of every character, Devil Fruit, ship and weapon across all continuities; hand-built main cast with Haki and transformations, 3D weapons, outfits and sailing ships); `tools/onepiece/build.sh` regenerates it into `src/main/resources`. See `tools/onepiece/README.md` |
 | `INSTALL.txt`, `docs/` | Player install guide and preview images from the playable build |
 
 `core`, `combat` and `vfx` are nested inside the mod jar (jar-in-jar), as in the original build. They compile cleanly on their own; the Gradle build for the full mod is set up from the Fabric 26.x template and has not been run yet.

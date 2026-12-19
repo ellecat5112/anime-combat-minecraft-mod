@@ -69,7 +69,7 @@ import net.minecraft.world.level.levelgen.Heightmap.Types;
 
 public final class JjkContent {
    public static final String NS = "jjk";
-   public static final List<String> PACKS = List.of("jjk", "fma", "bleach", "sds", "codegeass");
+   public static final List<String> PACKS = List.of("jjk", "fma", "bleach", "sds", "codegeass", "onepiece");
    public static final ContentId CONTRACTS = ContentId.of("jjk", "shikigami_contracts");
    private static final Map<String, CharacterDef> DEFS = new LinkedHashMap<>();
    private static final Map<EntityType<?>, CharacterDef> BY_TYPE = new LinkedHashMap<>();
@@ -420,7 +420,7 @@ public final class JjkContent {
       }
    }
 
-   static boolean grantPower(ServerPlayer player, String power) {
+   public static boolean grantPower(ServerPlayer player, String power) {
       if (!CombatServer.running()) {
          return false;
       } else {

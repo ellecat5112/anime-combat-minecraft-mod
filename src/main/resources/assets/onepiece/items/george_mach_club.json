@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"club","model":{"type":"minecraft:model","model":"onepiece:item/weapon/george_mach_club_club"}}],"fallback":{"type":"minecraft:model","model":"onepiece:item/weapon/george_mach_club_club"}}}

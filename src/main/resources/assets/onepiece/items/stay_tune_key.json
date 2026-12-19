@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"minecraft:custom_model_data","index":0,"cases":[{"when":"stay_tune","model":{"type":"minecraft:model","model":"onepiece:item/mech/stay_tune"}}],"fallback":{"type":"minecraft:model","model":"onepiece:item/mech/stay_tune"}}}
