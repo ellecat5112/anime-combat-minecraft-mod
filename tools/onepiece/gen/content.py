@@ -58,7 +58,7 @@ for pack in ('jjk', 'fma', 'bleach', 'sds', 'codegeass'):
         OTHER_MECHS |= {m['id'] for m in json.load(open(path))['mechs']}
 
 # bosses that guard a landmark from tools/structures/one_piece.py (keep the two in step)
-GUARDIANS = {'arlong': 'arlong_park', 'crocodile': 'rain_dinners', 'enel': 'upper_yard', 'rob_lucci': 'enies_lobby', 'sengoku': 'marineford',
+GUARDIANS = {'arlong': 'arlong_park', 'crocodile': 'alubarna_palace', 'enel': 'shandora', 'rob_lucci': 'tower_of_justice', 'sengoku': 'marineford',
              'kaido': 'onigashima'}
 
 

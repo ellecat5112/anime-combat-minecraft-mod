@@ -1111,7 +1111,7 @@
      "chance": 0.12
     }
    ],
-   "structure": "onepiece:rain_dinners"
+   "structure": "onepiece:alubarna_palace"
   },
   {
    "id": "donquixote_doflamingo",
@@ -1614,7 +1614,7 @@
      "chance": 0.12
     }
    ],
-   "structure": "onepiece:enies_lobby"
+   "structure": "onepiece:tower_of_justice"
   },
   {
    "id": "rob_lucci_hybrid",
@@ -1698,7 +1698,7 @@
      "chance": 0.12
     }
    ],
-   "structure": "onepiece:upper_yard"
+   "structure": "onepiece:shandora"
   },
   {
    "id": "arlong",

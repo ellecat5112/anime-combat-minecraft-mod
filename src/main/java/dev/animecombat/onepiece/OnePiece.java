@@ -54,7 +54,7 @@ public final class OnePiece implements ModInitializer {
       AbilityExecutors.register(CONQUEROR, OnePiece::conqueror);
       ServerTickEvents.END_SERVER_TICK.register(OnePiece::tick);
       ServerPlayerEvents.COPY_FROM.register((oldPlayer, newPlayer, alive) -> {
-         for (String t : oldPlayer.getTags()) {
+         for (String t : oldPlayer.entityTags()) {
             if (t.equals(USER) || t.startsWith(FRUIT)) {
                newPlayer.addTag(t);
             }
@@ -66,7 +66,7 @@ public final class OnePiece implements ModInitializer {
 
    /** The power of the fruit this player ate, or null. */
    public static String fruitOf(Entity e) {
-      for (String t : e.getTags()) {
+      for (String t : e.entityTags()) {
          if (t.startsWith(FRUIT)) {
             return t.substring(FRUIT.length());
          }
@@ -94,7 +94,7 @@ public final class OnePiece implements ModInitializer {
          return;
       }
       for (ServerPlayer p : server.getPlayerList().getPlayers()) {
-         if (!p.getTags().contains(USER) || p.isCreative() || p.isSpectator()) {
+         if (!p.entityTags().contains(USER) || p.isCreative() || p.isSpectator()) {
             continue;
          }
          boolean sea = !(p.getVehicle() instanceof MechEntity) && p.getFluidHeight(FluidTags.WATER) > 0.9;
