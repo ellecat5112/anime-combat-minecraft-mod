@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/gi_hakama_3d",
+      "texture": "dragonball:textures/look/armor/gi_hakama_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

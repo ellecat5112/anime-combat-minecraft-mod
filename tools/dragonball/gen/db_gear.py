@@ -9,8 +9,9 @@ the Laser Sword and Frieza's rocket launcher. The rest are built from their kind
 Outfits: 3D armour sets in the tools/armor3d kit (anchor-local cubes, y down, -z front): Goku's Turtle School gi, the
 Whis Symbol gi, Saiyan battle armour with its Scouter, Frieza Force armour, Piccolo's weighted turban and cape,
 Gohan's Great Saiyaman suit, Android 17's ranger outfit, Pride Trooper and Time Patroller uniforms, Beerus' Destroyer
-garb, Whis' Angel robe, the Crane School uniform, Mr. Satan's champion outfit, Potara earrings and the Time Ring. Every
-other clothing page becomes a single piece of its own.
+garb, Whis' Angel robe, the Crane School uniform, Mr. Satan's champion outfit, Potara earrings and the Time Ring. The
+other clothing pages are hand-modelled in db_clothing.py (Scouter, Turtle Shell, Wild Rider Suit...); a page added to
+the wiki later gets a single generic piece from clothing_piece() until it has a model there.
 
 Vehicles: every spaceship and vehicle page as a rideable machine (Saiyan attack balls, Capsule Corp ships, Frieza's
 saucers, Flying Nimbus, cars, planes, bikes, subs).
