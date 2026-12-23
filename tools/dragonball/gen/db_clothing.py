@@ -393,7 +393,7 @@ def baseball(pid):
     """Team Universe 7's uniform from the Universe 6 vs 7 baseball game: pinstripes, a number on the back, a cap."""
     wh, navy = '#F4F2EE', '#24305A'
     p = Piece(NS, pid, 'chestplate')
-    p.add('body', [torso(wh, 0.5, decal=[(('north', 'west', 'east'), d_pinstripes('#8A9AC8')), (BACK, d_number(navy, '07'))]),
+    p.add('body', [torso(wh, 0.5, decal=[(('north', 'west', 'east'), d_pinstripes('#8A9AC8')), (BACK, d_number(navy, '7'))]),
                    C(-0.4, -0.2, -2.8, 0.8, 8.6, 0.35, 'cloth', navy)] + collar_ring(navy, -0.9, 0.9, m=0.6, t=0.35) +
           belt(navy, 8.8, 1.2, 0.65, 'leather'))
     arm_pair(p, [sleeve(wh, 0.5, 3.2, decal=[(('west', 'north', 'south'), d_hstripe(navy, 0.82, 1.0))]), shell('right_arm', 0.38, 3.2, 8.0, 'cloth', navy)])
