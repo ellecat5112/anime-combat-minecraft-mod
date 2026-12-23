@@ -3,10 +3,20 @@ package dev.animecombat.core.data;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
+import com.google.gson.internal.Streams;
+import com.google.gson.stream.JsonReader;
+import com.google.gson.stream.JsonToken;
+import com.google.gson.stream.JsonWriter;
 import dev.animecombat.core.id.ContentId;
 import dev.animecombat.core.id.ContentType;
 import dev.animecombat.core.registry.ContentRegistry;
 import dev.animecombat.core.registry.ValidationIssue;
+import java.io.IOException;
+import java.io.Reader;
+import java.io.StringReader;
+import java.io.StringWriter;
+import java.io.UncheckedIOException;
+import java.io.Writer;
 import java.util.EnumMap;
 import java.util.Map;
 import java.util.TreeMap;
@@ -45,29 +55,70 @@ public final class ContentLoader {
    }
 
    public static String toJson(ContentLoader.RawContent raw) {
-      JsonObject root = new JsonObject();
-      raw.entries.forEach((type, map) -> {
-         JsonObject t = new JsonObject();
-         map.forEach((id, json) -> t.add(id.toString(), json));
-         root.add(type.serialName(), t);
-      });
-      return root.toString();
+      StringWriter out = new StringWriter();
+      writeJson(raw, out);
+      return out.toString();
+   }
+
+   // Streams the content straight to the writer: every pack together is over 100 MB of JSON,
+   // so building it as one String (or one tree) costs hundreds of MB of heap.
+   public static void writeJson(ContentLoader.RawContent raw, Writer writer) {
+      try {
+         JsonWriter out = new JsonWriter(writer);
+         out.beginObject();
+
+         for (Map.Entry<ContentType, Map<ContentId, JsonElement>> t : raw.entries.entrySet()) {
+            out.name(t.getKey().serialName());
+            out.beginObject();
+
+            for (Map.Entry<ContentId, JsonElement> e : t.getValue().entrySet()) {
+               out.name(e.getKey().toString());
+               Streams.write(e.getValue(), out);
+            }
+
+            out.endObject();
+         }
+
+         out.endObject();
+         out.flush();
+      } catch (IOException var5) {
+         throw new UncheckedIOException(var5);
+      }
    }
 
    public static ContentLoader.RawContent fromJson(String text) {
+      return fromJson(new StringReader(text));
+   }
+
+   public static ContentLoader.RawContent fromJson(Reader reader) {
       ContentLoader.RawContent raw = new ContentLoader.RawContent();
-      JsonObject root = JsonParser.parseString(text).getAsJsonObject();
 
-      for (String typeName : root.keySet()) {
-         ContentType type = ContentType.bySerialName(typeName).orElseThrow(() -> new DataFormatException("Unknown content type " + typeName));
-         JsonObject t = root.getAsJsonObject(typeName);
+      try {
+         JsonReader in = new JsonReader(reader);
+         in.beginObject();
 
-         for (String id : t.keySet()) {
-            raw.put(type, ContentId.parse(id), t.get(id));
+         while (in.hasNext()) {
+            String typeName = in.nextName();
+            ContentType type = ContentType.bySerialName(typeName).orElseThrow(() -> new DataFormatException("Unknown content type " + typeName));
+            in.beginObject();
+
+            while (in.hasNext()) {
+               ContentId id = ContentId.parse(in.nextName());
+               raw.put(type, id, JsonParser.parseReader(in));
+            }
+
+            in.endObject();
          }
-      }
 
-      return raw;
+         in.endObject();
+         if (in.peek() != JsonToken.END_DOCUMENT) {
+            throw new DataFormatException("Trailing data after content");
+         }
+
+         return raw;
+      } catch (IOException var7) {
+         throw new DataFormatException("Could not read content: " + var7.getMessage());
+      }
    }
 
    private interface EntryParser {

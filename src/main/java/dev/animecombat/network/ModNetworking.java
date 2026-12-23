@@ -22,7 +22,7 @@ public final class ModNetworking {
       c2s.register(Payloads.QuestAction.TYPE, Payloads.QuestAction.CODEC);
       c2s.register(Payloads.RaceAction.TYPE, Payloads.RaceAction.CODEC);
       PayloadTypeRegistry<RegistryFriendlyByteBuf> s2c = PayloadTypeRegistry.clientboundPlay();
-      s2c.registerLarge(Payloads.ContentSync.TYPE, Payloads.ContentSync.CODEC, 12582912);
+      s2c.registerLarge(Payloads.ContentSync.TYPE, Payloads.ContentSync.CODEC, Payloads.ContentSync.MAX_BYTES + 1024);
       s2c.registerLarge(Payloads.ProfileSync.TYPE, Payloads.ProfileSync.CODEC, 12582912);
       s2c.register(Payloads.CombatState.TYPE, Payloads.CombatState.CODEC);
       s2c.register(Payloads.ModeAura.TYPE, Payloads.ModeAura.CODEC);
