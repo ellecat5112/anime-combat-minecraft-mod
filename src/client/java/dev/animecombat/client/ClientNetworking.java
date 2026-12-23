@@ -13,7 +13,7 @@ public final class ClientNetworking {
    }
 
    static void register() {
-      ClientPlayNetworking.registerGlobalReceiver(Payloads.ContentSync.TYPE, (p, ctx) -> ClientState.onContent(p.json()));
+      ClientPlayNetworking.registerGlobalReceiver(Payloads.ContentSync.TYPE, (p, ctx) -> ClientState.onContent(p.gzipped()));
       ClientPlayNetworking.registerGlobalReceiver(Payloads.ProfileSync.TYPE, (p, ctx) -> ClientState.onProfile(p.json()));
       ClientPlayNetworking.registerGlobalReceiver(Payloads.CombatState.TYPE, (p, ctx) -> ClientState.onCombatState(p));
       ClientPlayNetworking.registerGlobalReceiver(Payloads.ModeAura.TYPE, (p, ctx) -> ModeAuras.set(p.entityId(), p.power(), p.stage()));

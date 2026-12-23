@@ -130,11 +130,13 @@ public final class Payloads {
       GUARD_HOLD;
    }
 
-   public record ContentSync(String json) implements CustomPacketPayload {
+   // Gzipped content JSON. The server compresses it once per reload; every pack together is over
+   // 100 MB of JSON and about 13 MB compressed, so it is never held as a String.
+   public record ContentSync(byte[] gzipped) implements CustomPacketPayload {
+      public static final int MAX_BYTES = 64 * 1024 * 1024;
       public static final Type<Payloads.ContentSync> TYPE = Payloads.typeOf("content_sync");
-      // every pack together is well over writeUtf's 4M-character limit: send it gzipped
       public static final StreamCodec<RegistryFriendlyByteBuf, Payloads.ContentSync> CODEC = StreamCodec.ofMember(
-         (p, b) -> b.writeByteArray(Payloads.gzip(p.json)), b -> new Payloads.ContentSync(Payloads.gunzip(b.readByteArray(12000000)))
+         (p, b) -> b.writeByteArray(p.gzipped), b -> new Payloads.ContentSync(b.readByteArray(MAX_BYTES))
       );
 
       public Type<? extends CustomPacketPayload> type() {

@@ -16,6 +16,13 @@ import dev.animecombat.core.slot.CharacterSlot;
 import dev.animecombat.core.slot.PlayerProfile;
 import dev.animecombat.core.slot.SlotRules;
 import dev.animecombat.network.Payloads;
+import dev.animecombat.server.CombatServer;
+import java.io.ByteArrayInputStream;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.io.Reader;
+import java.nio.charset.StandardCharsets;
+import java.util.zip.GZIPInputStream;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -91,12 +98,22 @@ public final class ClientState {
       return cooldowns.getOrDefault(ability, 0);
    }
 
-   static void onContent(String json) {
+   static void onContent(byte[] gzipped) {
       try {
-         BuildResult r = ContentLoader.load(ContentLoader.fromJson(json));
-         engine = newEngine(r.registry());
-         ContentAccess.set(r.registry());
-      } catch (RuntimeException var2) {
+         ContentRegistry registry;
+         if (Minecraft.getInstance().hasSingleplayerServer() && CombatServer.running()) {
+            // Singleplayer: the integrated server runs in this JVM and already built the registry.
+            // Parsing a second copy doubled the mod's heap use and ran 4 GB games out of memory.
+            registry = CombatServer.content().registry();
+         } else {
+            try (Reader in = new InputStreamReader(new GZIPInputStream(new ByteArrayInputStream(gzipped), 1 << 16), StandardCharsets.UTF_8)) {
+               registry = ContentLoader.load(ContentLoader.fromJson(in)).registry();
+            }
+         }
+
+         engine = newEngine(registry);
+         ContentAccess.set(registry);
+      } catch (IOException | RuntimeException var2) {
          AnimeCombat.LOGGER.error("Could not apply synced content", var2);
       }
 

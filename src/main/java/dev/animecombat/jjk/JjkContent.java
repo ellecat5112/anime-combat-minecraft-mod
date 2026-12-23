@@ -24,6 +24,7 @@ import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
@@ -35,6 +36,7 @@ import net.fabricmc.fabric.api.biome.v1.BiomeSelectionContext;
 import net.fabricmc.fabric.api.biome.v1.BiomeSelectors;
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricEntityType.Builder;
+import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.Registry;
 import net.minecraft.core.component.DataComponents;
@@ -168,7 +170,7 @@ public final class JjkContent {
             type = Builder.createMob(
                   HostileCharacter::new,
                   MobCategory.MONSTER,
-                  b -> b.defaultAttributes(() -> attributes(def, true))
+                  b -> b
                      .spawnPlacement(
                         SpawnPlacementTypes.ON_GROUND,
                         Types.MOTION_BLOCKING_NO_LEAVES,
@@ -183,7 +185,7 @@ public final class JjkContent {
             type = Builder.createMob(
                   AllyCharacter::new,
                   MobCategory.CREATURE,
-                  b -> b.defaultAttributes(() -> attributes(def, false))
+                  b -> b
                      .spawnPlacement(
                         SpawnPlacementTypes.ON_GROUND,
                         Types.MOTION_BLOCKING_NO_LEAVES,
@@ -195,7 +197,7 @@ public final class JjkContent {
                .clientTrackingRange(10)
                .build(key);
          } else {
-            type = Builder.createMob(ShikigamiEntity::new, MobCategory.MISC, b -> b.defaultAttributes(() -> attributes(def, false)))
+            type = Builder.createMob(ShikigamiEntity::new, MobCategory.MISC, b -> b)
                .sized(def.width(), def.height())
                .eyeHeight(def.height() * 0.85F)
                .clientTrackingRange(10)
@@ -203,6 +205,7 @@ public final class JjkContent {
          }
 
          Registry.register(BuiltInRegistries.ENTITY_TYPE, key, type);
+         FabricDefaultAttributeRegistry.register(type, sharedAttributes(def, def.hostile()));
          BY_TYPE.put(type, def);
          TYPES.put(def.id(), type);
          ResourceKey<Item> egg = ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(def.ns(), def.id() + "_spawn_egg"));
@@ -219,6 +222,18 @@ public final class JjkContent {
             );
          }
       }
+   }
+
+   // Over 50,000 character types are registered once every pack is in. A separate AttributeSupplier for
+   // each one cost several hundred MB of heap, but most characters share the same stats, and a supplier
+   // is an immutable template (each mob copies it into its own AttributeMap), so identical ones are shared.
+   private static final Map<List<Object>, net.minecraft.world.entity.ai.attributes.AttributeSupplier> SHARED_ATTRIBUTES = new HashMap<>();
+
+   private static net.minecraft.world.entity.ai.attributes.AttributeSupplier sharedAttributes(CharacterDef def, boolean monster) {
+      List<Object> key = List.of(
+         monster, def.health(), def.attack(), def.armor(), def.speed(), def.follow(), def.grade(), def.boss(), Math.max(0.6, (double)(def.height() / 3.0F))
+      );
+      return SHARED_ATTRIBUTES.computeIfAbsent(key, k -> attributes(def, monster).build());
    }
 
    private static net.minecraft.world.entity.ai.attributes.AttributeSupplier.Builder attributes(CharacterDef def, boolean monster) {

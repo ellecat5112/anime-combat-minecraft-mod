@@ -207,7 +207,7 @@ public final class PlayerDataManager {
 
    public void sendContent(ServerPlayer player) {
       if (ServerPlayNetworking.canSend(player, Payloads.ContentSync.TYPE)) {
-         ServerPlayNetworking.send(player, new Payloads.ContentSync(CombatServer.content().clientJson()));
+         ServerPlayNetworking.send(player, new Payloads.ContentSync(CombatServer.content().clientSync()));
       }
    }
 
