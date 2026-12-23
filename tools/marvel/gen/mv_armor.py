@@ -339,9 +339,14 @@ suit_boots(p, '#2A2018', top=6.5)
 s = new_set('thor_armor', 'Armour of Thor', [('minecraft:strength', 2), ('minecraft:resistance', 1)], [4, 8, 6, 3], 'epic', 'thor')
 TS, TC = '#8A8E98', '#B01A1A'
 p = piece(s, 'thor_helmet', 'helmet')
-p.add('head', [shell('head', 0.5, -8.3, -5.0, 'metal', TS, my=0.2),
-               C(-5.6, -8.4, -1.0, 1.2, 1.0, 2.0, 'metal', TS), C(-6.6, -10.4, -0.8, 1.0, 3.0, 1.6, 'metal', TS),       # wings
-               C(4.4, -8.4, -1.0, 1.2, 1.0, 2.0, 'metal', TS), C(5.6, -10.4, -0.8, 1.0, 3.0, 1.6, 'metal', TS)])
+p.add('head', [shell('head', 0.5, -8.3, -5.0, 'metal', TS, my=0.2), C(-4.6, -5.4, -4.7, 9.2, 0.7, 2.0, 'metal', '#C8CCD4'),
+               C(-0.6, -9.0, -4.6, 1.2, 1.0, 9.2, 'metal', '#C8CCD4')])                                            # brow and crest
+for sx in (-1, 1):  # Thor's winged helm: three swept-back feathers on each side
+    x = 4.5 if sx > 0 else -5.5
+    p.add('head', [C(x, -7.6, -1.6, 1.0, 1.6, 2.6, 'metal', TS)])
+    for k, (h, z) in enumerate(((5.0, -0.6), (4.0, 0.8), (3.0, 2.2))):
+        p.add('head', [C(x + sx * 0.3, -7.6 - h, z, 0.8, h, 1.2, 'metal', '#C8CCD4' if k == 0 else TS)],
+              pivot=(x + 0.5, -7.6, z + 0.6), rot=[-20 - 12 * k, 0, sx * 12])
 p = piece(s, 'thor_cuirass', 'chestplate')
 p.add('body', [torso('#2A2A34', 0.5), C(-4.6, 0.6, -2.95, 9.2, 7.0, 0.5, 'metal', TS)] +
       [C(-3.6 + 2.4 * i, 1.4 + 3.0 * j, -3.25, 1.8, 1.8, 0.4, 'metal', '#C8CCD4') for i in range(4) for j in range(2)] +

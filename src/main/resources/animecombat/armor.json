@@ -12011,9 +12011,51 @@
       ],
       "pieces": [
         {
+          "id": "baseball_uniform_cap",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "baseball_uniform",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.baseball_uniform"
+        },
+        {
           "id": "baseball_uniform",
           "kind": "armor",
           "slot": "chestplate",
+          "asset": "baseball_uniform",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.baseball_uniform"
+        },
+        {
+          "id": "baseball_uniform_pants",
+          "kind": "armor",
+          "slot": "leggings",
           "asset": "baseball_uniform",
           "rarity": "rare",
           "tier": {
@@ -12115,7 +12157,7 @@
         {
           "id": "brolys_ring",
           "kind": "armor",
-          "slot": "chestplate",
+          "slot": "helmet",
           "asset": "brolys_ring",
           "rarity": "rare",
           "tier": {
@@ -12286,6 +12328,27 @@
           "id": "gi",
           "kind": "armor",
           "slot": "chestplate",
+          "asset": "gi",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.gi"
+        },
+        {
+          "id": "gi_hakama",
+          "kind": "armor",
+          "slot": "leggings",
           "asset": "gi",
           "rarity": "rare",
           "tier": {
@@ -12487,9 +12550,51 @@
       ],
       "pieces": [
         {
+          "id": "ninja_suit_hood",
+          "kind": "armor",
+          "slot": "helmet",
+          "asset": "ninja_suit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.ninja_suit"
+        },
+        {
           "id": "ninja_suit",
           "kind": "armor",
           "slot": "chestplate",
+          "asset": "ninja_suit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.ninja_suit"
+        },
+        {
+          "id": "ninja_suit_pants",
+          "kind": "armor",
+          "slot": "leggings",
           "asset": "ninja_suit",
           "rarity": "rare",
           "tier": {
@@ -12558,6 +12663,48 @@
           "id": "pilot_suit",
           "kind": "armor",
           "slot": "chestplate",
+          "asset": "pilot_suit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.pilot_suit"
+        },
+        {
+          "id": "pilot_suit_pants",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "pilot_suit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.pilot_suit"
+        },
+        {
+          "id": "pilot_suit_boots",
+          "kind": "armor",
+          "slot": "boots",
           "asset": "pilot_suit",
           "rarity": "rare",
           "tier": {
@@ -12830,6 +12977,48 @@
           "id": "wild_rider_suit",
           "kind": "armor",
           "slot": "chestplate",
+          "asset": "wild_rider_suit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.wild_rider_suit"
+        },
+        {
+          "id": "wild_rider_suit_pants",
+          "kind": "armor",
+          "slot": "leggings",
+          "asset": "wild_rider_suit",
+          "rarity": "rare",
+          "tier": {
+            "durability": 25,
+            "toughness": 1.0,
+            "knockback": 0.0,
+            "enchant": 15,
+            "repair": "iron",
+            "defense": [
+              1,
+              3,
+              2,
+              1
+            ]
+          },
+          "label": "dragonball.armor_set.wild_rider_suit"
+        },
+        {
+          "id": "wild_rider_suit_boots",
+          "kind": "armor",
+          "slot": "boots",
           "asset": "wild_rider_suit",
           "rarity": "rare",
           "tier": {

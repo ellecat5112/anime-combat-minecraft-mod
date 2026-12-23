@@ -33,6 +33,7 @@ import techniques as T
 import looks as LK
 import wikigen
 import db_gear as G
+import db_clothing as DBC
 import weapons as OPW
 import core as armor_core
 from powers import A
@@ -725,7 +726,7 @@ for t in T.all_of('clothing'):
         continue
     pid, slot, p = G.clothing_piece(t, W.seed(t))
     s = G.new_set(pid, clean(re.sub(r'\s*\(.*?\)', '', t)), [('minecraft:resistance', 0)], [1, 3, 2, 1], 'rare', t)
-    s['pieces'][slot] = p
+    s['pieces'].update(DBC.build(t, pid) or {slot: p})  # hand-modelled from the wiki page where there is one
 for s in SETS:
     rar = s['rarity']
     tier = dict(TIERS[rar], defense=list(s['defense']))

@@ -1,0 +1,10 @@
+{
+  "layers": [
+    {
+      "kind": "rig",
+      "rig": "dragonball:rigs/armor/wild_rider_suit_pants_3d",
+      "texture": "dragonball:textures/look/armor/wild_rider_suit_pants_3d.png",
+      "render": "cutout"
+    }
+  ]
+}

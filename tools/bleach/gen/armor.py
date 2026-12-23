@@ -518,14 +518,21 @@ def _harribel(r):    # lower-face jaw guard with shark teeth
         r.cube('head', (-3.6 + k * 1.3, -4.4, FRONT - 0.15), (0.6, 1.2, 0.3), 'teeth')
 
 
-def _ulquiorra(r):   # half helmet with a single horn on the left
-    r.cube('head', (-4.6, -8.8, -4.6), (9.2, 2.0, 9.2), 'bone')
-    r.cube('head', (2.2, -11.6, -2.0), (1.2, 3.0, 1.2), 'bone'); r.cube('head', (2.6, -13.0, -1.8), (0.8, 1.6, 0.8), 'bone')
-    r.cube('head', (-3.2, -5.0, FRONT - 0.1), (0.5, 4.0, 0.2), 'mask_stripe'); r.cube('head', (2.7, -5.0, FRONT - 0.1), (0.5, 4.0, 0.2), 'mask_stripe')
+def _ulquiorra(r):   # broken half helmet on the left of the head with one horn; green tear lines under both eyes
+    r.cube('head', (-0.4, -9.0, -4.7), (5.1, 1.8, 9.4), 'bone')                 # left half of the helmet only
+    r.cube('head', (-1.6, -8.8, -4.6), (1.4, 1.0, 5.0), 'bone')                 # broken edge stepping over the crown
+    r.cube('head', (4.1, -8.8, -4.6), (0.7, 4.0, 7.0), 'bone')                  # down over the left temple
+    r.cube('head', (-0.2, -7.4, -4.8), (4.6, 1.0, 0.4), 'bone')                 # brow rim
+    r.cube('head', (2.4, -11.2, -2.2), (1.4, 2.4, 1.4), 'bone'); r.cube('head', (2.7, -12.8, -1.6), (0.9, 1.8, 0.9), 'bone')
+    r.cube('head', (2.9, -13.8, -0.9), (0.6, 1.0, 0.6), 'bone')                 # horn curving back
+    r.cube('head', (-2.9, -4.6, -4.25), (0.5, 4.2, 0.3), 'jade'); r.cube('head', (2.4, -4.6, -4.25), (0.5, 4.2, 0.3), 'jade')
 
 
-def _nnoitra(r):     # eyepatch and a bone ridge with teeth across the forehead
-    r.cube('head', (-4.6, -6.2, FRONT), (3.4, 2.6, 0.7), 'cloth_black')
+def _nnoitra(r):     # eyepatch over the left eye (his Hollow hole) and a bone ridge with teeth across the forehead
+    r.cube('head', (1.2, -6.2, FRONT), (3.4, 2.6, 0.7), 'cloth_black')
+    r.cube('head', (-4.6, -6.0, -4.5), (5.8, 0.5, 0.3), 'cloth_black')         # strap across the brow
+    r.cube('head', (4.3, -6.0, -4.5), (0.4, 0.5, 8.9), 'cloth_black'); r.cube('head', (-4.7, -6.0, -4.5), (0.4, 0.5, 8.9), 'cloth_black')
+    r.cube('head', (-4.6, -6.0, 4.3), (9.2, 0.5, 0.4), 'cloth_black')
     r.cube('head', (-4.6, -8.8, -4.6), (9.2, 1.4, 9.2), 'bone')
     for k in range(6):
         r.cube('head', (-3.8 + k * 1.4, -7.6, FRONT - 0.15), (0.5, 0.8, 0.3), 'teeth')
